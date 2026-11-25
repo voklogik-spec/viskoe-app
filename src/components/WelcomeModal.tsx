@@ -14,7 +14,7 @@ import {TimesLarge_Stroke2_Corner0_Rounded as XIcon} from '#/components/icons/Ti
 import {Text} from '#/components/Typography'
 import {useAnalytics} from '#/analytics'
 
-const welcomeModalBg = require('../../assets/images/welcome-modal-bg.jpg')
+const welcomeModalBg = require('../../assets/viskoe/welcome-bg.jpg')
 
 interface WelcomeModalProps {
   control: WelcomeModalControl
@@ -112,9 +112,9 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                       a.text_2xl,
                       a.font_semi_bold,
                       a.user_select_none,
-                      {color: '#354358', letterSpacing: -0.5},
+                      {color: '#211A4A', letterSpacing: -0.5},
                     ]}>
-                    Bluesky
+                    viskoe
                   </Text>
                 </View>
               </View>
@@ -131,10 +131,10 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                     gtMobile ? a.text_4xl : a.text_3xl,
                     a.font_semi_bold,
                     a.text_center,
-                    {color: '#354358'},
+                    {color: '#211A4A'},
                     web({
                       backgroundImage:
-                        'linear-gradient(180deg, #313F54 0%, #667B99 83.65%, rgba(102, 123, 153, 0.50) 100%)',
+                        'linear-gradient(180deg, #211A4A 0%, #5225B0 70%, rgba(123, 63, 242, 0.75) 100%)',
                       backgroundClip: 'text',
                       WebkitBackgroundClip: 'text',
                       WebkitTextFillColor: 'transparent',
@@ -143,11 +143,11 @@ export function WelcomeModal({control}: WelcomeModalProps) {
                       letterSpacing: -0.5,
                     }),
                   ]}>
-                  <Trans>Real people.</Trans>
+                  <Trans>Say what you mean.</Trans>
                   {'\n'}
-                  <Trans>Real conversations.</Trans>
+                  <Trans>No shouting required.</Trans>
                   {'\n'}
-                  <Trans>Social media you control.</Trans>
+                  <Trans>140 characters at a time.</Trans>
                 </Text>
               </View>
               <View style={[a.gap_md, a.align_center]}>

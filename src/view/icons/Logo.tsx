@@ -8,12 +8,19 @@ import Svg, {
   Stop,
   type SvgProps,
 } from 'react-native-svg'
-import {Image} from 'expo-image'
 
-import {useLogoVariant} from '#/view/icons/useLogoVariant'
 import {flatten, useTheme} from '#/alf'
 
-const ratio = 57 / 64
+// Viskoe mark: a V inside a speech bubble with rising sound waves.
+const ratio = 188 / 172
+
+const BUBBLE = 'M61 162.5A78 78 0 1 0 32.5 134L22 186Z'
+const V = 'M46 62L79 62L100 120L121 62L154 62L115 156L85 156Z'
+const WAVES = [
+  'M90 70C93 54 107 54 110 70',
+  'M82 62C87 38 113 38 118 62',
+  'M74 54C80 22 120 22 126 54',
+]
 
 type Props = {
   allowVariants?: boolean
@@ -23,54 +30,52 @@ type Props = {
 
 export const Logo = forwardRef(function LogoImpl(props: Props, ref) {
   const t = useTheme()
-  const {allowVariants = true, fill, ...rest} = props
+  const {allowVariants: _allowVariants, fill, ...rest} = props
   const gradient = fill === 'sky'
   const styles = flatten(props.style)
   const _fill = gradient
-    ? 'url(#sky)'
+    ? 'url(#viskoe)'
     : fill || styles?.color || t.palette.primary_500
   // @ts-expect-error it's fiiiiine
   const size = parseInt(rest.width || 32, 10)
-
-  const logoVariant = useLogoVariant(allowVariants)
-
-  if (logoVariant === 'kawaii') {
-    return (
-      <Image
-        source={
-          size > 100
-            ? require('../../../assets/kawaii.png')
-            : require('../../../assets/kawaii_smol.png')
-        }
-        accessibilityLabel="Bluesky"
-        accessibilityHint=""
-        accessibilityIgnoresInvertColors
-        style={[{height: size, aspectRatio: 1.4}]}
-      />
-    )
-  }
 
   return (
     <Svg
       fill="none"
       // @ts-expect-error it's fiiiiine
       ref={ref}
-      viewBox="0 0 64 57"
+      viewBox="14 8 172 188"
+      accessibilityLabel="Viskoe"
+      accessibilityHint=""
       {...rest}
       style={[{width: size, height: size * ratio}, styles]}>
       {gradient && (
         <Defs>
-          <LinearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-            <Stop offset="0" stopColor="#0A7AFF" stopOpacity="1" />
-            <Stop offset="1" stopColor="#59B9FF" stopOpacity="1" />
+          <LinearGradient id="viskoe" x1="0" y1="1" x2="1" y2="0">
+            <Stop offset="0" stopColor="#7B3FF2" stopOpacity="1" />
+            <Stop offset="1" stopColor="#38B6F0" stopOpacity="1" />
           </LinearGradient>
         </Defs>
       )}
-
       <Path
-        fill={_fill}
-        d="M13.873 3.805C21.21 9.332 29.103 20.537 32 26.55v15.882c0-.338-.13.044-.41.867-1.512 4.456-7.418 21.847-20.923 7.944-7.111-7.32-3.819-14.64 9.125-16.85-7.405 1.264-15.73-.825-18.014-9.015C1.12 23.022 0 8.51 0 6.55 0-3.268 8.579-.182 13.873 3.805ZM50.127 3.805C42.79 9.332 34.897 20.537 32 26.55v15.882c0-.338.13.044.41.867 1.512 4.456 7.418 21.847 20.923 7.944 7.111-7.32 3.819-14.64-9.125-16.85 7.405 1.264 15.73-.825 18.014-9.015C62.88 23.022 64 8.51 64 6.55c0-9.818-8.578-6.732-13.873-2.745Z"
+        d={BUBBLE}
+        stroke={_fill}
+        strokeWidth={11}
+        strokeLinejoin="round"
+        fill="none"
       />
+      <Path d={V} fill={_fill} />
+      {WAVES.map((d, i) => (
+        <Path
+          key={d}
+          d={d}
+          stroke={_fill}
+          strokeWidth={6.5}
+          strokeLinecap="round"
+          strokeOpacity={1 - i * 0.2}
+          fill="none"
+        />
+      ))}
     </Svg>
   )
 })

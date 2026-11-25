@@ -14,7 +14,7 @@ import {emitSoftReset} from '#/state/events'
 import {useSession} from '#/state/session'
 import {useShellHeaderLayout} from '#/state/shell/shell-layout'
 import {useHomeHeaderTransform} from '#/view/com/util/MainScrollProvider'
-import {Logo} from '#/view/icons/Logo'
+import {ViskoeBadge} from '#/view/icons/ViskoeBadge'
 import {
   atoms as a,
   useBreakpoints,
@@ -91,7 +91,7 @@ export function HomeHeaderLayoutMobile({
                   emitSoftReset()
                 }
               }}>
-              <Logo width={30} />
+              <ViskoeBadge width={104} />
             </PressableScale>
           </View>
 

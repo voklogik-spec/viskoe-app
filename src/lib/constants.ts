@@ -11,7 +11,8 @@ export const STAGING_SERVICE = 'https://staging.bsky.dev'
 export const BSKY_SERVICE = 'https://bsky.social'
 export const BSKY_SERVICE_DID = 'did:web:bsky.social'
 export const PUBLIC_BSKY_SERVICE = 'https://public.api.bsky.app'
-export const DEFAULT_SERVICE = BSKY_SERVICE
+export const VISKOE_SERVICE = 'https://pds.viskoe.com'
+export const DEFAULT_SERVICE = VISKOE_SERVICE
 const HELP_DESK_LANG = 'en-us'
 export const HELP_DESK_URL = `https://blueskyweb.zendesk.com/hc/${HELP_DESK_LANG}`
 export const CHAT_SERVICE = 'https://api.bsky.chat'
@@ -64,7 +65,8 @@ export const MAX_DISPLAY_NAME = 64
 export const MAX_DESCRIPTION = 256
 export const MAX_PRONOUNS = 20
 
-export const MAX_GRAPHEME_LENGTH = 300
+// Viskoe: a Visk is 140 characters
+export const MAX_GRAPHEME_LENGTH = 140
 
 export const MAX_DRAFT_GRAPHEME_LENGTH = 1000
 

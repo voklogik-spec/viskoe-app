@@ -266,12 +266,13 @@ export const Button = forwardRef<React.ComponentRef<typeof View>, ButtonProps>(
             baseStyles.push(t.atoms.bg_contrast_50)
           }
         } else if (color === 'secondary_inverted') {
+          // Viskoe: calm, softly tinted instead of a dark charcoal pill
           if (!disabled) {
             baseStyles.push({
-              backgroundColor: t.palette.contrast_900,
+              backgroundColor: t.palette.primary_50,
             })
             hoverStyles.push({
-              backgroundColor: t.palette.contrast_975,
+              backgroundColor: t.palette.primary_100,
             })
           } else {
             baseStyles.push({
@@ -646,7 +647,7 @@ export function useSharedButtonTextStyles() {
         }
       } else if (color === 'secondary_inverted') {
         if (!disabled) {
-          baseStyles.push(t.atoms.text_inverted)
+          baseStyles.push({color: t.palette.primary_700})
         } else {
           baseStyles.push({
             color: t.palette.contrast_300,

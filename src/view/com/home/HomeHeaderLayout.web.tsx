@@ -7,9 +7,9 @@ import {HITSLOP_10} from '#/lib/constants'
 import {useSession} from '#/state/session'
 import {useShellHeaderLayout} from '#/state/shell/shell-layout'
 import {HomeHeaderLayoutMobile} from '#/view/com/home/HomeHeaderLayoutMobile'
-import {Logo} from '#/view/icons/Logo'
-import {useLogoVariant} from '#/view/icons/useLogoVariant'
+import {ViskoeBadge} from '#/view/icons/ViskoeBadge'
 import {atoms as a, useBreakpoints, useGutters, useTheme} from '#/alf'
+import {frostedHeader} from '#/alf/viskoe'
 import {ButtonIcon} from '#/components/Button'
 import {Hashtag_Stroke2_Corner0_Rounded as FeedsIcon} from '#/components/icons/Hashtag'
 import * as Layout from '#/components/Layout'
@@ -40,7 +40,6 @@ function HomeHeaderLayoutDesktopAndTablet({
   const {hasSession} = useSession()
   const {_} = useLingui()
   const ax = useAnalytics()
-  const logoVariant = useLogoVariant()
   const gutters = useGutters([0, 'base'])
 
   return (
@@ -51,7 +50,7 @@ function HomeHeaderLayoutDesktopAndTablet({
             style={[a.flex_row, a.align_center, gutters, a.pt_md, t.atoms.bg]}>
             <View style={{width: 34}} />
             <View style={[a.flex_1, a.align_center, a.justify_center]}>
-              <Logo width={logoVariant === 'kawaii' ? 60 : 28} />
+              <ViskoeBadge width={104} />
             </View>
             <Link
               to="/feeds"
@@ -72,7 +71,7 @@ function HomeHeaderLayoutDesktopAndTablet({
       )}
       {tabBarAnchor}
       <Layout.Center
-        style={[a.sticky, a.z_10, a.align_center, t.atoms.bg, {top: 0}]}
+        style={[a.sticky, a.z_10, a.align_center, frostedHeader(t), {top: 0}]}
         onLayout={onLayout}>
         {children}
       </Layout.Center>

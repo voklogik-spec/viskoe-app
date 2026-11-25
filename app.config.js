@@ -63,7 +63,7 @@ module.exports = function (_config) {
   return {
     expo: {
       version: VERSION,
-      name: 'Bluesky',
+      name: 'Viskoe',
       slug: 'bluesky',
       scheme: 'bluesky',
       owner: 'blueskysocial',

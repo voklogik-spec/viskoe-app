@@ -1,11 +1,6 @@
-import {useKawaiiMode} from '#/state/preferences/kawaii'
-
 export type LogoVariant = 'default' | 'kawaii'
 
-export function useLogoVariant(allowVariants = true): LogoVariant {
-  const kawaii = useKawaiiMode()
-
-  if (!allowVariants) return 'default'
-  if (kawaii) return 'kawaii'
+/** Viskoe has a single logo variant. */
+export function useLogoVariant(_allowVariants = true): LogoVariant {
   return 'default'
 }
