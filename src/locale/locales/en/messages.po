@@ -926,7 +926,7 @@ msgstr "{name}'s favorite feeds and people - join me!"
 msgid "{name}’s Starter Pack"
 msgstr "{name}’s Starter Pack"
 
-#: src/view/shell/bottom-bar/BottomBarWeb.tsx:342
+#: src/view/shell/bottom-bar/BottomBarWeb.tsx:338
 msgid "{notificationCount, plural, one {# unread item} other {# unread items}}"
 msgstr ""
 
@@ -1262,6 +1262,10 @@ msgstr "<0>You</0> and<1> </1><2>{0} </2>are included in your Starter Pack"
 #: src/screens/Profile/Header/Handle.tsx:70
 msgid "⚠Invalid Handle"
 msgstr ""
+
+#: src/components/WelcomeModal.tsx:150
+msgid "140 characters at a time."
+msgstr "140 characters at a time."
 
 #: src/components/dialogs/MutedWords.tsx:204
 #: src/components/dialogs/MutedWords.tsx:553
@@ -2883,7 +2887,7 @@ msgstr ""
 msgid "Blocking will not prevent labels from being applied on your account, but it will stop this account from replying in your threads or interacting with you."
 msgstr ""
 
-#: src/view/com/auth/SplashScreen.web.tsx:174
+#: src/view/com/auth/SplashScreen.web.tsx:165
 msgid "Blog"
 msgstr ""
 
@@ -3050,7 +3054,7 @@ msgstr ""
 msgid "Browse topic {displayName}"
 msgstr ""
 
-#: src/view/com/auth/SplashScreen.web.tsx:169
+#: src/view/com/auth/SplashScreen.web.tsx:160
 msgid "Business"
 msgstr ""
 
@@ -4473,18 +4477,18 @@ msgstr "Create a Starter Pack for me"
 #: src/screens/Messages/JoinRequest.tsx:314
 #: src/screens/Signup/index.tsx:139
 #: src/view/com/auth/NativeSplashScreen.tsx:158
-#: src/view/com/auth/SplashScreen.web.tsx:116
+#: src/view/com/auth/SplashScreen.web.tsx:107
 #: src/view/shell/bottom-bar/BottomBar.tsx:355
 #: src/view/shell/bottom-bar/BottomBar.tsx:359
-#: src/view/shell/bottom-bar/BottomBarWeb.tsx:248
-#: src/view/shell/bottom-bar/BottomBarWeb.tsx:253
+#: src/view/shell/bottom-bar/BottomBarWeb.tsx:244
+#: src/view/shell/bottom-bar/BottomBarWeb.tsx:249
 #: src/view/shell/NavSignupCard.tsx:48
 #: src/view/shell/NavSignupCard.tsx:53
 msgid "Create account"
 msgstr ""
 
-#: src/components/dialogs/Signin.tsx:87
-#: src/components/dialogs/Signin.tsx:89
+#: src/components/dialogs/Signin.tsx:83
+#: src/components/dialogs/Signin.tsx:85
 #: src/screens/Hashtag.tsx:238
 #: src/screens/Search/SearchResults.tsx:404
 msgid "Create an account"
@@ -4527,7 +4531,7 @@ msgstr ""
 
 #: src/screens/Messages/JoinRequest.tsx:308
 #: src/view/com/auth/NativeSplashScreen.tsx:139
-#: src/view/com/auth/SplashScreen.web.tsx:108
+#: src/view/com/auth/SplashScreen.web.tsx:99
 msgid "Create new account"
 msgstr ""
 
@@ -6923,7 +6927,7 @@ msgstr ""
 
 #: src/components/dialogs/LinkWarning.tsx:127
 #: src/components/dialogs/LinkWarning.tsx:133
-#: src/components/Layout/Header/index.tsx:146
+#: src/components/Layout/Header/index.tsx:147
 #: src/components/moderation/ScreenHider.tsx:158
 #: src/components/moderation/ScreenHider.tsx:169
 #: src/screens/Login/components/AuthLayout/Header/index.tsx:113
@@ -7933,7 +7937,7 @@ msgid "Job ID: {0}"
 msgstr ""
 
 #. Link to a page with job openings at Bluesky
-#: src/view/com/auth/SplashScreen.web.tsx:179
+#: src/view/com/auth/SplashScreen.web.tsx:170
 msgid "Jobs"
 msgstr ""
 
@@ -8106,7 +8110,7 @@ msgstr "Learn more about <0>how to use advanced search</0>."
 msgid "Learn more about age assurance"
 msgstr ""
 
-#: src/view/com/auth/SplashScreen.web.tsx:167
+#: src/view/com/auth/SplashScreen.web.tsx:158
 msgid "Learn more about Bluesky"
 msgstr ""
 
@@ -9782,6 +9786,10 @@ msgstr "No results found for your query with advanced search filters applied."
 msgid "No results."
 msgstr ""
 
+#: src/components/WelcomeModal.tsx:148
+msgid "No shouting required."
+msgstr "No shouting required."
+
 #: src/view/screens/Profile.tsx:624
 msgid "No Starter Packs yet"
 msgstr ""
@@ -10166,7 +10174,7 @@ msgstr ""
 msgid "Open draft"
 msgstr ""
 
-#: src/components/Layout/Header/index.tsx:180
+#: src/components/Layout/Header/index.tsx:181
 msgid "Open drawer menu"
 msgstr ""
 
@@ -10374,13 +10382,13 @@ msgstr "Opens device gallery to select up to {MAX_GALLERY_IMAGES, plural, other 
 
 #: src/screens/Messages/JoinRequest.tsx:309
 #: src/view/com/auth/NativeSplashScreen.tsx:141
-#: src/view/com/auth/SplashScreen.web.tsx:110
+#: src/view/com/auth/SplashScreen.web.tsx:101
 msgid "Opens flow to create a new Bluesky account"
 msgstr ""
 
 #: src/screens/Messages/JoinRequest.tsx:295
 #: src/view/com/auth/NativeSplashScreen.tsx:170
-#: src/view/com/auth/SplashScreen.web.tsx:124
+#: src/view/com/auth/SplashScreen.web.tsx:115
 msgid "Opens flow to sign in to your existing Bluesky account"
 msgstr ""
 
@@ -11549,7 +11557,7 @@ msgstr "Read our Community Guidelines"
 msgid "Read our Terms of Service"
 msgstr "Read our Terms of Service"
 
-#: src/view/com/auth/SplashScreen.web.tsx:172
+#: src/view/com/auth/SplashScreen.web.tsx:163
 msgid "Read the Bluesky blog"
 msgstr ""
 
@@ -11561,14 +11569,6 @@ msgstr ""
 #: src/screens/Signup/StepInfo/Policies.tsx:46
 #: src/screens/Signup/StepInfo/Policies.tsx:66
 msgid "Read the Bluesky Terms of Service"
-msgstr ""
-
-#: src/components/WelcomeModal.tsx:148
-msgid "Real conversations."
-msgstr ""
-
-#: src/components/WelcomeModal.tsx:146
-msgid "Real people."
 msgstr ""
 
 #: src/screens/ModerationInbox/Notice.tsx:497
@@ -12657,6 +12657,10 @@ msgstr ""
 msgid "Say hi to someone"
 msgstr "Say hi to someone"
 
+#: src/components/WelcomeModal.tsx:146
+msgid "Say what you mean."
+msgstr "Say what you mean."
+
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:43
 msgid "Scam"
 msgstr ""
@@ -12853,7 +12857,7 @@ msgstr ""
 msgid "See how often your posts were seen."
 msgstr "See how often your posts were seen."
 
-#: src/view/com/auth/SplashScreen.web.tsx:177
+#: src/view/com/auth/SplashScreen.web.tsx:168
 msgid "See jobs at Bluesky"
 msgstr ""
 
@@ -13607,8 +13611,8 @@ msgstr ""
 msgid "Shows the content"
 msgstr ""
 
-#: src/components/dialogs/Signin.tsx:98
-#: src/components/dialogs/Signin.tsx:100
+#: src/components/dialogs/Signin.tsx:94
+#: src/components/dialogs/Signin.tsx:96
 #: src/components/WelcomeModal.tsx:197
 #: src/components/WelcomeModal.tsx:208
 #: src/screens/Hashtag.tsx:233
@@ -13622,12 +13626,12 @@ msgstr ""
 #: src/screens/Search/SearchResults.tsx:399
 #: src/view/com/auth/NativeSplashScreen.tsx:168
 #: src/view/com/auth/NativeSplashScreen.tsx:194
-#: src/view/com/auth/SplashScreen.web.tsx:122
-#: src/view/com/auth/SplashScreen.web.tsx:130
+#: src/view/com/auth/SplashScreen.web.tsx:113
+#: src/view/com/auth/SplashScreen.web.tsx:121
 #: src/view/shell/bottom-bar/BottomBar.tsx:364
 #: src/view/shell/bottom-bar/BottomBar.tsx:368
-#: src/view/shell/bottom-bar/BottomBarWeb.tsx:258
-#: src/view/shell/bottom-bar/BottomBarWeb.tsx:263
+#: src/view/shell/bottom-bar/BottomBarWeb.tsx:254
+#: src/view/shell/bottom-bar/BottomBarWeb.tsx:259
 #: src/view/shell/NavSignupCard.tsx:58
 #: src/view/shell/NavSignupCard.tsx:63
 msgid "Sign in"
@@ -13647,7 +13651,7 @@ msgstr "Sign in as…"
 msgid "Sign in or create an account"
 msgstr ""
 
-#: src/components/dialogs/Signin.tsx:76
+#: src/components/dialogs/Signin.tsx:72
 msgid "Sign in or create your account to join the conversation!"
 msgstr ""
 
@@ -13659,7 +13663,7 @@ msgstr "Sign in to accept invite."
 msgid "Sign in to account that is not listed"
 msgstr ""
 
-#: src/components/dialogs/Signin.tsx:47
+#: src/components/dialogs/Signin.tsx:46
 msgid "Sign in to Bluesky or create a new account"
 msgstr ""
 
@@ -13781,10 +13785,6 @@ msgstr ""
 #: src/screens/Atmosphere/components/appCategories.ts:14
 msgid "Social"
 msgstr "Social"
-
-#: src/components/WelcomeModal.tsx:150
-msgid "Social media you control."
-msgstr ""
 
 #. Name for a feature flag
 #: src/analytics/features/index.ts:96
@@ -16588,7 +16588,7 @@ msgstr ""
 msgid "View your default post interaction settings"
 msgstr ""
 
-#: src/view/com/home/HomeHeaderLayout.web.tsx:59
+#: src/view/com/home/HomeHeaderLayout.web.tsx:58
 #: src/view/com/home/HomeHeaderLayoutMobile.tsx:104
 msgid "View your feeds and explore more"
 msgstr ""
@@ -16984,7 +16984,7 @@ msgstr "What you reported"
 msgid "what’s up"
 msgstr "what’s up"
 
-#: src/view/com/auth/SplashScreen.web.tsx:98
+#: src/view/com/auth/SplashScreen.web.tsx:89
 #: src/view/com/composer/Composer.tsx:1682
 #: src/view/com/feeds/ComposerPrompt.tsx:206
 msgid "What's up?"
