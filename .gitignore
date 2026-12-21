@@ -143,3 +143,6 @@ docs/superpowers/
 .pnpm-store/
 
 .argent
+
+# Cloudflare wrangler temp files
+.wrangler/
