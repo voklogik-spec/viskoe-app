@@ -115,7 +115,7 @@ export function StepInfo({
     const {inviteCode, email, password} = state
     const emailChanged = prevEmailValueRef.current !== email
 
-    if (!isOverRegionMinAccessAge) {
+    if (!isOverRegionMinAccessAge || !isOverAppMinAccessAge) {
       return
     }
 
@@ -326,10 +326,17 @@ export function StepInfo({
                     <Admonition.Icon />
                     <Admonition.Content>
                       <Admonition.Text>
-                        <Plural
-                          value={aaRegionConfig.minAccessAge}
-                          other="You must be # years of age or older to create an account in your region."
-                        />
+                        {!isOverAppMinAccessAge ? (
+                          <Trans>
+                            Viskoe is for adults. You must be 18 or older to
+                            create an account.
+                          </Trans>
+                        ) : (
+                          <Plural
+                            value={aaRegionConfig.minAccessAge}
+                            other="You must be # years of age or older to create an account in your region."
+                          />
+                        )}
                       </Admonition.Text>
                       {IS_NATIVE &&
                         !isDeviceGeolocationGranted &&
@@ -379,7 +386,7 @@ export function StepInfo({
         ) : undefined}
       </View>
       <BackNextButtons
-        hideNext={!isOverRegionMinAccessAge}
+        hideNext={!isOverRegionMinAccessAge || !isOverAppMinAccessAge}
         showRetry={isServerError}
         isLoading={state.isLoading}
         onBackPress={onPressBack}

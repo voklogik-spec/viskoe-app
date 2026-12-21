@@ -10,8 +10,9 @@ import {app} from '#/lexicons'
 
 /**
  * Minimum age required to access the app at all.
+ * Viskoe is adults only: no minors on Viskoe.
  */
-export const MIN_ACCESS_AGE = 13
+export const MIN_ACCESS_AGE = 18
 
 /**
  * The identifier for the current platform, matching the `knownValues` of the

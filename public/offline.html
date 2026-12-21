@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Viskoe — offline</title>
+    <style>
+      html, body { height: 100%; margin: 0; }
+      body {
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        gap: 16px; padding: 24px; box-sizing: border-box; text-align: center;
+        background: #FAFAFC; color: #2E1065;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      }
+      img { width: 88px; height: 88px; border-radius: 22px; }
+      h1 { font-size: 22px; margin: 8px 0 0; font-weight: 600; }
+      p { margin: 0; color: #6B6880; max-width: 320px; line-height: 1.45; }
+      button {
+        margin-top: 8px; border: 0; border-radius: 999px; padding: 12px 24px;
+        background: #EDE9FE; color: #5B21B6; font-size: 16px; font-weight: 600; cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <img src="/icons/icon-192.png" alt="Viskoe" />
+    <h1>You're offline</h1>
+    <p>Viskoe will be right here when your connection comes back.</p>
+    <button type="button" onclick="location.reload()">Try again</button>
+  </body>
+</html>

@@ -3,6 +3,20 @@
   <head>
     <meta charset="utf-8">
     <meta name="theme-color">
+    <!-- Viskoe PWA: install to home screen -->
+    <link rel="manifest" href="/manifest.webmanifest">
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Viskoe">
+    <meta name="apple-mobile-web-app-status-bar-style" content="default">
+    <script>
+      if ('serviceWorker' in navigator) {
+        window.addEventListener('load', function () {
+          navigator.serviceWorker.register('/sw.js').catch(function () {})
+        })
+      }
+    </script>
     <!--
       This viewport works for phones with notches.
       It's optimized for gestures by disabling global zoom.

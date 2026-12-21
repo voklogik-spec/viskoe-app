@@ -57,6 +57,8 @@
     ".husky/**",
     "patches/**",
     "*.html",
+    "public/**",
+    "scripts/generate-pwa-icons.js",
     "bskyweb/**",
     "bskyembed/**",
     "bskyogcard/**",
