@@ -42,7 +42,7 @@ export function useValuePropText(step: 0 | 1 | 2) {
         msg`No ads, no invasive tracking, no engagement traps. Viskoe respects your time and attention.`,
       ),
       alt: _(
-        msg`An illustration of several Viskoe posts alongside repost, like, and comment icons`,
+        msg`An illustration of several Viskoe Visks alongside repost, like, and comment icons`,
       ),
     },
   ][step]

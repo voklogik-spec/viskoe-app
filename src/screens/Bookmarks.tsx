@@ -58,7 +58,7 @@ export function BookmarksScreen({}: Props) {
         <Layout.Header.BackButton />
         <Layout.Header.Content>
           <Layout.Header.TitleText>
-            <Trans>Saved Posts</Trans>
+            <Trans>Saved Visks</Trans>
           </Layout.Header.TitleText>
         </Layout.Header.Content>
         <Layout.Header.Slot />
@@ -210,7 +210,7 @@ function BookmarkNotFound({
   const remove = async () => {
     try {
       await bookmark({action: 'delete', uri: post.uri})
-      toast.show(_(msg`Removed from saved posts`), {
+      toast.show(_(msg`Removed from saved Visks`), {
         type: 'info',
       })
     } catch (err) {
@@ -247,11 +247,11 @@ function BookmarkNotFound({
             a.italic,
             t.atoms.text_contrast_medium,
           ]}>
-          <Trans>This post was deleted by its author</Trans>
+          <Trans>This Visk was deleted by its author</Trans>
         </Text>
       </View>
       <Button
-        label={_(msg`Remove from saved posts`)}
+        label={_(msg`Remove from saved Visks`)}
         size="tiny"
         color="secondary"
         onPress={() => void remove()}>

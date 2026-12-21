@@ -19,17 +19,17 @@ export function RepliesDropdown({
   const {t: l} = useLingui()
 
   const options: {value: RepliesFilter; label: string}[] = [
-    {value: 'all', label: l`No post filter`},
-    {value: 'none', label: l`Only posts`},
+    {value: 'all', label: l`No Visk filter`},
+    {value: 'none', label: l`Only Visks`},
     {value: 'only', label: l`Only replies`},
   ]
   const currentLabel =
-    options.find(o => o.value === value)?.label ?? l`No post filter`
+    options.find(o => o.value === value)?.label ?? l`No Visk filter`
 
   return (
     <Menu.Root>
       <Menu.Trigger
-        label={l`Include posts and/or replies (currently: ${currentLabel})`}>
+        label={l`Include Visks and/or replies (currently: ${currentLabel})`}>
         {({props}) => (
           <Button
             {...props}

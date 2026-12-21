@@ -148,18 +148,18 @@ export function PostMenuControlItems({
 
   const onBookmark = async () => {
     if ((await toggleBookmark()) === 'saved') {
-      Toast.show(l`Added to saved posts`, {type: 'success'})
+      Toast.show(l`Added to saved Visks`, {type: 'success'})
     }
   }
 
   const repostLabel = isReposted
     ? l`Undo repost`
     : l({message: 'Repost', context: 'action'})
-  const quoteLabel = embeddingDisabled ? l`Quote posts disabled` : l`Quote post`
-  const shareLabel = IS_WEB ? l`Copy link to post` : l`Share`
+  const quoteLabel = embeddingDisabled ? l`Quote Visks disabled` : l`Quote Visk`
+  const shareLabel = IS_WEB ? l`Copy link to Visk` : l`Share`
   const bookmarkLabel = isBookmarked
-    ? l`Remove from saved posts`
-    : l`Add to saved posts`
+    ? l`Remove from saved Visks`
+    : l`Add to saved Visks`
 
   return (
     <>

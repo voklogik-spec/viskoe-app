@@ -56,7 +56,7 @@ export function LabelsBtn({
           control.open()
         }}
         label={l`Content warnings`}
-        accessibilityHint={l`Opens a dialog to add a content warning to your post`}>
+        accessibilityHint={l`Opens a dialog to add a content warning to your Visk`}>
         <ButtonIcon icon={hasLabel ? Check : Shield_Stroke2_Corner0_Rounded} />
         <ButtonText numberOfLines={1} maxFontSizeMultiplier={2}>
           {labels.length > 0 ? (

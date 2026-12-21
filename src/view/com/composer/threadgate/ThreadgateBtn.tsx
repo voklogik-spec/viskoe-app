@@ -149,7 +149,7 @@ export function ThreadgateBtn({
             testID="openReplyGateButton"
             onPress={onPress}
             label={label}
-            accessibilityHint={l`Opens a dialog to choose who can interact with this post`}>
+            accessibilityHint={l`Opens a dialog to choose who can interact with this Visk`}>
             <ButtonIcon icon={anyoneCanInteract ? EarthIcon : GroupIcon} />
             <ButtonText numberOfLines={1} maxFontSizeMultiplier={2}>
               {label}
@@ -158,8 +158,8 @@ export function ThreadgateBtn({
           </Button>
         </Tooltip.Target>
         <Tooltip.BubbleText
-          label={l`Psst! You can edit who can interact with this post.`}>
-          <Trans>Psst! You can edit who can interact with this post.</Trans>
+          label={l`Psst! You can edit who can interact with this Visk.`}>
+          <Trans>Psst! You can edit who can interact with this Visk.</Trans>
         </Tooltip.BubbleText>
       </Tooltip.Outer>
       <PostInteractionSettingsControlledDialog

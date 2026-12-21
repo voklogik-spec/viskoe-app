@@ -158,8 +158,8 @@ export function ComposerPrompt() {
     <Pressable
       onPress={onPress}
       accessibilityRole={IS_NATIVE ? 'button' : undefined} // In HTML, <button> cannot be a descendant of <button>.
-      accessibilityLabel={_(msg`Compose new post`)}
-      accessibilityHint={_(msg`Opens the post composer`)}
+      accessibilityLabel={_(msg`Compose new Visk`)}
+      accessibilityHint={_(msg`Opens the Visk composer`)}
       onPointerEnter={() => setHover(true)}
       onPointerLeave={() => setHover(false)}
       style={({pressed}) => [

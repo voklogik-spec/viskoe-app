@@ -132,7 +132,7 @@ function ThreadItemAnchorDeleted({isRoot}: {isRoot: boolean}) {
           </View>
           <Text
             style={[a.text_md, a.font_semi_bold, t.atoms.text_contrast_medium]}>
-            <Trans>Post has been deleted</Trans>
+            <Trans>Visk has been deleted</Trans>
           </Text>
         </View>
       </View>
@@ -422,7 +422,7 @@ const ThreadItemAnchorInner = memo(function ThreadItemAnchorInner({
                   t.atoms.border_contrast_low,
                 ]}>
                 {post.repostCount != null && post.repostCount !== 0 ? (
-                  <Link to={repostsHref} label={l`Reposts of this post`}>
+                  <Link to={repostsHref} label={l`Reposts of this Visk`}>
                     <Text
                       testID="repostCount-expanded"
                       style={[a.text_md, t.atoms.text_contrast_medium]}>
@@ -443,7 +443,7 @@ const ThreadItemAnchorInner = memo(function ThreadItemAnchorInner({
                 {post.quoteCount != null &&
                 post.quoteCount !== 0 &&
                 !post.viewer?.embeddingDisabled ? (
-                  <Link to={quotesHref} label={l`Quotes of this post`}>
+                  <Link to={quotesHref} label={l`Quotes of this Visk`}>
                     <Text
                       testID="quoteCount-expanded"
                       style={[a.text_md, t.atoms.text_contrast_medium]}>
@@ -623,8 +623,8 @@ function BackdatedPostIndicator({post}: {post: app.bsky.feed.defs.PostView}) {
   return (
     <>
       <Button
-        label={l`Archived post`}
-        accessibilityHint={l`Shows information about when this post was created`}
+        label={l`Archived Visk`}
+        accessibilityHint={l`Shows information about when this Visk was created`}
         onPress={e => {
           e.preventDefault()
           e.stopPropagation()
@@ -661,7 +661,7 @@ function BackdatedPostIndicator({post}: {post: app.bsky.feed.defs.PostView}) {
       <Prompt.Outer control={control}>
         <Prompt.Content>
           <Prompt.TitleText>
-            <Trans>Archived post</Trans>
+            <Trans>Archived Visk</Trans>
           </Prompt.TitleText>
           <Prompt.DescriptionText>
             <Trans>

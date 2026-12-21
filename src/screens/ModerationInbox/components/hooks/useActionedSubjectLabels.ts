@@ -46,14 +46,14 @@ export function useActionedSubjectLabels(
   let summary: string | undefined
   switch (action.type) {
     case 'contentRemoved':
-      subject = isPost ? l`Your post was removed` : l`Your content was removed`
+      subject = isPost ? l`Your Visk was removed` : l`Your content was removed`
       summary = policyLabel
         ? l`Violates Community Guideline: ${policyLabel}`
         : undefined
       break
     case 'contentRestored':
       subject = isPost
-        ? l`Your post was restored`
+        ? l`Your Visk was restored`
         : l`Your content was restored`
       break
     case 'accountRestored':
@@ -67,7 +67,7 @@ export function useActionedSubjectLabels(
       subject = isAccount
         ? l`A label was added to your account`
         : isPost
-          ? l`A label was added to your post`
+          ? l`A label was added to your Visk`
           : l`A label was added to your content`
       summary = labelName ? l`Label: ${labelName}` : undefined
       break
@@ -111,7 +111,7 @@ export function useActionedSubjectLabels(
       subject = isAccount
         ? l`A label was removed from your account`
         : isPost
-          ? l`A label was removed from your post`
+          ? l`A label was removed from your Visk`
           : l`A label was removed from your content`
       summary = labelName ? l`Label: ${labelName}` : undefined
       break

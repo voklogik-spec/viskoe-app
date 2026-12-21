@@ -191,7 +191,7 @@ export function useNotificationsHandler() {
     void Notifications.setNotificationChannelAsync(
       'follow' satisfies NotificationReason,
       {
-        name: l`New followers`,
+        name: l`New Viskers`,
         importance: Notifications.AndroidImportance.HIGH,
       },
     )

@@ -45,7 +45,7 @@ export const BookmarkButton = memo(function BookmarkButton({
       big={big}
       active={isBookmarked}
       activeColor={t.palette.primary_500}
-      label={isBookmarked ? l`Remove from saved posts` : l`Add to saved posts`}
+      label={isBookmarked ? l`Remove from saved Visks` : l`Add to saved Visks`}
       onPress={() => requireAuth(toggleBookmark)}
       hitSlop={hitSlop}>
       <PostControlButtonIcon icon={isBookmarked ? BookmarkFilled : Bookmark} />
@@ -126,7 +126,7 @@ export function usePostBookmark({
         <toast.Outer>
           <toast.Icon icon={TrashIcon} />
           <toast.Text>
-            <Trans>Removed from saved posts</Trans>
+            <Trans>Removed from saved Visks</Trans>
           </toast.Text>
           <toast.Action label={undoLabel} onPress={() => save()}>
             {undoLabel}

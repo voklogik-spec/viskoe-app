@@ -37,7 +37,7 @@ export function ShowMoreTextButton({
 
   return (
     <Button
-      label={l`Expand post text`}
+      label={l`Expand Visk text`}
       onPress={onPress}
       style={[
         a.self_start,

@@ -136,7 +136,7 @@ export function ActivitySubscriptionsNUX() {
                   maxWidth: 300,
                 },
               ]}>
-              <Trans>Get notified when someone posts</Trans>
+              <Trans>Get notified when someone Visks</Trans>
             </Text>
             <Text
               style={[
@@ -148,7 +148,7 @@ export function ActivitySubscriptionsNUX() {
                 },
               ]}>
               <Trans>
-                You can now choose to be notified when specific people post. If
+                You can now choose to be notified when specific people Visk. If
                 there’s someone you want timely updates from, go to their
                 profile and find the new bell icon near the follow button.
               </Trans>

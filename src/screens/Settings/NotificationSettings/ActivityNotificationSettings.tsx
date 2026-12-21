@@ -103,7 +103,7 @@ export function ActivityNotificationSettingsScreen({}: Props) {
               <ItemTextWithSubtitle
                 bold
                 titleText={l`Activity from others`}
-                subtitleText={l`Get notified about posts and replies from accounts you choose.`}
+                subtitleText={l`Get notified about Visks and replies from accounts you choose.`}
               />
             </SettingsList.Item>
             {isPreferencesError ? (
@@ -211,9 +211,9 @@ function ActivitySubscriptionCard({
   const preview = useMemo(() => {
     const actSub = profile.viewer?.activitySubscription
     if (actSub?.post && actSub?.reply) {
-      return l`Posts, Replies`
+      return l`Visks, Replies`
     } else if (actSub?.post) {
-      return l`Posts`
+      return l`Visks`
     } else if (actSub?.reply) {
       return l`Replies`
     }

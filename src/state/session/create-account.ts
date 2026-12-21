@@ -203,8 +203,9 @@ function initializeProfile(
 function initializeSavedFeeds(client: Client) {
   return retryPostSignupTask('set initial feeds', 1, () =>
     client.call(overwriteSavedFeeds, [
-      {...DISCOVER_SAVED_FEED, id: TID.nextStr()},
+      // Viskoe: Following (people you follow) comes first
       {...TIMELINE_SAVED_FEED, id: TID.nextStr()},
+      {...DISCOVER_SAVED_FEED, id: TID.nextStr()},
     ]),
   )
 }

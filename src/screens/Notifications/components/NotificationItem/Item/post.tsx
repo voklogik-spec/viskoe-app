@@ -163,14 +163,14 @@ export function ReplyContext({
         <Text>
           {parent.type === 'blocked' ? (
             variant === 'reply' ? (
-              <Trans>replied to a blocked post</Trans>
+              <Trans>replied to a blocked Visk</Trans>
             ) : (
-              <Trans>in reply to a blocked post</Trans>
+              <Trans>in reply to a blocked Visk</Trans>
             )
           ) : variant === 'reply' ? (
-            <Trans>replied to a deleted post</Trans>
+            <Trans>replied to a deleted Visk</Trans>
           ) : (
-            <Trans>in reply to a deleted post</Trans>
+            <Trans>in reply to a deleted Visk</Trans>
           )}
         </Text>
       )}

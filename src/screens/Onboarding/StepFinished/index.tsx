@@ -118,12 +118,13 @@ export function StepFinished() {
 
           // Default feeds that every user should have pinned when landing in the app
           const feedsToSave: app.bsky.actor.defs.SavedFeed[] = [
+            // Viskoe: Following (people you follow) comes first
             {
-              ...DISCOVER_SAVED_FEED,
+              ...TIMELINE_SAVED_FEED,
               id: TID.nextStr(),
             },
             {
-              ...TIMELINE_SAVED_FEED,
+              ...DISCOVER_SAVED_FEED,
               id: TID.nextStr(),
             },
             {

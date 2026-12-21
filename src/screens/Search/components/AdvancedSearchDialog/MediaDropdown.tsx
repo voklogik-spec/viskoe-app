@@ -20,8 +20,8 @@ export function MediaDropdown({
 
   const options: {value: MediaFilter; label: string}[] = [
     {value: 'all', label: l`No media filter`},
-    {value: 'media', label: l`Only posts with media`},
-    {value: 'video', label: l`Only posts with videos`},
+    {value: 'media', label: l`Only Visks with media`},
+    {value: 'video', label: l`Only Visks with videos`},
   ]
   const currentLabel =
     options.find(o => o.value === value)?.label ?? l`No media filter`

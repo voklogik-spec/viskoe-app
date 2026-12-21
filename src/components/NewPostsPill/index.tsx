@@ -165,7 +165,7 @@ export function NewPostsPill({
             comment: 'Accessible action on the notification list pill.',
           })
         : content.variant === 'newPostsToFetch' || content.count === 0
-          ? l`Load new posts`
+          ? l`Load new Visks`
           : plural(content.count, {
               one: 'Load # new post',
               other: 'Load # new posts',
@@ -233,7 +233,7 @@ export function NewPostsPill({
                 <Facepile authors={faces} />
               ) : presentation === 'generic' ? (
                 <PillLabelText>
-                  {content.text ?? <Trans>New posts</Trans>}
+                  {content.text ?? <Trans>New Visks</Trans>}
                 </PillLabelText>
               ) : presentation === 'new' ? (
                 <PillLabelText>

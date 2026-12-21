@@ -29,11 +29,11 @@ export function AlgoVisibilityOptOut() {
         disabled={!canToggle}
         value={isOptedOut}
         onChange={onToggleOptOut}
-        label={l`Ask apps to hide my posts from algorithmic recommendations`}
+        label={l`Ask apps to hide my Visks from algorithmic recommendations`}
         style={[a.w_full]}>
         <Toggle.LabelText style={[a.flex_1]}>
           <Trans>
-            Ask apps to hide my posts from algorithmic recommendations
+            Ask apps to hide my Visks from algorithmic recommendations
           </Trans>
         </Toggle.LabelText>
         <Toggle.Platform />
@@ -41,7 +41,7 @@ export function AlgoVisibilityOptOut() {
 
       <Text style={[a.leading_snug, t.atoms.text_contrast_high]}>
         <Trans>
-          On Viskoe, this means your posts will only appear in the Discover feed
+          On Viskoe, this means your Visks will only appear in the Discover feed
           to people who follow you. Other apps can choose to use this preference
           in their own algorithmic recommendations.
         </Trans>

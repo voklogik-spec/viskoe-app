@@ -135,7 +135,7 @@ export function DraftItem({
                 {draft.meta.hasQuotes && (
                   <DraftMetadataTag
                     icon={CloseQuoteIcon}
-                    text={_(msg`Quote post`)}
+                    text={_(msg`Quote Visk`)}
                   />
                 )}
                 {draft.meta.replyCount > 0 && (

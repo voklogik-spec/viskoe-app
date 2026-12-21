@@ -111,7 +111,7 @@ export function RichTextTag({
       <Menu.Outer>
         <Menu.Group>
           <Menu.Item
-            label={_(msg`See ${isCashtag ? tag : `#${tag}`} posts`)}
+            label={_(msg`See ${isCashtag ? tag : `#${tag}`} Visks`)}
             onPress={() => {
               navigation.push('Hashtag', {
                 tag: encodeURIComponent(tag),
@@ -119,16 +119,16 @@ export function RichTextTag({
             }}>
             <Menu.ItemText>
               {isCashtag ? (
-                <Trans>See {tag} posts</Trans>
+                <Trans>See {tag} Visks</Trans>
               ) : (
-                <Trans>See #{tag} posts</Trans>
+                <Trans>See #{tag} Visks</Trans>
               )}
             </Menu.ItemText>
             <Menu.ItemIcon icon={Search} />
           </Menu.Item>
           {authorHandle && !isInvalidHandle(authorHandle) && (
             <Menu.Item
-              label={_(msg`See ${isCashtag ? tag : `#${tag}`} posts by user`)}
+              label={_(msg`See ${isCashtag ? tag : `#${tag}`} Visks by user`)}
               onPress={() => {
                 navigation.push('Hashtag', {
                   tag: encodeURIComponent(tag),
@@ -137,9 +137,9 @@ export function RichTextTag({
               }}>
               <Menu.ItemText>
                 {isCashtag ? (
-                  <Trans>See {tag} posts by user</Trans>
+                  <Trans>See {tag} Visks by user</Trans>
                 ) : (
-                  <Trans>See #{tag} posts by user</Trans>
+                  <Trans>See #{tag} Visks by user</Trans>
                 )}
               </Menu.ItemText>
               <Menu.ItemIcon icon={Person} />

@@ -149,7 +149,7 @@ export function useTopic(
     if (link.startsWith('/search')) {
       return {
         type: 'topic',
-        label: l`Browse posts about ${displayName}`,
+        label: l`Browse Visks about ${displayName}`,
         displayName,
         uri: undefined,
         url: link,
@@ -157,7 +157,7 @@ export function useTopic(
     } else if (link.startsWith('/hashtag')) {
       return {
         type: 'tag',
-        label: l`Browse posts tagged with ${displayName}`,
+        label: l`Browse Visks tagged with ${displayName}`,
         displayName,
         // displayName: displayName.replace(/^#/, ''),
         uri: undefined,

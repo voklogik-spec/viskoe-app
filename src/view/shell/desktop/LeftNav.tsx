@@ -650,7 +650,7 @@ function ComposeBtn({minimal}: {minimal: boolean}) {
     <View style={layout.container}>
       <Button
         disabled={isFetchingHandle}
-        label={l`Compose new post`}
+        label={l`Compose new Visk`}
         onPress={() => void onPressCompose()}
         size="large"
         color="primary"
@@ -658,7 +658,7 @@ function ComposeBtn({minimal}: {minimal: boolean}) {
         <ButtonIcon icon={EditBigIcon} size={minimal ? 'lg' : 'sm'} />
         {!minimal && (
           <ButtonText>
-            <Trans context="action">New post</Trans>
+            <Trans context="action">New Visk</Trans>
           </ButtonText>
         )}
       </Button>

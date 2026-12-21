@@ -104,7 +104,7 @@ export function usePinnedPostMutation() {
           ),
         })
       } catch (e: any) {
-        Toast.show(_(msg`Failed to pin post`))
+        Toast.show(_(msg`Failed to pin Visk`))
         logger.error('Failed to pin post', {message: String(e)})
         // revert optimistic update
         updatePostShadow(queryClient, postUri, {

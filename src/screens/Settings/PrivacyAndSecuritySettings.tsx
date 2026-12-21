@@ -84,14 +84,14 @@ export function PrivacyAndSecuritySettingsScreen({}: Props) {
           </SettingsList.LinkItem>
           <SettingsList.LinkItem
             label={_(
-              msg`Settings for allowing others to be notified of your posts`,
+              msg`Settings for allowing others to be notified of your Visks`,
             )}
             to={{screen: 'ActivityPrivacySettings'}}
             contentContainerStyle={[a.align_start]}>
             <SettingsList.ItemIcon icon={BellRingingIcon} />
             <ItemTextWithSubtitle
               titleText={
-                <Trans>Allow others to be notified of your posts</Trans>
+                <Trans>Allow others to be notified of your Visks</Trans>
               }
               subtitleText={
                 <NotificationDeclaration
@@ -155,7 +155,7 @@ function NotificationDeclaration({
   }
   switch (data?.value?.allowSubscriptions) {
     case 'mutuals':
-      return <Trans>Only followers who I follow</Trans>
+      return <Trans>Only Viskers who I follow</Trans>
     case 'none':
       return <Trans context="enable for">No one</Trans>
     case 'followers':

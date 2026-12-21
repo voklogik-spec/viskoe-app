@@ -144,7 +144,7 @@ let RepostButtonDialogInner = ({
   const onPressClose = useCallback(() => control.close(), [control])
 
   return (
-    <Dialog.ScrollableInner label={_(msg`Repost or quote post`)}>
+    <Dialog.ScrollableInner label={_(msg`Repost or quote Visk`)}>
       <View style={a.gap_xl}>
         <View style={a.gap_xs}>
           <Button
@@ -173,8 +173,8 @@ let RepostButtonDialogInner = ({
             style={[a.justify_start, a.px_md, a.gap_sm]}
             label={
               embeddingDisabled
-                ? _(msg`Quote posts disabled`)
-                : _(msg`Quote post`)
+                ? _(msg`Quote Visks disabled`)
+                : _(msg`Quote Visk`)
             }
             onPress={onPressQuote}
             size="large"
@@ -195,15 +195,15 @@ let RepostButtonDialogInner = ({
                 embeddingDisabled && t.atoms.text_contrast_low,
               ]}>
               {embeddingDisabled ? (
-                <Trans>Quote posts disabled</Trans>
+                <Trans>Quote Visks disabled</Trans>
               ) : (
-                <Trans>Quote post</Trans>
+                <Trans>Quote Visk</Trans>
               )}
             </Text>
           </Button>
         </View>
         <Button
-          label={_(msg`Cancel quote post`)}
+          label={_(msg`Cancel quote Visk`)}
           onPress={onPressClose}
           size="large"
           color="secondary">

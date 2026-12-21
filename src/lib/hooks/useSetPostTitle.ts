@@ -12,7 +12,7 @@ export function useSetPostTitle(author?: {handle: string}) {
   const {t: l} = useLingui()
   useSetTitle(
     author && !isInvalidHandle(author.handle)
-      ? l`Post by @${author.handle}`
+      ? l`Visk by @${author.handle}`
       : undefined,
   )
 }

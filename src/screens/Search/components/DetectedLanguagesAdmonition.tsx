@@ -92,7 +92,7 @@ function DetectedLanguagesPrompt({
   )
 
   if (languages.length === 1) {
-    return <Trans>Are you searching for posts in {link(languages[0])}?</Trans>
+    return <Trans>Are you searching for Visks in {link(languages[0])}?</Trans>
   }
 
   if (languages.length === 2) {

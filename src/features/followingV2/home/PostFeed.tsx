@@ -1101,7 +1101,7 @@ let PostFeed = ({
       } else if (row.type === 'loadMoreError') {
         return (
           <LoadMoreRetryBtn
-            label={l`There was an issue fetching posts. Tap here to try again.`}
+            label={l`There was an issue fetching Visks. Tap here to try again.`}
             onPress={onPressRetryLoadMore}
           />
         )

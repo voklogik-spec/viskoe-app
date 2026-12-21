@@ -390,7 +390,7 @@ export function InviteLinkDialog({
               ) : null}
               <StackedButton
                 disabled={linkDisabled}
-                label={l`Post link`}
+                label={l`Visk link`}
                 icon={EditIcon}
                 color="primary_subtle"
                 style={[a.flex_1, a.rounded_full]}
@@ -406,7 +406,7 @@ export function InviteLinkDialog({
                     })
                   })
                 }}>
-                <Trans>Post link</Trans>
+                <Trans>Visk link</Trans>
               </StackedButton>
               <StackedButton
                 disabled={linkDisabled}

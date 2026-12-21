@@ -95,7 +95,7 @@ export const ProfileKnownFollowersScreen = ({route}: Props) => {
   if (followers.length < 1) {
     return (
       <Layout.Screen>
-        <ViewHeader title={_(msg`Followers you know`)} />
+        <ViewHeader title={_(msg`Viskers you know`)} />
         <ListMaybePlaceholder
           isLoading={isDidLoading || isFollowersLoading}
           isError={isError}
@@ -112,7 +112,7 @@ export const ProfileKnownFollowersScreen = ({route}: Props) => {
 
   return (
     <Layout.Screen>
-      <ViewHeader title={_(msg`Followers you know`)} />
+      <ViewHeader title={_(msg`Viskers you know`)} />
       <List
         data={followers}
         renderItem={renderItem}

@@ -48,7 +48,7 @@ export function SubjectPreview() {
           importantForAccessibility="no-hide-descendants"
           style={[a.py_sm, a.px_md, a.rounded_full, t.atoms.bg_contrast_50]}>
           <Text style={[a.text_sm, t.atoms.text_contrast_high]}>
-            <Trans>Open post</Trans>
+            <Trans>Open Visk</Trans>
           </Text>
         </View>
       </View>

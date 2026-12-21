@@ -625,7 +625,7 @@ function EmptyMessage({
       message = l`No notifications from people you follow yet`
       break
     case 'followers':
-      message = l`No followers to show yet`
+      message = l`No Viskers to show yet`
       break
     case 'conversations':
       message = l`No replies to show yet`

@@ -338,10 +338,10 @@ let ProfileMenu = ({
             </Menu.Item>
             <Menu.Item
               testID="profileHeaderDropdownSearchBtn"
-              label={l`Search posts`}
+              label={l`Search Visks`}
               onPress={onPressSearch}>
               <Menu.ItemText>
-                <Trans>Search posts</Trans>
+                <Trans>Search Visks</Trans>
               </Menu.ItemText>
               <Menu.ItemIcon icon={SearchIcon} />
             </Menu.Item>

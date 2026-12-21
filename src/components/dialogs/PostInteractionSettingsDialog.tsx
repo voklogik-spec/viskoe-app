@@ -110,7 +110,7 @@ function DialogInner(props: Omit<PostInteractionSettingsFormProps, 'control'>) {
 
   return (
     <Dialog.ScrollableInner
-      label={_(msg`Edit post interaction settings`)}
+      label={_(msg`Edit Visk interaction settings`)}
       style={[web({maxWidth: 400}), a.w_full]}>
       <Header />
       <PostInteractionSettingsForm {...props} />
@@ -259,7 +259,7 @@ export function PostInteractionSettingsDialogControlledInner(
 
   return (
     <Dialog.ScrollableInner
-      label={_(msg`Edit post interaction settings`)}
+      label={_(msg`Edit Visk interaction settings`)}
       style={[web({maxWidth: 400}), a.w_full]}>
       {isLoading ? (
         <View
@@ -272,7 +272,7 @@ export function PostInteractionSettingsDialogControlledInner(
           ]}>
           <Loader size="xl" />
           <Text style={[a.italic, a.text_center]}>
-            <Trans>Loading post interaction settings...</Trans>
+            <Trans>Loading Visk interaction settings...</Trans>
           </Text>
         </View>
       ) : (
@@ -430,7 +430,7 @@ export function PostInteractionSettingsForm({
           </Text>
 
           <Toggle.Group
-            label={_(msg`Set who can reply to your post`)}
+            label={_(msg`Set who can reply to your Visk`)}
             type="radio"
             maxSelections={1}
             disabled={replySettingsDisabled}
@@ -480,7 +480,7 @@ export function PostInteractionSettingsForm({
 
           <Toggle.Group
             label={_(
-              msg`Set precisely which groups of people can reply to your post`,
+              msg`Set precisely which groups of people can reply to your Visk`,
             )}
             values={toggleGroupValues}
             onChange={toggleGroupOnChange}
@@ -489,13 +489,13 @@ export function PostInteractionSettingsForm({
               <Toggle.Item
                 name="followers"
                 type="checkbox"
-                label={_(msg`Allow your followers to reply`)}
+                label={_(msg`Allow your Viskers to reply`)}
                 hitSlop={0}>
                 {({selected}) => (
                   <Toggle.Panel active={selected} adjacent="trailing">
                     <Toggle.Checkbox />
                     <Toggle.PanelText>
-                      <Trans>Your followers</Trans>
+                      <Trans>Your Viskers</Trans>
                     </Toggle.PanelText>
                   </Toggle.Panel>
                 )}
@@ -627,15 +627,15 @@ export function PostInteractionSettingsForm({
         type="checkbox"
         label={
           quotesEnabled
-            ? _(msg`Disable quote posts of this post`)
-            : _(msg`Enable quote posts of this post`)
+            ? _(msg`Disable quote Visks of this Visk`)
+            : _(msg`Enable quote Visks of this Visk`)
         }
         value={quotesEnabled}
         onChange={onChangeQuotesEnabled}>
         {({selected}) => (
           <Toggle.Panel active={selected}>
             <Toggle.PanelText icon={QuoteIcon}>
-              <Trans>Allow quote posts</Trans>
+              <Trans>Allow quote Visks</Trans>
             </Toggle.PanelText>
             <Toggle.Switch />
           </Toggle.Panel>
@@ -684,7 +684,7 @@ function Header() {
   return (
     <View style={[a.pb_lg]}>
       <Text style={[a.text_2xl, a.font_bold]}>
-        <Trans>Post interaction settings</Trans>
+        <Trans>Visk interaction settings</Trans>
       </Text>
     </View>
   )

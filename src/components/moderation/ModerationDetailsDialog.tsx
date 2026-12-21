@@ -124,11 +124,11 @@ function ModerationDetailsDialogInner({
       description = _(msg`You have muted this account.`)
     }
   } else if (modcause.type === 'mute-word') {
-    name = _(msg`Post Hidden by Muted Word`)
-    description = _(msg`You've chosen to hide a word or tag within this post.`)
+    name = _(msg`Visk Hidden by Muted Word`)
+    description = _(msg`You've chosen to hide a word or tag within this Visk.`)
   } else if (modcause.type === 'hidden') {
-    name = _(msg`Post Hidden by You`)
-    description = _(msg`You have hidden this post.`)
+    name = _(msg`Visk Hidden by You`)
+    description = _(msg`You have hidden this Visk.`)
   } else if (modcause.type === 'reply-hidden') {
     const isYou = currentAccount?.did === modcause.source.did
     name = isYou
@@ -230,7 +230,7 @@ function ModerationDetailsDialogInner({
           <Admonition type="info" style={[a.mt_md]}>
             <Trans>
               This label was applied to the entire user account and will appear
-              on all posts.
+              on all Visks.
             </Trans>
           </Admonition>
         )}

@@ -45,7 +45,7 @@ export function ThreadItemPostNoUnauthenticated({
 
         <Text style={[a.text_md, a.italic, t.atoms.text_contrast_medium]}>
           <Trans>
-            This author has chosen to make their posts visible only to people
+            This author has chosen to make their Visks visible only to people
             who are signed in.
           </Trans>
         </Text>

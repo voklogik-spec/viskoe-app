@@ -83,19 +83,19 @@ export function LikeNotification({
       glyph="like"
       label={
         second
-          ? l`${name} and ${secondName} liked your post`
+          ? l`${name} and ${secondName} liked your Visk`
           : others > 0
             ? l`${name} and ${plural(others, {
                 one: '# other',
                 other: '# others',
               })} liked your post`
-            : l`${name} liked your post`
+            : l`${name} liked your Visk`
       }>
       <Item.PrimaryText>
         {second ? (
           <Trans>
             <Item.Name profile={actor} /> and <Item.Name profile={second} />{' '}
-            liked your post
+            liked your Visk
           </Trans>
         ) : others > 0 ? (
           <Trans>
@@ -103,7 +103,7 @@ export function LikeNotification({
             <Item.Strong>
               <Plural value={others} one="# other" other="# others" />
             </Item.Strong>{' '}
-            liked your post
+            liked your Visk
           </Trans>
         ) : (
           <Trans>
@@ -133,19 +133,19 @@ export function RepostNotification({
       glyph="repost"
       label={
         second
-          ? l`${name} and ${secondName} reposted your post`
+          ? l`${name} and ${secondName} reposted your Visk`
           : others > 0
             ? l`${name} and ${plural(others, {
                 one: '# other',
                 other: '# others',
               })} reposted your post`
-            : l`${name} reposted your post`
+            : l`${name} reposted your Visk`
       }>
       <Item.PrimaryText>
         {second ? (
           <Trans>
             <Item.Name profile={actor} /> and <Item.Name profile={second} />{' '}
-            reposted your post
+            reposted your Visk
           </Trans>
         ) : others > 0 ? (
           <Trans>
@@ -153,7 +153,7 @@ export function RepostNotification({
             <Item.Strong>
               <Plural value={others} one="# other" other="# others" />
             </Item.Strong>{' '}
-            reposted your post
+            reposted your Visk
           </Trans>
         ) : (
           <Trans>
@@ -353,7 +353,7 @@ export function MultiPostLikeNotification({
         one: 'post',
         other: 'posts',
       })}`}
-      viewAllLabel={l`View all posts ${name} liked`}>
+      viewAllLabel={l`View all Visks ${name} liked`}>
       <Item.PrimaryText>
         <Trans>
           <Item.Name profile={actor} /> liked {count} of your{' '}
@@ -384,7 +384,7 @@ export function MultiPostRepostNotification({
         one: 'post',
         other: 'posts',
       })}`}
-      viewAllLabel={l`View all posts ${name} reposted`}>
+      viewAllLabel={l`View all Visks ${name} reposted`}>
       <Item.PrimaryText>
         <Trans>
           <Item.Name profile={actor} /> reposted {count} of your{' '}
@@ -554,9 +554,9 @@ export function SubscribedPostNotification({
       href={href}
       label={
         second
-          ? l`New posts from ${name} and ${secondName}`
+          ? l`New Visks from ${name} and ${secondName}`
           : others > 0
-            ? l`New posts from ${name} and ${plural(others, {
+            ? l`New Visks from ${name} and ${plural(others, {
                 one: '# other',
                 other: '# others',
               })}`
@@ -604,8 +604,8 @@ export function SubscribedPostNotification({
             href={href}
             label={
               others > 0
-                ? l`View all new posts`
-                : l`View all new posts from ${name}`
+                ? l`View all new Visks`
+                : l`View all new Visks from ${name}`
             }
           />
         )}

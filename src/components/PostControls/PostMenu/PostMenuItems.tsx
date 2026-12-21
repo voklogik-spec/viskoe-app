@@ -220,7 +220,7 @@ let PostMenuItems = ({
       },
       e => {
         logger.error('Failed to delete post', {message: e})
-        Toast.show(l`Failed to delete post, please try again`, {
+        Toast.show(l`Failed to delete Visk, please try again`, {
           type: 'error',
         })
       },
@@ -341,8 +341,8 @@ let PostMenuItems = ({
       })
       Toast.show(
         isDetach
-          ? l`Quote post was successfully detached`
-          : l`Quote post was re-attached`,
+          ? l`Quote Visk was successfully detached`
+          : l`Quote Visk was re-attached`,
       )
     } catch (err) {
       const e = err as Error
@@ -573,18 +573,18 @@ let PostMenuItems = ({
 
               <Menu.Item
                 testID="postDropdownCopyTextBtn"
-                label={l`Copy post text`}
+                label={l`Copy Visk text`}
                 onPress={onCopyPostText}>
-                <Menu.ItemText>{l`Copy post text`}</Menu.ItemText>
+                <Menu.ItemText>{l`Copy Visk text`}</Menu.ItemText>
                 <Menu.ItemIcon icon={ClipboardIcon} position="right" />
               </Menu.Item>
             </>
           ) : (
             <Menu.Item
               testID="postDropdownSignInBtn"
-              label={l`Sign in to view post`}
+              label={l`Sign in to view Visk`}
               onPress={onSignIn}>
-              <Menu.ItemText>{l`Sign in to view post`}</Menu.ItemText>
+              <Menu.ItemText>{l`Sign in to view Visk`}</Menu.ItemText>
               <Menu.ItemIcon icon={Eye} position="right" />
             </Menu.Item>
           )}
@@ -671,10 +671,10 @@ let PostMenuItems = ({
                 {canHidePostForMe && (
                   <Menu.Item
                     testID="postDropdownHideBtn"
-                    label={isReply ? l`Hide reply for me` : l`Hide post for me`}
+                    label={isReply ? l`Hide reply for me` : l`Hide Visk for me`}
                     onPress={() => hidePromptControl.open()}>
                     <Menu.ItemText>
-                      {isReply ? l`Hide reply for me` : l`Hide post for me`}
+                      {isReply ? l`Hide reply for me` : l`Hide Visk for me`}
                     </Menu.ItemText>
                     <Menu.ItemIcon icon={EyeSlash} position="right" />
                   </Menu.Item>
@@ -776,9 +776,9 @@ let PostMenuItems = ({
 
                   <Menu.Item
                     testID="postDropdownReportBtn"
-                    label={l`Report post`}
+                    label={l`Report Visk`}
                     onPress={() => reportDialogControl.open()}>
-                    <Menu.ItemText>{l`Report post`}</Menu.ItemText>
+                    <Menu.ItemText>{l`Report Visk`}</Menu.ItemText>
                     <Menu.ItemIcon icon={Warning} position="right" />
                   </Menu.Item>
                 </>
@@ -807,9 +807,9 @@ let PostMenuItems = ({
                   </Menu.Item>
                   <Menu.Item
                     testID="postDropdownDeleteBtn"
-                    label={l`Delete post`}
+                    label={l`Delete Visk`}
                     onPress={() => deletePromptControl.open()}>
-                    <Menu.ItemText>{l`Delete post`}</Menu.ItemText>
+                    <Menu.ItemText>{l`Delete Visk`}</Menu.ItemText>
                     <Menu.ItemIcon icon={Trash} position="right" />
                   </Menu.Item>
                 </>
@@ -820,16 +820,16 @@ let PostMenuItems = ({
       </Menu.Outer>
       <Prompt.Basic
         control={deletePromptControl}
-        title={l`Delete this post?`}
-        description={l`If you remove this post, you won't be able to recover it.`}
+        title={l`Delete this Visk?`}
+        description={l`If you remove this Visk, you won't be able to recover it.`}
         onConfirm={onDeletePost}
         confirmButtonCta={l`Delete`}
         confirmButtonColor="negative"
       />
       <Prompt.Basic
         control={hidePromptControl}
-        title={isReply ? l`Hide this reply?` : l`Hide this post?`}
-        description={l`This post will be hidden from feeds and threads. This cannot be undone.`}
+        title={isReply ? l`Hide this reply?` : l`Hide this Visk?`}
+        description={l`This Visk will be hidden from feeds and threads. This cannot be undone.`}
         onConfirm={onHidePost}
         confirmButtonCta={l`Hide`}
       />
@@ -857,8 +857,8 @@ let PostMenuItems = ({
       />
       <Prompt.Basic
         control={quotePostDetachConfirmControl}
-        title={l`Detach quote post?`}
-        description={l`This will remove your post from this quote post for all users, and replace it with a placeholder.`}
+        title={l`Detach quote Visk?`}
+        description={l`This will remove your Visk from this quote Visk for all users, and replace it with a placeholder.`}
         onConfirm={() => void onToggleQuotePostAttachment()}
         confirmButtonCta={l`Yes, detach`}
       />

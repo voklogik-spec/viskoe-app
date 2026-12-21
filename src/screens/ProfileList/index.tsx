@@ -161,7 +161,7 @@ function ProfileListScreenLoaded({
   const isOwner = currentAccount?.did === list.creator.did
   const scrollElRef = useAnimatedRef()
   const addUserDialogControl = useDialogControl()
-  const sectionTitlesCurate = [_(msg`Posts`), _(msg`People`)]
+  const sectionTitlesCurate = [_(msg`Visks`), _(msg`People`)]
   // modlist only
   const [headerHeight, setHeaderHeight] = useState<number | null>(null)
 
@@ -231,7 +231,7 @@ function ProfileListScreenLoaded({
               onPress={() => openComposer({logContext: 'Fab'})}
               icon={<EditBigIcon size="lg" fill={t.palette.white} />}
               accessibilityRole="button"
-              accessibilityLabel={_(msg`New post`)}
+              accessibilityLabel={_(msg`New Visk`)}
               accessibilityHint=""
             />
           </View>
@@ -274,7 +274,7 @@ function ProfileListScreenLoaded({
             onPress={() => openComposer({logContext: 'Fab'})}
             icon={<EditBigIcon size="lg" fill={t.palette.white} />}
             accessibilityRole="button"
-            accessibilityLabel={_(msg`New post`)}
+            accessibilityLabel={_(msg`New Visk`)}
             accessibilityHint=""
           />
         </View>

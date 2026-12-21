@@ -241,11 +241,11 @@ function WhoCanReplyDialog({
     <Dialog.Outer control={control} nativeOptions={{preventExpansion: true}}>
       <Dialog.Handle />
       <Dialog.ScrollableInner
-        label={l`Dialog: adjust who can interact with this post`}
+        label={l`Dialog: adjust who can interact with this Visk`}
         style={web({maxWidth: 400})}>
         <View style={[a.gap_sm]}>
           <Text style={[a.font_semi_bold, a.text_xl, a.pb_sm]}>
-            <Trans>Who can interact with this post?</Trans>
+            <Trans>Who can interact with this Visk?</Trans>
           </Text>
           <Rules
             post={post}
@@ -294,13 +294,13 @@ function Rules({
         ]}>
         {settings.length === 0 ? (
           <Trans>
-            This post has an unknown type of threadgate on it. Your app may be
+            This Visk has an unknown type of threadgate on it. Your app may be
             out of date.
           </Trans>
         ) : settings[0].type === 'everybody' ? (
-          <Trans>Everybody can reply to this post.</Trans>
+          <Trans>Everybody can reply to this Visk.</Trans>
         ) : settings[0].type === 'nobody' ? (
-          <Trans>Replies to this post are disabled.</Trans>
+          <Trans>Replies to this Visk are disabled.</Trans>
         ) : (
           <Trans>
             Only{' '}
@@ -322,7 +322,7 @@ function Rules({
             a.flex_wrap,
             t.atoms.text_contrast_medium,
           ]}>
-          <Trans>No one but the author can quote this post.</Trans>
+          <Trans>No one but the author can quote this Visk.</Trans>
         </Text>
       )}
     </>

@@ -205,7 +205,7 @@ export function CustomFeedScreenInner({
       {(isScrolledDown || hasNew) && (
         <LoadLatestBtn
           onPress={onScrollToTop}
-          label={l`Load new posts`}
+          label={l`Load new Visks`}
           showIndicator={hasNew}
         />
       )}
@@ -215,7 +215,7 @@ export function CustomFeedScreenInner({
           onPress={() => openComposer({logContext: 'Fab'})}
           icon={<EditBigIcon size="lg" fill={t.palette.white} />}
           accessibilityRole="button"
-          accessibilityLabel={l`New post`}
+          accessibilityLabel={l`New Visk`}
           accessibilityHint=""
         />
       )}

@@ -209,7 +209,7 @@ function MessageInputPostEmbed({
       return (
         <SimpleContainer onRemove={onRemove}>
           <Text style={[a.text_center, t.atoms.text_contrast_medium, a.italic]}>
-            <Trans>Could not fetch post</Trans>
+            <Trans>Could not fetch Visk</Trans>
           </Text>
         </SimpleContainer>
       )

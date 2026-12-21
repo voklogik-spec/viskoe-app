@@ -174,7 +174,7 @@ export function AutomationLabelSettingsScreen({}: Props) {
               <Trans>
                 This label lets the world know that this account is automated.
                 If turned on, this label appears next to the account's name on
-                their profile and posts. It can be turned on or off at any time.
+                their profile and Visks. It can be turned on or off at any time.
               </Trans>
             </Text>
           </View>

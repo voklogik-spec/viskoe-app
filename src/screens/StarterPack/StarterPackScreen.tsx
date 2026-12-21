@@ -192,7 +192,7 @@ function StarterPackScreenLoaded({
   const tabs = [
     ...(showPeopleTab ? [l`People`] : []),
     ...(showFeedsTab ? [l`Feeds`] : []),
-    ...(showPostsTab ? [l`Posts`] : []),
+    ...(showPostsTab ? [l`Visks`] : []),
   ]
 
   const qrCodeDialogControl = useDialogControl()
@@ -591,7 +591,7 @@ function OverflowMenu({
   return (
     <>
       <Menu.Root>
-        <Menu.Trigger label={l`Repost or quote post`}>
+        <Menu.Trigger label={l`Repost or quote Visk`}>
           {({props}) => (
             <Button
               {...props}

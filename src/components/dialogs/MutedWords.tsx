@@ -123,9 +123,9 @@ function MutedWordsInner() {
         </Text>
         <Text style={[a.pb_lg, a.leading_snug, t.atoms.text_contrast_medium]}>
           <Trans>
-            Posts can be muted based on their text, their tags, or both. We
-            recommend avoiding common words that appear in many posts, since it
-            can result in no posts being shown.
+            Visks can be muted based on their text, their tags, or both. We
+            recommend avoiding common words that appear in many Visks, since it
+            can result in no Visks being shown.
           </Trans>
         </Text>
 
@@ -266,7 +266,7 @@ function MutedWordsInner() {
 
             <View style={[a.flex_row, a.align_center, a.gap_sm, a.flex_wrap]}>
               <Toggle.Item
-                label={_(msg`Mute this word in post text and tags`)}
+                label={_(msg`Mute this word in Visk text and tags`)}
                 name="content"
                 style={[a.flex_1]}>
                 <TargetToggle>

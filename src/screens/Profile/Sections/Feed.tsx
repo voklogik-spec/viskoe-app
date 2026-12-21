@@ -81,7 +81,7 @@ export function ProfileFeedSection({
           style={{width: '100%'}}
           icon={emptyStateIcon || EditIcon}
           iconSize="3xl"
-          message={emptyStateMessage || _(msg`No posts yet`)}
+          message={emptyStateMessage || _(msg`No Visks yet`)}
           button={emptyStateButton}
         />
       </View>
@@ -118,7 +118,7 @@ export function ProfileFeedSection({
       {(isScrolledDown || hasNew) && (
         <LoadLatestBtn
           onPress={onScrollToTop}
-          label={_(msg`Load new posts`)}
+          label={_(msg`Load new Visks`)}
           showIndicator={hasNew}
         />
       )}

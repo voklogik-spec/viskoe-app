@@ -105,7 +105,7 @@ export function ProgressGuideList({style}: {style?: StyleProp<ViewStyle>}) {
             <ProgressGuideTask
               current={guide.numLikes + 1}
               total={10 + 1}
-              title={l`Like 10 posts`}
+              title={l`Like 10 Visks`}
               subtitle={l`Teach our algorithm what you like`}
             />
             <ProgressGuideTask

@@ -149,7 +149,7 @@ export function PostSubjectPreview({
           )}
           {cidMatch === 'embed' ? (
             <Text style={[a.text_sm, t.atoms.text_contrast_medium]}>
-              <Trans>Current version of post</Trans>
+              <Trans>Current version of Visk</Trans>
             </Text>
           ) : null}
           <Text style={[a.text_sm, t.atoms.text_contrast_medium]}>
@@ -166,11 +166,11 @@ export function PostSubjectPreview({
                   screen: 'PostThread',
                   params: {name: uri.host, rkey: uri.rkey},
                 }}
-                label={l`Open post`}
+                label={l`Open Visk`}
                 size="tiny"
                 color="secondary">
                 <ButtonText>
-                  <Trans>Open post</Trans>
+                  <Trans>Open Visk</Trans>
                 </ButtonText>
               </Link>
             </View>
@@ -179,7 +179,7 @@ export function PostSubjectPreview({
       ) : (
         <>
           <Text style={[a.text_md]}>
-            <Trans>Post unavailable</Trans>
+            <Trans>Visk unavailable</Trans>
           </Text>
           {record ? (
             <Text style={[a.text_sm, t.atoms.text_contrast_medium]}>

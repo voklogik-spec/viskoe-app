@@ -53,12 +53,12 @@ export function GapRow({
           testID="followingGapBtn"
           label={
             isFilling
-              ? l`Loading more posts`
+              ? l`Loading more Visks`
               : status === 'failed'
-                ? l`Couldn’t load more posts. Try again`
-                : l`Show more posts`
+                ? l`Couldn’t load more Visks. Try again`
+                : l`Show more Visks`
           }
-          accessibilityHint={l`Loads the posts missing between here and the posts below`}
+          accessibilityHint={l`Loads the Visks missing between here and the Visks below`}
           aria-busy={isFilling}
           disabled={isFilling}
           onPress={() => void onPress()}
@@ -80,9 +80,9 @@ export function GapRow({
                   isFilling ? t.atoms.text_contrast_medium : t.atoms.text_link,
                 ]}>
                 {status === 'failed' ? (
-                  <Trans>Couldn’t load more posts. Try again</Trans>
+                  <Trans>Couldn’t load more Visks. Try again</Trans>
                 ) : (
-                  <Trans>Show more posts</Trans>
+                  <Trans>Show more Visks</Trans>
                 )}
               </Text>
             </>

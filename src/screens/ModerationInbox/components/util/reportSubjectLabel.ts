@@ -33,7 +33,7 @@ export function getReportSubjectLabel(
   ) {
     switch (new AtUri(subject.uri).collection) {
       case 'app.bsky.feed.post':
-        return authorName ? msg`Post by ${authorName}` : msg`Post`
+        return authorName ? msg`Visk by ${authorName}` : msg`Visk`
       case 'app.bsky.actor.status':
         return authorName
           ? msg`Account status by ${authorName}`

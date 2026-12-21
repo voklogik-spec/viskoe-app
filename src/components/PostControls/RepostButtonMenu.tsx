@@ -41,7 +41,7 @@ export function RepostButtonMenu({
   return hasSession ? (
     <EventStopper onKeyDown={false}>
       <Menu.Root>
-        <Menu.Trigger label={l`Repost or quote post`}>
+        <Menu.Trigger label={l`Repost or quote Visk`}>
           {({props}) => (
             <PostControlButton
               testID="repostBtn"
@@ -91,12 +91,12 @@ export function RepostButtonMenu({
             <Menu.Item
               disabled={embeddingDisabled}
               label={
-                embeddingDisabled ? l`Quote posts disabled` : l`Quote post`
+                embeddingDisabled ? l`Quote Visks disabled` : l`Quote Visk`
               }
               testID="repostDropdownQuoteBtn"
               onPress={onQuote}>
               <Menu.ItemText>
-                {embeddingDisabled ? l`Quote posts disabled` : l`Quote post`}
+                {embeddingDisabled ? l`Quote Visks disabled` : l`Quote Visk`}
               </Menu.ItemText>
               <Menu.ItemIcon icon={QuoteIcon} position="right" />
             </Menu.Item>
@@ -109,7 +109,7 @@ export function RepostButtonMenu({
       onPress={() => requireAuth(() => {})}
       active={isReposted}
       activeColor={t.palette.positive_500}
-      label={l`Repost or quote post`}
+      label={l`Repost or quote Visk`}
       big={big}>
       <PostControlButtonIcon icon={RepostIcon} />
       {typeof repostCount !== 'undefined' && repostCount > 0 && (

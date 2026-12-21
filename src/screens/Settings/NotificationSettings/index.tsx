@@ -165,12 +165,12 @@ export function NotificationSettingsScreen({}: Props) {
               />
             </SettingsList.PressableItem>
             <SettingsList.PressableItem
-              label={l`Settings for new follower notifications`}
+              label={l`Settings for new Visker notifications`}
               onPress={followDialogControl.open}
               contentContainerStyle={[a.align_start]}>
               <SettingsList.ItemIcon icon={PersonPlusIcon} />
               <ItemTextWithSubtitle
-                titleText={<Trans>New followers</Trans>}
+                titleText={<Trans>New Viskers</Trans>}
                 subtitleText={<SettingPreview preference={settings?.follow} />}
                 showSkeleton={!settings}
               />
@@ -316,14 +316,14 @@ export function NotificationSettingsScreen({}: Props) {
         icon={HeartIcon}
         titleText={<Trans>Likes</Trans>}
         subtitleText={
-          <Trans>Get notifications when people like your posts.</Trans>
+          <Trans>Get notifications when people like your Visks.</Trans>
         }
       />
       <NotificationSettingsDialog
         control={followDialogControl}
         name="follow"
         icon={PersonPlusIcon}
-        titleText={<Trans>New followers</Trans>}
+        titleText={<Trans>New Viskers</Trans>}
         subtitleText={<Trans>Get notifications when people follow you.</Trans>}
       />
       <NotificationSettingsDialog
@@ -332,7 +332,7 @@ export function NotificationSettingsScreen({}: Props) {
         icon={BubbleIcon}
         titleText={<Trans>Replies</Trans>}
         subtitleText={
-          <Trans>Get notifications when people reply to your posts.</Trans>
+          <Trans>Get notifications when people reply to your Visks.</Trans>
         }
       />
       <NotificationSettingsDialog
@@ -348,7 +348,7 @@ export function NotificationSettingsScreen({}: Props) {
         icon={CloseQuoteIcon}
         titleText={<Trans>Quotes</Trans>}
         subtitleText={
-          <Trans>Get notifications when people quote your posts.</Trans>
+          <Trans>Get notifications when people quote your Visks.</Trans>
         }
       />
       <NotificationSettingsDialog
@@ -357,7 +357,7 @@ export function NotificationSettingsScreen({}: Props) {
         icon={RepostIcon}
         titleText={<Trans>Reposts</Trans>}
         subtitleText={
-          <Trans>Get notifications when people repost your posts.</Trans>
+          <Trans>Get notifications when people repost your Visks.</Trans>
         }
       />
       <NotificationSettingsDialog

@@ -590,7 +590,7 @@ let VideoItem = ({
               a.leading_tight,
               a.mx_xl,
             ]}>
-            <Trans>Post has been deleted</Trans>
+            <Trans>Visk has been deleted</Trans>
           </Text>
         </View>
       ) : (
@@ -1175,7 +1175,7 @@ function ExpandableRichTextView({
       />
       {constrained && !screenReaderEnabled && (
         <Pressable
-          accessibilityHint={l`Expands or collapses post text`}
+          accessibilityHint={l`Expands or collapses Visk text`}
           accessibilityLabel={expanded ? l`Read less` : l`Read more`}
           hitSlop={HITSLOP_20}
           onPress={() => setExpanded(prev => !prev)}

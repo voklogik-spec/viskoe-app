@@ -157,7 +157,7 @@ function SendViaChatDialogInner({
   return isGroupChatEnabled ? (
     <InitiateChatFlow
       key={flowKey}
-      title={l`Send post to...`}
+      title={l`Send Visk to...`}
       onSelectChat={onCreateChat}
       onSelectExistingChat={onSelectExistingChat}
       onSelectGroupChat={onCreateGroupChat}
@@ -166,7 +166,7 @@ function SendViaChatDialogInner({
     />
   ) : (
     <SearchablePeopleList
-      title={l`Send post to...`}
+      title={l`Send Visk to...`}
       onSelectChat={chat => {
         if (chat.kind === 'user') {
           onCreateChat(chat.did)

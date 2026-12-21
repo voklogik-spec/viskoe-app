@@ -248,14 +248,14 @@ export function AtmosphereCardMenu({
             </Menu.Item>
             <Menu.Item
               testID="atmosphereCardCreatePost"
-              label={l`Create post`}
+              label={l`Create Visk`}
               onPress={() => {
                 logAction('createPost')
                 requireAuth(() =>
                   openComposer({text: item.uri, logContext: 'Other'}),
                 )
               }}>
-              <Menu.ItemText>{l`Post to Viskoe`}</Menu.ItemText>
+              <Menu.ItemText>{l`Visk to Viskoe`}</Menu.ItemText>
               <Menu.ItemIcon icon={BlueskyIcon} position="right" />
             </Menu.Item>
             {canSendViaChat && (

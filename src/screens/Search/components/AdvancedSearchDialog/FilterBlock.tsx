@@ -41,7 +41,7 @@ export function FilterBlock({
       <View style={[a.flex_row, a.gap_sm, a.align_center]}>
         <Menu.Root>
           <Menu.Trigger
-            label={l`Include or exclude matching posts (currently: ${
+            label={l`Include or exclude matching Visks (currently: ${
               filter.mode === 'exclude'
                 ? l({message: 'Exclude', comment: 'Advanced search filter'})
                 : l({message: 'Include', comment: 'Advanced search filter'})

@@ -105,7 +105,7 @@ export function FollowingFeedPreferencesScreen({}: Props) {
           <Toggle.Item
             type="checkbox"
             name="show-quotes"
-            label={_(msg`Show quote posts`)}
+            label={_(msg`Show quote Visks`)}
             value={showQuotePosts}
             onChange={value =>
               setFeedViewPref({
@@ -115,7 +115,7 @@ export function FollowingFeedPreferencesScreen({}: Props) {
             <SettingsList.Item>
               <SettingsList.ItemIcon icon={QuoteIcon} />
               <SettingsList.ItemText>
-                <Trans>Show quote posts</Trans>
+                <Trans>Show quote Visks</Trans>
               </SettingsList.ItemText>
               <Toggle.Platform />
             </SettingsList.Item>

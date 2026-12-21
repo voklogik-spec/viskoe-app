@@ -65,7 +65,7 @@ export function ShareSheetItems({
       comment: 'Prefilled subject line when sharing a post to email or Reddit',
     }),
     loggedInOnlyNotice: hideInPWI
-      ? l`This post is only visible to logged-in users.`
+      ? l`This Visk is only visible to logged-in users.`
       : undefined,
     chatEmbed: postUri,
   }
@@ -85,8 +85,8 @@ export function ShareSheetItems({
                 comment: 'Share menu toggle that adds the post to saved posts',
               }),
           accessibilityLabel: isBookmarked
-            ? l`Remove from saved posts`
-            : l`Add to saved posts`,
+            ? l`Remove from saved Visks`
+            : l`Add to saved Visks`,
           icon: isBookmarked ? BookmarkFilledIcon : BookmarkIcon,
           active: isBookmarked,
           stayOpen: true,
@@ -113,10 +113,10 @@ export function ShareSheetItems({
         <Menu.Group>
           <Menu.Item
             testID="postAtUriShareBtn"
-            label={l`Share post at:// URI`}
+            label={l`Share Visk at:// URI`}
             onPress={onShareATURI}>
             <Menu.ItemText>
-              <Trans>Share post at:// URI</Trans>
+              <Trans>Share Visk at:// URI</Trans>
             </Menu.ItemText>
             <Menu.ItemIcon icon={ClipboardIcon} position="right" />
           </Menu.Item>

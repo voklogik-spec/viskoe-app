@@ -288,7 +288,7 @@ function ImageAdapter() {
       titleText={<Trans>Production image adapter</Trans>}
       descriptionText={
         <Trans>
-          The carousel used for post images. Tap an image to open the lightbox,
+          The carousel used for Visk images. Tap an image to open the lightbox,
           change images, and close it: it should land on the right thumbnail.
           The first and last images are cropped, and the third learns its size
           when it loads.

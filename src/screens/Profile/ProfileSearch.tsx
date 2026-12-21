@@ -33,8 +33,8 @@ export const ProfileSearchScreen = ({route}: Props) => {
       inputPlaceholder={
         profile
           ? currentAccount?.did === profile.did
-            ? _(msg`Search my posts`)
-            : _(msg`Search @${profile.handle}'s posts`)
+            ? _(msg`Search my Visks`)
+            : _(msg`Search @${profile.handle}'s Visks`)
           : _(msg`Search...`)
       }
       fixedParams={fixedParams}

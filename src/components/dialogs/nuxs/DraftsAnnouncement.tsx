@@ -129,7 +129,7 @@ export function DraftsAnnouncement() {
                 },
               ]}>
               <Trans>
-                Not ready to hit post? Keep your best ideas in Drafts until the
+                Not ready to hit Visk? Keep your best ideas in Drafts until the
                 timing is just right.
               </Trans>
             </Text>

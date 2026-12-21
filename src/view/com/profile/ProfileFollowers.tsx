@@ -212,9 +212,7 @@ export function ProfileFollowers({name}: {name: string}) {
           isError={isError}
           emptyType="results"
           emptyMessage={
-            isMe
-              ? l`No followers yet`
-              : l`This user doesn't have any followers.`
+            isMe ? l`No Viskers yet` : l`This user doesn't have any Viskers.`
           }
           errorMessage={cleanError(resolveError || error)}
           onRetry={isError ? refetch : undefined}

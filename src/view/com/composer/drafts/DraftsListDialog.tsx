@@ -215,7 +215,7 @@ export function DraftsListDialog({
         {drafts.length > 5 && !isError && (
           <View style={[a.align_center, a.py_2xl]}>
             <Text style={[a.text_center, t.atoms.text_contrast_medium]}>
-              <Trans>So many thoughts, you should post one</Trans>
+              <Trans>So many thoughts, you should Visk one</Trans>
             </Text>
           </View>
         )}

@@ -218,7 +218,7 @@ function RecentChatItem({
   return (
     <Button
       onPress={onPress}
-      label={_(msg`Send post to ${name}`)}
+      label={_(msg`Send Visk to ${name}`)}
       style={[
         a.flex_col,
         a.gap_sm,

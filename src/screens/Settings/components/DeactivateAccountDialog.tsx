@@ -73,7 +73,7 @@ function DeactivateAccountDialogInner({
       <Prompt.TitleText>{_(msg`Deactivate account`)}</Prompt.TitleText>
       <Prompt.DescriptionText>
         <Trans>
-          Your profile, posts, feeds, and lists will no longer be visible to
+          Your profile, Visks, feeds, and lists will no longer be visible to
           other Viskoe users. You can reactivate your account at any time by
           logging in.
         </Trans>

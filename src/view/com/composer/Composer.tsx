@@ -394,10 +394,10 @@ export const ComposePost = ({
       problem =
         uncheckedQuoteError instanceof EmbeddingDisabledError
           ? {
-              message: l`This post's author has disabled quote posts.`,
+              message: l`This post's author has disabled quote Visks.`,
               type: 'warning',
             }
-          : {message: l`Couldn’t load the post to quote`, type: 'error'}
+          : {message: l`Couldn’t load the Visk to quote`, type: 'error'}
     } else if (
       uncheckedQuote?.type === 'record' &&
       uncheckedQuote.kind === 'post'
@@ -799,7 +799,7 @@ export const ComposePost = ({
     )
     if (tooLong) {
       setError(
-        l`One or more posts are too long to save as a draft. ${plural(MAX_DRAFT_GRAPHEME_LENGTH, {one: 'The maximum number of characters is # character.', other: 'The maximum number of characters is # characters.'})}`,
+        l`One or more Visks are too long to save as a draft. ${plural(MAX_DRAFT_GRAPHEME_LENGTH, {one: 'The maximum number of characters is # character.', other: 'The maximum number of characters is # characters.'})}`,
       )
       return false
     }
@@ -1192,9 +1192,9 @@ export const ComposePost = ({
         e instanceof apilib.ReplyDeletedError ||
         err.includes('not locate record')
       ) {
-        err = l`We're sorry! The post you are replying to has been deleted.`
+        err = l`We're sorry! The Visk you are replying to has been deleted.`
       } else if (e instanceof EmbeddingDisabledError) {
-        err = l`This post's author has disabled quote posts.`
+        err = l`This post's author has disabled quote Visks.`
       }
       setError(err)
       setIsPublishing(false)
@@ -1289,19 +1289,19 @@ export const ComposePost = ({
           <Toast.Icon />
           <Toast.Text>
             {filteredThread.posts.length > 1
-              ? l`Your posts were sent`
+              ? l`Your Visks were sent`
               : replyTo
                 ? l`Your reply was sent`
-                : l`Your post was sent`}
+                : l`Your Visk was sent`}
           </Toast.Text>
           {postUri && (
             <Toast.Action
-              label={l`View post`}
+              label={l`View Visk`}
               onPress={() => {
                 const {host: name, rkey} = new AtUri(postUri)
                 navigation.navigate('PostThread', {name, rkey})
               }}>
-              <Trans context="Action to view the post the user just created">
+              <Trans context="Action to view the Visk the user just created">
                 View
               </Trans>
             </Toast.Action>
@@ -1583,7 +1583,7 @@ export const ComposePost = ({
                     <Trans>Save draft?</Trans>
                   )
                 ) : (
-                  <Trans>Discard post?</Trans>
+                  <Trans>Discard Visk?</Trans>
                 )}
               </Prompt.TitleText>
               <Prompt.DescriptionText>
@@ -1623,9 +1623,9 @@ export const ComposePost = ({
 
         <Prompt.Basic
           control={emptyPostsPromptControl}
-          title={l`Skip empty posts?`}
-          description={l`Your thread has empty posts that will be skipped. The remaining posts will be published as a thread.`}
-          confirmButtonCta={l`Post anyway`}
+          title={l`Skip empty Visks?`}
+          description={l`Your thread has empty Visks that will be skipped. The remaining Visks will be published as a thread.`}
+          confirmButtonCta={l`Visk anyway`}
           cancelButtonCta={l`Keep editing`}
           onConfirm={handleConfirmSkipEmpty}
         />
@@ -1678,7 +1678,7 @@ let ComposerPost = memo(function ComposerPost({
   const selectTextInputPlaceholder = isReply
     ? isFirstPost
       ? l`Write your reply`
-      : l`Add another post`
+      : l`Add another Visk`
     : l`What's up?`
   const discardPromptControl = Prompt.usePromptControl()
 
@@ -1777,8 +1777,8 @@ let ComposerPost = memo(function ComposerPost({
           onError={onError}
           onPressPublish={onPublish}
           accessible={true}
-          accessibilityLabel={l`Write post`}
-          accessibilityHint={l`Compose posts up to ${plural(
+          accessibilityLabel={l`Write Visk`}
+          accessibilityHint={l`Compose Visks up to ${plural(
             MAX_GRAPHEME_LENGTH || 0,
             {
               other: '# characters',
@@ -1790,7 +1790,7 @@ let ComposerPost = memo(function ComposerPost({
       {canRemovePost && isActive && (
         <>
           <Button
-            label={l`Delete post`}
+            label={l`Delete Visk`}
             size="small"
             color="secondary"
             variant="ghost"
@@ -1815,8 +1815,8 @@ let ComposerPost = memo(function ComposerPost({
           </Button>
           <Prompt.Basic
             control={discardPromptControl}
-            title={l`Discard post?`}
-            description={l`Are you sure you'd like to discard this post?`}
+            title={l`Discard Visk?`}
+            description={l`Are you sure you'd like to discard this Visk?`}
             onConfirm={() => {
               dispatch({
                 type: 'remove_post',
@@ -1903,7 +1903,7 @@ function ComposerTopBar({
           hoverStyle={[a.bg_transparent, {opacity: 0.5}]}
           onPress={onCancel}
           disabled={isSavingDraft}
-          accessibilityHint={l`Closes post composer and discards post draft`}>
+          accessibilityHint={l`Closes Visk composer and discards Visk draft`}>
           <ButtonText style={[a.text_md]} maxFontSizeMultiplier={2}>
             <Trans>Cancel</Trans>
           </ButtonText>
@@ -1968,9 +1968,9 @@ function ComposerTopBar({
                 {isReply ? (
                   <Trans context="action">Reply</Trans>
                 ) : isThread ? (
-                  <Trans context="action">Post All</Trans>
+                  <Trans context="action">Visk All</Trans>
                 ) : (
-                  <Trans context="action">Post</Trans>
+                  <Trans context="action">Visk</Trans>
                 )}
               </ButtonText>
             </Button>
@@ -2351,7 +2351,7 @@ function ComposerFooter({
       <View style={[a.flex_row, a.align_center, a.justify_between]}>
         {showAddButton && (
           <Button
-            label={l`Add another post to thread`}
+            label={l`Add another Visk to thread`}
             onPress={onAddPost}
             style={[a.p_sm]}
             variant="ghost"

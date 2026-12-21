@@ -132,7 +132,7 @@ function GroupedFollowNotification({
       toggleOnPress
       accessibilityActions={
         currentAccount
-          ? [{name: 'viewFollowers', label: l`View all followers`}]
+          ? [{name: 'viewFollowers', label: l`View all Viskers`}]
           : undefined
       }
       onAccessibilityAction={event => {

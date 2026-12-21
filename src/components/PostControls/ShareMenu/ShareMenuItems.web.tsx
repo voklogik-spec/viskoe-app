@@ -131,10 +131,10 @@ let ShareMenuItems = ({
   const copyLinkItem = (
     <Menu.Item
       testID="postDropdownShareBtn"
-      label={l`Copy link to post`}
+      label={l`Copy link to Visk`}
       onPress={onCopyLink}>
       <Menu.ItemText>
-        <Trans>Copy link to post</Trans>
+        <Trans>Copy link to Visk</Trans>
       </Menu.ItemText>
       <Menu.ItemIcon icon={ChainLinkIcon} position="right" />
     </Menu.Item>
@@ -166,12 +166,12 @@ let ShareMenuItems = ({
         {canEmbed && (
           <Menu.Item
             testID="postDropdownEmbedBtn"
-            label={l`Embed post`}
+            label={l`Embed Visk`}
             onPress={() => {
               ax.metric('share:press:embed', {uri: postUri})
               embedPostControl.open()
             }}>
-            <Menu.ItemText>{l`Embed post`}</Menu.ItemText>
+            <Menu.ItemText>{l`Embed Visk`}</Menu.ItemText>
             <Menu.ItemIcon icon={CodeBracketsIcon} position="right" />
           </Menu.Item>
         )}
@@ -193,7 +193,7 @@ let ShareMenuItems = ({
             {hasSession && <Menu.Divider />}
             {copyLinkItem}
             <Menu.LabelText style={{maxWidth: 220}}>
-              <Trans>Note: This post is only visible to logged-in users.</Trans>
+              <Trans>Note: This Visk is only visible to logged-in users.</Trans>
             </Menu.LabelText>
           </>
         )}
@@ -203,10 +203,10 @@ let ShareMenuItems = ({
             <Menu.Divider />
             <Menu.Item
               testID="postAtUriShareBtn"
-              label={l`Copy post at:// URI`}
+              label={l`Copy Visk at:// URI`}
               onPress={onShareATURI}>
               <Menu.ItemText>
-                <Trans>Copy post at:// URI</Trans>
+                <Trans>Copy Visk at:// URI</Trans>
               </Menu.ItemText>
               <Menu.ItemIcon icon={ClipboardIcon} position="right" />
             </Menu.Item>

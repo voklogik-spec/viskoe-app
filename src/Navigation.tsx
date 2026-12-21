@@ -248,7 +248,7 @@ function commonScreens(Stack: typeof Flat, unreadCountLabel?: string) {
         name="ModerationInteractionSettings"
         getComponent={() => ModerationInteractionSettings}
         options={{
-          title: title(msg`Post Interaction Settings`),
+          title: title(msg`Visk Interaction Settings`),
           requireAuth: true,
         }}
       />
@@ -295,7 +295,7 @@ function commonScreens(Stack: typeof Flat, unreadCountLabel?: string) {
         name="ProfileKnownFollowers"
         getComponent={() => ProfileKnownFollowersScreen}
         options={({route}) => ({
-          title: title(msg`Followers of @${route.params.name} that you know`),
+          title: title(msg`Viskers of @${route.params.name} that you know`),
         })}
       />
       <Stack.Screen
@@ -307,35 +307,35 @@ function commonScreens(Stack: typeof Flat, unreadCountLabel?: string) {
         name="ProfileSearch"
         getComponent={() => ProfileSearchScreen}
         options={({route}) => ({
-          title: title(msg`Search @${route.params.name}'s posts`),
+          title: title(msg`Search @${route.params.name}'s Visks`),
         })}
       />
       <Stack.Screen
         name="PostThread"
         getComponent={() => PostThreadScreen}
         options={({route}) => ({
-          title: title(msg`Post by @${route.params.name}`),
+          title: title(msg`Visk by @${route.params.name}`),
         })}
       />
       <Stack.Screen
         name="PostLikedBy"
         getComponent={() => PostLikedByScreen}
         options={({route}) => ({
-          title: title(msg`Post by @${route.params.name}`),
+          title: title(msg`Visk by @${route.params.name}`),
         })}
       />
       <Stack.Screen
         name="PostRepostedBy"
         getComponent={() => PostRepostedByScreen}
         options={({route}) => ({
-          title: title(msg`Post by @${route.params.name}`),
+          title: title(msg`Visk by @${route.params.name}`),
         })}
       />
       <Stack.Screen
         name="PostQuotes"
         getComponent={() => PostQuotesScreen}
         options={({route}) => ({
-          title: title(msg`Post by @${route.params.name}`),
+          title: title(msg`Visk by @${route.params.name}`),
         })}
       />
       <Stack.Screen
@@ -627,7 +627,7 @@ function commonScreens(Stack: typeof Flat, unreadCountLabel?: string) {
         name="Bookmarks"
         getComponent={() => BookmarksScreen}
         options={{
-          title: title(msg`Saved Posts`),
+          title: title(msg`Saved Visks`),
           requireAuth: true,
         }}
       />

@@ -63,7 +63,7 @@ function useKeyboardShortcuts() {
           requiresSession: true,
         },
       ),
-    {scopes: ['global'], description: l`Compose new post`},
+    {scopes: ['global'], description: l`Compose new Visk`},
     [openComposer],
   )
 

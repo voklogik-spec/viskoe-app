@@ -220,7 +220,7 @@ function DialogInner({
   return (
     <Dialog.ScrollableInner
       style={web({maxWidth: 400})}
-      label={_(msg`Get notified of new posts from ${name}`)}>
+      label={_(msg`Get notified of new Visks from ${name}`)}>
       <View style={[a.gap_lg]}>
         <View style={[a.gap_xs]}>
           <Text style={[a.font_bold, a.text_2xl]}>
@@ -251,7 +251,7 @@ function DialogInner({
           onChange={onChange}>
           <View style={[a.gap_sm]}>
             <Toggle.Item
-              label={_(msg`Posts`)}
+              label={_(msg`Visks`)}
               name="post"
               style={[
                 a.flex_1,
@@ -263,7 +263,7 @@ function DialogInner({
               ]}>
               <Toggle.LabelText
                 style={[t.atoms.text, a.font_normal, a.text_md, a.flex_1]}>
-                <Trans>Posts</Trans>
+                <Trans>Visks</Trans>
               </Toggle.LabelText>
               <Toggle.Switch />
             </Toggle.Item>

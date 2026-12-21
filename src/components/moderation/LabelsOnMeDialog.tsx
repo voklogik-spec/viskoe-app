@@ -61,7 +61,7 @@ function LabelsOnMeDialogInner(props: LabelsOnMeDialogProps) {
       label={
         isAccount
           ? _(msg`The following labels were applied to your account.`)
-          : _(msg`The following labels were applied to this post.`)
+          : _(msg`The following labels were applied to this Visk.`)
       }>
       {appealingLabel ? (
         <AppealForm
@@ -75,7 +75,7 @@ function LabelsOnMeDialogInner(props: LabelsOnMeDialogProps) {
             {isAccount ? (
               <Trans>Labels on your account</Trans>
             ) : (
-              <Trans>Labels applied to this post</Trans>
+              <Trans>Labels applied to this Visk</Trans>
             )}
           </Text>
           <Text style={[a.text_md, a.leading_snug]}>
@@ -155,7 +155,7 @@ function Label({
             <Admonition type="info" style={[a.mt_sm]}>
               <Trans>
                 This label was applied to the entire user account and will
-                appear on all posts.
+                appear on all Visks.
               </Trans>
             </Admonition>
           )}

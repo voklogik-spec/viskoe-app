@@ -98,7 +98,7 @@ export function ComposerReplyTo({replyTo}: {replyTo: ComposerOptsPostRef}) {
       onPress={onPress}
       accessibilityRole="button"
       accessibilityLabel={_(
-        msg`Expand or collapse the full post you are replying to`,
+        msg`Expand or collapse the full Visk you are replying to`,
       )}
       accessibilityHint="">
       <PreviewableUserAvatar

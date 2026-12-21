@@ -266,7 +266,7 @@ function ProfileScreenLoaded({
   const sectionTitles = [
     showFiltersTab ? _(msg`Labels`) : undefined,
     showListsTab && hasLabeler ? _(msg`Lists`) : undefined,
-    showPostsTab ? _(msg`Posts`) : undefined,
+    showPostsTab ? _(msg`Visks`) : undefined,
     showRepliesTab ? _(msg`Replies`) : undefined,
     showMediaTab ? _(msg`Media`) : undefined,
     showVideosTab ? _(msg`Videos`) : undefined,
@@ -493,12 +493,12 @@ function ProfileScreenLoaded({
                 scrollElRef={scrollElRef as ListRef}
                 ignoreFilterFor={profile.did}
                 setScrollViewTag={setScrollViewTag}
-                emptyStateMessage={_(msg`No posts yet`)}
+                emptyStateMessage={_(msg`No Visks yet`)}
                 emptyStateButton={
                   isMe
                     ? {
-                        label: _(msg`Write a post`),
-                        text: _(msg`Write a post`),
+                        label: _(msg`Write a Visk`),
+                        text: _(msg`Write a Visk`),
                         onPress: () =>
                           openComposer({logContext: 'ProfileFeed'}),
                         size: 'small',
@@ -539,8 +539,8 @@ function ProfileScreenLoaded({
                 emptyStateButton={
                   isMe
                     ? {
-                        label: _(msg`Post a photo`),
-                        text: _(msg`Post a photo`),
+                        label: _(msg`Visk a photo`),
+                        text: _(msg`Visk a photo`),
                         onPress: () =>
                           openComposer({logContext: 'ProfileFeed'}),
                         size: 'small',
@@ -562,12 +562,12 @@ function ProfileScreenLoaded({
                 scrollElRef={scrollElRef as ListRef}
                 ignoreFilterFor={profile.did}
                 setScrollViewTag={setScrollViewTag}
-                emptyStateMessage={_(msg`No video posts yet`)}
+                emptyStateMessage={_(msg`No video Visks yet`)}
                 emptyStateButton={
                   isMe
                     ? {
-                        label: _(msg`Post a video`),
-                        text: _(msg`Post a video`),
+                        label: _(msg`Visk a video`),
+                        text: _(msg`Visk a video`),
                         onPress: () =>
                           openComposer({logContext: 'ProfileFeed'}),
                         size: 'small',
@@ -657,7 +657,7 @@ function ProfileScreenLoaded({
           onPress={onPressCompose}
           icon={<EditBigIcon size="lg" fill={t.palette.white} />}
           accessibilityRole="button"
-          accessibilityLabel={_(msg`New post`)}
+          accessibilityLabel={_(msg`New Visk`)}
           accessibilityHint=""
         />
       )}

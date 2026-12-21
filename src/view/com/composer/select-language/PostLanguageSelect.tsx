@@ -72,9 +72,9 @@ export function PostLanguageSelect({
           nudgeAt={nudgeAt}
         />
         <LanguageSelectDialog
-          titleText={<Trans>Choose post languages</Trans>}
+          titleText={<Trans>Choose Visk languages</Trans>}
           subtitleText={
-            <Trans>Select up to 3 languages used in this post</Trans>
+            <Trans>Select up to 3 languages used in this Visk</Trans>
           }
           control={languageDialogControl}
           currentLanguages={currentLanguages}
@@ -88,7 +88,7 @@ export function PostLanguageSelect({
   return (
     <>
       <Menu.Root>
-        <Menu.Trigger label={_(msg`Select post language`)}>
+        <Menu.Trigger label={_(msg`Select Visk language`)}>
           {({props}) => (
             <LanguageBtn
               currentLanguages={currentLanguages}
@@ -132,8 +132,8 @@ export function PostLanguageSelect({
       </Menu.Root>
 
       <LanguageSelectDialog
-        titleText={<Trans>Choose post languages</Trans>}
-        subtitleText={<Trans>Select up to 3 languages used in this post</Trans>}
+        titleText={<Trans>Choose Visk languages</Trans>}
+        subtitleText={<Trans>Select up to 3 languages used in this Visk</Trans>}
         control={languageDialogControl}
         currentLanguages={currentLanguages}
         onSelectLanguages={onSelectLanguages}
@@ -195,7 +195,7 @@ function LanguageBtn({
           comment: `Accessibility label for button that opens dialog to choose post language settings`,
         }),
       )}
-      accessibilityHint={_(msg`Opens post language settings`)}
+      accessibilityHint={_(msg`Opens Visk language settings`)}
       style={[a.mr_xs, a.overflow_hidden]}
       {...props}
       onPress={e => {

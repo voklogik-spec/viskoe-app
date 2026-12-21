@@ -29,8 +29,8 @@ export function useGetCopyForSubject() {
       }
       case 'post': {
         return {
-          title: l`Report this post`,
-          subtitle: l`Why should this post be reviewed?`,
+          title: l`Report this Visk`,
+          subtitle: l`Why should this Visk be reviewed?`,
         }
       }
       case 'list': {

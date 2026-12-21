@@ -185,10 +185,10 @@ function LegacyShareMenuItems({
 
           <Menu.Item
             testID="postDropdownShareBtn"
-            label={l`Copy link to post`}
+            label={l`Copy link to Visk`}
             onPress={() => void onCopyLink()}>
             <Menu.ItemText>
-              <Trans>Copy link to post</Trans>
+              <Trans>Copy link to Visk</Trans>
             </Menu.ItemText>
             <Menu.ItemIcon icon={ChainLinkIcon} position="right" />
           </Menu.Item>
@@ -200,7 +200,7 @@ function LegacyShareMenuItems({
               <Admonition
                 type="warning"
                 style={[a.flex_1, a.border_0, a.p_0, a.bg_transparent]}>
-                <Trans>This post is only visible to logged-in users.</Trans>
+                <Trans>This Visk is only visible to logged-in users.</Trans>
               </Admonition>
             </Menu.ContainerItem>
           </Menu.Group>
@@ -210,10 +210,10 @@ function LegacyShareMenuItems({
           <Menu.Group>
             <Menu.Item
               testID="postAtUriShareBtn"
-              label={l`Share post at:// URI`}
+              label={l`Share Visk at:// URI`}
               onPress={onShareATURI}>
               <Menu.ItemText>
-                <Trans>Share post at:// URI</Trans>
+                <Trans>Share Visk at:// URI</Trans>
               </Menu.ItemText>
               <Menu.ItemIcon icon={ClipboardIcon} position="right" />
             </Menu.Item>

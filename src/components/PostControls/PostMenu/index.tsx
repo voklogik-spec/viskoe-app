@@ -62,7 +62,7 @@ let PostMenuButton = ({
   return (
     <EventStopper onKeyDown={false}>
       <Menu.Root control={lazyMenuControl}>
-        <Menu.Trigger label={l`Open post options menu`}>
+        <Menu.Trigger label={l`Open Visk options menu`}>
           {({props}) => {
             return (
               <PostControlButton

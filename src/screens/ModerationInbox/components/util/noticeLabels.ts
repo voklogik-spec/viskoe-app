@@ -42,7 +42,7 @@ export function getNoticeLabels(
       case 'approved':
         header = msg`Appeal approved`
         appealSummary = isRestoredPost
-          ? msg`A moderator reviewed your appeal and reversed the original decision. Your post has been restored and is visible again.`
+          ? msg`A moderator reviewed your appeal and reversed the original decision. Your Visk has been restored and is visible again.`
           : msg`A moderator reviewed your appeal and reversed the original decision.`
         break
       case 'denied':
@@ -81,12 +81,12 @@ export function getNoticeLabels(
   ) {
     header = msg`Your account was suspended`
   } else if (action?.type === 'contentRemoved') {
-    header = isPost ? msg`Your post was removed` : msg`Your content was removed`
+    header = isPost ? msg`Your Visk was removed` : msg`Your content was removed`
   } else if (action?.type === 'labelApplied') {
     header = isAccount
       ? msg`A label was added to your account`
       : isPost
-        ? msg`A label was added to your post`
+        ? msg`A label was added to your Visk`
         : msg`A label was added to your content`
   }
 
@@ -97,10 +97,10 @@ export function getNoticeLabels(
       : msg`Your account`
     : isPost
       ? data.enforcement.state === 'removed'
-        ? msg`Removed post`
+        ? msg`Removed Visk`
         : isRestoredPost
-          ? msg`Restored post`
-          : msg`Your post`
+          ? msg`Restored Visk`
+          : msg`Your Visk`
       : msg`Your content`
   const date =
     data.appeal?.state === 'pending'

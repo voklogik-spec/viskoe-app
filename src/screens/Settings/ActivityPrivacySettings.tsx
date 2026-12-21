@@ -50,12 +50,12 @@ export function ActivityPrivacySettingsScreen({}: Props) {
             <ItemTextWithSubtitle
               bold
               titleText={
-                <Trans>Allow others to be notified of your posts</Trans>
+                <Trans>Allow others to be notified of your Visks</Trans>
               }
               subtitleText={
                 <Trans>
                   This feature allows users to receive notifications for your
-                  new posts and replies. Who do you want to enable this for?
+                  new Visks and replies. Who do you want to enable this for?
                 </Trans>
               }
             />
@@ -118,12 +118,12 @@ export function Inner({
           </Toggle.LabelText>
         </Toggle.Item>
         <Toggle.Item
-          label={_(msg`Only followers who I follow`)}
+          label={_(msg`Only Viskers who I follow`)}
           name="mutuals"
           style={[a.flex_row, a.py_xs, a.gap_sm]}>
           <Toggle.Radio />
           <Toggle.LabelText style={[t.atoms.text, a.font_normal, a.text_md]}>
-            <Trans>Only followers who I follow</Trans>
+            <Trans>Only Viskers who I follow</Trans>
           </Toggle.LabelText>
         </Toggle.Item>
         <Toggle.Item

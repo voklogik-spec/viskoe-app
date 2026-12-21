@@ -81,13 +81,13 @@ export function SubscribeProfileButton({
             size="small"
             color={tooltipVisible ? 'primary_subtle' : 'secondary'}
             shape="round"
-            label={l`Get notified when ${name} posts`}
+            label={l`Get notified when ${name} Visks`}
             onPress={wrappedOnPress}>
             <ButtonIcon icon={Icon} size="md" />
           </Button>
         </Tooltip.Target>
-        <Tooltip.BubbleText label={l`Get notified about new posts`}>
-          <Trans>Get notified about new posts</Trans>
+        <Tooltip.BubbleText label={l`Get notified about new Visks`}>
+          <Trans>Get notified about new Visks</Trans>
         </Tooltip.BubbleText>
       </Tooltip.Outer>
       <SubscribeProfileDialog

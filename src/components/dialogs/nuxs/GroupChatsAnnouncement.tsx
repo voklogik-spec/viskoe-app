@@ -184,7 +184,7 @@ export function GroupChatsAnnouncement() {
               icon={ChainLinkIcon}
               titleText={<Trans>Add people with a link</Trans>}
               descriptionText={
-                <Trans>Post it to Viskoe or share anywhere.</Trans>
+                <Trans>Visk it to Viskoe or share anywhere.</Trans>
               }
             />
             <Feature

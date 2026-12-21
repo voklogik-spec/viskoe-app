@@ -223,7 +223,7 @@ function DeleteAccountDialogInner({
                 {...createStaticClick(handleDeactivate)}>
                 temporarily deactivate
               </SimpleInlineLinkText>{' '}
-              your account instead. Your profile, posts, feeds, and lists will
+              your account instead. Your profile, Visks, feeds, and lists will
               no longer be visible to other Viskoe users. You can reactivate
               your account at any time by logging in.
             </Trans>

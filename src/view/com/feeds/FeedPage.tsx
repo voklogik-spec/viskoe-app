@@ -177,7 +177,7 @@ export function FeedPage({
         !(isFollowingV2HomeDotEnabled(ax) && !gtMobile) && (
           <LoadLatestBtn
             onPress={onPressLoadLatest}
-            label={_(msg`Load new posts`)}
+            label={_(msg`Load new Visks`)}
             showIndicator={hasNew}
           />
         )}

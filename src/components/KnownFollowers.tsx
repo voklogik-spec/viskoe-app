@@ -121,7 +121,7 @@ function KnownFollowersInner({
 
   return (
     <Link
-      label={l`Press to view followers of this account that you also follow`}
+      label={l`Press to view Viskers of this account that you also follow`}
       onPress={onLinkPress}
       to={makeProfileLink(profile, 'known-followers')}
       style={[

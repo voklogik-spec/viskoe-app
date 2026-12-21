@@ -38,7 +38,7 @@ export function NotificationsActivityListScreen({
           <EmptyState
             icon={EditIcon}
             iconSize="2xl"
-            message={l`No posts here`}
+            message={l`No Visks here`}
           />
         )}
         renderEndOfFeed={() => <ListFooter />}

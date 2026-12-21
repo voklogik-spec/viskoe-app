@@ -111,7 +111,7 @@ export function DraftsButton({
           ) : (
             <Trans>
               You can only save drafts up to 1000 characters. Would you like to
-              discard this post before viewing your drafts?
+              discard this Visk before viewing your drafts?
             </Trans>
           )}
         </Prompt.DescriptionText>

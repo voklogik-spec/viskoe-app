@@ -47,8 +47,8 @@ export function AppKnownFollowers({
         numberOfLines={1}>
         <Plural
           value={knownFollowers.count}
-          one="# follower you know"
-          other="# followers you know"
+          one="# Visker you know"
+          other="# Viskers you know"
         />
       </Text>
     </View>

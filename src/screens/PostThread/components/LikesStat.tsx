@@ -28,7 +28,7 @@ export function LikesStat({post}: {post: app.bsky.feed.defs.PostView}) {
   return (
     <Link
       to={likesHref}
-      label={l`Likes on this post`}
+      label={l`Likes on this Visk`}
       onPress={() => ax.metric('post:likedBy:click', {})}>
       <Text
         testID="likeCount-expanded"

@@ -151,7 +151,7 @@ function GroupChatJoinDialogContent({code}: {code?: string}) {
               errorMessage = l`This conversation is locked.`
               break
             case 'FollowRequired':
-              errorMessage = l`Only followers can join this group chat.`
+              errorMessage = l`Only Viskers can join this group chat.`
               break
             case 'InvalidCode':
               errorMessage = l`Invalid group chat code.`
@@ -357,7 +357,7 @@ function GroupChatJoinDialogContent({code}: {code?: string}) {
             </View>
             <Text style={[a.text_center, a.text_xs, a.leading_snug]}>
               {joinLinkPreview.joinRule === 'followedByOwner'
-                ? l`Followers can join`
+                ? l`Viskers can join`
                 : l`Anyone can join`}
             </Text>
           </View>

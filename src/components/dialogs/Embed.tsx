@@ -103,16 +103,16 @@ function EmbedDialogInner({
   }, [i18n, postUri, postCid, record, timestamp, postAuthor, colorMode])
 
   return (
-    <Dialog.Inner label={_(msg`Embed post`)} style={[web({maxWidth: 500})]}>
+    <Dialog.Inner label={_(msg`Embed Visk`)} style={[web({maxWidth: 500})]}>
       <View style={[a.gap_lg]}>
         <View style={[a.gap_sm]}>
           <Text style={[a.text_2xl, a.font_bold]}>
-            <Trans>Embed post</Trans>
+            <Trans>Embed Visk</Trans>
           </Text>
           <Text
             style={[a.text_md, t.atoms.text_contrast_medium, a.leading_snug]}>
             <Trans>
-              Embed this post in your website. Simply copy the following snippet
+              Embed this Visk in your website. Simply copy the following snippet
               and paste it into the HTML code of your website.
             </Trans>
           </Text>
