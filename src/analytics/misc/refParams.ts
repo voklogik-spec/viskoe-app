@@ -1,5 +1,5 @@
 /**
- * This is used for our own Bluesky post embeds, and maybe other things.
+ * This is used for our own Viskoe post embeds, and maybe other things.
  *
  * In the case of our embeds, `ref_src=embed`. Not sure if `ref_url` is used.
  *

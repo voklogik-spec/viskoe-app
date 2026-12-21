@@ -87,7 +87,7 @@ export function usePreferencesQuery() {
          * session bundle was rebuilt.
          *
          * The subscriptions go on both services that hydrate moderated content.
-         * The Bluesky moderation DID is dropped so the globally redacted
+         * The Viskoe moderation DID is dropped so the globally redacted
          * authority is not also listed unredacted.
          */
         applyLabelersToClient(appviewClient, labelerDids)

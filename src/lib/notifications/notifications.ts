@@ -34,7 +34,7 @@ export type TemporaryPushClient = {
 
 /**
  * @private
- * Registers the device's push notification token with the Bluesky server.
+ * Registers the device's push notification token with the Viskoe server.
  */
 async function _registerPushToken({
   client,
@@ -81,7 +81,7 @@ async function _registerPushToken({
 const _registerPushTokenDebounced = debounce(_registerPushToken, 100)
 
 /**
- * Hook to register the device's push notification token with the Bluesky. If
+ * Hook to register the device's push notification token with the Viskoe. If
  * the user is not logged in, this will do nothing.
  *
  * Use this instead of using `_registerPushToken` or
@@ -129,7 +129,7 @@ async function getPushToken() {
 }
 
 /**
- * Hook to get the device push token and register it with the Bluesky server.
+ * Hook to get the device push token and register it with the Viskoe server.
  * Should only be called after a user has logged-in, since registration is an
  * authed endpoint.
  *
@@ -188,7 +188,7 @@ export function useGetAndRegisterPushToken() {
 }
 
 /**
- * Hook to register the device's push notification token with the Bluesky
+ * Hook to register the device's push notification token with the Viskoe
  * server, as well as listen for push token updates, should they occurr.
  *
  * Registered via the shell, which wraps the navigation stack, meaning if we
@@ -217,7 +217,7 @@ export function useNotificationsRegistration() {
     getAndRegisterPushToken()
 
     /**
-     * Register the push token with the Bluesky server, whenever it changes.
+     * Register the push token with the Viskoe server, whenever it changes.
      * This is also fired any time `getDevicePushTokenAsync` is called.
      *
      * Since this is registered immediately after `getAndRegisterPushToken`, it
@@ -293,7 +293,7 @@ export function useRequestNotificationsPermission() {
         allowSound: true,
         /*
          * Adds an in-app notification settings button to the system Settings
-         * screen for Bluesky. When tapped, iOS calls back into the app, which
+         * screen for Viskoe. When tapped, iOS calls back into the app, which
          * we route to the in-app notification settings (see the
          * NotificationSettings module in expo-bluesky-swiss-army).
          */
@@ -318,7 +318,7 @@ export function useRequestNotificationsPermission() {
          * Right after login, `currentAccount` in this scope will be undefined,
          * but calling `getPushToken` will result in `addPushTokenListener`
          * listeners being called, which will handle the registration with the
-         * Bluesky server.
+         * Viskoe server.
          */
         getPushToken()
       }

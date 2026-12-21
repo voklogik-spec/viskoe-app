@@ -38,7 +38,7 @@ msgstr ""
 #. placeholder {0}: list.name
 #. placeholder {1}: list.creator.handle
 #: src/screens/ProfileList/components/MoreOptionsMenu.tsx:392
-msgid "“{0}” list by @{1} on Bluesky"
+msgid "“{0}” list by @{1} on Viskoe"
 msgstr ""
 
 #. Accessibility label for a category (e.g. Art, Video Games, Sports, etc.) that shows suggested accounts for the user to follow. The tab is currently selected.
@@ -266,11 +266,11 @@ msgstr "{0, plural, other {投稿}}"
 msgid "{0, plural, one {Rule violated:} other {Rules violated:}}"
 msgstr "{0, plural, other {違反したルール：}}"
 
-#. Number of users (always at least 25) who have joined Bluesky using a specific Starter Pack
+#. Number of users (always at least 25) who have joined Viskoe using a specific Starter Pack
 #. placeholder {0}: starterPack.joinedAllTimeCount || 0
 #: src/screens/StarterPack/StarterPackScreen.tsx:494
-msgid "{0, plural, other {# people have}} joined Bluesky via this Starter Pack!"
-msgstr "{0, plural, other {#人が}}このスターターパックでBlueskyに参加しました！"
+msgid "{0, plural, other {# people have}} joined Viskoe via this Starter Pack!"
+msgstr ""
 
 #. placeholder {0}: starterPack.list.listItemCount - 4
 #: src/components/dialogs/StarterPackDialog.tsx:351
@@ -278,7 +278,7 @@ msgid "{0, plural, other {+# more}}"
 msgstr "{0, plural, other {+#}}"
 
 #. placeholder {0}: aaRegionConfig.minAccessAge
-#: src/screens/Signup/StepInfo/index.tsx:329
+#: src/screens/Signup/StepInfo/index.tsx:335
 msgid "{0, plural, other {You must be # years of age or older to create an account in your region.}}"
 msgstr "{0, plural, other {あなたの地域でアカウントを作成するには#歳以上である必要があります。}}"
 
@@ -751,7 +751,7 @@ msgctxt "Displayed when there are more than 20 requests to join a group chat"
 msgid "{JOIN_REQUESTS_THRESHOLD}+ new join requests"
 msgstr "{JOIN_REQUESTS_THRESHOLD}件以上の新規参加リクエスト"
 
-#. Number of users (always at least 50) who have joined Bluesky using a specific Starter Pack
+#. Number of users (always at least 50) who have joined Viskoe using a specific Starter Pack
 #: src/components/StarterPack/StarterPackCard.tsx:80
 msgid "{joinedAllTimeCount, plural, other {# users have}} joined!"
 msgstr "{joinedAllTimeCount, plural, other {#人のユーザーが}}参加しました！"
@@ -958,20 +958,20 @@ msgid "{policyLabel} – {duration}, now expired"
 msgstr "{policyLabel} – {duration}、現在は期限切れ"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:49
-msgid "{profileName} joined Bluesky {timeAgoString} ago"
-msgstr "{profileName}はBlueskyに{timeAgoString}前に参加しました"
+msgid "{profileName} joined Viskoe {timeAgoString} ago"
+msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:32
-msgid "{profileName} joined Bluesky just now"
-msgstr "{profileName}はたった今Blueskyに参加しました"
+msgid "{profileName} joined Viskoe just now"
+msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:47
-msgid "{profileName} joined Bluesky using a Starter Pack {timeAgoString} ago"
-msgstr "{profileName}はスターターパックを使って{timeAgoString}前に参加しました"
+msgid "{profileName} joined Viskoe using a Starter Pack {timeAgoString} ago"
+msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:31
-msgid "{profileName} joined Bluesky using a Starter Pack just now"
-msgstr "{profileName}さんがたった今スターターパックを使ってBlueskyに参加しました"
+msgid "{profileName} joined Viskoe using a Starter Pack just now"
+msgstr ""
 
 #. The trending topic rank, i.e. "1. March Madness", "2. The Bachelor"
 #. The trending topic rank, i.e. "1. March Madness", "2. The Bachelor"
@@ -1041,7 +1041,7 @@ msgstr "{userName}の認証情報"
 #. Prefilled subject line when sharing a profile to email or Reddit
 #. placeholder {0}: profile.handle
 #: src/view/com/profile/ProfileMenu.tsx:617
-msgid "@{0} on Bluesky"
+msgid "@{0} on Viskoe"
 msgstr ""
 
 #: src/components/Post/Embed/AtCard/index.tsx:160
@@ -1251,8 +1251,8 @@ msgstr "<0>{displayName}</0><1/><2>があなたを追加しました</2>"
 
 #: src/screens/Hashtag.tsx:232
 #: src/screens/Search/SearchResults.tsx:398
-msgid "<0>Sign in</0><1> or </1><2>create an account</2><3> </3><4>to search for news, sports, politics, and everything else happening on Bluesky.</4>"
-msgstr "<4>ニュース、スポーツ、政治、ほか、Bluesky上で起こっているその他すべてのことを検索するためには</4><0>サインイン</0><1>するか</1><2>アカウントを作成</2><3>してください。</3>"
+msgid "<0>Sign in</0><1> or </1><2>create an account</2><3> </3><4>to search for news, sports, politics, and everything else happening on Viskoe.</4>"
+msgstr ""
 
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:251
 msgid "<0>Tap here to update your approximate location via GPS.</0>"
@@ -1382,8 +1382,8 @@ msgstr "参加する前に送られたメッセージへの返信"
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:147
-msgid "A screenshot of a post from @esb.lol, showing the user is currently livestreaming content on Twitch. The post reads: \"Hello! I'm live on Twitch, and I'm testing Bluesky's latest feature too!\""
-msgstr "@esb.lol からの投稿のスクリーンショット。ユーザーがTwitchで配信中のコンテンツを表示しています。「こんにちは！Twitchでライブ中で、Blueskyの最新機能もテストしています！」"
+msgid "A screenshot of a post from @esb.lol, showing the user is currently livestreaming content on Twitch. The post reads: \"Hello! I'm live on Twitch, and I'm testing Viskoe's latest feature too!\""
+msgstr ""
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:121
@@ -1396,8 +1396,8 @@ msgstr "プロフィールページのスクリーンショットには、フォ
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/DraftsAnnouncement.tsx:98
-msgid "A screenshot of the post composer with a new button next to the post button that says \"Drafts\", with a rainbow firework effect. Below, the text in the composer reads \"Hey, did you hear the news? Bluesky has drafts now!!!\"."
-msgstr "投稿ボタンの隣に虹色の花火のエフェクトで飾られた「下書き」と書かれた新しいボタンがある投稿作成画面のスクリーンショット。下には「ねえ、ニュースを聞いた？Blueskyに下書きが出来たって!!!」と投稿画面に書かれている。"
+msgid "A screenshot of the post composer with a new button next to the post button that says \"Drafts\", with a rainbow firework effect. Below, the text in the composer reads \"Hey, did you hear the news? Viskoe has drafts now!!!\"."
+msgstr ""
 
 #: src/components/dms/dialogs/NewChatDialog.tsx:102
 #: src/components/dms/dialogs/ShareViaChatDialog.tsx:118
@@ -1584,8 +1584,8 @@ msgid "Account unmuted"
 msgstr "アカウントのミュートを解除しました"
 
 #: src/components/verification/VerifierDialog.tsx:101
-msgid "Accounts with a scalloped blue check mark <0><1/></0> can verify others. These trusted verifiers are selected by Bluesky."
-msgstr "スカラップ状（帆立貝の形状）の青色のチェックマーク <0><1/></0> のあるアカウントは他のユーザを認証できます。これらの信頼できる認証者はBlueskyによって選択されています。"
+msgid "Accounts with a scalloped blue check mark <0><1/></0> can verify others. These trusted verifiers are selected by Viskoe."
+msgstr ""
 
 #: src/screens/ModerationInbox/components/AccountActionTimeline.tsx:107
 msgid "Action reversed"
@@ -2171,21 +2171,21 @@ msgstr "エラーが発生しました。{0}"
 
 #: src/components/contacts/components/HeroImage.tsx:28
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:79
-msgid "An illustration depicting user avatars flowing from a contact book into the Bluesky app"
-msgstr "連絡帳からBlueskyアプリに流れるユーザーのアバターを描いたイラスト"
+msgid "An illustration depicting user avatars flowing from a contact book into the Viskoe app"
+msgstr ""
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:45
-msgid "An illustration of several Bluesky posts alongside repost, like, and comment icons"
-msgstr "リポスト、いいね、そしてコメントのアイコンと一緒に並んだいくつかのBlueskyの投稿のイラスト"
+msgid "An illustration of several Viskoe posts alongside repost, like, and comment icons"
+msgstr ""
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:111
-msgid "An illustration of the Bluesky app with a paper airplane flying out of it, representing inviting friends"
-msgstr "友達招待を表現する、紙飛行機が飛び出すBlueskyアプリのイラスト"
+msgid "An illustration of the Viskoe app with a paper airplane flying out of it, representing inviting friends"
+msgstr ""
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:87
 #: src/components/verification/VerifierDialog.tsx:89
-msgid "An illustration showing that Bluesky selects trusted verifiers, and trusted verifiers in turn verify individual user accounts."
-msgstr "Blueskyが信頼された認証者を選択し、信頼された認証者が個々のユーザアカウントを認証することを示す図。"
+msgid "An illustration showing that Viskoe selects trusted verifiers, and trusted verifiers in turn verify individual user accounts."
+msgstr ""
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:196
 msgid "An invite link lets people join this group chat without being added directly. You control who can join the chat. You can disable the link at any time."
@@ -2214,8 +2214,8 @@ msgid "An issue occurred, please try again."
 msgstr "問題が発生しました。もう一度お試しください。"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:122
-msgid "An mockup of a iPhone showing the Bluesky app open to the profile of a verified user with a blue checkmark next to their display name."
-msgstr "Blueskyアプリが表示されているiPhoneのモックアップで、認証されたユーザーのプロフィールを開くと、表示名の横に青色のチェックマークが表示されています。"
+msgid "An mockup of a iPhone showing the Viskoe app open to the profile of a verified user with a blue checkmark next to their display name."
+msgstr ""
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:154
 #: src/lib/moderation/useModerationCauseDescription.ts:142
@@ -2247,8 +2247,8 @@ msgid "Announcement"
 msgstr "お知らせ"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:39
-msgid "Announcing verification on Bluesky"
-msgstr "Blueskyでの認証のお知らせ"
+msgid "Announcing verification on Viskoe"
+msgstr ""
 
 #. Placeholder text for a date picker
 #: src/screens/Search/components/AdvancedSearchDialog/ClearableDateField.tsx:43
@@ -2911,18 +2911,10 @@ msgstr "bloomscrolling booksky"
 msgid "Bluesky"
 msgstr "Bluesky"
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:680
-msgid "Bluesky cannot confirm the authenticity of the claimed date."
-msgstr "Blueskyでは、この投稿日時の信憑性を確認できません。"
-
 #: src/screens/Settings/AppIconSettings/useAppIconSets.ts:165
 msgctxt "Name of app icon variant"
 msgid "Bluesky Classic™"
 msgstr "Bluesky Classic™"
-
-#: src/components/contacts/screens/GetContacts.tsx:237
-msgid "Bluesky helps friends find each other by creating an encoded digital fingerprint, called a \"hash\", and then looking for matching hashes."
-msgstr "Blueskyは、「ハッシュ」と呼ばれるエンコードされたデジタル指紋を作成し、一致するハッシュを探すことでお互いを見つけるのに役立てます。"
 
 #: src/components/dialogs/ServerInput.tsx:214
 #: src/screens/Login/components/HostingProviderDialog.tsx:236
@@ -2933,54 +2925,14 @@ msgstr "Bluesky は、ホスティング プロバイダーを選択できるオ
 msgid "Bluesky is an open network where you can choose your own provider. If you're new here, we recommend sticking with the default Bluesky Social option."
 msgstr "Blueskyはオープンなネットワークで、自分自身でプロバイダーを選ぶことができます。初めて利用するのであれば、デフォルトのオプションであるBluesky Socialのままにしておくのをお勧めします。"
 
-#: src/components/ProgressGuide/List.tsx:115
-msgid "Bluesky is better with friends!"
-msgstr "Blueskyは友達と一緒のほうが楽しい！"
-
-#: src/screens/Onboarding/StepFindContactsIntro/index.tsx:43
-msgid "Bluesky is more fun with friends"
-msgstr "Blueskyは友達と一緒のほうが楽しい"
-
-#: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:108
-msgid "Bluesky is more fun with friends! Import your contacts to see who’s already here."
-msgstr "Blueskyは友達と一緒だともっと楽しくなります！連絡先をインポートして、すでにここにいる人を確認してください。"
-
-#: src/components/contacts/screens/ViewMatches.tsx:323
-msgid "Bluesky is more fun with friends. Do you want to invite some of yours? <0/>"
-msgstr "Blueskyは友達ともっと楽しいです。あなたの友達を招待しますか？<0/>"
-
-#: src/screens/Atmosphere/components/AtmosphereNux.tsx:106
-msgid "Bluesky is part of an open ecosystem of hundreds of apps and integrations. Your account unlocks them all."
-msgstr ""
-
 #: src/screens/ModerationInbox/Notice.tsx:94
 #: src/screens/ModerationInbox/Report.tsx:73
 msgid "Bluesky Moderation Service"
 msgstr "Blueskyモデレーションサービス"
 
-#: src/features/inviteFriends/InviteScannerScreen.tsx:109
-msgid "Bluesky needs camera access to scan QR codes from other profiles."
-msgstr "他のプロフィールからQRコードをスキャンするには、Blueskyにカメラへのアクセス許可が必要です。"
-
 #: src/screens/Takendown.tsx:213
 msgid "Bluesky Social Terms of Service"
 msgstr "Bluesky Social利用規約"
-
-#: src/screens/Settings/FindContactsSettings.tsx:582
-msgid "Bluesky stores your contacts as encoded data. Removing your contacts will immediately delete this data."
-msgstr "Blueskyは連絡先を符号化したデータとして保存します。連絡先を削除するとすぐにこのデータが削除されます。"
-
-#: src/components/StarterPack/ProfileStarterPacks.tsx:338
-msgid "Bluesky will choose a set of recommended accounts from people in your network."
-msgstr "Blueskyはあなたのつながっているユーザーからおすすめのアカウントを選びます。"
-
-#: src/screens/Settings/components/PwiOptOut.tsx:102
-msgid "Bluesky will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
-msgstr "Blueskyはログアウトしたユーザーにあなたのアカウントを表示しません。他のアプリにも同様の対応を求めます。この設定はあなたのアカウントを非公開にするものではありません。"
-
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:137
-msgid "Bluesky will proactively verify notable and authentic accounts."
-msgstr "Blueskyは著名な本物のアカウントを積極的に認証します。"
 
 #: src/screens/Settings/AppIconSettings/index.tsx:97
 msgid "Bluesky+"
@@ -4621,8 +4573,8 @@ msgid "Customization options"
 msgstr "カスタマイズオプション"
 
 #: src/screens/Onboarding/Layout.tsx:126
-msgid "Customizes your Bluesky experience"
-msgstr "Blueskyでの体験をカスタマイズ"
+msgid "Customizes your Viskoe experience"
+msgstr ""
 
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:199
 msgid "Dangerous challenges or activities"
@@ -5129,10 +5081,6 @@ msgstr "ダブルタップでいいね"
 msgid "Download"
 msgstr "ダウンロード"
 
-#: src/screens/StarterPack/StarterPackLandingScreen.tsx:321
-msgid "Download Bluesky"
-msgstr "Blueskyをダウンロード"
-
 #: src/screens/Settings/components/ExportCarDialog.tsx:153
 msgid "Download chat data"
 msgstr "チャットのデータをダウンロード"
@@ -5160,6 +5108,10 @@ msgctxt "button"
 msgid "Download profile data"
 msgstr "プロフィールのデータをダウンロード"
 
+#: src/screens/StarterPack/StarterPackLandingScreen.tsx:321
+msgid "Download Viskoe"
+msgstr ""
+
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:113
 msgid "Doxxing"
 msgstr "ドクシング（個人情報晒し）"
@@ -5176,8 +5128,8 @@ msgid "Drop to add images"
 msgstr "ドロップして画像を追加する"
 
 #: src/components/ageAssurance/useAgeAssuranceCopy.ts:20
-msgid "Due to laws in your region, certain features on Bluesky are currently restricted until you're able to verify you're an adult."
-msgstr "お住まいの地域の法律により、現在Blueskyの一部の機能は大人であることを確認できるまで制限されています。"
+msgid "Due to laws in your region, certain features on Viskoe are currently restricted until you're able to verify you're an adult."
+msgstr ""
 
 #: src/components/dialogs/MutedWords.tsx:164
 msgid "Duration:"
@@ -6421,8 +6373,8 @@ msgid "Find people you know"
 msgstr "知り合いを探す"
 
 #: src/screens/Search/Shell.tsx:790
-msgid "Find posts, users, and feeds on Bluesky"
-msgstr "Blueskyの投稿、ユーザー、フィードを検索"
+msgid "Find posts, users, and feeds on Viskoe"
+msgstr ""
 
 #: src/screens/Notifications/components/PageList.tsx:588
 msgid "Find some friends to start getting notifications!"
@@ -6434,8 +6386,8 @@ msgstr "友達を見つける"
 
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:46
 #: src/screens/Settings/FindContactsSettings.tsx:139
-msgid "Find your friends on Bluesky by verifying your phone number and matching with your contacts. We protect your information and you control what happens next. <0>Learn more</0>"
-msgstr "電話番号を照合し、連絡先とマッチングすることであなたの友達を見つけます。私達はあなたの情報を保護し、あなたは次に何が起こるのかをコントロールできます。<0>詳細はこちら</0>"
+msgid "Find your friends on Viskoe by verifying your phone number and matching with your contacts. We protect your information and you control what happens next. <0>Learn more</0>"
+msgstr ""
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:31
 msgid "Find your people"
@@ -6723,8 +6675,8 @@ msgstr "パスワードを忘れた？"
 
 #. This is alt text for a marketing image which transcribes English text that appears in the image
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:147
-msgid "Four message bubbles representing a group chat. First message: \"Did you hear the news? Bluesky has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
-msgstr "グループチャットを表現する四つのメッセージバブル。一つ目のメッセージ：「ニュース聞いた？Blueskyにグループチャットができたよ！」二つ目のメッセージ：「えっ、まじで」三つ目のメッセージ：「すごい、一つのチャットに50人！」四つ目のメッセージ：「招待リンクも送れるよ！」"
+msgid "Four message bubbles representing a group chat. First message: \"Did you hear the news? Viskoe has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
+msgstr ""
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:22
 msgid "Free your feed"
@@ -7222,7 +7174,7 @@ msgstr "ヘイトスピーチ"
 msgid "Have a code? <0>Click here.</0>"
 msgstr "コードがありませんか？<0>ここをクリックしてください。</0>"
 
-#: src/screens/Signup/StepInfo/index.tsx:338
+#: src/screens/Signup/StepInfo/index.tsx:345
 msgid "Have we got your location wrong? <0>Tap here to update your location with GPS.</0>"
 msgstr "位置情報が間違っていますか？<0>ここをタップしてGPSで位置情報を更新してください。</0>"
 
@@ -7236,8 +7188,8 @@ msgid "he/him"
 msgstr ""
 
 #: src/components/contacts/screens/PhoneInput.tsx:290
-msgid "Held by Bluesky for 7 days to prevent abuse, then deleted"
-msgstr "不正利用防止のため、Bluesky が7日間保持した後に削除されます"
+msgid "Held by Viskoe for 7 days to prevent abuse, then deleted"
+msgstr ""
 
 #: src/screens/Settings/Settings.tsx:277
 #: src/screens/Settings/Settings.tsx:281
@@ -7470,8 +7422,8 @@ msgid "Human trafficking"
 msgstr "人身売買"
 
 #: src/components/contacts/screens/GetContacts.tsx:269
-msgid "I consent to Bluesky using my contacts for mutual friend discovery and to retain hashed data for matching until I opt out."
-msgstr "私がオプトアウトするまで、相互の友人を発見するためにBlueskyが私の連絡先を使用し、マッチングのためのハッシュ化されたデータをBlueskyが保持することに同意します。"
+msgid "I consent to Viskoe using my contacts for mutual friend discovery and to retain hashed data for matching until I opt out."
+msgstr ""
 
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:142
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:145
@@ -7504,7 +7456,7 @@ msgstr "何も選択されていない場合、すべての言語がフィード
 msgid "If you are 18 years of age or older and want to try again, click the button below and use a different verification method if one is available in your region. If you have questions or concerns, <0>our support team can help.</0>"
 msgstr "あなたが18歳以上で再び試してみたい場合は、下のボタンをクリックし、お住まいの地域で利用可能な場合は別の確認方法を使用してください。ご質問やご不明な点がございましたら、<0>サポートチームがお手伝いします。</0>"
 
-#: src/screens/Signup/StepInfo/index.tsx:355
+#: src/screens/Signup/StepInfo/index.tsx:362
 msgid "If you are not yet an adult according to the laws of your country, your parent or legal guardian must read these Terms on your behalf."
 msgstr "お住まいの国の法律に基づき、まだ成人に達していない場合は、親または法定後見人が、本利用規約を本人に代わって確認する必要があります。"
 
@@ -7840,8 +7792,8 @@ msgid "Invite"
 msgstr "招待"
 
 #: src/components/contacts/screens/ViewMatches.tsx:575
-msgid "Invite {name} to join Bluesky"
-msgstr "{name}をBlueskyへ招待"
+msgid "Invite {name} to join Viskoe"
+msgstr ""
 
 #: src/screens/Signup/StepInfo/index.tsx:207
 msgid "Invite code"
@@ -7923,7 +7875,7 @@ msgstr "招待、ただし個人的なもの"
 msgid "It looks like some of your contacts have not tried to find you here yet. You can personally invite them by customizing a draft message we will provide."
 msgstr "連絡先の一部の方はまだあなたを見つけようとしていないようです。私たちが提供するメッセージの下書きをカスタマイズして、個人的に招待することができます。"
 
-#: src/screens/Signup/StepInfo/index.tsx:388
+#: src/screens/Signup/StepInfo/index.tsx:395
 msgid "It's correct"
 msgstr "合ってます"
 
@@ -7941,7 +7893,7 @@ msgstr "今はあなただけ！上で検索してスターターパックによ
 msgid "Job ID: {0}"
 msgstr "ジョブID：{0}"
 
-#. Link to a page with job openings at Bluesky
+#. Link to a page with job openings at Viskoe
 #: src/view/com/auth/SplashScreen.web.tsx:170
 msgid "Jobs"
 msgstr "仕事"
@@ -7950,13 +7902,6 @@ msgstr "仕事"
 #: src/components/intents/GroupChatJoinDialog.tsx:301
 msgid "Join"
 msgstr "参加"
-
-#: src/screens/StarterPack/StarterPackLandingScreen.tsx:202
-#: src/screens/StarterPack/StarterPackLandingScreen.tsx:207
-#: src/screens/StarterPack/StarterPackScreen.tsx:468
-#: src/screens/StarterPack/StarterPackScreen.tsx:478
-msgid "Join Bluesky"
-msgstr "Blueskyに参加"
 
 #: src/components/intents/GroupChatJoinDialog.tsx:70
 #: src/components/intents/GroupChatJoinDialog.tsx:465
@@ -7972,6 +7917,13 @@ msgstr "参加リクエストが取り消されました。"
 #: src/view/shell/NavSignupCard.tsx:41
 msgid "Join the conversation"
 msgstr "会話に参加"
+
+#: src/screens/StarterPack/StarterPackLandingScreen.tsx:202
+#: src/screens/StarterPack/StarterPackLandingScreen.tsx:207
+#: src/screens/StarterPack/StarterPackScreen.tsx:468
+#: src/screens/StarterPack/StarterPackScreen.tsx:478
+msgid "Join Viskoe"
+msgstr ""
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/AccountSubjectPreview.tsx:61
 msgid "Joined {createdAt}"
@@ -8115,10 +8067,6 @@ msgstr "<0>高度な検索フィルタの使い方</0>について詳細を見�
 msgid "Learn more about age assurance"
 msgstr "年齢保証について詳しく知る"
 
-#: src/view/com/auth/SplashScreen.web.tsx:158
-msgid "Learn more about Bluesky"
-msgstr "Blueskyについての詳細"
-
 #: src/components/contacts/components/InviteInfo.tsx:33
 msgid "Learn more about how inviting friends works"
 msgstr "友達の招待はどのように動作するのかの詳細を見る"
@@ -8156,13 +8104,17 @@ msgstr "この警告の詳細"
 #: src/components/verification/VerificationsDialog.tsx:154
 #: src/components/verification/VerifierDialog.tsx:123
 msgctxt "english-only-resource"
-msgid "Learn more about verification on Bluesky"
-msgstr "Blueskyの認証についてもっと詳しく（英語）"
+msgid "Learn more about verification on Viskoe"
+msgstr ""
+
+#: src/view/com/auth/SplashScreen.web.tsx:158
+msgid "Learn more about Viskoe"
+msgstr ""
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:130
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:133
-msgid "Learn more about what is public on Bluesky."
-msgstr "Blueskyで公開されている内容はこちらを参照してください。"
+msgid "Learn more about what is public on Viskoe."
+msgstr ""
 
 #: src/screens/Profile/components/GermButton.tsx:251
 msgid "Learn more about your Germ DM link"
@@ -8223,14 +8175,14 @@ msgstr "グループチャットを退出"
 msgid "Leave this group chat"
 msgstr "このグループチャットから退出する"
 
-#: src/components/dialogs/LinkWarning.tsx:83
-#: src/components/dialogs/LinkWarning.tsx:91
-msgid "Leaving Bluesky"
-msgstr "Blueskyから離れる"
-
 #: src/screens/Messages/ConversationSettings/prompts.tsx:145
 msgid "Leaving this chat will lock it permanently and you won’t be able to rejoin."
 msgstr "このチャットから退出すると完全にロックされ、再び参加することはできません。"
+
+#: src/components/dialogs/LinkWarning.tsx:83
+#: src/components/dialogs/LinkWarning.tsx:91
+msgid "Leaving Viskoe"
+msgstr ""
 
 #: src/components/moderation/BlockDialog.tsx:396
 msgid "Left group chat."
@@ -9531,8 +9483,8 @@ msgid "No activity yet."
 msgstr ""
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:42
-msgid "No ads, no invasive tracking, no engagement traps. Bluesky respects your time and attention."
-msgstr "広告ゼロ。しつこい追跡なし。使い続けさせるために手放せなくする罠、エンゲージメントトラップもなし。Blueskyは、あなたの時間と集中を大切にします。"
+msgid "No ads, no invasive tracking, no engagement traps. Viskoe respects your time and attention."
+msgstr ""
 
 #: src/screens/Settings/AppPasswords.tsx:109
 msgid "No app passwords yet"
@@ -9884,13 +9836,13 @@ msgstr "投稿をポストする準備ができていませんか？ちょうど
 msgid "Note about sharing"
 msgstr "共有についての注意事項"
 
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:120
-msgid "Note: Bluesky is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
-msgstr "注記：BlueskyはオープンでパブリックなネットワークであるAtmosphereの一部です。これらの設定は、他のアプリやウェブサイトにもあなたの表示を制限するよう求めますが、制限しないようにすることもできます。あなたの公開したコンテンツは他の場所に表示される場合があります。"
-
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:196
 msgid "Note: This post is only visible to logged-in users."
 msgstr "注：この投稿はログイン中のユーザーにのみ表示されます。"
+
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:120
+msgid "Note: Viskoe is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
+msgstr ""
 
 #: src/screens/Bookmarks.tsx:294
 msgid "Nothing saved yet"
@@ -9986,12 +9938,12 @@ msgstr "古い順に返信を表示"
 msgid "On"
 msgstr "有効"
 
-#: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:43
-msgid "On Bluesky, this means your posts will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
-msgstr "Blueskyでは、これはあなたの投稿があなたをフォローしている人にのみDiscoverフィードに表示されることを意味します。他のアプリは、独自の推薦アルゴリズムでこの設定を使用するかもしれません。"
-
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:58
 msgid "On this screen, you can discover apps, explore what people are making, and keep up with people you follow."
+msgstr ""
+
+#: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:43
+msgid "On Viskoe, this means your posts will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
 msgstr ""
 
 #: src/components/StarterPack/QrCode.tsx:78
@@ -10321,8 +10273,8 @@ msgstr "このグループチャットを開く"
 #. placeholder {0}: link.url
 #: src/features/profileLinks/components/LinkPreviewSheet.tsx:85
 #: src/features/profileLinks/components/ProfileLinks.tsx:164
-msgid "Opens {0} outside Bluesky"
-msgstr "{0}をBlueskyの外で開く"
+msgid "Opens {0} outside Viskoe"
+msgstr ""
 
 #: src/view/shell/desktop/Feeds.tsx:188
 msgid "Opens {displayName} feed"
@@ -10388,14 +10340,14 @@ msgstr "デバイスのギャラリーを開いて最大{MAX_GALLERY_IMAGES, plu
 #: src/screens/Messages/JoinRequest.tsx:309
 #: src/view/com/auth/NativeSplashScreen.tsx:141
 #: src/view/com/auth/SplashScreen.web.tsx:101
-msgid "Opens flow to create a new Bluesky account"
-msgstr "新しいBlueskyのアカウントを作成するフローを開く"
+msgid "Opens flow to create a new Viskoe account"
+msgstr ""
 
 #: src/screens/Messages/JoinRequest.tsx:295
 #: src/view/com/auth/NativeSplashScreen.tsx:170
 #: src/view/com/auth/SplashScreen.web.tsx:115
-msgid "Opens flow to sign in to your existing Bluesky account"
-msgstr "既存のBlueskyアカウントにサインインする画面を開きます"
+msgid "Opens flow to sign in to your existing Viskoe account"
+msgstr ""
 
 #: src/components/images/Gallery/index.tsx:305
 msgid "Opens full image"
@@ -10859,8 +10811,8 @@ msgid "Please choose your password."
 msgstr "パスワードを選択してください。"
 
 #: src/components/dialogs/EmailDialog/screens/Update.tsx:283
-msgid "Please click on the link in the email we just sent you to verify your new email address. This is an important step to allow you to continue enjoying all the features of Bluesky."
-msgstr "新しいメールアドレスを確認するために送信したメールのリンクをクリックしてください。これは、Blueskyのすべての機能を楽しみ続けるための重要なステップです。"
+msgid "Please click on the link in the email we just sent you to verify your new email address. This is an important step to allow you to continue enjoying all the features of Viskoe."
+msgstr ""
 
 #: src/screens/Signup/state.ts:325
 msgid "Please complete the verification captcha."
@@ -10990,10 +10942,6 @@ msgctxt "english-only-resource"
 msgid "Please submit your report through the Report non-consensual intimate imagery (NCII) form."
 msgstr "同意のない親密画像（NCII）フォーム経由で報告を送信してください。"
 
-#: src/features/inviteFriends/InviteScannerScreen.web.tsx:40
-msgid "Please use the Bluesky mobile app to scan a QR code."
-msgstr "QRコードをスキャンするには、Blueskyモバイルアプリをご利用ください。"
-
 #: src/screens/Settings/FindContactsSettings.tsx:113
 msgid "Please use the native app to import your contacts."
 msgstr "連絡先を読み込むには、ネイティブアプリを使用してください。"
@@ -11001,6 +10949,10 @@ msgstr "連絡先を読み込むには、ネイティブアプリを使用して
 #: src/screens/FindContactsFlowScreen.tsx:63
 msgid "Please use the native app to sync your contacts."
 msgstr "連絡先を同期するためにネイティブアプリを使用してください。"
+
+#: src/features/inviteFriends/InviteScannerScreen.web.tsx:40
+msgid "Please use the Viskoe mobile app to scan a QR code."
+msgstr ""
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:59
 msgid "Please verify your email"
@@ -11093,7 +11045,7 @@ msgstr "@{0}による投稿"
 #. Prefilled subject line when sharing a post to email or Reddit
 #. placeholder {0}: postAuthor.handle
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:63
-msgid "Post by @{0} on Bluesky"
+msgid "Post by @{0} on Viskoe"
 msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:203
@@ -11132,8 +11084,8 @@ msgid "Post Interaction Settings"
 msgstr "投稿への反応の設定"
 
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:187
-msgid "Post it to Bluesky or share anywhere."
-msgstr "Blueskyに投稿したり、どこにでも共有できます。"
+msgid "Post it to Viskoe or share anywhere."
+msgstr ""
 
 #. Accessibility label for button that opens dialog to choose post language settings
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:193
@@ -11156,7 +11108,7 @@ msgid "Post pinned"
 msgstr "投稿を固定しました"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:258
-msgid "Post to Bluesky"
+msgid "Post to Viskoe"
 msgstr ""
 
 #. Include search results with or without replies
@@ -13385,8 +13337,8 @@ msgid "Share this Starter Pack"
 msgstr "このスターターパックを共有"
 
 #: src/components/StarterPack/ShareDialog.tsx:87
-msgid "Share this Starter Pack and help people join your community on Bluesky."
-msgstr "このスターターパックを共有して、他のユーザーがBlueskyでのコミュニティに参加するよう手伝います。"
+msgid "Share this Starter Pack and help people join your community on Viskoe."
+msgstr ""
 
 #: src/components/ShareDialog/ShareRow.tsx:277
 msgid "Share to {label}"
@@ -13668,10 +13620,6 @@ msgstr "サインインして招待を受け入れる。"
 msgid "Sign in to account that is not listed"
 msgstr "リストにないアカウントにサインイン"
 
-#: src/components/dialogs/Signin.tsx:46
-msgid "Sign in to Bluesky or create a new account"
-msgstr "Blueskyにサインイン または 新規アカウントの登録"
-
 #: src/screens/Messages/JoinRequest.tsx:219
 msgid "Sign in to request access to this group chat."
 msgstr "サインインしてこのグループチャットへの参加をリクエストする。"
@@ -13680,6 +13628,10 @@ msgstr "サインインしてこのグループチャットへの参加をリク
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:587
 msgid "Sign in to view post"
 msgstr "サインインして投稿を表示"
+
+#: src/components/dialogs/Signin.tsx:46
+msgid "Sign in to Viskoe or create a new account"
+msgstr ""
 
 #: src/ageAssurance/components/DataUnavailableScreen.tsx:22
 #: src/screens/Settings/Settings.tsx:295
@@ -14099,8 +14051,8 @@ msgid "Storybook"
 msgstr "ストーリーブック"
 
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:182
-msgid "Streaming on Twitch? Set your live status on Bluesky to add a badge to your avatar. Tapping it takes people straight to your stream."
-msgstr "Twitchで配信中ですか？Blueskyのライブステータスを設定して、アバターにバッジを追加しましょう。タップすると、あなたのストリームに直接ユーザーがアクセスできます。"
+msgid "Streaming on Twitch? Set your live status on Viskoe to add a badge to your avatar. Tapping it takes people straight to your stream."
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:370
 msgid "Stretching cards"
@@ -14332,7 +14284,7 @@ msgid "Tall card"
 msgstr "背が高いカード"
 
 #: src/components/dialogs/DeviceLocationRequestDialog.tsx:110
-msgid "Tap below to allow Bluesky to access your approximate location via GPS. We will then use that data to more accurately determine the content and features available in your region."
+msgid "Tap below to allow Viskoe to access your approximate location via GPS. We will then use that data to more accurately determine the content and features available in your region."
 msgstr ""
 
 #: src/components/dms/MessageItem.tsx:697
@@ -14351,13 +14303,13 @@ msgstr "タップしてさらに詳しく"
 msgid "Tap here to update your approximate location via GPS."
 msgstr ""
 
-#: src/screens/Signup/StepInfo/index.tsx:341
+#: src/screens/Signup/StepInfo/index.tsx:348
 msgid "Tap here to update your location with GPS."
 msgstr "ここをタップしてGPSで位置情報を更新してください。"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:165
-msgid "Tap to acknowledge that you understand and agree to these updates and continue using Bluesky"
-msgstr "タップして、これらの更新を理解して同意し、Blueskyを使用し続けることを確認します"
+msgid "Tap to acknowledge that you understand and agree to these updates and continue using Viskoe"
+msgstr ""
 
 #: src/components/ContextMenu/Backdrop.ios.tsx:54
 #: src/components/ContextMenu/Backdrop.ios.tsx:80
@@ -14493,12 +14445,12 @@ msgid "Thank you for your feedback! It has been sent to the feed operator."
 msgstr "フィードバックありがとうございます！フィードのオペレーターに送られました。"
 
 #: src/screens/ModerationInbox/components/ReportActionSummary.tsx:117
-msgid "Thanks for helping keep Bluesky safe. This post violated our <0>Community Guidelines</0>."
-msgstr "Blueskyを安全な状態にするためにご協力いただきありがとうございます。この投稿は<0>コミュニティガイドライン</0>に違反していました。"
+msgid "Thanks for helping keep Viskoe safe. This post violated our <0>Community Guidelines</0>."
+msgstr ""
 
 #: src/screens/ModerationInbox/components/ReportActionSummary.tsx:130
-msgid "Thanks for helping keep Bluesky safe. We reviewed your report and took action. Read our <0>Community Guidelines</0>."
-msgstr "Blueskyを安全な状態にするためにご協力いただきありがとうございます。あなたの報告を確認し、対応を行いました。<0>コミュニティガイドライン</0>をご覧ください。"
+msgid "Thanks for helping keep Viskoe safe. We reviewed your report and took action. Read our <0>Community Guidelines</0>."
+msgstr ""
 
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:92
 msgid "Thanks for your feedback!"
@@ -14575,7 +14527,7 @@ msgid "The appeal window has closed."
 msgstr "異議申し立ての受付期間は終了しました。"
 
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:36
-msgid "The Atmosphere is an open network of connected apps. Bluesky is one of them, so you’re already part of it!"
+msgid "The Atmosphere is an open network of connected apps. Viskoe is one of them, so you’re already part of it!"
 msgstr ""
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:139
@@ -14586,10 +14538,6 @@ msgstr "このスレッドの投稿者がこの返信を非表示にしました
 #: src/components/dialogs/BirthDateSettings.tsx:169
 msgid "The birthdate you've entered means you are under 18 years old. Certain content and features may be unavailable to you."
 msgstr "入力した生年月日は、あなたが18歳未満であることを意味します。特定のコンテンツや機能が利用できない場合があります。"
-
-#: src/screens/Moderation/index.tsx:468
-msgid "The Bluesky web application"
-msgstr "Blueskyウェブアプリ"
 
 #: src/components/Gallery/Storybook.tsx:290
 msgid "The carousel used for post images. Tap an image to open the lightbox, change images, and close it: it should land on the right thumbnail. The first and last images are cropped, and the third learns its size when it loads."
@@ -14616,8 +14564,8 @@ msgid "The Discover feed now knows what you like"
 msgstr "Discoverフィードはあなたの好みを学習しました"
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:324
-msgid "The experience is better in the app. Download Bluesky now and we'll pick back up where you left off."
-msgstr "アプリのほうがより良い体験をすることができます。今すぐBlueskyをダウンロードして、中断したところから再開しましょう。"
+msgid "The experience is better in the app. Download Viskoe now and we'll pick back up where you left off."
+msgstr ""
 
 #: src/view/com/posts/FeedShutdownMsg.tsx:70
 msgid "The feed has been replaced with Discover."
@@ -14731,6 +14679,10 @@ msgstr "認証プロバイダがあなたの電話番号にコードを送信で
 #: src/view/com/composer/state/video.ts:466
 msgid "The video could not be uploaded to your hosting provider. Please try again."
 msgstr "ビデオをホスティングプロバイダーへアップロードできませんでした。もう一度お試しください。"
+
+#: src/screens/Moderation/index.tsx:468
+msgid "The Viskoe web application"
+msgstr ""
 
 #: src/screens/Settings/AppearanceSettings.tsx:137
 msgid "Theme"
@@ -14855,8 +14807,8 @@ msgid "There was an unexpected issue in the application. Please let us know if t
 msgstr "アプリケーションに予期しない問題が発生しました。このようなことが繰り返した場合はサポートへお知らせください！"
 
 #: src/screens/SignupQueued.tsx:148
-msgid "There's been a rush of new users to Bluesky! We'll activate your account as soon as we can."
-msgstr "Blueskyに新規ユーザーが殺到しています！できるだけ早くアカウントを有効にできるよう努めます。"
+msgid "There's been a rush of new users to Viskoe! We'll activate your account as soon as we can."
+msgstr ""
 
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:50
 msgid "These apps are built on the AT Protocol, a shared technology that lets them work together. Instead of keeping your identity, connections, and content locked inside one platform, the Atmosphere gives you choice in where and how you connect."
@@ -14959,8 +14911,8 @@ msgid "This author has chosen to make their posts visible only to people who are
 msgstr "この投稿者は、サインインしている人にのみ投稿を表示するように設定しています。"
 
 #: src/screens/Profile/components/GermButton.tsx:284
-msgid "This button lets others open the Germ DM app to send you a message. You can manage its visibility from the Germ DM app, or you can disconnect your Bluesky account from Germ DM altogether by clicking the button below."
-msgstr "このボタンを他のユーザーがクリックすると、Germ DMアプリを開いてあなたにメッセージを送信できます。Germ DMアプリから見えるかどうかを管理できます。また、下のボタンをクリックすることでBlueskyアカウントをGerm DMから完全に切断することもできます。"
+msgid "This button lets others open the Germ DM app to send you a message. You can manage its visibility from the Germ DM app, or you can disconnect your Viskoe account from Germ DM altogether by clicking the button below."
+msgstr ""
 
 #: src/screens/Search/components/SearchHistory.tsx:148
 msgid "This can’t be undone, and all of your recent searches will be removed."
@@ -15024,8 +14976,8 @@ msgid "This content is not available because one of the users involved has block
 msgstr "このコンテンツは関係するユーザーの一方が他方をブロックしているため、利用できません。"
 
 #: src/view/com/posts/PostFeedErrorMessage.tsx:120
-msgid "This content is not viewable without a Bluesky account."
-msgstr "このコンテンツはBlueskyのアカウントがないと閲覧できません。"
+msgid "This content is not viewable without a Viskoe account."
+msgstr ""
 
 #: src/components/intents/GroupChatJoinDialog.tsx:151
 msgid "This conversation is locked."
@@ -15137,8 +15089,8 @@ msgid "This labeler hasn't declared what labels it publishes, and may not be act
 msgstr "このラベラーはどのようなラベルを発行しているか宣言しておらず、活動していない可能性もあります。"
 
 #: src/features/profileLinks/components/LinkFormDialog.tsx:249
-msgid "This link can’t be added. It goes to a site that’s blocked on Bluesky."
-msgstr "このリンクは追加できません。Blueskyでブロックされているサイトへのリンクです。"
+msgid "This link can’t be added. It goes to a site that’s blocked on Viskoe."
+msgstr ""
 
 #: src/components/dialogs/LinkWarning.tsx:95
 msgid "This link is taking you to the following website:"
@@ -15146,12 +15098,12 @@ msgstr "このリンクは次のウェブサイトへリンクしています：
 
 #. placeholder {0}: sanitizeHandle(list.creator.handle, '@')
 #: src/screens/List/ListHiddenScreen.tsx:154
-msgid "This list – created by <0>{0}</0> – contains possible violations of Bluesky's community guidelines in its name or description."
-msgstr "<0>{0}</0>が作成したこのリストは名前または説明がBlueskyのコミュニティガイドラインに違反している可能性があります。"
+msgid "This list – created by <0>{0}</0> – contains possible violations of Viskoe's community guidelines in its name or description."
+msgstr ""
 
 #: src/screens/List/ListHiddenScreen.tsx:149
-msgid "This list – created by you – contains possible violations of Bluesky's community guidelines in its name or description."
-msgstr "あなたが作成したこのリストは名前または説明がBlueskyのコミュニティガイドラインに違反している可能性があります。"
+msgid "This list – created by you – contains possible violations of Viskoe's community guidelines in its name or description."
+msgstr ""
 
 #: src/screens/ProfileList/AboutSection.tsx:100
 msgid "This list is empty."
@@ -15186,8 +15138,8 @@ msgstr "このユーザーはあなたをブロックしています"
 #. placeholder {0}: niceDate(i18n, createdAt)
 #. placeholder {1}: niceDate(i18n, indexedAt)
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:667
-msgid "This post claims to have been created on <0>{0}</0>, but was first seen by Bluesky on <1>{1}</1>."
-msgstr "<0>{0}</0>に投稿されたと表示されていますが、Blueskyに初めて登場したのは<1>{1}</1>です。"
+msgid "This post claims to have been created on <0>{0}</0>, but was first seen by Viskoe on <1>{1}</1>."
+msgstr ""
 
 #: src/components/WhoCanReply.tsx:296
 msgid "This post has an unknown type of threadgate on it. Your app may be out of date."
@@ -15306,7 +15258,7 @@ msgid "This video can’t be previewed in your browser. It will still be uploade
 msgstr "このビデオはお使いのブラウザではプレビューできません。ただし、アップロードは行われます。"
 
 #: src/screens/PostThread/components/PostViewCount.tsx:22
-msgid "This view count estimates how often your post was seen in Bluesky’s apps. Only you can see this number."
+msgid "This view count estimates how often your post was seen in Viskoe’s apps. Only you can see this number."
 msgstr ""
 
 #: src/components/dialogs/lists/CreateListFromStarterPackDialog.tsx:155
@@ -15319,8 +15271,8 @@ msgid "This will delete \"{0}\" from your muted words. You can always add it bac
 msgstr "ミュートしたワードから「{0}」が削除されます。あとでいつでも戻すことができます。"
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:332
-msgid "This will irreversibly delete your Bluesky account <0>{currentHandle}</0> and all associated data. Note that this will affect any other <1>AT Protocol</1> services you use with this account."
-msgstr "あなたのBlueskyアカウント <0>{currentHandle}</0>と関連するすべてのデータは削除され、元に戻せません。このアカウントで使用する他の<1>ATプロトコル</1>サービスに影響を与えることに注意してください。"
+msgid "This will irreversibly delete your Viskoe account <0>{currentHandle}</0> and all associated data. Note that this will affect any other <1>AT Protocol</1> services you use with this account."
+msgstr ""
 
 #. placeholder {0}: account.handle
 #: src/screens/Settings/Settings.tsx:701
@@ -15490,7 +15442,7 @@ msgstr "お使いのデバイスでは同じ言語への翻訳ができません
 msgid "Tree view"
 msgstr "ツリー表示"
 
-#. Header of the small Trending Topics home screen widget, next to the Bluesky logo. Keep it short.
+#. Header of the small Trending Topics home screen widget, next to the Viskoe logo. Keep it short.
 #: src/components/interstitials/FeedTrendingTopics.tsx:99
 #: src/features/trendingWidget/Sync.native.tsx:41
 #: src/screens/Search/modules/ExploreTrendingTopics.tsx:91
@@ -15504,7 +15456,7 @@ msgid "Trending GIFs"
 msgstr "人気のGIF"
 
 #: src/features/trendingWidget/Sync.native.tsx:46
-msgid "Trending on Bluesky"
+msgid "Trending on Viskoe"
 msgstr ""
 
 #: src/components/interstitials/FeedTrendingTopics.tsx:126
@@ -15586,8 +15538,8 @@ msgid "Type:"
 msgstr "タイプ："
 
 #: src/components/dialogs/DeviceLocationRequestDialog.tsx:87
-msgid "Unable to access location. You'll need to visit your system settings to enable location services for Bluesky."
-msgstr "位置情報にアクセスできません。システムの設定を確認して、位置情報サービスをBlueskyが使えるよう許可する必要があります。"
+msgid "Unable to access location. You'll need to visit your system settings to enable location services for Viskoe."
+msgstr ""
 
 #: src/lib/hooks/useCleanError.ts:32
 #: src/lib/strings/errors.ts:44
@@ -15762,12 +15714,12 @@ msgid "Unfortunately, none of your subscribed labelers supports this report type
 msgstr "残念ながら、登録しているラベラーはどれもこのタイプの報告をサポートしていません。"
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:267
-msgid "Unfortunately, the birthdate you have saved to your profile makes you too young to access Bluesky."
-msgstr "残念ながら、あなたがプロフィールに設定した生年月日は、Blueskyにアクセスするには若すぎます。"
+msgid "Unfortunately, the birthdate you have saved to your profile makes you too young to access Viskoe."
+msgstr ""
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:251
-msgid "Unfortunately, your declared age indicates that you are not old enough to access Bluesky in your region."
-msgstr "残念ながら、宣言された年齢は、お住まいの地域でBlueskyにアクセスできる年齢に達していないことを示しています。"
+msgid "Unfortunately, your declared age indicates that you are not old enough to access Viskoe in your region."
+msgstr ""
 
 #: src/screens/ModerationInbox/Report.tsx:184
 msgid "Unknown report reason"
@@ -16036,8 +15988,8 @@ msgid "Uploading video..."
 msgstr "ビデオをアップロード中…"
 
 #: src/screens/Settings/AppPasswords.tsx:68
-msgid "Use app passwords to sign in to other Bluesky clients without giving full access to your account or password."
-msgstr "アプリパスワードを使うことで、アカウントやパスワードに完全にアクセスする権限を与えることなく、他のBlueskyクライアントにサインインします。"
+msgid "Use app passwords to sign in to other Viskoe clients without giving full access to your account or password."
+msgstr ""
 
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:576
 msgid "Use default provider"
@@ -16067,8 +16019,8 @@ msgid "Use this to sign in to the other app along with your handle."
 msgstr "ハンドルと一緒にこのパスワードを使用して、他のアプリにサインインします。"
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:287
-msgid "Use your account email address, or another real email address you control, in case KWS or Bluesky needs to contact you."
-msgstr "KWSまたはBlueskyがあなたに連絡する必要がある場合に備えて、あなたが持っているアカウントの電子メールアドレスまたは別の実際の電子メールアドレスを使用してください。"
+msgid "Use your account email address, or another real email address you control, in case KWS or Viskoe needs to contact you."
+msgstr ""
 
 #: src/view/screens/Profile.tsx:447
 msgid "user"
@@ -16186,8 +16138,8 @@ msgid "Verification Settings"
 msgstr "認証設定"
 
 #: src/screens/Moderation/VerificationSettings.tsx:43
-msgid "Verifications on Bluesky work differently than on other platforms. <0>Learn more here.</0>"
-msgstr "Blueskyでの認証は他のプラットフォームとは異なります。<0>詳細はこちら</0>"
+msgid "Verifications on Viskoe work differently than on other platforms. <0>Learn more here.</0>"
+msgstr ""
 
 #: src/components/verification/VerificationsDialog.tsx:106
 msgid "Verified by:"
@@ -16661,6 +16613,58 @@ msgstr ""
 msgid "Visit the {title} website"
 msgstr ""
 
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:680
+msgid "Viskoe cannot confirm the authenticity of the claimed date."
+msgstr ""
+
+#: src/components/contacts/screens/GetContacts.tsx:237
+msgid "Viskoe helps friends find each other by creating an encoded digital fingerprint, called a \"hash\", and then looking for matching hashes."
+msgstr ""
+
+#: src/components/ProgressGuide/List.tsx:115
+msgid "Viskoe is better with friends!"
+msgstr ""
+
+#: src/screens/Signup/StepInfo/index.tsx:330
+msgid "Viskoe is for adults. You must be 18 or older to create an account."
+msgstr ""
+
+#: src/screens/Onboarding/StepFindContactsIntro/index.tsx:43
+msgid "Viskoe is more fun with friends"
+msgstr ""
+
+#: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:108
+msgid "Viskoe is more fun with friends! Import your contacts to see who’s already here."
+msgstr ""
+
+#: src/components/contacts/screens/ViewMatches.tsx:323
+msgid "Viskoe is more fun with friends. Do you want to invite some of yours? <0/>"
+msgstr ""
+
+#: src/screens/Atmosphere/components/AtmosphereNux.tsx:106
+msgid "Viskoe is part of an open ecosystem of hundreds of apps and integrations. Your account unlocks them all."
+msgstr ""
+
+#: src/features/inviteFriends/InviteScannerScreen.tsx:109
+msgid "Viskoe needs camera access to scan QR codes from other profiles."
+msgstr ""
+
+#: src/screens/Settings/FindContactsSettings.tsx:582
+msgid "Viskoe stores your contacts as encoded data. Removing your contacts will immediately delete this data."
+msgstr ""
+
+#: src/components/StarterPack/ProfileStarterPacks.tsx:338
+msgid "Viskoe will choose a set of recommended accounts from people in your network."
+msgstr ""
+
+#: src/screens/Settings/components/PwiOptOut.tsx:102
+msgid "Viskoe will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
+msgstr ""
+
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:137
+msgid "Viskoe will proactively verify notable and authentic accounts."
+msgstr ""
+
 #: src/components/Post/Embed/VideoEmbed/VideoEmbedInner/web-controls/VolumeControl.tsx:80
 msgid "Volume"
 msgstr "音量"
@@ -16745,8 +16749,8 @@ msgid "We estimate {estimatedTime} until your account is ready."
 msgstr "あなたのアカウントが準備できるまで{estimatedTime}ほどかかります。"
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:206
-msgid "We have partnered with <0>KWS</0> to handle age verification. When you click \"Begin\" below, KWS will email you instructions to complete the verification process. If your email address has already been used to verify your age for another game or service that uses KWS, you won’t need to do it again. When you’re done, you'll be brought back to continue using Bluesky."
-msgstr "私たちは年齢確認のために<0>KWS</0>と提携しています。以下の「開始」をクリックすると、KWSは確認プロセスを完了するための指示をメールで送信します。KWSを使っている別のゲームやサービスで年齢確認のためにあなたのメールアドレスをすでに使用している場合、再度確認をする必要はありません。確認を完了したら、戻ってきてBlueskyの使用を続けることができます。"
+msgid "We have partnered with <0>KWS</0> to handle age verification. When you click \"Begin\" below, KWS will email you instructions to complete the verification process. If your email address has already been used to verify your age for another game or service that uses KWS, you won’t need to do it again. When you’re done, you'll be brought back to continue using Viskoe."
+msgstr ""
 
 #. placeholder {0}: currentAccount?.email
 #: src/components/intents/VerifyEmailIntentDialog.tsx:104
@@ -16864,16 +16868,16 @@ msgid "We’re having network issues, try again"
 msgstr "ネットワークで問題が発生しています。もう一度試してください"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:98
-msgid "We’re introducing a new layer of verification on Bluesky — an easy-to-see checkmark."
-msgstr "Blueskyに新しい認証方式を導入しました。見やすいチェックマークです。"
+msgid "We’re introducing a new layer of verification on Viskoe — an easy-to-see checkmark."
+msgstr ""
 
 #: src/screens/Signup/index.tsx:140
 msgid "We’re so excited to have you join us!"
 msgstr "参加してくださることを大変嬉しく思います！"
 
 #: src/ageAssurance/useVerificationFlow.ts:117
-msgid "We're sorry, but based on the data shared by your device, you are not old enough to access Bluesky."
-msgstr "申し訳ございませんが、お使いのデバイスから共有されたデータに基づくと、Blueskyをご利用いただける年齢に達していません。"
+msgid "We're sorry, but based on the data shared by your device, you are not old enough to access Viskoe."
+msgstr ""
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:231
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:219
@@ -17198,8 +17202,8 @@ msgid "You are a trusted verifier"
 msgstr "あなたは信頼された認証者です"
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:177
-msgid "You are accessing Bluesky from a region that legally requires us to verify your age before allowing you to access the app."
-msgstr "お客様は、アプリにアクセスする前に年齢を確認することを法的に要求する地域からBlueskyにアクセスしています。"
+msgid "You are accessing Viskoe from a region that legally requires us to verify your age before allowing you to access the app."
+msgstr ""
 
 #. placeholder {0}: sanitizeHandle(profile.handle, '@')
 #: src/components/dms/MessageItem.tsx:735
@@ -17224,8 +17228,8 @@ msgstr "現在、ライブ開始機能の使用がブロックされています
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:404
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:125
-msgid "You are currently unable to access Bluesky's Age Assurance flow. Please <0>contact our moderation team</0> if you believe this is an error."
-msgstr "現在Blueskyの年齢保証手順にアクセスできません。これがエラーだと思われる場合は<0>モデレーションチーム</0>までご連絡ください。"
+msgid "You are currently unable to access Viskoe's Age Assurance flow. Please <0>contact our moderation team</0> if you believe this is an error."
+msgstr ""
 
 #: src/screens/SignupQueued.tsx:175
 msgid "You are in line."
@@ -17269,8 +17273,8 @@ msgid "You can adjust your interests at any time from \"Content and media\" sett
 msgstr "「気になること」は「コンテンツとメディアの設定」でいつでも変更できます。"
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:219
-msgid "You can also <0>temporarily deactivate</0> your account instead. Your profile, posts, feeds, and lists will no longer be visible to other Bluesky users. You can reactivate your account at any time by logging in."
-msgstr "代わりに、<0>一時的にアカウントを無効にする</0>こともできます。プロフィール、投稿、フィード、リストは他のBlueskyユーザーには表示されなくなります。ログインするといつでもアカウントを再開できます。"
+msgid "You can also <0>temporarily deactivate</0> your account instead. Your profile, posts, feeds, and lists will no longer be visible to other Viskoe users. You can reactivate your account at any time by logging in."
+msgstr ""
 
 #: src/view/com/posts/FollowingEmptyState.tsx:61
 #: src/view/com/posts/FollowingEndOfFeed.tsx:62
@@ -17303,8 +17307,8 @@ msgid "You can now choose to be notified when specific people post. If there’s
 msgstr "特定のユーザーが投稿した時に通知を受け取ることができるようになります。更新情報をタイムリーに受け取りたい人がいたら、その人のプロフィールのページに移動し、フォローボタンの近くのベルのアイコンを探してください。"
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:154
-msgid "You can now invite friends with a link or QR code. Share the link anywhere, or let them scan the code to join you on Bluesky."
-msgstr "リンクやQRコードで友達を招待できるようになりました。リンクをどこにでも共有したり、コードをスキャンしてもらってBlueskyに参加してもらいましょう。"
+msgid "You can now invite friends with a link or QR code. Share the link anywhere, or let them scan the code to join you on Viskoe."
+msgstr ""
 
 #: src/screens/Login/index.tsx:207
 #: src/screens/Login/PasswordUpdatedForm.tsx:25
@@ -17355,7 +17359,7 @@ msgid "You can update this later from your settings."
 msgstr "これは設定画面から後で変更できます。"
 
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:43
-msgid "You can use your Bluesky account to explore other Atmosphere apps for blogging, photos, livestreams, and more. You don't have to start over with a new account every time you try something new."
+msgid "You can use your Viskoe account to explore other Atmosphere apps for blogging, photos, livestreams, and more. You don't have to start over with a new account every time you try something new."
 msgstr ""
 
 #: src/components/dms/ActionsWrapper.web.tsx:82
@@ -17411,8 +17415,8 @@ msgid "You have blocked this user. You cannot view their content."
 msgstr "あなたはこのユーザーをブロックしているため、コンテンツを閲覧できません。"
 
 #: src/components/ageAssurance/useAgeAssuranceCopy.ts:17
-msgid "You have completed the Age Assurance process, but based on the results, we cannot be sure that you are 18 years of age or older. Due to laws in your region, certain features on Bluesky must remain restricted until you're able to verify you're an adult."
-msgstr "あなたは年齢保証プロセスを完了しましたが、その結果によれば、私たちはあなたが18歳以上であることを確認することはできません。お住まいの地域の法律により、Blueskyの特定の機能はあなたが成人であることを確認できるまで制限されたままにする必要があります。"
+msgid "You have completed the Age Assurance process, but based on the results, we cannot be sure that you are 18 years of age or older. Due to laws in your region, certain features on Viskoe must remain restricted until you're able to verify you're an adult."
+msgstr ""
 
 #: src/screens/Login/SetNewPasswordForm.tsx:49
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:110
@@ -17508,20 +17512,20 @@ msgid "You initiated this flow already, {0} ago. It may take up to 5 minutes for
 msgstr "{0} 前にこのフローを開始しました。メールが受信トレイに届くまでに最大 5 分かかる場合があります。再試行する前に数分お待ちください。"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:42
-msgid "You joined Bluesky {timeAgoString} ago"
-msgstr "あなたはBlueskyに{timeAgoString}前に参加しました"
+msgid "You joined Viskoe {timeAgoString} ago"
+msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:27
-msgid "You joined Bluesky just now"
-msgstr "あなたはたった今Blueskyに参加しました"
+msgid "You joined Viskoe just now"
+msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:40
-msgid "You joined Bluesky using a Starter Pack {timeAgoString} ago"
-msgstr "あなたはBlueskyにスターターパックを使って{timeAgoString}前に参加しました"
+msgid "You joined Viskoe using a Starter Pack {timeAgoString} ago"
+msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:26
-msgid "You joined Bluesky using a Starter Pack just now"
-msgstr "あなたはBlueskyにスターターパックを使ってたった今参加しました"
+msgid "You joined Viskoe using a Starter Pack just now"
+msgstr ""
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:83
 msgid "You may appeal non-self labels if you feel they were placed in error."
@@ -17547,8 +17551,8 @@ msgid "You must be a chat owner to remove a member."
 msgstr "メンバーを外すには、チャットのオーナーでなければなりません。"
 
 #: src/components/dialogs/BirthDateSettings.tsx:177
-msgid "You must be at least 13 years old to use Bluesky. Read our <0>Terms of Service</0> for more information."
-msgstr "Blueskyを使用するには、13歳以上である必要があります。詳細については、<0>利用規約</0>をご覧ください。"
+msgid "You must be at least 13 years old to use Viskoe. Read our <0>Terms of Service</0> for more information."
+msgstr ""
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:362
 msgid "You must be following at least seven other people to generate a Starter Pack."
@@ -17671,8 +17675,8 @@ msgid "You'll follow these people right away"
 msgstr "これらのユーザーをすぐにフォローします"
 
 #: src/components/contacts/screens/GetContacts.tsx:316
-msgid "You'll need to go to the System Settings for Bluesky and give permission if you want to use this feature."
-msgstr "この機能を使用する場合は、Blueskyのシステム設定に移動し、権限を与える必要があります。"
+msgid "You'll need to go to the System Settings for Viskoe and give permission if you want to use this feature."
+msgstr ""
 
 #. placeholder {0}: sanitizeHandle(profile.handle, '@')
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:169
@@ -17814,7 +17818,7 @@ msgid "Your account is suspended"
 msgstr ""
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:50
-msgid "Your account is suspended on Bluesky. See your notices for details and available appeal options."
+msgid "Your account is suspended on Viskoe. See your notices for details and available appeal options."
 msgstr ""
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:41
@@ -17824,7 +17828,7 @@ msgid "Your account is temporarily suspended"
 msgstr ""
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:55
-msgid "Your account is temporarily suspended on Bluesky. See your notices for details and available appeal options."
+msgid "Your account is temporarily suspended on Viskoe. See your notices for details and available appeal options."
 msgstr ""
 
 #: src/components/dms/InitiateChatFlow.tsx:836
@@ -17891,8 +17895,8 @@ msgid "Your contact {name}"
 msgstr "あなたの連絡先 {name}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:355
-msgid "Your contact <0/> is on Bluesky"
-msgstr "あなたの連絡先<0/>がBlueskyにいます"
+msgid "Your contact <0/> is on Viskoe"
+msgstr ""
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:104
 msgid "Your content"
@@ -17930,8 +17934,8 @@ msgid "Your email appears to be invalid."
 msgstr "メールアドレスが無効なようです。"
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:62
-msgid "Your email has not yet been verified. Please verify your email in order to enjoy all the features of Bluesky."
-msgstr "あなたのメールアドレスはまだ確認されていません。Blueskyのすべての機能を楽しむためにあなたのメールアドレスを確認してください。"
+msgid "Your email has not yet been verified. Please verify your email in order to enjoy all the features of Viskoe."
+msgstr ""
 
 #: src/state/shell/progress-guide.tsx:214
 msgid "Your first like!"
@@ -17979,7 +17983,7 @@ msgstr "「気になること」を更新しました！"
 msgid "Your interests help us find what you like!"
 msgstr "「気になること」を設定すると、好きなものを見つけやすくなります！"
 
-#: src/screens/Signup/StepInfo/index.tsx:371
+#: src/screens/Signup/StepInfo/index.tsx:378
 msgid "Your location has been updated."
 msgstr "位置情報が更新されました。"
 
@@ -18034,8 +18038,8 @@ msgid "Your profile picture surrounded by concentric circles of other users' pro
 msgstr "あなたのプロフィール写真のまわりを、他のユーザーのプロフィール写真が同心円状に取り囲んでいる"
 
 #: src/screens/Settings/components/DeactivateAccountDialog.tsx:75
-msgid "Your profile, posts, feeds, and lists will no longer be visible to other Bluesky users. You can reactivate your account at any time by logging in."
-msgstr "あなたのプロフィール、投稿、フィード、そしてリストは他のBlueskyユーザーに見えなくなります。ログインすることでいつでもアカウントを再有効化できます。"
+msgid "Your profile, posts, feeds, and lists will no longer be visible to other Viskoe users. You can reactivate your account at any time by logging in."
+msgstr ""
 
 #: src/screens/Profile/Header/PronounsDialog.tsx:129
 msgid "Your pronouns show next to your handle on your profile."

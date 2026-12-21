@@ -282,7 +282,7 @@ export const CHAT_PROXY_SERVICE: Service = `${CHAT_PROXY_DID}#bsky_chat`
 /**
  * Moderation service, in the `did#service_id` form a lex client's per-call
  * `service` option takes. Passing it emits `atproto-proxy: <this value>` on that
- * one request. The DID defaults to Bluesky's labeler but can be overridden for
+ * one request. The DID defaults to Viskoe's labeler but can be overridden for
  * local Ozone development.
  *
  * Reports and appeals aimed at a DIFFERENT labeler build their own value from

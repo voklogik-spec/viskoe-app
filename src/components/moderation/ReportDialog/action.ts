@@ -148,7 +148,7 @@ export function useSubmitReportMutation() {
         })
       } else {
         /*
-         * Reports go to the labeler the user selected rather than Bluesky's, so
+         * Reports go to the labeler the user selected rather than Viskoe's, so
          * the proxy target is built per call from that labeler's creator did.
          *
          * We never read the response, so skip parsing and validating it. Some

@@ -38,7 +38,7 @@ msgstr ""
 #. placeholder {0}: list.name
 #. placeholder {1}: list.creator.handle
 #: src/screens/ProfileList/components/MoreOptionsMenu.tsx:392
-msgid "“{0}” list by @{1} on Bluesky"
+msgid "“{0}” list by @{1} on Viskoe"
 msgstr ""
 
 #. Accessibility label for a category (e.g. Art, Video Games, Sports, etc.) that shows suggested accounts for the user to follow. The tab is currently selected.
@@ -266,11 +266,11 @@ msgstr "{0, plural, one {příspěvek} few {příspěvky} many {příspěvků} o
 msgid "{0, plural, one {Rule violated:} other {Rules violated:}}"
 msgstr "{0, plural, one {Porušené pravidlo:} few {Porušená pravidla:} many {Porušených pravidel:} other {Porušených pravidel:}}"
 
-#. Number of users (always at least 25) who have joined Bluesky using a specific Starter Pack
+#. Number of users (always at least 25) who have joined Viskoe using a specific Starter Pack
 #. placeholder {0}: starterPack.joinedAllTimeCount || 0
 #: src/screens/StarterPack/StarterPackScreen.tsx:494
-msgid "{0, plural, other {# people have}} joined Bluesky via this Starter Pack!"
-msgstr "{0, plural, one {# člověk se připojil} few {# lidé se připojili} many {# lidí se připojilo} other {# lidí se připojilo}} k Bluesky pomocí tohoto Startovacího balíčku!"
+msgid "{0, plural, other {# people have}} joined Viskoe via this Starter Pack!"
+msgstr ""
 
 #. placeholder {0}: starterPack.list.listItemCount - 4
 #: src/components/dialogs/StarterPackDialog.tsx:351
@@ -278,7 +278,7 @@ msgid "{0, plural, other {+# more}}"
 msgstr "{0, plural, one {+# další} few {+# další} many {+# dalších} other {+# dalších}}"
 
 #. placeholder {0}: aaRegionConfig.minAccessAge
-#: src/screens/Signup/StepInfo/index.tsx:329
+#: src/screens/Signup/StepInfo/index.tsx:335
 msgid "{0, plural, other {You must be # years of age or older to create an account in your region.}}"
 msgstr "{0, plural, one {Pro vytvoření účtu ve vašem regionu vám musí být alespoň # rok.} few {Pro vytvoření účtu ve vašem regionu vám musí být alespoň # roky.} many {Pro vytvoření účtu ve vašem regionu vám musí být alespoň # roku.} other {Pro vytvoření účtu ve vašem regionu vám musí být alespoň # let.}}"
 
@@ -751,7 +751,7 @@ msgctxt "Displayed when there are more than 20 requests to join a group chat"
 msgid "{JOIN_REQUESTS_THRESHOLD}+ new join requests"
 msgstr "{JOIN_REQUESTS_THRESHOLD}+ nových požadavků na připojení"
 
-#. Number of users (always at least 50) who have joined Bluesky using a specific Starter Pack
+#. Number of users (always at least 50) who have joined Viskoe using a specific Starter Pack
 #: src/components/StarterPack/StarterPackCard.tsx:80
 msgid "{joinedAllTimeCount, plural, other {# users have}} joined!"
 msgstr "{joinedAllTimeCount, plural, one {# uživatel se připojil} few {# uživatelé se připojili} many {# uživatelů se připojilo} other {# uživatelů se připojilo}}!"
@@ -958,20 +958,20 @@ msgid "{policyLabel} – {duration}, now expired"
 msgstr "{policyLabel} – {duration}, nyní vypršelo"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:49
-msgid "{profileName} joined Bluesky {timeAgoString} ago"
-msgstr "{profileName} se připojil/a k Bluesky před {timeAgoString}"
+msgid "{profileName} joined Viskoe {timeAgoString} ago"
+msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:32
-msgid "{profileName} joined Bluesky just now"
-msgstr "{profileName} se právě připojil/a k Bluesky"
+msgid "{profileName} joined Viskoe just now"
+msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:47
-msgid "{profileName} joined Bluesky using a Starter Pack {timeAgoString} ago"
-msgstr "{profileName} se připojil/a k Bluesky pomocí Startovacího balíčku před {timeAgoString}"
+msgid "{profileName} joined Viskoe using a Starter Pack {timeAgoString} ago"
+msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:31
-msgid "{profileName} joined Bluesky using a Starter Pack just now"
-msgstr "{profileName} se právě připojil/a k Bluesky pomocí Startovacího balíčku"
+msgid "{profileName} joined Viskoe using a Starter Pack just now"
+msgstr ""
 
 #. The trending topic rank, i.e. "1. March Madness", "2. The Bachelor"
 #. The trending topic rank, i.e. "1. March Madness", "2. The Bachelor"
@@ -1041,7 +1041,7 @@ msgstr "Ověření uživatele {userName}"
 #. Prefilled subject line when sharing a profile to email or Reddit
 #. placeholder {0}: profile.handle
 #: src/view/com/profile/ProfileMenu.tsx:617
-msgid "@{0} on Bluesky"
+msgid "@{0} on Viskoe"
 msgstr ""
 
 #: src/components/Post/Embed/AtCard/index.tsx:160
@@ -1251,8 +1251,8 @@ msgstr "<0>{displayName}</0><1/><2> vás přidal</2>"
 
 #: src/screens/Hashtag.tsx:232
 #: src/screens/Search/SearchResults.tsx:398
-msgid "<0>Sign in</0><1> or </1><2>create an account</2><3> </3><4>to search for news, sports, politics, and everything else happening on Bluesky.</4>"
-msgstr "<0>Přihlaste se</0><1> nebo si </1><2>vytvořte účet</2><3> </3><4>a vyhledávejte zprávy, sport, politiku a vše ostatní, co se na Bluesky děje.</4>"
+msgid "<0>Sign in</0><1> or </1><2>create an account</2><3> </3><4>to search for news, sports, politics, and everything else happening on Viskoe.</4>"
+msgstr ""
 
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:251
 msgid "<0>Tap here to update your approximate location via GPS.</0>"
@@ -1382,8 +1382,8 @@ msgstr "Odpověď na zprávu odeslanou před tím, než jste se připojili"
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:147
-msgid "A screenshot of a post from @esb.lol, showing the user is currently livestreaming content on Twitch. The post reads: \"Hello! I'm live on Twitch, and I'm testing Bluesky's latest feature too!\""
-msgstr "Snímek obrazovky příspěvku od @esb.lol ukazující, že uživatel právě živě vysílá obsah na Twitchi. Příspěvek zní: \"Ahoj! Vysílám živě na Twitchi a zároveň testuji nejnovější funkci Bluesky!\""
+msgid "A screenshot of a post from @esb.lol, showing the user is currently livestreaming content on Twitch. The post reads: \"Hello! I'm live on Twitch, and I'm testing Viskoe's latest feature too!\""
+msgstr ""
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:121
@@ -1396,8 +1396,8 @@ msgstr "Snímek obrazovky stránky profilu s ikonou zvonečku vedle tlačítka s
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/DraftsAnnouncement.tsx:98
-msgid "A screenshot of the post composer with a new button next to the post button that says \"Drafts\", with a rainbow firework effect. Below, the text in the composer reads \"Hey, did you hear the news? Bluesky has drafts now!!!\"."
-msgstr "Snímek obrazovky editoru příspěvků s novým tlačítkem vedle tlačítka pro odeslání příspěvku, na kterém je napsáno „Koncepty“, s duhovým efektem ohňostroje. Pod tím text v editoru zní „Hej, slyšeli jste tu novinku? Bluesky má teď koncepty!!!“."
+msgid "A screenshot of the post composer with a new button next to the post button that says \"Drafts\", with a rainbow firework effect. Below, the text in the composer reads \"Hey, did you hear the news? Viskoe has drafts now!!!\"."
+msgstr ""
 
 #: src/components/dms/dialogs/NewChatDialog.tsx:102
 #: src/components/dms/dialogs/ShareViaChatDialog.tsx:118
@@ -1584,8 +1584,8 @@ msgid "Account unmuted"
 msgstr "Ukončeno ztlumení účtu"
 
 #: src/components/verification/VerifierDialog.tsx:101
-msgid "Accounts with a scalloped blue check mark <0><1/></0> can verify others. These trusted verifiers are selected by Bluesky."
-msgstr "Účty s vroubkovanou modrou značkou zaškrtnutí <0><1/></0> mohou ověřovat ostatní. Tyto důvěryhodné ověřovatele vybírá Bluesky."
+msgid "Accounts with a scalloped blue check mark <0><1/></0> can verify others. These trusted verifiers are selected by Viskoe."
+msgstr ""
 
 #: src/screens/ModerationInbox/components/AccountActionTimeline.tsx:107
 msgid "Action reversed"
@@ -2171,21 +2171,21 @@ msgstr "Došlo k chybě. {0}"
 
 #: src/components/contacts/components/HeroImage.tsx:28
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:79
-msgid "An illustration depicting user avatars flowing from a contact book into the Bluesky app"
-msgstr "Ilustrace zobrazující uživatelské avatary pocházející z knihy kontaktů do aplikace Bluesky"
+msgid "An illustration depicting user avatars flowing from a contact book into the Viskoe app"
+msgstr ""
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:45
-msgid "An illustration of several Bluesky posts alongside repost, like, and comment icons"
-msgstr "Ilustrace několika Bluesky příspěvků vedle repostů, lajků a komentářů ikon"
+msgid "An illustration of several Viskoe posts alongside repost, like, and comment icons"
+msgstr ""
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:111
-msgid "An illustration of the Bluesky app with a paper airplane flying out of it, representing inviting friends"
-msgstr "Ilustrace aplikace Bluesky s papírovým letadýlkem, které z ní vylétá a symbolizuje zvaní přátel"
+msgid "An illustration of the Viskoe app with a paper airplane flying out of it, representing inviting friends"
+msgstr ""
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:87
 #: src/components/verification/VerifierDialog.tsx:89
-msgid "An illustration showing that Bluesky selects trusted verifiers, and trusted verifiers in turn verify individual user accounts."
-msgstr "Ilustrace ukazující, že Bluesky vybírá důvěryhodné ověřovatele, kteří následně ověřují jednotlivé uživatelské účty."
+msgid "An illustration showing that Viskoe selects trusted verifiers, and trusted verifiers in turn verify individual user accounts."
+msgstr ""
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:196
 msgid "An invite link lets people join this group chat without being added directly. You control who can join the chat. You can disable the link at any time."
@@ -2214,8 +2214,8 @@ msgid "An issue occurred, please try again."
 msgstr "Došlo k chybě, zkuste to prosím znovu."
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:122
-msgid "An mockup of a iPhone showing the Bluesky app open to the profile of a verified user with a blue checkmark next to their display name."
-msgstr "Maketa iPhonu zobrazující aplikaci Bluesky otevřenou na profilu ověřeného uživatele s modrou fajfkou vedle zobrazovaného jména."
+msgid "An mockup of a iPhone showing the Viskoe app open to the profile of a verified user with a blue checkmark next to their display name."
+msgstr ""
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:154
 #: src/lib/moderation/useModerationCauseDescription.ts:142
@@ -2247,8 +2247,8 @@ msgid "Announcement"
 msgstr "Oznámení"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:39
-msgid "Announcing verification on Bluesky"
-msgstr "Oznámení ověření na Bluesky"
+msgid "Announcing verification on Viskoe"
+msgstr ""
 
 #. Placeholder text for a date picker
 #: src/screens/Search/components/AdvancedSearchDialog/ClearableDateField.tsx:43
@@ -2911,18 +2911,10 @@ msgstr "bloomscrolling booksky"
 msgid "Bluesky"
 msgstr "Bluesky"
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:680
-msgid "Bluesky cannot confirm the authenticity of the claimed date."
-msgstr "Bluesky nemůže potvrdit pravost požadovaného data."
-
 #: src/screens/Settings/AppIconSettings/useAppIconSets.ts:165
 msgctxt "Name of app icon variant"
 msgid "Bluesky Classic™"
 msgstr "Bluesky Classic™"
-
-#: src/components/contacts/screens/GetContacts.tsx:237
-msgid "Bluesky helps friends find each other by creating an encoded digital fingerprint, called a \"hash\", and then looking for matching hashes."
-msgstr "Bluesky pomáhá přátelům najít se navzájem vytvořením zakódovaného digitálního otisku, nazvaného \"hash\" a pak hledáním odpovídajících hashů."
 
 #: src/components/dialogs/ServerInput.tsx:214
 #: src/screens/Login/components/HostingProviderDialog.tsx:236
@@ -2933,54 +2925,14 @@ msgstr "Bluesky je otevřená síť, kde si můžete vybrat svého poskytovatele
 msgid "Bluesky is an open network where you can choose your own provider. If you're new here, we recommend sticking with the default Bluesky Social option."
 msgstr "Bluesky je otevřená síť, kde si můžete vybrat svého vlastního poskytovatele. Pokud jste zde nový/á, doporučujeme dodržet výchozí možnosti Bluesky Social."
 
-#: src/components/ProgressGuide/List.tsx:115
-msgid "Bluesky is better with friends!"
-msgstr "Bluesky je lepší s přáteli!"
-
-#: src/screens/Onboarding/StepFindContactsIntro/index.tsx:43
-msgid "Bluesky is more fun with friends"
-msgstr "Bluesky je zábavnější s přáteli"
-
-#: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:108
-msgid "Bluesky is more fun with friends! Import your contacts to see who’s already here."
-msgstr "Bluesky je zábavnější s přáteli! Importujte své kontakty, abyste viděli, kdo už je tady."
-
-#: src/components/contacts/screens/ViewMatches.tsx:323
-msgid "Bluesky is more fun with friends. Do you want to invite some of yours? <0/>"
-msgstr "Bluesky je zábavnější s přáteli. Chcete pozvat některé z vašich přátel? <0/>"
-
-#: src/screens/Atmosphere/components/AtmosphereNux.tsx:106
-msgid "Bluesky is part of an open ecosystem of hundreds of apps and integrations. Your account unlocks them all."
-msgstr ""
-
 #: src/screens/ModerationInbox/Notice.tsx:94
 #: src/screens/ModerationInbox/Report.tsx:73
 msgid "Bluesky Moderation Service"
 msgstr "Moderátorská služba Bluesky"
 
-#: src/features/inviteFriends/InviteScannerScreen.tsx:109
-msgid "Bluesky needs camera access to scan QR codes from other profiles."
-msgstr "Bluesky potřebuje přístup k fotoaparátu pro skenování QR kódů z jiných profilů."
-
 #: src/screens/Takendown.tsx:213
 msgid "Bluesky Social Terms of Service"
 msgstr "Podmínky služby Bluesky Social"
-
-#: src/screens/Settings/FindContactsSettings.tsx:582
-msgid "Bluesky stores your contacts as encoded data. Removing your contacts will immediately delete this data."
-msgstr "Bluesky ukládá vaše kontakty jako kódovaná data. Odstraněním kontaktů budou tato data okamžitě smazána."
-
-#: src/components/StarterPack/ProfileStarterPacks.tsx:338
-msgid "Bluesky will choose a set of recommended accounts from people in your network."
-msgstr "Bluesky vybere sadu doporučených účtů od lidí ve vaší síti."
-
-#: src/screens/Settings/components/PwiOptOut.tsx:102
-msgid "Bluesky will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
-msgstr "Bluesky nebude zobrazovat váš účet odhlášeným uživatelům a požádá ostatní aplikace, aby udělaly totéž. Ostatní aplikace nemusí tento požadavek respektovat. Váš účet tím nebude soukromý."
-
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:137
-msgid "Bluesky will proactively verify notable and authentic accounts."
-msgstr "Bluesky proaktivně ověří pozoruhodné a autentické účty."
 
 #: src/screens/Settings/AppIconSettings/index.tsx:97
 msgid "Bluesky+"
@@ -4621,8 +4573,8 @@ msgid "Customization options"
 msgstr "Možnosti přizpůsobení"
 
 #: src/screens/Onboarding/Layout.tsx:126
-msgid "Customizes your Bluesky experience"
-msgstr "Přizpůsobuje vaše Bluesky zážitky"
+msgid "Customizes your Viskoe experience"
+msgstr ""
 
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:199
 msgid "Dangerous challenges or activities"
@@ -5129,10 +5081,6 @@ msgstr "Dvojitým klepnutím dáte lajk"
 msgid "Download"
 msgstr "Stáhnout"
 
-#: src/screens/StarterPack/StarterPackLandingScreen.tsx:321
-msgid "Download Bluesky"
-msgstr "Stáhnout Bluesky"
-
 #: src/screens/Settings/components/ExportCarDialog.tsx:153
 msgid "Download chat data"
 msgstr "Stáhnout data konverzace"
@@ -5160,6 +5108,10 @@ msgctxt "button"
 msgid "Download profile data"
 msgstr "Stáhnout data profilu"
 
+#: src/screens/StarterPack/StarterPackLandingScreen.tsx:321
+msgid "Download Viskoe"
+msgstr ""
+
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:113
 msgid "Doxxing"
 msgstr "Doxxing"
@@ -5176,8 +5128,8 @@ msgid "Drop to add images"
 msgstr "Přetažením přidáte obrázky"
 
 #: src/components/ageAssurance/useAgeAssuranceCopy.ts:20
-msgid "Due to laws in your region, certain features on Bluesky are currently restricted until you're able to verify you're an adult."
-msgstr "Vzhledem k zákonům ve vašem regionu jsou některé funkce na Bluesky momentálně omezeny, dokud nebudete moci ověřit, že jste dospělí."
+msgid "Due to laws in your region, certain features on Viskoe are currently restricted until you're able to verify you're an adult."
+msgstr ""
 
 #: src/components/dialogs/MutedWords.tsx:164
 msgid "Duration:"
@@ -6421,8 +6373,8 @@ msgid "Find people you know"
 msgstr "Najděte lidi, které znáte"
 
 #: src/screens/Search/Shell.tsx:790
-msgid "Find posts, users, and feeds on Bluesky"
-msgstr "Najděte příspěvky, uživatele a kanály na Bluesky"
+msgid "Find posts, users, and feeds on Viskoe"
+msgstr ""
 
 #: src/screens/Notifications/components/PageList.tsx:588
 msgid "Find some friends to start getting notifications!"
@@ -6434,8 +6386,8 @@ msgstr "Najděte své přátele"
 
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:46
 #: src/screens/Settings/FindContactsSettings.tsx:139
-msgid "Find your friends on Bluesky by verifying your phone number and matching with your contacts. We protect your information and you control what happens next. <0>Learn more</0>"
-msgstr "Najděte své přátele na Bluesky tím, že ověříte své telefonní číslo a najdete shody mezi svými kontakty. Chráníme vaše informace a vy máte kontrolu nad tím, co se stane dál. <0>Zjistit více</0>"
+msgid "Find your friends on Viskoe by verifying your phone number and matching with your contacts. We protect your information and you control what happens next. <0>Learn more</0>"
+msgstr ""
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:31
 msgid "Find your people"
@@ -6723,8 +6675,8 @@ msgstr "Zapomněli jste heslo?"
 
 #. This is alt text for a marketing image which transcribes English text that appears in the image
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:147
-msgid "Four message bubbles representing a group chat. First message: \"Did you hear the news? Bluesky has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
-msgstr "Čtyři bubliny zpráv představující skupinový chat. První zpráva: \"Slyšeli jste tu novinku? Bluesky teď má skupinové chaty!\" Druhá zpráva: \"ty jo, to ne\" Třetí zpráva: \"Páni, 50 lidí v jednom chatu!“ Čtvrtá zpráva: \"Můžete také posílat odkazy s pozvánkami!\""
+msgid "Four message bubbles representing a group chat. First message: \"Did you hear the news? Viskoe has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
+msgstr ""
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:22
 msgid "Free your feed"
@@ -7222,7 +7174,7 @@ msgstr "Nenávistné projevy"
 msgid "Have a code? <0>Click here.</0>"
 msgstr "Máte kód? <0>Klikněte sem.</0>"
 
-#: src/screens/Signup/StepInfo/index.tsx:338
+#: src/screens/Signup/StepInfo/index.tsx:345
 msgid "Have we got your location wrong? <0>Tap here to update your location with GPS.</0>"
 msgstr "Máme špatnou polohu? <0>Klepnutím sem aktualizujte svou polohu pomocí GPS.</0>"
 
@@ -7236,8 +7188,8 @@ msgid "he/him"
 msgstr ""
 
 #: src/components/contacts/screens/PhoneInput.tsx:290
-msgid "Held by Bluesky for 7 days to prevent abuse, then deleted"
-msgstr "Bluesky je uchovává po dobu 7 dnů kvůli prevenci zneužití, poté budou smazána"
+msgid "Held by Viskoe for 7 days to prevent abuse, then deleted"
+msgstr ""
 
 #: src/screens/Settings/Settings.tsx:277
 #: src/screens/Settings/Settings.tsx:281
@@ -7470,8 +7422,8 @@ msgid "Human trafficking"
 msgstr "Obchodování s lidmi"
 
 #: src/components/contacts/screens/GetContacts.tsx:269
-msgid "I consent to Bluesky using my contacts for mutual friend discovery and to retain hashed data for matching until I opt out."
-msgstr "Souhlasím s tím, aby Bluesky používal mé kontakty k vyhledávání společných přátel a uchovával hashovaná data pro porovnávání, dokud souhlas neodvolám."
+msgid "I consent to Viskoe using my contacts for mutual friend discovery and to retain hashed data for matching until I opt out."
+msgstr ""
 
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:142
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:145
@@ -7504,7 +7456,7 @@ msgstr "Pokud nevyberete žádný, ve vašich kanálech se zobrazí všechny jaz
 msgid "If you are 18 years of age or older and want to try again, click the button below and use a different verification method if one is available in your region. If you have questions or concerns, <0>our support team can help.</0>"
 msgstr "Pokud je vám 18 nebo více let a chcete to zkusit znovu, klikněte na tlačítko níže a použijte jinou metodu ověření, pokud je ve vašem regionu k dispozici. Máte-li dotazy nebo obavy, <0>náš tým podpory vám pomůže.</0>"
 
-#: src/screens/Signup/StepInfo/index.tsx:355
+#: src/screens/Signup/StepInfo/index.tsx:362
 msgid "If you are not yet an adult according to the laws of your country, your parent or legal guardian must read these Terms on your behalf."
 msgstr "Pokud podle zákonů vaší země ještě nejste dospělí, musí si tyto Podmínky přečíst váš rodič nebo zákonný zástupce za vás."
 
@@ -7840,8 +7792,8 @@ msgid "Invite"
 msgstr "Pozvat"
 
 #: src/components/contacts/screens/ViewMatches.tsx:575
-msgid "Invite {name} to join Bluesky"
-msgstr "Pozvat uživatele {name} na Bluesky"
+msgid "Invite {name} to join Viskoe"
+msgstr ""
 
 #: src/screens/Signup/StepInfo/index.tsx:207
 msgid "Invite code"
@@ -7923,7 +7875,7 @@ msgstr "Pozvánky, ale osobní"
 msgid "It looks like some of your contacts have not tried to find you here yet. You can personally invite them by customizing a draft message we will provide."
 msgstr "Vypadá to, že se vás zde některé z vašich kontaktů ještě nepokusily najít. Můžete je osobně pozvat úpravou návrhu zprávy, který vám poskytneme."
 
-#: src/screens/Signup/StepInfo/index.tsx:388
+#: src/screens/Signup/StepInfo/index.tsx:395
 msgid "It's correct"
 msgstr "Je to správné"
 
@@ -7941,7 +7893,7 @@ msgstr "Zatím jste tu jen vy! Přidejte do svého startovacího balíčku dalš
 msgid "Job ID: {0}"
 msgstr "ID úlohy: {0}"
 
-#. Link to a page with job openings at Bluesky
+#. Link to a page with job openings at Viskoe
 #: src/view/com/auth/SplashScreen.web.tsx:170
 msgid "Jobs"
 msgstr "Úlohy"
@@ -7950,13 +7902,6 @@ msgstr "Úlohy"
 #: src/components/intents/GroupChatJoinDialog.tsx:301
 msgid "Join"
 msgstr "Připojit se"
-
-#: src/screens/StarterPack/StarterPackLandingScreen.tsx:202
-#: src/screens/StarterPack/StarterPackLandingScreen.tsx:207
-#: src/screens/StarterPack/StarterPackScreen.tsx:468
-#: src/screens/StarterPack/StarterPackScreen.tsx:478
-msgid "Join Bluesky"
-msgstr "Připojit se k Bluesky"
 
 #: src/components/intents/GroupChatJoinDialog.tsx:70
 #: src/components/intents/GroupChatJoinDialog.tsx:465
@@ -7972,6 +7917,13 @@ msgstr "Žádost o připojení byla zrušena."
 #: src/view/shell/NavSignupCard.tsx:41
 msgid "Join the conversation"
 msgstr "Připojit se ke konverzaci"
+
+#: src/screens/StarterPack/StarterPackLandingScreen.tsx:202
+#: src/screens/StarterPack/StarterPackLandingScreen.tsx:207
+#: src/screens/StarterPack/StarterPackScreen.tsx:468
+#: src/screens/StarterPack/StarterPackScreen.tsx:478
+msgid "Join Viskoe"
+msgstr ""
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/AccountSubjectPreview.tsx:61
 msgid "Joined {createdAt}"
@@ -8115,10 +8067,6 @@ msgstr "Zjistěte více o tom, <0>jak používat pokročilé vyhledávání</0>.
 msgid "Learn more about age assurance"
 msgstr "Zjistit více o ověření věku"
 
-#: src/view/com/auth/SplashScreen.web.tsx:158
-msgid "Learn more about Bluesky"
-msgstr "Zjistit více o Bluesky"
-
 #: src/components/contacts/components/InviteInfo.tsx:33
 msgid "Learn more about how inviting friends works"
 msgstr "Zjistěte více o tom, jak funguje zvaní přátel"
@@ -8156,13 +8104,17 @@ msgstr "Zjistit více o tomto varování"
 #: src/components/verification/VerificationsDialog.tsx:154
 #: src/components/verification/VerifierDialog.tsx:123
 msgctxt "english-only-resource"
-msgid "Learn more about verification on Bluesky"
-msgstr "Zjistěte více o ověření na Bluesky"
+msgid "Learn more about verification on Viskoe"
+msgstr ""
+
+#: src/view/com/auth/SplashScreen.web.tsx:158
+msgid "Learn more about Viskoe"
+msgstr ""
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:130
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:133
-msgid "Learn more about what is public on Bluesky."
-msgstr "Zjistěte více o tom, co je na Bluesky veřejné."
+msgid "Learn more about what is public on Viskoe."
+msgstr ""
 
 #: src/screens/Profile/components/GermButton.tsx:251
 msgid "Learn more about your Germ DM link"
@@ -8223,14 +8175,14 @@ msgstr "Opustit skupinovou konverzaci"
 msgid "Leave this group chat"
 msgstr "Opustit tuto skupinovou konverzaci"
 
-#: src/components/dialogs/LinkWarning.tsx:83
-#: src/components/dialogs/LinkWarning.tsx:91
-msgid "Leaving Bluesky"
-msgstr "Opouštíte Bluesky"
-
 #: src/screens/Messages/ConversationSettings/prompts.tsx:145
 msgid "Leaving this chat will lock it permanently and you won’t be able to rejoin."
 msgstr "Opuštěním této konverzace ji trvale uzamknete a nebudete se moci znovu připojit."
+
+#: src/components/dialogs/LinkWarning.tsx:83
+#: src/components/dialogs/LinkWarning.tsx:91
+msgid "Leaving Viskoe"
+msgstr ""
 
 #: src/components/moderation/BlockDialog.tsx:396
 msgid "Left group chat."
@@ -9531,8 +9483,8 @@ msgid "No activity yet."
 msgstr ""
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:42
-msgid "No ads, no invasive tracking, no engagement traps. Bluesky respects your time and attention."
-msgstr "Žádné reklamy, žádné invazivní sledování, žádné pasti na pozornost. Bluesky respektuje váš čas a pozornost."
+msgid "No ads, no invasive tracking, no engagement traps. Viskoe respects your time and attention."
+msgstr ""
 
 #: src/screens/Settings/AppPasswords.tsx:109
 msgid "No app passwords yet"
@@ -9884,13 +9836,13 @@ msgstr "Nejste připraveni příspěvek publikovat? Své nejlepší nápady si u
 msgid "Note about sharing"
 msgstr "Poznámka o sdílení"
 
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:120
-msgid "Note: Bluesky is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
-msgstr "Poznámka: Bluesky je součástí Atmosphere, otevřené veřejné sítě. Tato nastavení žádají ostatní aplikace a webové stránky, aby omezily vaši viditelnost, ale ty tak nemusí učinit. Váš veřejný obsah se stále může objevit jinde."
-
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:196
 msgid "Note: This post is only visible to logged-in users."
 msgstr "Poznámka: Tento příspěvek je viditelný pouze pro přihlášené uživatele."
+
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:120
+msgid "Note: Viskoe is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
+msgstr ""
 
 #: src/screens/Bookmarks.tsx:294
 msgid "Nothing saved yet"
@@ -9986,12 +9938,12 @@ msgstr "Nejstarší odpovědi jako první"
 msgid "On"
 msgstr "Zapnuto"
 
-#: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:43
-msgid "On Bluesky, this means your posts will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
-msgstr "Na Bluesky to znamená, že vaše příspěvky se budou zobrazovat ve feedu Objevit pouze lidem, kteří vás sledují. Ostatní aplikace se mohou rozhodnout použít tuto předvolbu ve svých vlastních algoritmických doporučeních."
-
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:58
 msgid "On this screen, you can discover apps, explore what people are making, and keep up with people you follow."
+msgstr ""
+
+#: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:43
+msgid "On Viskoe, this means your posts will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
 msgstr ""
 
 #: src/components/StarterPack/QrCode.tsx:78
@@ -10321,8 +10273,8 @@ msgstr "Otevřít tuto skupinovou konverzaci"
 #. placeholder {0}: link.url
 #: src/features/profileLinks/components/LinkPreviewSheet.tsx:85
 #: src/features/profileLinks/components/ProfileLinks.tsx:164
-msgid "Opens {0} outside Bluesky"
-msgstr "Otevře {0} mimo Bluesky"
+msgid "Opens {0} outside Viskoe"
+msgstr ""
 
 #: src/view/shell/desktop/Feeds.tsx:188
 msgid "Opens {displayName} feed"
@@ -10388,14 +10340,14 @@ msgstr "Otevře galerii zařízení pro výběr až {MAX_GALLERY_IMAGES, plural,
 #: src/screens/Messages/JoinRequest.tsx:309
 #: src/view/com/auth/NativeSplashScreen.tsx:141
 #: src/view/com/auth/SplashScreen.web.tsx:101
-msgid "Opens flow to create a new Bluesky account"
-msgstr "Otevře průvodce vytvořením nového účtu Bluesky"
+msgid "Opens flow to create a new Viskoe account"
+msgstr ""
 
 #: src/screens/Messages/JoinRequest.tsx:295
 #: src/view/com/auth/NativeSplashScreen.tsx:170
 #: src/view/com/auth/SplashScreen.web.tsx:115
-msgid "Opens flow to sign in to your existing Bluesky account"
-msgstr "Otevře průvodce pro přihlášení do vašeho stávajícího účtu Bluesky"
+msgid "Opens flow to sign in to your existing Viskoe account"
+msgstr ""
 
 #: src/components/images/Gallery/index.tsx:305
 msgid "Opens full image"
@@ -10859,8 +10811,8 @@ msgid "Please choose your password."
 msgstr "Zvolte si prosím heslo."
 
 #: src/components/dialogs/EmailDialog/screens/Update.tsx:283
-msgid "Please click on the link in the email we just sent you to verify your new email address. This is an important step to allow you to continue enjoying all the features of Bluesky."
-msgstr "Klikněte prosím na odkaz v e-mailu, který jsme vám právě poslali, abyste ověřili svou novou e-mailovou adresu. Je to důležitý krok, který vám umožní nadále využívat všechny funkce Bluesky."
+msgid "Please click on the link in the email we just sent you to verify your new email address. This is an important step to allow you to continue enjoying all the features of Viskoe."
+msgstr ""
 
 #: src/screens/Signup/state.ts:325
 msgid "Please complete the verification captcha."
@@ -10990,10 +10942,6 @@ msgctxt "english-only-resource"
 msgid "Please submit your report through the Report non-consensual intimate imagery (NCII) form."
 msgstr "Nahlášení prosím odešlete prostřednictvím formuláře pro nahlášení nekonsensuálního intimního obsahu (NCII)."
 
-#: src/features/inviteFriends/InviteScannerScreen.web.tsx:40
-msgid "Please use the Bluesky mobile app to scan a QR code."
-msgstr "Pro naskenování QR kódu prosím použijte mobilní aplikaci Bluesky."
-
 #: src/screens/Settings/FindContactsSettings.tsx:113
 msgid "Please use the native app to import your contacts."
 msgstr "K importu kontaktů použijte prosím nativní aplikaci."
@@ -11001,6 +10949,10 @@ msgstr "K importu kontaktů použijte prosím nativní aplikaci."
 #: src/screens/FindContactsFlowScreen.tsx:63
 msgid "Please use the native app to sync your contacts."
 msgstr "K synchronizaci kontaktů použijte nativní aplikaci."
+
+#: src/features/inviteFriends/InviteScannerScreen.web.tsx:40
+msgid "Please use the Viskoe mobile app to scan a QR code."
+msgstr ""
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:59
 msgid "Please verify your email"
@@ -11093,7 +11045,7 @@ msgstr "Příspěvek od @{0}"
 #. Prefilled subject line when sharing a post to email or Reddit
 #. placeholder {0}: postAuthor.handle
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:63
-msgid "Post by @{0} on Bluesky"
+msgid "Post by @{0} on Viskoe"
 msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:203
@@ -11132,8 +11084,8 @@ msgid "Post Interaction Settings"
 msgstr "Nastavení interakcí s příspěvky"
 
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:187
-msgid "Post it to Bluesky or share anywhere."
-msgstr "Zveřejněte to na Bluesky nebo sdílejte kdekoli."
+msgid "Post it to Viskoe or share anywhere."
+msgstr ""
 
 #. Accessibility label for button that opens dialog to choose post language settings
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:193
@@ -11156,7 +11108,7 @@ msgid "Post pinned"
 msgstr "Příspěvek připnut"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:258
-msgid "Post to Bluesky"
+msgid "Post to Viskoe"
 msgstr ""
 
 #. Include search results with or without replies
@@ -13385,8 +13337,8 @@ msgid "Share this Starter Pack"
 msgstr "Sdílet tento Startovací balíček"
 
 #: src/components/StarterPack/ShareDialog.tsx:87
-msgid "Share this Starter Pack and help people join your community on Bluesky."
-msgstr "Sdílejte tento Startovací balíček a pomozte lidem připojit se k vaší komunitě na Bluesky."
+msgid "Share this Starter Pack and help people join your community on Viskoe."
+msgstr ""
 
 #: src/components/ShareDialog/ShareRow.tsx:277
 msgid "Share to {label}"
@@ -13668,10 +13620,6 @@ msgstr "Pro přijetí pozvánky se přihlaste."
 msgid "Sign in to account that is not listed"
 msgstr "Přihlásit se k účtu, který není uveden v seznamu"
 
-#: src/components/dialogs/Signin.tsx:46
-msgid "Sign in to Bluesky or create a new account"
-msgstr "Přihlaste se k Bluesky nebo si vytvořte nový účet"
-
 #: src/screens/Messages/JoinRequest.tsx:219
 msgid "Sign in to request access to this group chat."
 msgstr "Pro vyžádání přístupu do této skupinové konverzace se přihlaste."
@@ -13680,6 +13628,10 @@ msgstr "Pro vyžádání přístupu do této skupinové konverzace se přihlaste
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:587
 msgid "Sign in to view post"
 msgstr "Pro zobrazení příspěvku se přihlaste"
+
+#: src/components/dialogs/Signin.tsx:46
+msgid "Sign in to Viskoe or create a new account"
+msgstr ""
 
 #: src/ageAssurance/components/DataUnavailableScreen.tsx:22
 #: src/screens/Settings/Settings.tsx:295
@@ -14099,8 +14051,8 @@ msgid "Storybook"
 msgstr "Storybook"
 
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:182
-msgid "Streaming on Twitch? Set your live status on Bluesky to add a badge to your avatar. Tapping it takes people straight to your stream."
-msgstr "Streamujete na Twitchi? Nastavte si na Bluesky stav živého vysílání a přidejte si k avataru odznak. Po klepnutí na něj se lidé dostanou přímo k vašemu streamu."
+msgid "Streaming on Twitch? Set your live status on Viskoe to add a badge to your avatar. Tapping it takes people straight to your stream."
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:370
 msgid "Stretching cards"
@@ -14332,7 +14284,7 @@ msgid "Tall card"
 msgstr "Vysoká karta"
 
 #: src/components/dialogs/DeviceLocationRequestDialog.tsx:110
-msgid "Tap below to allow Bluesky to access your approximate location via GPS. We will then use that data to more accurately determine the content and features available in your region."
+msgid "Tap below to allow Viskoe to access your approximate location via GPS. We will then use that data to more accurately determine the content and features available in your region."
 msgstr ""
 
 #: src/components/dms/MessageItem.tsx:697
@@ -14351,13 +14303,13 @@ msgstr "Klepněte pro více informací"
 msgid "Tap here to update your approximate location via GPS."
 msgstr ""
 
-#: src/screens/Signup/StepInfo/index.tsx:341
+#: src/screens/Signup/StepInfo/index.tsx:348
 msgid "Tap here to update your location with GPS."
 msgstr "Klepnutím sem aktualizujete svou polohu pomocí GPS."
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:165
-msgid "Tap to acknowledge that you understand and agree to these updates and continue using Bluesky"
-msgstr "Klepnutím potvrdíte, že rozumíte těmto aktualizacím a souhlasíte s nimi, a budete pokračovat v používání Bluesky"
+msgid "Tap to acknowledge that you understand and agree to these updates and continue using Viskoe"
+msgstr ""
 
 #: src/components/ContextMenu/Backdrop.ios.tsx:54
 #: src/components/ContextMenu/Backdrop.ios.tsx:80
@@ -14493,12 +14445,12 @@ msgid "Thank you for your feedback! It has been sent to the feed operator."
 msgstr "Děkujeme za vaši zpětnou vazbu! Byla odeslána provozovateli kanálu."
 
 #: src/screens/ModerationInbox/components/ReportActionSummary.tsx:117
-msgid "Thanks for helping keep Bluesky safe. This post violated our <0>Community Guidelines</0>."
-msgstr "Děkujeme, že pomáháte udržovat Bluesky v bezpečí. Tento příspěvek porušil naše <0>Pravidla komunity</0>."
+msgid "Thanks for helping keep Viskoe safe. This post violated our <0>Community Guidelines</0>."
+msgstr ""
 
 #: src/screens/ModerationInbox/components/ReportActionSummary.tsx:130
-msgid "Thanks for helping keep Bluesky safe. We reviewed your report and took action. Read our <0>Community Guidelines</0>."
-msgstr "Děkujeme, že pomáháte udržovat Bluesky bezpečné. Vaše nahlášení jsme prověřili a podnikli jsme kroky. Přečtěte si naše <0>Pravidla komunity</0>."
+msgid "Thanks for helping keep Viskoe safe. We reviewed your report and took action. Read our <0>Community Guidelines</0>."
+msgstr ""
 
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:92
 msgid "Thanks for your feedback!"
@@ -14575,7 +14527,7 @@ msgid "The appeal window has closed."
 msgstr "Lhůta pro odvolání vypršela."
 
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:36
-msgid "The Atmosphere is an open network of connected apps. Bluesky is one of them, so you’re already part of it!"
+msgid "The Atmosphere is an open network of connected apps. Viskoe is one of them, so you’re already part of it!"
 msgstr ""
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:139
@@ -14586,10 +14538,6 @@ msgstr "Autor tohoto vlákna skryl tuto odpověď."
 #: src/components/dialogs/BirthDateSettings.tsx:169
 msgid "The birthdate you've entered means you are under 18 years old. Certain content and features may be unavailable to you."
 msgstr "Datum narození, které jste zadali, znamená, že je vám méně než 18 let. Některý obsah a funkce pro vás mohou být nedostupné."
-
-#: src/screens/Moderation/index.tsx:468
-msgid "The Bluesky web application"
-msgstr "Webová aplikace Bluesky"
 
 #: src/components/Gallery/Storybook.tsx:290
 msgid "The carousel used for post images. Tap an image to open the lightbox, change images, and close it: it should land on the right thumbnail. The first and last images are cropped, and the third learns its size when it loads."
@@ -14616,8 +14564,8 @@ msgid "The Discover feed now knows what you like"
 msgstr "Kanál Objevovat nyní ví, co se vám líbí"
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:324
-msgid "The experience is better in the app. Download Bluesky now and we'll pick back up where you left off."
-msgstr "V aplikaci je to lepší. Stáhněte si Bluesky a budeme pokračovat tam, kde jste skončili."
+msgid "The experience is better in the app. Download Viskoe now and we'll pick back up where you left off."
+msgstr ""
 
 #: src/view/com/posts/FeedShutdownMsg.tsx:70
 msgid "The feed has been replaced with Discover."
@@ -14731,6 +14679,10 @@ msgstr "Poskytovateli ověření se nepodařilo odeslat kód na vaše telefonní
 #: src/view/com/composer/state/video.ts:466
 msgid "The video could not be uploaded to your hosting provider. Please try again."
 msgstr "Video se nepodařilo nahrát na vašeho poskytovatele hostingu. Zkuste to prosím znovu."
+
+#: src/screens/Moderation/index.tsx:468
+msgid "The Viskoe web application"
+msgstr ""
 
 #: src/screens/Settings/AppearanceSettings.tsx:137
 msgid "Theme"
@@ -14855,8 +14807,8 @@ msgid "There was an unexpected issue in the application. Please let us know if t
 msgstr "V aplikaci došlo k neočekávané chybě. Dejte nám prosím vědět, pokud k tomu došlo i u vás!"
 
 #: src/screens/SignupQueued.tsx:148
-msgid "There's been a rush of new users to Bluesky! We'll activate your account as soon as we can."
-msgstr "Na Bluesky se přihrnul nával nových uživatelů! Aktivujeme váš účet, jakmile to bude možné."
+msgid "There's been a rush of new users to Viskoe! We'll activate your account as soon as we can."
+msgstr ""
 
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:50
 msgid "These apps are built on the AT Protocol, a shared technology that lets them work together. Instead of keeping your identity, connections, and content locked inside one platform, the Atmosphere gives you choice in where and how you connect."
@@ -14959,8 +14911,8 @@ msgid "This author has chosen to make their posts visible only to people who are
 msgstr "Tento autor se rozhodl zveřejnit své příspěvky pouze přihlášeným uživatelům."
 
 #: src/screens/Profile/components/GermButton.tsx:284
-msgid "This button lets others open the Germ DM app to send you a message. You can manage its visibility from the Germ DM app, or you can disconnect your Bluesky account from Germ DM altogether by clicking the button below."
-msgstr "Toto tlačítko umožňuje ostatním otevřít aplikaci Germ DM a poslat vám zprávu. Jeho viditelnost můžete spravovat v aplikaci Germ DM, nebo můžete svůj účet Bluesky od Germ DM zcela odpojit kliknutím na tlačítko níže."
+msgid "This button lets others open the Germ DM app to send you a message. You can manage its visibility from the Germ DM app, or you can disconnect your Viskoe account from Germ DM altogether by clicking the button below."
+msgstr ""
 
 #: src/screens/Search/components/SearchHistory.tsx:148
 msgid "This can’t be undone, and all of your recent searches will be removed."
@@ -15024,8 +14976,8 @@ msgid "This content is not available because one of the users involved has block
 msgstr "Tento obsah není dostupný, protože jeden ze zúčastněných uživatelů toho druhého zablokoval."
 
 #: src/view/com/posts/PostFeedErrorMessage.tsx:120
-msgid "This content is not viewable without a Bluesky account."
-msgstr "Tento obsah není možné zobrazit bez účtu Bluesky."
+msgid "This content is not viewable without a Viskoe account."
+msgstr ""
 
 #: src/components/intents/GroupChatJoinDialog.tsx:151
 msgid "This conversation is locked."
@@ -15137,8 +15089,8 @@ msgid "This labeler hasn't declared what labels it publishes, and may not be act
 msgstr "Tento labeler neuvedl, jaké štítky vydává, a nemusí být aktivní."
 
 #: src/features/profileLinks/components/LinkFormDialog.tsx:249
-msgid "This link can’t be added. It goes to a site that’s blocked on Bluesky."
-msgstr "Tento odkaz nelze přidat. Vede na stránku, která je na Bluesky blokována."
+msgid "This link can’t be added. It goes to a site that’s blocked on Viskoe."
+msgstr ""
 
 #: src/components/dialogs/LinkWarning.tsx:95
 msgid "This link is taking you to the following website:"
@@ -15146,12 +15098,12 @@ msgstr "Tento odkaz vás přesměruje na následující web:"
 
 #. placeholder {0}: sanitizeHandle(list.creator.handle, '@')
 #: src/screens/List/ListHiddenScreen.tsx:154
-msgid "This list – created by <0>{0}</0> – contains possible violations of Bluesky's community guidelines in its name or description."
-msgstr "Tento seznam – vytvořený uživatelem <0>{0}</0> – obsahuje ve svém názvu nebo popisu možná porušení komunitních pravidel sítě Bluesky."
+msgid "This list – created by <0>{0}</0> – contains possible violations of Viskoe's community guidelines in its name or description."
+msgstr ""
 
 #: src/screens/List/ListHiddenScreen.tsx:149
-msgid "This list – created by you – contains possible violations of Bluesky's community guidelines in its name or description."
-msgstr "Tento seznam – který jste vytvořili – obsahuje ve svém názvu nebo popisu možná porušení pravidel komunity Bluesky."
+msgid "This list – created by you – contains possible violations of Viskoe's community guidelines in its name or description."
+msgstr ""
 
 #: src/screens/ProfileList/AboutSection.tsx:100
 msgid "This list is empty."
@@ -15186,8 +15138,8 @@ msgstr "Tato osoba vás blokuje"
 #. placeholder {0}: niceDate(i18n, createdAt)
 #. placeholder {1}: niceDate(i18n, indexedAt)
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:667
-msgid "This post claims to have been created on <0>{0}</0>, but was first seen by Bluesky on <1>{1}</1>."
-msgstr "Tento příspěvek tvrdí, že byl vytvořen <0>{0}</0>, ale Bluesky jej poprvé zaznamenala <1>{1}</1>."
+msgid "This post claims to have been created on <0>{0}</0>, but was first seen by Viskoe on <1>{1}</1>."
+msgstr ""
 
 #: src/components/WhoCanReply.tsx:296
 msgid "This post has an unknown type of threadgate on it. Your app may be out of date."
@@ -15306,7 +15258,7 @@ msgid "This video can’t be previewed in your browser. It will still be uploade
 msgstr "Toto video nelze ve vašem prohlížeči zobrazit v náhledu. I přesto bude nahráno."
 
 #: src/screens/PostThread/components/PostViewCount.tsx:22
-msgid "This view count estimates how often your post was seen in Bluesky’s apps. Only you can see this number."
+msgid "This view count estimates how often your post was seen in Viskoe’s apps. Only you can see this number."
 msgstr ""
 
 #: src/components/dialogs/lists/CreateListFromStarterPackDialog.tsx:155
@@ -15319,8 +15271,8 @@ msgid "This will delete \"{0}\" from your muted words. You can always add it bac
 msgstr "Tímto odstraníte „{0}“ ze svých slov pro ztlumení. Vždy je můžete později přidat zpět."
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:332
-msgid "This will irreversibly delete your Bluesky account <0>{currentHandle}</0> and all associated data. Note that this will affect any other <1>AT Protocol</1> services you use with this account."
-msgstr "Tímto nevratně smažete svůj účet Bluesky <0>{currentHandle}</0> a všechna související data. Vezměte na vědomí, že to ovlivní i další služby <1>AT Protocol</1>, které s tímto účtem používáte."
+msgid "This will irreversibly delete your Viskoe account <0>{currentHandle}</0> and all associated data. Note that this will affect any other <1>AT Protocol</1> services you use with this account."
+msgstr ""
 
 #. placeholder {0}: account.handle
 #: src/screens/Settings/Settings.tsx:701
@@ -15490,7 +15442,7 @@ msgstr "Překlad do stejného jazyka není na vašem zařízení k dispozici."
 msgid "Tree view"
 msgstr "Stromové zobrazení"
 
-#. Header of the small Trending Topics home screen widget, next to the Bluesky logo. Keep it short.
+#. Header of the small Trending Topics home screen widget, next to the Viskoe logo. Keep it short.
 #: src/components/interstitials/FeedTrendingTopics.tsx:99
 #: src/features/trendingWidget/Sync.native.tsx:41
 #: src/screens/Search/modules/ExploreTrendingTopics.tsx:91
@@ -15504,7 +15456,7 @@ msgid "Trending GIFs"
 msgstr "Populární GIFy"
 
 #: src/features/trendingWidget/Sync.native.tsx:46
-msgid "Trending on Bluesky"
+msgid "Trending on Viskoe"
 msgstr ""
 
 #: src/components/interstitials/FeedTrendingTopics.tsx:126
@@ -15586,8 +15538,8 @@ msgid "Type:"
 msgstr "Typ:"
 
 #: src/components/dialogs/DeviceLocationRequestDialog.tsx:87
-msgid "Unable to access location. You'll need to visit your system settings to enable location services for Bluesky."
-msgstr "Nelze získat přístup k poloze. V systémovém nastavení budete muset povolit služby určování polohy pro Bluesky."
+msgid "Unable to access location. You'll need to visit your system settings to enable location services for Viskoe."
+msgstr ""
 
 #: src/lib/hooks/useCleanError.ts:32
 #: src/lib/strings/errors.ts:44
@@ -15762,12 +15714,12 @@ msgid "Unfortunately, none of your subscribed labelers supports this report type
 msgstr "Bohužel žádný z vašich odebíraných labelerů nepodporuje tento typ nahlášení."
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:267
-msgid "Unfortunately, the birthdate you have saved to your profile makes you too young to access Bluesky."
-msgstr "Datum narození uložené ve vašem profilu bohužel ukazuje, že jste příliš mladí na přístup k Bluesky."
+msgid "Unfortunately, the birthdate you have saved to your profile makes you too young to access Viskoe."
+msgstr ""
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:251
-msgid "Unfortunately, your declared age indicates that you are not old enough to access Bluesky in your region."
-msgstr "Vámi uvedený věk bohužel naznačuje, že nejste dostatečně staří na přístup k Bluesky ve vašem regionu."
+msgid "Unfortunately, your declared age indicates that you are not old enough to access Viskoe in your region."
+msgstr ""
 
 #: src/screens/ModerationInbox/Report.tsx:184
 msgid "Unknown report reason"
@@ -16036,8 +15988,8 @@ msgid "Uploading video..."
 msgstr "Nahrávání videa..."
 
 #: src/screens/Settings/AppPasswords.tsx:68
-msgid "Use app passwords to sign in to other Bluesky clients without giving full access to your account or password."
-msgstr "Použijte hesla aplikací k přihlášení do jiných klientů Bluesky, aniž byste poskytli plný přístup ke svému účtu nebo heslu."
+msgid "Use app passwords to sign in to other Viskoe clients without giving full access to your account or password."
+msgstr ""
 
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:576
 msgid "Use default provider"
@@ -16067,8 +16019,8 @@ msgid "Use this to sign in to the other app along with your handle."
 msgstr "Toto použijte k přihlášení do jiné aplikace spolu se svým uživatelským jménem."
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:287
-msgid "Use your account email address, or another real email address you control, in case KWS or Bluesky needs to contact you."
-msgstr "Použijte e-mailovou adresu svého účtu nebo jinou skutečnou e-mailovou adresu, kterou kontrolujete, pro případ, že vás bude potřebovat kontaktovat KWS nebo Bluesky."
+msgid "Use your account email address, or another real email address you control, in case KWS or Viskoe needs to contact you."
+msgstr ""
 
 #: src/view/screens/Profile.tsx:447
 msgid "user"
@@ -16186,8 +16138,8 @@ msgid "Verification Settings"
 msgstr "Nastavení ověření"
 
 #: src/screens/Moderation/VerificationSettings.tsx:43
-msgid "Verifications on Bluesky work differently than on other platforms. <0>Learn more here.</0>"
-msgstr "Ověřování na Bluesky funguje jinak než na jiných platformách. <0>Zjistěte více zde.</0>"
+msgid "Verifications on Viskoe work differently than on other platforms. <0>Learn more here.</0>"
+msgstr ""
 
 #: src/components/verification/VerificationsDialog.tsx:106
 msgid "Verified by:"
@@ -16661,6 +16613,58 @@ msgstr ""
 msgid "Visit the {title} website"
 msgstr ""
 
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:680
+msgid "Viskoe cannot confirm the authenticity of the claimed date."
+msgstr ""
+
+#: src/components/contacts/screens/GetContacts.tsx:237
+msgid "Viskoe helps friends find each other by creating an encoded digital fingerprint, called a \"hash\", and then looking for matching hashes."
+msgstr ""
+
+#: src/components/ProgressGuide/List.tsx:115
+msgid "Viskoe is better with friends!"
+msgstr ""
+
+#: src/screens/Signup/StepInfo/index.tsx:330
+msgid "Viskoe is for adults. You must be 18 or older to create an account."
+msgstr ""
+
+#: src/screens/Onboarding/StepFindContactsIntro/index.tsx:43
+msgid "Viskoe is more fun with friends"
+msgstr ""
+
+#: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:108
+msgid "Viskoe is more fun with friends! Import your contacts to see who’s already here."
+msgstr ""
+
+#: src/components/contacts/screens/ViewMatches.tsx:323
+msgid "Viskoe is more fun with friends. Do you want to invite some of yours? <0/>"
+msgstr ""
+
+#: src/screens/Atmosphere/components/AtmosphereNux.tsx:106
+msgid "Viskoe is part of an open ecosystem of hundreds of apps and integrations. Your account unlocks them all."
+msgstr ""
+
+#: src/features/inviteFriends/InviteScannerScreen.tsx:109
+msgid "Viskoe needs camera access to scan QR codes from other profiles."
+msgstr ""
+
+#: src/screens/Settings/FindContactsSettings.tsx:582
+msgid "Viskoe stores your contacts as encoded data. Removing your contacts will immediately delete this data."
+msgstr ""
+
+#: src/components/StarterPack/ProfileStarterPacks.tsx:338
+msgid "Viskoe will choose a set of recommended accounts from people in your network."
+msgstr ""
+
+#: src/screens/Settings/components/PwiOptOut.tsx:102
+msgid "Viskoe will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
+msgstr ""
+
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:137
+msgid "Viskoe will proactively verify notable and authentic accounts."
+msgstr ""
+
 #: src/components/Post/Embed/VideoEmbed/VideoEmbedInner/web-controls/VolumeControl.tsx:80
 msgid "Volume"
 msgstr "Hlasitost"
@@ -16745,8 +16749,8 @@ msgid "We estimate {estimatedTime} until your account is ready."
 msgstr "Odhadujeme, že váš účet bude připraven za {estimatedTime}."
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:206
-msgid "We have partnered with <0>KWS</0> to handle age verification. When you click \"Begin\" below, KWS will email you instructions to complete the verification process. If your email address has already been used to verify your age for another game or service that uses KWS, you won’t need to do it again. When you’re done, you'll be brought back to continue using Bluesky."
-msgstr "Pro ověření věku jsme navázali spolupráci se službou <0>KWS</0>. Po kliknutí na tlačítko „Začít“ níže vám KWS zašle e-mailem pokyny k dokončení procesu ověření. Pokud již byla vaše e-mailová adresa použita k ověření věku pro jinou hru nebo službu využívající KWS, nebudete to muset dělat znovu. Po dokončení budete přesměrováni zpět, abyste mohli pokračovat v používání Bluesky."
+msgid "We have partnered with <0>KWS</0> to handle age verification. When you click \"Begin\" below, KWS will email you instructions to complete the verification process. If your email address has already been used to verify your age for another game or service that uses KWS, you won’t need to do it again. When you’re done, you'll be brought back to continue using Viskoe."
+msgstr ""
 
 #. placeholder {0}: currentAccount?.email
 #: src/components/intents/VerifyEmailIntentDialog.tsx:104
@@ -16864,16 +16868,16 @@ msgid "We’re having network issues, try again"
 msgstr "Máme problémy se sítí, zkuste to znovu"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:98
-msgid "We’re introducing a new layer of verification on Bluesky — an easy-to-see checkmark."
-msgstr "Představujeme novou vrstvu ověření na Bluesky – snadno viditelnou značku zaškrtnutí."
+msgid "We’re introducing a new layer of verification on Viskoe — an easy-to-see checkmark."
+msgstr ""
 
 #: src/screens/Signup/index.tsx:140
 msgid "We’re so excited to have you join us!"
 msgstr "Jsme moc rádi, že se k nám přidáváte!"
 
 #: src/ageAssurance/useVerificationFlow.ts:117
-msgid "We're sorry, but based on the data shared by your device, you are not old enough to access Bluesky."
-msgstr "Je nám líto, ale na základě údajů sdílených vaším zařízením nejste dostatečně staří na to, abyste mohli používat Bluesky."
+msgid "We're sorry, but based on the data shared by your device, you are not old enough to access Viskoe."
+msgstr ""
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:231
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:219
@@ -17198,8 +17202,8 @@ msgid "You are a trusted verifier"
 msgstr "Jste důvěryhodný ověřovatel"
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:177
-msgid "You are accessing Bluesky from a region that legally requires us to verify your age before allowing you to access the app."
-msgstr "Přistupujete k Bluesky z regionu, který nám zákonně ukládá ověřit váš věk, než vám umožníme aplikaci používat."
+msgid "You are accessing Viskoe from a region that legally requires us to verify your age before allowing you to access the app."
+msgstr ""
 
 #. placeholder {0}: sanitizeHandle(profile.handle, '@')
 #: src/components/dms/MessageItem.tsx:735
@@ -17224,8 +17228,8 @@ msgstr "V současné době máte zablokované používání funkce Vysílat živ
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:404
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:125
-msgid "You are currently unable to access Bluesky's Age Assurance flow. Please <0>contact our moderation team</0> if you believe this is an error."
-msgstr "V současné době nemáte přístup k procesu ověření věku na Bluesky. Pokud se domníváte, že jde o chybu, <0>kontaktujte náš moderátorský tým</0>."
+msgid "You are currently unable to access Viskoe's Age Assurance flow. Please <0>contact our moderation team</0> if you believe this is an error."
+msgstr ""
 
 #: src/screens/SignupQueued.tsx:175
 msgid "You are in line."
@@ -17269,8 +17273,8 @@ msgid "You can adjust your interests at any time from \"Content and media\" sett
 msgstr "Své zájmy můžete kdykoli upravit v nastavení „Obsah a média“."
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:219
-msgid "You can also <0>temporarily deactivate</0> your account instead. Your profile, posts, feeds, and lists will no longer be visible to other Bluesky users. You can reactivate your account at any time by logging in."
-msgstr "Místo toho můžete svůj účet také <0>dočasně deaktivovat</0>. Váš profil, příspěvky, kanály a seznamy už nebudou viditelné pro ostatní uživatele Bluesky. Účet můžete kdykoli znovu aktivovat přihlášením."
+msgid "You can also <0>temporarily deactivate</0> your account instead. Your profile, posts, feeds, and lists will no longer be visible to other Viskoe users. You can reactivate your account at any time by logging in."
+msgstr ""
 
 #: src/view/com/posts/FollowingEmptyState.tsx:61
 #: src/view/com/posts/FollowingEndOfFeed.tsx:62
@@ -17303,8 +17307,8 @@ msgid "You can now choose to be notified when specific people post. If there’s
 msgstr "Nyní si můžete vybrat, kdy chcete být upozorněni na příspěvky konkrétních lidí. Pokud je někdo, od koho chcete dostávat včasné aktualizace, přejděte na jeho profil a najděte novou ikonu zvonečku vedle tlačítka pro sledování."
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:154
-msgid "You can now invite friends with a link or QR code. Share the link anywhere, or let them scan the code to join you on Bluesky."
-msgstr "Nyní můžete zvát přátele pomocí odkazu nebo QR kódu. Sdílejte odkaz kdekoli, nebo je nechte naskenovat kód a připojit se k vám na Bluesky."
+msgid "You can now invite friends with a link or QR code. Share the link anywhere, or let them scan the code to join you on Viskoe."
+msgstr ""
 
 #: src/screens/Login/index.tsx:207
 #: src/screens/Login/PasswordUpdatedForm.tsx:25
@@ -17355,7 +17359,7 @@ msgid "You can update this later from your settings."
 msgstr "Toto můžete později změnit v nastavení."
 
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:43
-msgid "You can use your Bluesky account to explore other Atmosphere apps for blogging, photos, livestreams, and more. You don't have to start over with a new account every time you try something new."
+msgid "You can use your Viskoe account to explore other Atmosphere apps for blogging, photos, livestreams, and more. You don't have to start over with a new account every time you try something new."
 msgstr ""
 
 #: src/components/dms/ActionsWrapper.web.tsx:82
@@ -17411,8 +17415,8 @@ msgid "You have blocked this user. You cannot view their content."
 msgstr "Tohoto uživatele jste zablokovali. Nemůžete zobrazit jeho obsah."
 
 #: src/components/ageAssurance/useAgeAssuranceCopy.ts:17
-msgid "You have completed the Age Assurance process, but based on the results, we cannot be sure that you are 18 years of age or older. Due to laws in your region, certain features on Bluesky must remain restricted until you're able to verify you're an adult."
-msgstr "Dokončili jste proces ověření věku, ale na základě výsledků si nemůžeme být jisti, že je vám 18 nebo více let. Kvůli zákonům ve vašem regionu musí některé funkce na Bluesky zůstat omezené, dokud nebudete schopni ověřit, že jste dospělí."
+msgid "You have completed the Age Assurance process, but based on the results, we cannot be sure that you are 18 years of age or older. Due to laws in your region, certain features on Viskoe must remain restricted until you're able to verify you're an adult."
+msgstr ""
 
 #: src/screens/Login/SetNewPasswordForm.tsx:49
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:110
@@ -17508,20 +17512,20 @@ msgid "You initiated this flow already, {0} ago. It may take up to 5 minutes for
 msgstr "Tento proces jste již zahájili před {0}. Doručení e-mailů do vaší schránky může trvat až 5 minut. Než to zkusíte znovu, počkejte prosím několik minut."
 
 #: src/components/dialogs/NewskieDialog/utils.ts:42
-msgid "You joined Bluesky {timeAgoString} ago"
-msgstr "K Bluesky jsi se připojil/a před {timeAgoString}"
+msgid "You joined Viskoe {timeAgoString} ago"
+msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:27
-msgid "You joined Bluesky just now"
-msgstr "Právě jste se připojil/a k Bluesky"
+msgid "You joined Viskoe just now"
+msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:40
-msgid "You joined Bluesky using a Starter Pack {timeAgoString} ago"
-msgstr "K Bluesky jste se připojil/a pomocí startovacího balíčku před {timeAgoString}"
+msgid "You joined Viskoe using a Starter Pack {timeAgoString} ago"
+msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:26
-msgid "You joined Bluesky using a Starter Pack just now"
-msgstr "Právě jste se připojil/a k Bluesky pomocí Startovacího balíčku"
+msgid "You joined Viskoe using a Starter Pack just now"
+msgstr ""
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:83
 msgid "You may appeal non-self labels if you feel they were placed in error."
@@ -17547,8 +17551,8 @@ msgid "You must be a chat owner to remove a member."
 msgstr "Pro odebrání člena musíte být vlastníkem konverzace."
 
 #: src/components/dialogs/BirthDateSettings.tsx:177
-msgid "You must be at least 13 years old to use Bluesky. Read our <0>Terms of Service</0> for more information."
-msgstr "Pro používání Bluesky musí být vám alespoň 13 let. Více informací naleznete v našich <0>Podmínkách služby</0>."
+msgid "You must be at least 13 years old to use Viskoe. Read our <0>Terms of Service</0> for more information."
+msgstr ""
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:362
 msgid "You must be following at least seven other people to generate a Starter Pack."
@@ -17671,8 +17675,8 @@ msgid "You'll follow these people right away"
 msgstr "Tyto lidi začnete sledovat ihned"
 
 #: src/components/contacts/screens/GetContacts.tsx:316
-msgid "You'll need to go to the System Settings for Bluesky and give permission if you want to use this feature."
-msgstr "Pokud chcete tuto funkci používat, budete muset přejít do systémového nastavení pro Bluesky a udělit oprávnění."
+msgid "You'll need to go to the System Settings for Viskoe and give permission if you want to use this feature."
+msgstr ""
 
 #. placeholder {0}: sanitizeHandle(profile.handle, '@')
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:169
@@ -17814,7 +17818,7 @@ msgid "Your account is suspended"
 msgstr ""
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:50
-msgid "Your account is suspended on Bluesky. See your notices for details and available appeal options."
+msgid "Your account is suspended on Viskoe. See your notices for details and available appeal options."
 msgstr ""
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:41
@@ -17824,7 +17828,7 @@ msgid "Your account is temporarily suspended"
 msgstr ""
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:55
-msgid "Your account is temporarily suspended on Bluesky. See your notices for details and available appeal options."
+msgid "Your account is temporarily suspended on Viskoe. See your notices for details and available appeal options."
 msgstr ""
 
 #: src/components/dms/InitiateChatFlow.tsx:836
@@ -17891,8 +17895,8 @@ msgid "Your contact {name}"
 msgstr "Váš kontakt {name}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:355
-msgid "Your contact <0/> is on Bluesky"
-msgstr "Váš kontakt <0/> je na Bluesky"
+msgid "Your contact <0/> is on Viskoe"
+msgstr ""
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:104
 msgid "Your content"
@@ -17930,8 +17934,8 @@ msgid "Your email appears to be invalid."
 msgstr "Váš e-mail se zdá být neplatný."
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:62
-msgid "Your email has not yet been verified. Please verify your email in order to enjoy all the features of Bluesky."
-msgstr "Váš e-mail ještě nebyl ověřen. Ověřte prosím svůj e-mail, abyste si mohli užít všechny funkce Bluesky."
+msgid "Your email has not yet been verified. Please verify your email in order to enjoy all the features of Viskoe."
+msgstr ""
 
 #: src/state/shell/progress-guide.tsx:214
 msgid "Your first like!"
@@ -17979,7 +17983,7 @@ msgstr "Vaše zájmy byly aktualizovány!"
 msgid "Your interests help us find what you like!"
 msgstr "Vaše zájmy nám pomáhají najít to, co se vám líbí!"
 
-#: src/screens/Signup/StepInfo/index.tsx:371
+#: src/screens/Signup/StepInfo/index.tsx:378
 msgid "Your location has been updated."
 msgstr "Vaše poloha byla aktualizována."
 
@@ -18034,8 +18038,8 @@ msgid "Your profile picture surrounded by concentric circles of other users' pro
 msgstr "Vaše profilová fotka obklopená soustřednými kruhy profilových fotek ostatních uživatelů"
 
 #: src/screens/Settings/components/DeactivateAccountDialog.tsx:75
-msgid "Your profile, posts, feeds, and lists will no longer be visible to other Bluesky users. You can reactivate your account at any time by logging in."
-msgstr "Váš profil, příspěvky, kanály a seznamy už nebudou viditelné pro ostatní uživatele Bluesky. Účet můžete kdykoli znovu aktivovat přihlášením."
+msgid "Your profile, posts, feeds, and lists will no longer be visible to other Viskoe users. You can reactivate your account at any time by logging in."
+msgstr ""
 
 #: src/screens/Profile/Header/PronounsDialog.tsx:129
 msgid "Your pronouns show next to your handle on your profile."

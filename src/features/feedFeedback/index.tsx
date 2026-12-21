@@ -43,7 +43,7 @@ export const THIRD_PARTY_ALLOWED_INTERACTIONS = new Set<
 
 /**
  * The `payload` of an `interactionUnspecced` event. This is an implicit
- * contract with Bluesky's own feeds, like our metrics: the lexicon leaves the
+ * contract with Viskoe's own feeds, like our metrics: the lexicon leaves the
  * shape open so we can add signals without a lexicon change. Third-party feeds
  * never receive these events (see `isInteractionAllowed`).
  *

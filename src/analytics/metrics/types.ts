@@ -1604,7 +1604,7 @@ export type Events = {
   'atmosphere:app:websitePressed': AtmosphereAppMetricContext & {
     source: 'featuredCard' | 'appDialog'
   }
-  /** The user pressed an app's Bluesky profile link. */
+  /** The user pressed an app's Viskoe profile link. */
   'atmosphere:app:profilePressed': AtmosphereAppMetricContext & {
     source: 'featuredCard' | 'appDialog'
   }

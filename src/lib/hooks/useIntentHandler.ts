@@ -168,7 +168,7 @@ export function useComposeIntent() {
       text: string | null
       imageUrisStr: string | null
       videoUri: string | null
-      /** A post to quote, from apps sharing a post into Bluesky. */
+      /** A post to quote, from apps sharing a post into Viskoe. */
       atUri?: string | null
     }) => {
       if (!hasSession) return

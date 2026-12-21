@@ -28,7 +28,7 @@ export function createBskyFeedHeaders(feedUri: string) {
 }
 
 /**
- * Platform, IP-based service data and the device timezone for Bluesky appview
+ * Platform, IP-based service data and the device timezone for Viskoe appview
  * requests, never GPS. Read at request time so callers pick up service updates
  * and timezone changes.
  */

@@ -29,7 +29,7 @@ export type AtmosphereMetricContext = {
  * not log impressions; these events count actions, not people who saw the card.
  */
 export type AtmosphereAppMetricContext = AtmosphereMetricContext & {
-  /** The DID of the app's Bluesky profile, if it has one. */
+  /** The DID of the app's Viskoe profile, if it has one. */
   appProfileDid?: string
   /** The app's website. An app has a website, a profile, or both. */
   appUrl?: string
@@ -39,7 +39,7 @@ export type AtmosphereAppMetricContext = AtmosphereMetricContext & {
   position: number
   /**
    * Whether the card shows social proof: people you follow who also follow the
-   * app's Bluesky profile.
+   * app's Viskoe profile.
    */
   hasSocialProof: boolean
   /** Apps tab only: the category filter in use, e.g. `all`. */

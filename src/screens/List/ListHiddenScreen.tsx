@@ -148,7 +148,7 @@ export function ListHiddenScreen({
             ) : isOwner ? (
               <Trans>
                 This list – created by you – contains possible violations of
-                Bluesky's community guidelines in its name or description.
+                Viskoe's community guidelines in its name or description.
               </Trans>
             ) : (
               <Trans>
@@ -156,7 +156,7 @@ export function ListHiddenScreen({
                 <Text style={[a.font_semi_bold]}>
                   {sanitizeHandle(list.creator.handle, '@')}
                 </Text>{' '}
-                – contains possible violations of Bluesky's community guidelines
+                – contains possible violations of Viskoe's community guidelines
                 in its name or description.
               </Trans>
             )}

@@ -30,7 +30,7 @@ const GAP = tokens.space.sm
 const COLUMNS = 4.5
 /**
  * How long the "paste it" hint shows in the sheet before it closes and the app
- * opens. Long enough to read; once the app is open, Bluesky is in the
+ * opens. Long enough to read; once the app is open, Viskoe is in the
  * background and a hint there can't be seen.
  */
 const PASTE_HINT_MS = 800

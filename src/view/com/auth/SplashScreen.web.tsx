@@ -98,7 +98,7 @@ export const SplashScreen = ({
                 onPress={onPressCreateAccount}
                 label={_(msg`Create new account`)}
                 accessibilityHint={_(
-                  msg`Opens flow to create a new Bluesky account`,
+                  msg`Opens flow to create a new Viskoe account`,
                 )}
                 size="large"
                 variant="solid"
@@ -112,7 +112,7 @@ export const SplashScreen = ({
                 onPress={onPressSignin}
                 label={_(msg`Sign in`)}
                 accessibilityHint={_(
-                  msg`Opens flow to sign in to your existing Bluesky account`,
+                  msg`Opens flow to sign in to your existing Viskoe account`,
                 )}
                 size="large"
                 variant="solid"
@@ -155,7 +155,7 @@ function Footer() {
         t.atoms.border_contrast_medium,
       ]}>
       <InlineLinkText
-        label={_(msg`Learn more about Bluesky`)}
+        label={_(msg`Learn more about Viskoe`)}
         to="https://bsky.social">
         <Trans>Business</Trans>
       </InlineLinkText>
@@ -167,9 +167,7 @@ function Footer() {
       <InlineLinkText
         label={_(msg`See jobs at Bluesky`)}
         to="https://bsky.social/about/join">
-        <Trans comment="Link to a page with job openings at Bluesky">
-          Jobs
-        </Trans>
+        <Trans comment="Link to a page with job openings at Viskoe">Jobs</Trans>
       </InlineLinkText>
 
       <View style={a.flex_1} />

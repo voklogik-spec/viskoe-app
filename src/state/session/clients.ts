@@ -21,7 +21,7 @@ import {networkAwareFetch} from './network'
  * here: this client is the only producer of `atproto-accept-labelers` on an
  * appview request now that no agent sits underneath it. The account's own
  * subscriptions arrive separately, through `applyLabelersToClient` on the
- * instance, and that function filters out the Bluesky moderation DID so the
+ * instance, and that function filters out the Viskoe moderation DID so the
  * globally redacted authority is not also listed unredacted.
  *
  * No `fetch` option: a client built over a session uses that session's own

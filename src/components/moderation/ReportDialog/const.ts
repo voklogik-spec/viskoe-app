@@ -182,7 +182,7 @@ export const BSKY_LABELER_ONLY_REPORT_REASONS: Set<tools.ozone.report.defs.Reaso
   ])
 
 /**
- * Set of _parsed_ subject types that should only be sent to Bluesky's
+ * Set of _parsed_ subject types that should only be sent to Viskoe's
  * moderation service.
  */
 export const BSKY_LABELER_ONLY_SUBJECT_TYPES: Set<ParsedReportSubject['type']> =
