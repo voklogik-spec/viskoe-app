@@ -36,6 +36,11 @@ type Context = {
   dismissActiveNux: () => void
 }
 
+/**
+ * Viskoe: the queued dialogs announce Bluesky features, so they stay off.
+ */
+const SHOW_FEATURE_ANNOUNCEMENTS = false
+
 const queuedNuxs: {
   id: Nux
   enabled?: (props: EnabledCheckProps) => boolean
@@ -131,6 +136,7 @@ function Inner({
     if (!nuxs) return
 
     for (const {id, enabled} of queuedNuxs) {
+      if (!SHOW_FEATURE_ANNOUNCEMENTS) break
       const nux = nuxs.find(nux => nux.id === id)
 
       // check if completed first

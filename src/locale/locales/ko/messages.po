@@ -957,7 +957,7 @@ msgstr "{policyLabel} – {duration}"
 msgid "{policyLabel} – {duration}, now expired"
 msgstr "{policyLabel} – {duration}, 현재 만료됨"
 
-#: src/components/dialogs/NewskieDialog/utils.ts:49
+#: src/components/dialogs/NewskieDialog/utils.ts:47
 msgid "{profileName} joined Viskoe {timeAgoString} ago"
 msgstr ""
 
@@ -965,7 +965,7 @@ msgstr ""
 msgid "{profileName} joined Viskoe just now"
 msgstr ""
 
-#: src/components/dialogs/NewskieDialog/utils.ts:47
+#: src/components/dialogs/NewskieDialog/utils.ts:45
 msgid "{profileName} joined Viskoe using a Starter Pack {timeAgoString} ago"
 msgstr ""
 
@@ -2283,7 +2283,7 @@ msgstr "누구나 참여 요청할 수 있음"
 
 #: src/screens/Settings/ActivityPrivacySettings.tsx:112
 #: src/screens/Settings/ActivityPrivacySettings.tsx:117
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:165
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:163
 msgid "Anyone who follows me"
 msgstr "나를 팔로우하는 모든 사용자"
 
@@ -3670,8 +3670,8 @@ msgstr "클릭하여 메시지 다시 보내기"
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:165
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:173
 #: src/components/dialogs/nuxs/DraftsAnnouncement.tsx:140
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:179
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:188
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:178
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:187
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:192
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:200
 #: src/components/dialogs/SearchablePeopleList.tsx:336
@@ -3695,7 +3695,7 @@ msgstr "클릭하여 메시지 다시 보내기"
 #: src/components/StarterPack/Wizard/WizardEditListDialog.tsx:125
 #: src/components/TrendingTopics.tsx:55
 #: src/components/verification/VerificationsDialog.tsx:147
-#: src/components/verification/VerifierDialog.tsx:148
+#: src/components/verification/VerifierDialog.tsx:147
 #: src/components/WhoCanReply.tsx:258
 #: src/components/WhoCanReply.tsx:265
 #: src/features/gifPicker/components/GifPickerErrorBoundary.tsx:45
@@ -3733,7 +3733,7 @@ msgstr "배너 닫기"
 #: src/components/dialogs/NotificationSettingsDialog.tsx:102
 #: src/components/moderation/BlockDialog.tsx:230
 #: src/components/verification/VerificationsDialog.tsx:139
-#: src/components/verification/VerifierDialog.tsx:141
+#: src/components/verification/VerifierDialog.tsx:140
 #: src/features/gifPicker/components/GifPickerErrorBoundary.tsx:36
 msgid "Close dialog"
 msgstr "대화 상자 닫기"
@@ -5591,7 +5591,7 @@ msgstr "최신 데이터를 불러오는 중 오류가 발생했습니다."
 msgid "Error loading post"
 msgstr "게시물 불러오기 오류"
 
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:156
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:154
 msgid "Error loading preference"
 msgstr "환경설정 불러오기 오류"
 
@@ -8045,7 +8045,7 @@ msgid "Learn more"
 msgstr ""
 
 #: src/components/verification/VerificationsDialog.tsx:169
-#: src/components/verification/VerifierDialog.tsx:137
+#: src/components/verification/VerifierDialog.tsx:136
 #: src/screens/Moderation/VerificationSettings.tsx:50
 #: src/screens/Profile/Header/EditProfileDialog.tsx:454
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:215
@@ -8102,7 +8102,7 @@ msgid "Learn more about this warning"
 msgstr "이 경고에 대해 자세히 알아보기"
 
 #: src/components/verification/VerificationsDialog.tsx:154
-#: src/components/verification/VerifierDialog.tsx:123
+#: src/components/verification/VerifierDialog.tsx:122
 msgctxt "english-only-resource"
 msgid "Learn more about verification on Viskoe"
 msgstr ""
@@ -8111,8 +8111,8 @@ msgstr ""
 msgid "Learn more about Viskoe"
 msgstr ""
 
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:130
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:133
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:129
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:131
 msgid "Learn more about what is public on Viskoe."
 msgstr ""
 
@@ -9632,7 +9632,7 @@ msgstr "없음"
 
 #: src/screens/Settings/ActivityPrivacySettings.tsx:130
 #: src/screens/Settings/ActivityPrivacySettings.tsx:135
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:162
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:160
 msgctxt "enable for"
 msgid "No one"
 msgstr "없음"
@@ -10027,7 +10027,7 @@ msgstr "팔로워만 이 그룹 대화에 참여할 수 있습니다."
 
 #: src/screens/Settings/ActivityPrivacySettings.tsx:121
 #: src/screens/Settings/ActivityPrivacySettings.tsx:126
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:160
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:158
 msgid "Only followers who I follow"
 msgstr "내가 팔로우하는 팔로워만"
 
@@ -11477,8 +11477,8 @@ msgctxt "english-only-resource"
 msgid "Read about how to use advanced search filters"
 msgstr "고급 검색 필터 사용 방법에 대해 읽어보기 (영어)"
 
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:163
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:174
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:162
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:173
 msgid "Read blog post"
 msgstr "블로그 게시물 읽기"
 
@@ -15481,7 +15481,7 @@ msgstr "인기 동영상"
 msgid "Trolling"
 msgstr "분쟁 유발"
 
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:143
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:142
 msgid "Trust emerges from relationships, communities, and shared context, so we’re also enabling <0>trusted verifiers</0>: organizations that can directly issue verification."
 msgstr "신뢰는 관계, 커뮤니티, 공유된 맥락에서 비롯되므로 직접 인증을 발행할 수 있는 조직인 <0>신뢰할 수 있는 인증자</0> 또한 지원합니다."
 
@@ -16999,7 +16999,7 @@ msgstr "요즘 어때?"
 msgid "What's up?"
 msgstr "무슨 일이 일어나고 있나요?"
 
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:151
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:150
 msgid "When you tap on a check, you’ll see which organizations have granted verification."
 msgstr "체크 표시를 탭하면 어떤 조직이 인증을 승인했는지 확인할 수 있습니다."
 
@@ -17511,7 +17511,7 @@ msgstr "내가 이 답글을 숨겼습니다."
 msgid "You initiated this flow already, {0} ago. It may take up to 5 minutes for emails to reach your inbox. Please consider waiting a few minutes before trying again."
 msgstr "이미 {0} 전에 이 절차를 시작했습니다. 이메일이 받은편지함에 도착하기까지 최대 5분이 걸릴 수 있으니, 몇 분 정도 기다렸다가 다시 시도해 보세요."
 
-#: src/components/dialogs/NewskieDialog/utils.ts:42
+#: src/components/dialogs/NewskieDialog/utils.ts:40
 msgid "You joined Viskoe {timeAgoString} ago"
 msgstr ""
 
@@ -17519,7 +17519,7 @@ msgstr ""
 msgid "You joined Viskoe just now"
 msgstr ""
 
-#: src/components/dialogs/NewskieDialog/utils.ts:40
+#: src/components/dialogs/NewskieDialog/utils.ts:39
 msgid "You joined Viskoe using a Starter Pack {timeAgoString} ago"
 msgstr ""
 

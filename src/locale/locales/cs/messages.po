@@ -957,7 +957,7 @@ msgstr "{policyLabel} – {duration}"
 msgid "{policyLabel} – {duration}, now expired"
 msgstr "{policyLabel} – {duration}, nyní vypršelo"
 
-#: src/components/dialogs/NewskieDialog/utils.ts:49
+#: src/components/dialogs/NewskieDialog/utils.ts:47
 msgid "{profileName} joined Viskoe {timeAgoString} ago"
 msgstr ""
 
@@ -965,7 +965,7 @@ msgstr ""
 msgid "{profileName} joined Viskoe just now"
 msgstr ""
 
-#: src/components/dialogs/NewskieDialog/utils.ts:47
+#: src/components/dialogs/NewskieDialog/utils.ts:45
 msgid "{profileName} joined Viskoe using a Starter Pack {timeAgoString} ago"
 msgstr ""
 
@@ -2283,7 +2283,7 @@ msgstr "Kdokoli může požádat o připojení"
 
 #: src/screens/Settings/ActivityPrivacySettings.tsx:112
 #: src/screens/Settings/ActivityPrivacySettings.tsx:117
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:165
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:163
 msgid "Anyone who follows me"
 msgstr "Kdokoli, kdo mě sleduje"
 
@@ -3670,8 +3670,8 @@ msgstr "Klikněte pro opakování neúspěšné zprávy"
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:165
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:173
 #: src/components/dialogs/nuxs/DraftsAnnouncement.tsx:140
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:179
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:188
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:178
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:187
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:192
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:200
 #: src/components/dialogs/SearchablePeopleList.tsx:336
@@ -3695,7 +3695,7 @@ msgstr "Klikněte pro opakování neúspěšné zprávy"
 #: src/components/StarterPack/Wizard/WizardEditListDialog.tsx:125
 #: src/components/TrendingTopics.tsx:55
 #: src/components/verification/VerificationsDialog.tsx:147
-#: src/components/verification/VerifierDialog.tsx:148
+#: src/components/verification/VerifierDialog.tsx:147
 #: src/components/WhoCanReply.tsx:258
 #: src/components/WhoCanReply.tsx:265
 #: src/features/gifPicker/components/GifPickerErrorBoundary.tsx:45
@@ -3733,7 +3733,7 @@ msgstr "Zavřít banner"
 #: src/components/dialogs/NotificationSettingsDialog.tsx:102
 #: src/components/moderation/BlockDialog.tsx:230
 #: src/components/verification/VerificationsDialog.tsx:139
-#: src/components/verification/VerifierDialog.tsx:141
+#: src/components/verification/VerifierDialog.tsx:140
 #: src/features/gifPicker/components/GifPickerErrorBoundary.tsx:36
 msgid "Close dialog"
 msgstr "Zavřít dialog"
@@ -5591,7 +5591,7 @@ msgstr "Chyba při získávání nejnovějších dat."
 msgid "Error loading post"
 msgstr "Chyba při načítání příspěvku"
 
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:156
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:154
 msgid "Error loading preference"
 msgstr "Chyba při načítání předvolby"
 
@@ -8045,7 +8045,7 @@ msgid "Learn more"
 msgstr ""
 
 #: src/components/verification/VerificationsDialog.tsx:169
-#: src/components/verification/VerifierDialog.tsx:137
+#: src/components/verification/VerifierDialog.tsx:136
 #: src/screens/Moderation/VerificationSettings.tsx:50
 #: src/screens/Profile/Header/EditProfileDialog.tsx:454
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:215
@@ -8102,7 +8102,7 @@ msgid "Learn more about this warning"
 msgstr "Zjistit více o tomto varování"
 
 #: src/components/verification/VerificationsDialog.tsx:154
-#: src/components/verification/VerifierDialog.tsx:123
+#: src/components/verification/VerifierDialog.tsx:122
 msgctxt "english-only-resource"
 msgid "Learn more about verification on Viskoe"
 msgstr ""
@@ -8111,8 +8111,8 @@ msgstr ""
 msgid "Learn more about Viskoe"
 msgstr ""
 
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:130
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:133
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:129
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:131
 msgid "Learn more about what is public on Viskoe."
 msgstr ""
 
@@ -9632,7 +9632,7 @@ msgstr "Nikdo"
 
 #: src/screens/Settings/ActivityPrivacySettings.tsx:130
 #: src/screens/Settings/ActivityPrivacySettings.tsx:135
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:162
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:160
 msgctxt "enable for"
 msgid "No one"
 msgstr "Nikdo"
@@ -10027,7 +10027,7 @@ msgstr "Do tohoto skupinového chatu se mohou připojit pouze sledující."
 
 #: src/screens/Settings/ActivityPrivacySettings.tsx:121
 #: src/screens/Settings/ActivityPrivacySettings.tsx:126
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:160
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:158
 msgid "Only followers who I follow"
 msgstr "Pouze sledující, které sleduji"
 
@@ -11477,8 +11477,8 @@ msgctxt "english-only-resource"
 msgid "Read about how to use advanced search filters"
 msgstr "Přečtěte si, jak používat pokročilé vyhledávací filtry"
 
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:163
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:174
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:162
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:173
 msgid "Read blog post"
 msgstr "Přečíst blogový příspěvek"
 
@@ -15481,7 +15481,7 @@ msgstr "Populární videa"
 msgid "Trolling"
 msgstr "Trolling"
 
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:143
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:142
 msgid "Trust emerges from relationships, communities, and shared context, so we’re also enabling <0>trusted verifiers</0>: organizations that can directly issue verification."
 msgstr "Důvěra vzniká ze vztahů, komunit a sdíleného kontextu, proto také zavádíme <0>důvěryhodné ověřovatele</0>: organizace, které mohou přímo vydávat ověření."
 
@@ -16999,7 +16999,7 @@ msgstr "co se děje"
 msgid "What's up?"
 msgstr "Co se děje?"
 
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:151
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:150
 msgid "When you tap on a check, you’ll see which organizations have granted verification."
 msgstr "Po klepnutí na fajfku uvidíte, které organizace ověření udělily."
 
@@ -17511,7 +17511,7 @@ msgstr "Tuto odpověď jste skryli."
 msgid "You initiated this flow already, {0} ago. It may take up to 5 minutes for emails to reach your inbox. Please consider waiting a few minutes before trying again."
 msgstr "Tento proces jste již zahájili před {0}. Doručení e-mailů do vaší schránky může trvat až 5 minut. Než to zkusíte znovu, počkejte prosím několik minut."
 
-#: src/components/dialogs/NewskieDialog/utils.ts:42
+#: src/components/dialogs/NewskieDialog/utils.ts:40
 msgid "You joined Viskoe {timeAgoString} ago"
 msgstr ""
 
@@ -17519,7 +17519,7 @@ msgstr ""
 msgid "You joined Viskoe just now"
 msgstr ""
 
-#: src/components/dialogs/NewskieDialog/utils.ts:40
+#: src/components/dialogs/NewskieDialog/utils.ts:39
 msgid "You joined Viskoe using a Starter Pack {timeAgoString} ago"
 msgstr ""
 

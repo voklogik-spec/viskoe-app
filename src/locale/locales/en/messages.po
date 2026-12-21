@@ -952,7 +952,7 @@ msgstr "{policyLabel} – {duration}"
 msgid "{policyLabel} – {duration}, now expired"
 msgstr "{policyLabel} – {duration}, now expired"
 
-#: src/components/dialogs/NewskieDialog/utils.ts:49
+#: src/components/dialogs/NewskieDialog/utils.ts:47
 msgid "{profileName} joined Viskoe {timeAgoString} ago"
 msgstr "{profileName} joined Viskoe {timeAgoString} ago"
 
@@ -960,7 +960,7 @@ msgstr "{profileName} joined Viskoe {timeAgoString} ago"
 msgid "{profileName} joined Viskoe just now"
 msgstr "{profileName} joined Viskoe just now"
 
-#: src/components/dialogs/NewskieDialog/utils.ts:47
+#: src/components/dialogs/NewskieDialog/utils.ts:45
 msgid "{profileName} joined Viskoe using a Starter Pack {timeAgoString} ago"
 msgstr "{profileName} joined Viskoe using a Starter Pack {timeAgoString} ago"
 
@@ -2278,7 +2278,7 @@ msgstr "Anyone can request to join"
 
 #: src/screens/Settings/ActivityPrivacySettings.tsx:112
 #: src/screens/Settings/ActivityPrivacySettings.tsx:117
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:165
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:163
 msgid "Anyone who follows me"
 msgstr ""
 
@@ -3665,8 +3665,8 @@ msgstr ""
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:165
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:173
 #: src/components/dialogs/nuxs/DraftsAnnouncement.tsx:140
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:179
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:188
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:178
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:187
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:192
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:200
 #: src/components/dialogs/SearchablePeopleList.tsx:336
@@ -3690,7 +3690,7 @@ msgstr ""
 #: src/components/StarterPack/Wizard/WizardEditListDialog.tsx:125
 #: src/components/TrendingTopics.tsx:55
 #: src/components/verification/VerificationsDialog.tsx:147
-#: src/components/verification/VerifierDialog.tsx:148
+#: src/components/verification/VerifierDialog.tsx:147
 #: src/components/WhoCanReply.tsx:258
 #: src/components/WhoCanReply.tsx:265
 #: src/features/gifPicker/components/GifPickerErrorBoundary.tsx:45
@@ -3728,7 +3728,7 @@ msgstr "Close banner"
 #: src/components/dialogs/NotificationSettingsDialog.tsx:102
 #: src/components/moderation/BlockDialog.tsx:230
 #: src/components/verification/VerificationsDialog.tsx:139
-#: src/components/verification/VerifierDialog.tsx:141
+#: src/components/verification/VerifierDialog.tsx:140
 #: src/features/gifPicker/components/GifPickerErrorBoundary.tsx:36
 msgid "Close dialog"
 msgstr ""
@@ -5586,7 +5586,7 @@ msgstr ""
 msgid "Error loading post"
 msgstr ""
 
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:156
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:154
 msgid "Error loading preference"
 msgstr ""
 
@@ -8040,7 +8040,7 @@ msgid "Learn more"
 msgstr "Learn more"
 
 #: src/components/verification/VerificationsDialog.tsx:169
-#: src/components/verification/VerifierDialog.tsx:137
+#: src/components/verification/VerifierDialog.tsx:136
 #: src/screens/Moderation/VerificationSettings.tsx:50
 #: src/screens/Profile/Header/EditProfileDialog.tsx:454
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:215
@@ -8097,7 +8097,7 @@ msgid "Learn more about this warning"
 msgstr ""
 
 #: src/components/verification/VerificationsDialog.tsx:154
-#: src/components/verification/VerifierDialog.tsx:123
+#: src/components/verification/VerifierDialog.tsx:122
 msgctxt "english-only-resource"
 msgid "Learn more about verification on Viskoe"
 msgstr "Learn more about verification on Viskoe"
@@ -8106,8 +8106,8 @@ msgstr "Learn more about verification on Viskoe"
 msgid "Learn more about Viskoe"
 msgstr "Learn more about Viskoe"
 
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:130
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:133
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:129
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:131
 msgid "Learn more about what is public on Viskoe."
 msgstr "Learn more about what is public on Viskoe."
 
@@ -9627,7 +9627,7 @@ msgstr ""
 
 #: src/screens/Settings/ActivityPrivacySettings.tsx:130
 #: src/screens/Settings/ActivityPrivacySettings.tsx:135
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:162
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:160
 msgctxt "enable for"
 msgid "No one"
 msgstr ""
@@ -10022,7 +10022,7 @@ msgstr "Only followers can join this group chat."
 
 #: src/screens/Settings/ActivityPrivacySettings.tsx:121
 #: src/screens/Settings/ActivityPrivacySettings.tsx:126
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:160
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:158
 msgid "Only followers who I follow"
 msgstr ""
 
@@ -11472,8 +11472,8 @@ msgctxt "english-only-resource"
 msgid "Read about how to use advanced search filters"
 msgstr "Read about how to use advanced search filters"
 
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:163
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:174
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:162
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:173
 msgid "Read blog post"
 msgstr ""
 
@@ -15476,7 +15476,7 @@ msgstr "Trending videos"
 msgid "Trolling"
 msgstr ""
 
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:143
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:142
 msgid "Trust emerges from relationships, communities, and shared context, so we’re also enabling <0>trusted verifiers</0>: organizations that can directly issue verification."
 msgstr ""
 
@@ -16994,7 +16994,7 @@ msgstr "what’s up"
 msgid "What's up?"
 msgstr ""
 
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:151
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:150
 msgid "When you tap on a check, you’ll see which organizations have granted verification."
 msgstr ""
 
@@ -17506,7 +17506,7 @@ msgstr ""
 msgid "You initiated this flow already, {0} ago. It may take up to 5 minutes for emails to reach your inbox. Please consider waiting a few minutes before trying again."
 msgstr ""
 
-#: src/components/dialogs/NewskieDialog/utils.ts:42
+#: src/components/dialogs/NewskieDialog/utils.ts:40
 msgid "You joined Viskoe {timeAgoString} ago"
 msgstr "You joined Viskoe {timeAgoString} ago"
 
@@ -17514,7 +17514,7 @@ msgstr "You joined Viskoe {timeAgoString} ago"
 msgid "You joined Viskoe just now"
 msgstr "You joined Viskoe just now"
 
-#: src/components/dialogs/NewskieDialog/utils.ts:40
+#: src/components/dialogs/NewskieDialog/utils.ts:39
 msgid "You joined Viskoe using a Starter Pack {timeAgoString} ago"
 msgstr "You joined Viskoe using a Starter Pack {timeAgoString} ago"
 

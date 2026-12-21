@@ -957,7 +957,7 @@ msgstr "{policyLabel} – {duration}"
 msgid "{policyLabel} – {duration}, now expired"
 msgstr "{policyLabel} – {duration}, ja caducada"
 
-#: src/components/dialogs/NewskieDialog/utils.ts:49
+#: src/components/dialogs/NewskieDialog/utils.ts:47
 msgid "{profileName} joined Viskoe {timeAgoString} ago"
 msgstr ""
 
@@ -965,7 +965,7 @@ msgstr ""
 msgid "{profileName} joined Viskoe just now"
 msgstr ""
 
-#: src/components/dialogs/NewskieDialog/utils.ts:47
+#: src/components/dialogs/NewskieDialog/utils.ts:45
 msgid "{profileName} joined Viskoe using a Starter Pack {timeAgoString} ago"
 msgstr ""
 
@@ -2283,7 +2283,7 @@ msgstr "Qualsevol pot sol·licitar unir-se"
 
 #: src/screens/Settings/ActivityPrivacySettings.tsx:112
 #: src/screens/Settings/ActivityPrivacySettings.tsx:117
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:165
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:163
 msgid "Anyone who follows me"
 msgstr "Qualsevol que em segueixi"
 
@@ -3670,8 +3670,8 @@ msgstr "Clica aquí per provar d'enviar el missatge de nou"
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:165
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:173
 #: src/components/dialogs/nuxs/DraftsAnnouncement.tsx:140
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:179
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:188
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:178
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:187
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:192
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:200
 #: src/components/dialogs/SearchablePeopleList.tsx:336
@@ -3695,7 +3695,7 @@ msgstr "Clica aquí per provar d'enviar el missatge de nou"
 #: src/components/StarterPack/Wizard/WizardEditListDialog.tsx:125
 #: src/components/TrendingTopics.tsx:55
 #: src/components/verification/VerificationsDialog.tsx:147
-#: src/components/verification/VerifierDialog.tsx:148
+#: src/components/verification/VerifierDialog.tsx:147
 #: src/components/WhoCanReply.tsx:258
 #: src/components/WhoCanReply.tsx:265
 #: src/features/gifPicker/components/GifPickerErrorBoundary.tsx:45
@@ -3733,7 +3733,7 @@ msgstr "Tanca el bàner"
 #: src/components/dialogs/NotificationSettingsDialog.tsx:102
 #: src/components/moderation/BlockDialog.tsx:230
 #: src/components/verification/VerificationsDialog.tsx:139
-#: src/components/verification/VerifierDialog.tsx:141
+#: src/components/verification/VerifierDialog.tsx:140
 #: src/features/gifPicker/components/GifPickerErrorBoundary.tsx:36
 msgid "Close dialog"
 msgstr "Tanca el diàleg"
@@ -5591,7 +5591,7 @@ msgstr "Error en obtenir les dades més recents."
 msgid "Error loading post"
 msgstr "Error carregant la publicació"
 
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:156
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:154
 msgid "Error loading preference"
 msgstr "S'ha produït un error en carregar la preferència"
 
@@ -8045,7 +8045,7 @@ msgid "Learn more"
 msgstr ""
 
 #: src/components/verification/VerificationsDialog.tsx:169
-#: src/components/verification/VerifierDialog.tsx:137
+#: src/components/verification/VerifierDialog.tsx:136
 #: src/screens/Moderation/VerificationSettings.tsx:50
 #: src/screens/Profile/Header/EditProfileDialog.tsx:454
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:215
@@ -8102,7 +8102,7 @@ msgid "Learn more about this warning"
 msgstr "Més informació d'aquesta advertència"
 
 #: src/components/verification/VerificationsDialog.tsx:154
-#: src/components/verification/VerifierDialog.tsx:123
+#: src/components/verification/VerifierDialog.tsx:122
 msgctxt "english-only-resource"
 msgid "Learn more about verification on Viskoe"
 msgstr ""
@@ -8111,8 +8111,8 @@ msgstr ""
 msgid "Learn more about Viskoe"
 msgstr ""
 
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:130
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:133
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:129
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:131
 msgid "Learn more about what is public on Viskoe."
 msgstr ""
 
@@ -9632,7 +9632,7 @@ msgstr "Ningú"
 
 #: src/screens/Settings/ActivityPrivacySettings.tsx:130
 #: src/screens/Settings/ActivityPrivacySettings.tsx:135
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:162
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:160
 msgctxt "enable for"
 msgid "No one"
 msgstr "Ningú"
@@ -10027,7 +10027,7 @@ msgstr "Només els seguidors poden unir-se a aquest xat grupal."
 
 #: src/screens/Settings/ActivityPrivacySettings.tsx:121
 #: src/screens/Settings/ActivityPrivacySettings.tsx:126
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:160
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:158
 msgid "Only followers who I follow"
 msgstr "Només seguidors que segueixo"
 
@@ -11477,8 +11477,8 @@ msgctxt "english-only-resource"
 msgid "Read about how to use advanced search filters"
 msgstr "Consulta com utilitzar els filtres de cerca avançats"
 
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:163
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:174
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:162
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:173
 msgid "Read blog post"
 msgstr "Llegeix la publicació del blog"
 
@@ -15481,7 +15481,7 @@ msgstr "Vídeos populars"
 msgid "Trolling"
 msgstr "Trolejar"
 
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:143
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:142
 msgid "Trust emerges from relationships, communities, and shared context, so we’re also enabling <0>trusted verifiers</0>: organizations that can directly issue verification."
 msgstr "La confiança sorgeix de les relacions, les comunitats i el context compartit, de manera que també estem habilitant <0>verificadors de confiança</0>: organitzacions que poden emetre directament la verificació."
 
@@ -16999,7 +16999,7 @@ msgstr "què hi ha de nou"
 msgid "What's up?"
 msgstr "Què hi ha de nou"
 
-#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:151
+#: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:150
 msgid "When you tap on a check, you’ll see which organizations have granted verification."
 msgstr "Quan toques un xec, veuràs quines organitzacions han concedit la verificació."
 
@@ -17511,7 +17511,7 @@ msgstr "Has amagat aquesta resposta."
 msgid "You initiated this flow already, {0} ago. It may take up to 5 minutes for emails to reach your inbox. Please consider waiting a few minutes before trying again."
 msgstr "Ja vas iniciar aquest procés fa {0}. Els correus electrònics poden trigar fins a 5 minuts a arribar a la safata d'entrada. Espera uns minuts abans de tornar-ho a intentar."
 
-#: src/components/dialogs/NewskieDialog/utils.ts:42
+#: src/components/dialogs/NewskieDialog/utils.ts:40
 msgid "You joined Viskoe {timeAgoString} ago"
 msgstr ""
 
@@ -17519,7 +17519,7 @@ msgstr ""
 msgid "You joined Viskoe just now"
 msgstr ""
 
-#: src/components/dialogs/NewskieDialog/utils.ts:40
+#: src/components/dialogs/NewskieDialog/utils.ts:39
 msgid "You joined Viskoe using a Starter Pack {timeAgoString} ago"
 msgstr ""
 

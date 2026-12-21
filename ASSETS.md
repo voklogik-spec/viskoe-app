@@ -1,3 +1,5 @@
+> **Viskoe fork, 21 Dec 2026:** the Central UI icons in `assets/icons/ui/` were replaced with Phosphor Icons (MIT, see `assets/icons/PHOSPHOR-LICENSE`). The images in `assets/images/`, `assets/illustrations/` and `assets/kawaii*.png` were replaced with plain Viskoe artwork (`scripts/viskoe-art/`). Still to replace: the Bluesky butterfly in `assets/icons/brands/Mark.svg` (used in iOS-only and Bluesky-referencing screens) and the native app icons in `assets/app-icons/`.
+
 # Asset licensing
 
 The [MIT license](./LICENSE) in this repository covers our source code. It does not cover every file in the tree.
