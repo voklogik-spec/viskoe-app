@@ -12,6 +12,11 @@ type Event<M extends Record<string, any>> = {
 }
 
 const TRACKING_ENDPOINT = env.METRICS_API_HOST + '/t'
+/**
+ * Viskoe: usage events are only sent when we set our own metrics host
+ * (EXPO_PUBLIC_METRICS_API_HOST). Never send them to Bluesky's default host.
+ */
+const METRICS_ENABLED = !!process.env.EXPO_PUBLIC_METRICS_API_HOST
 const logger = Logger.create(Logger.Context.Metric, {})
 
 /**
@@ -57,6 +62,7 @@ export class MetricsClient<M extends Record<string, any>> {
     payload: M[E],
     metadata: Record<string, any> = {},
   ) {
+    if (!METRICS_ENABLED) return
     this.start()
 
     const e: Event<M> = {
