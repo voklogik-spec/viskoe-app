@@ -58,6 +58,7 @@
     "patches/**",
     "*.html",
     "public/**",
+    "services/**",
     "scripts/generate-pwa-icons.js",
     "bskyweb/**",
     "bskyembed/**",
