@@ -3,28 +3,25 @@
 import {createSinglePathSVG} from './TEMPLATE'
 
 export const Message_Stroke1_Corner0_Rounded_Filled = createSinglePathSVG({
-  path: 'M9 1h32a8 8 0 0 1 8 8v21.333a8 8 0 0 1-8 8H27.667L14.333 49V38.333H9a8 8 0 0 1-8-8V9a8 8 0 0 1 8-8Z',
-  viewBox: '0 0 50 50',
-  strokeWidth: 2,
-  strokeLinecap: 'square',
-  strokeLinejoin: 'round',
+  path: 'M21.75 11.625A9.385 9.385 0 0 1 12.375 21H4.5A1.5 1.5 0 0 1 3 19.5v-7.875a9.375 9.375 0 0 1 18.75 0Z',
+  viewBox: '0 0 24 24',
   glyph: 'Message_Stroke1_Corner0_Rounded_Filled',
 })
 
 export const Message_Stroke2_Corner0_Rounded = createSinglePathSVG({
-  path: 'M19.55 12a7.55 7.55 0 1 0-14.33 3.329c.142.287.193.623.125.957l-.618 3.007 3.131-.585.12-.018c.277-.029.552.022.793.137h0A7.5 7.5 0 0 0 12 19.55 7.55 7.55 0 0 0 19.55 12Zm2 0a9.55 9.55 0 0 1-13.48 8.703l-3.741.7a1.476 1.476 0 0 1-1.717-1.746l.741-3.608A9.55 9.55 0 1 1 21.55 12Z',
+  path: 'M12.375 2.25A9.385 9.385 0 0 0 3 11.625V19.5A1.5 1.5 0 0 0 4.5 21h7.875a9.375 9.375 0 0 0 0-18.75Zm0 17.25H4.5v-7.875a7.875 7.875 0 1 1 7.875 7.875Z',
   viewBox: '0 0 24 24',
   glyph: 'Message_Stroke2_Corner0_Rounded',
 })
 
 export const Message_Stroke2_Corner0_Rounded_Filled = createSinglePathSVG({
-  path: 'M21.55 12a9.55 9.55 0 0 1-13.48 8.703l-3.741.7a1.476 1.476 0 0 1-1.717-1.746l.741-3.608A9.55 9.55 0 1 1 21.55 12Z',
+  path: 'M21.75 11.625A9.385 9.385 0 0 1 12.375 21H4.5A1.5 1.5 0 0 1 3 19.5v-7.875a9.375 9.375 0 0 1 18.75 0Z',
   viewBox: '0 0 24 24',
   glyph: 'Message_Stroke2_Corner0_Rounded_Filled',
 })
 
 export const MessagePlus_Stroke2_Corner0_Rounded = createSinglePathSVG({
-  path: 'M19.55 12a7.55 7.55 0 1 0-14.33 3.329c.142.287.193.623.125.957l-.618 3.007 3.131-.585.12-.018c.277-.029.552.022.793.137A7.55 7.55 0 0 0 19.55 12Zm2 0a9.55 9.55 0 0 1-13.48 8.703l-3.741.7a1.476 1.476 0 0 1-1.717-1.746l.741-3.608A9.55 9.55 0 1 1 21.55 12ZM11 14.85V13H9.15a1 1 0 1 1 0-2H11V9.15a1 1 0 0 1 2 0V11h1.85a1 1 0 0 1 0 2H13v1.85a1 1 0 0 1-2 0Z',
+  path: 'M12.375 2.25A9.385 9.385 0 0 0 3 11.625V19.5A1.5 1.5 0 0 0 4.5 21h7.875a9.375 9.375 0 0 0 0-18.75Zm0 17.25H4.5v-7.875a7.875 7.875 0 1 1 7.875 7.875ZM13.5 12a1.125 1.125 0 1 1-1.125-1.125A1.125 1.125 0 0 1 13.5 12Zm-4.125 0a1.125 1.125 0 1 1-1.125-1.125A1.125 1.125 0 0 1 9.375 12Zm8.25 0a1.125 1.125 0 1 1-1.125-1.125A1.125 1.125 0 0 1 17.625 12Z',
   viewBox: '0 0 24 24',
   glyph: 'MessagePlus_Stroke2_Corner0_Rounded',
 })
