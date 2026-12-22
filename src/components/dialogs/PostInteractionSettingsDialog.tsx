@@ -51,6 +51,12 @@ import {useAnalytics} from '#/analytics'
 import {IS_IOS} from '#/env'
 import {type app} from '#/lexicons'
 
+/**
+ * Viskoe keeps reply settings simple: Anyone, Your Viskers or Nobody.
+ * Set to true to bring back "People you follow", "People you mention" and lists.
+ */
+const SHOW_ADVANCED_REPLY_OPTIONS = false
+
 export type PostInteractionSettingsFormProps = {
   canSave?: boolean
   onSave: () => void
@@ -492,7 +498,11 @@ export function PostInteractionSettingsForm({
                 label={_(msg`Allow your Viskers to reply`)}
                 hitSlop={0}>
                 {({selected}) => (
-                  <Toggle.Panel active={selected} adjacent="trailing">
+                  <Toggle.Panel
+                    active={selected}
+                    adjacent={
+                      SHOW_ADVANCED_REPLY_OPTIONS ? 'trailing' : undefined
+                    }>
                     <Toggle.Checkbox />
                     <Toggle.PanelText>
                       <Trans>Your Viskers</Trans>
@@ -500,123 +510,127 @@ export function PostInteractionSettingsForm({
                   </Toggle.Panel>
                 )}
               </Toggle.Item>
-              <Toggle.Item
-                name="following"
-                type="checkbox"
-                label={_(msg`Allow people you follow to reply`)}
-                hitSlop={0}>
-                {({selected}) => (
-                  <Toggle.Panel active={selected} adjacent="both">
-                    <Toggle.Checkbox />
-                    <Toggle.PanelText>
-                      <Trans>People you follow</Trans>
-                    </Toggle.PanelText>
-                  </Toggle.Panel>
-                )}
-              </Toggle.Item>
-              <Toggle.Item
-                name="mention"
-                type="checkbox"
-                label={_(msg`Allow people you mention to reply`)}
-                hitSlop={0}>
-                {({selected}) => (
-                  <Toggle.Panel active={selected} adjacent="both">
-                    <Toggle.Checkbox />
-                    <Toggle.PanelText>
-                      <Trans>People you mention</Trans>
-                    </Toggle.PanelText>
-                  </Toggle.Panel>
-                )}
-              </Toggle.Item>
-
-              <Button
-                label={
-                  showLists
-                    ? _(msg`Hide lists`)
-                    : _(msg`Show lists of users to select from`)
-                }
-                accessibilityRole="togglebutton"
-                hitSlop={0}
-                onPress={() => {
-                  haptics.tap()
-                  if (IS_IOS && !showLists) {
-                    LayoutAnimation.configureNext({
-                      ...LayoutAnimation.Presets.linear,
-                      duration: 175,
-                    })
-                  }
-                  setShowLists(s => !s)
-                }}>
-                <Toggle.Panel
-                  active={numberOfListsSelected > 0}
-                  adjacent={showLists ? 'both' : 'leading'}>
-                  <Toggle.PanelText>
-                    {numberOfListsSelected === 0 ? (
-                      <Trans>Select from your lists</Trans>
-                    ) : (
-                      <Trans>
-                        Select from your lists{' '}
-                        <NestedText style={[a.font_normal, a.italic]}>
-                          <Plural
-                            value={numberOfListsSelected}
-                            other="(# selected)"
-                          />
-                        </NestedText>
-                      </Trans>
+              {SHOW_ADVANCED_REPLY_OPTIONS && (
+                <>
+                  <Toggle.Item
+                    name="following"
+                    type="checkbox"
+                    label={_(msg`Allow people you follow to reply`)}
+                    hitSlop={0}>
+                    {({selected}) => (
+                      <Toggle.Panel active={selected} adjacent="both">
+                        <Toggle.Checkbox />
+                        <Toggle.PanelText>
+                          <Trans>People you follow</Trans>
+                        </Toggle.PanelText>
+                      </Toggle.Panel>
                     )}
-                  </Toggle.PanelText>
-                  <Toggle.PanelIcon
-                    icon={showLists ? ChevronUpIcon : ChevronDownIcon}
-                  />
-                </Toggle.Panel>
-              </Button>
-              {showLists &&
-                (isListsPending ? (
-                  <Toggle.Panel>
-                    <Toggle.PanelText>
-                      <Trans>Loading lists...</Trans>
-                    </Toggle.PanelText>
-                  </Toggle.Panel>
-                ) : isListsError ? (
-                  <Toggle.Panel>
-                    <Toggle.PanelText>
-                      <Trans>
-                        An error occurred while loading your lists :/
-                      </Trans>
-                    </Toggle.PanelText>
-                  </Toggle.Panel>
-                ) : lists.length === 0 ? (
-                  <Toggle.Panel>
-                    <Toggle.PanelText>
-                      <Trans>You don't have any lists yet.</Trans>
-                    </Toggle.PanelText>
-                  </Toggle.Panel>
-                ) : (
-                  lists.map((list, i) => (
-                    <Toggle.Item
-                      key={list.uri}
-                      name={`list:${list.uri}`}
-                      type="checkbox"
-                      label={_(msg`Allow users in ${list.name} to reply`)}
-                      hitSlop={0}>
-                      {({selected}) => (
-                        <Toggle.Panel
-                          active={selected}
-                          adjacent={
-                            i === lists.length - 1 ? 'leading' : 'both'
-                          }>
-                          <Toggle.Checkbox />
-                          <UserAvatar
-                            size={24}
-                            type="list"
-                            avatar={list.avatar}
-                          />
-                          <Toggle.PanelText>{list.name}</Toggle.PanelText>
-                        </Toggle.Panel>
-                      )}
-                    </Toggle.Item>
-                  ))
-                ))}
+                  </Toggle.Item>
+                  <Toggle.Item
+                    name="mention"
+                    type="checkbox"
+                    label={_(msg`Allow people you mention to reply`)}
+                    hitSlop={0}>
+                    {({selected}) => (
+                      <Toggle.Panel active={selected} adjacent="both">
+                        <Toggle.Checkbox />
+                        <Toggle.PanelText>
+                          <Trans>People you mention</Trans>
+                        </Toggle.PanelText>
+                      </Toggle.Panel>
+                    )}
+                  </Toggle.Item>
+
+                  <Button
+                    label={
+                      showLists
+                        ? _(msg`Hide lists`)
+                        : _(msg`Show lists of users to select from`)
+                    }
+                    accessibilityRole="togglebutton"
+                    hitSlop={0}
+                    onPress={() => {
+                      haptics.tap()
+                      if (IS_IOS && !showLists) {
+                        LayoutAnimation.configureNext({
+                          ...LayoutAnimation.Presets.linear,
+                          duration: 175,
+                        })
+                      }
+                      setShowLists(s => !s)
+                    }}>
+                    <Toggle.Panel
+                      active={numberOfListsSelected > 0}
+                      adjacent={showLists ? 'both' : 'leading'}>
+                      <Toggle.PanelText>
+                        {numberOfListsSelected === 0 ? (
+                          <Trans>Select from your lists</Trans>
+                        ) : (
+                          <Trans>
+                            Select from your lists{' '}
+                            <NestedText style={[a.font_normal, a.italic]}>
+                              <Plural
+                                value={numberOfListsSelected}
+                                other="(# selected)"
+                              />
+                            </NestedText>
+                          </Trans>
+                        )}
+                      </Toggle.PanelText>
+                      <Toggle.PanelIcon
+                        icon={showLists ? ChevronUpIcon : ChevronDownIcon}
+                      />
+                    </Toggle.Panel>
+                  </Button>
+                  {showLists &&
+                    (isListsPending ? (
+                      <Toggle.Panel>
+                        <Toggle.PanelText>
+                          <Trans>Loading lists...</Trans>
+                        </Toggle.PanelText>
+                      </Toggle.Panel>
+                    ) : isListsError ? (
+                      <Toggle.Panel>
+                        <Toggle.PanelText>
+                          <Trans>
+                            An error occurred while loading your lists :/
+                          </Trans>
+                        </Toggle.PanelText>
+                      </Toggle.Panel>
+                    ) : lists.length === 0 ? (
+                      <Toggle.Panel>
+                        <Toggle.PanelText>
+                          <Trans>You don't have any lists yet.</Trans>
+                        </Toggle.PanelText>
+                      </Toggle.Panel>
+                    ) : (
+                      lists.map((list, i) => (
+                        <Toggle.Item
+                          key={list.uri}
+                          name={`list:${list.uri}`}
+                          type="checkbox"
+                          label={_(msg`Allow users in ${list.name} to reply`)}
+                          hitSlop={0}>
+                          {({selected}) => (
+                            <Toggle.Panel
+                              active={selected}
+                              adjacent={
+                                i === lists.length - 1 ? 'leading' : 'both'
+                              }>
+                              <Toggle.Checkbox />
+                              <UserAvatar
+                                size={24}
+                                type="list"
+                                avatar={list.avatar}
+                              />
+                              <Toggle.PanelText>{list.name}</Toggle.PanelText>
+                            </Toggle.Panel>
+                          )}
+                        </Toggle.Item>
+                      ))
+                    ))}
+                </>
+              )}
             </Toggle.PanelGroup>
           </Toggle.Group>
         </View>

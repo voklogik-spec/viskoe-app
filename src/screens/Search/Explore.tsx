@@ -31,6 +31,7 @@ import {
   createSuggestedStarterPacksQueryKey,
   useSuggestedStarterPacksQuery,
 } from '#/state/queries/useSuggestedStarterPacksQuery'
+import {useViskoeMembersQuery} from '#/state/queries/viskoe-members'
 import {isThreadChildAt, isThreadParentAt} from '#/view/com/posts/PostFeed'
 import {PostFeedItem} from '#/view/com/posts/PostFeedItem'
 import {ViewFullThread} from '#/view/com/posts/ViewFullThread'
@@ -109,6 +110,9 @@ function LoadMore({item}: {item: ExploreScreenItems & {type: 'loadMore'}}) {
     </Button>
   )
 }
+
+/** Viskoe: set to true to bring back Bluesky's Explore modules. */
+const SHOW_BLUESKY_EXPLORE = false
 
 type ExploreScreenItems =
   | {
@@ -362,6 +366,58 @@ export function Explore({
       }) as const,
     [],
   )
+  /*
+   * Viskoe: Explore suggests Viskoe members instead of Bluesky's suggested
+   * accounts, feeds and starter packs.
+   */
+  const {
+    data: viskoeMembers,
+    isLoading: viskoeMembersIsLoading,
+    error: viskoeMembersError,
+  } = useViskoeMembersQuery()
+  const viskoeMembersModule = useMemo(() => {
+    const i: ExploreScreenItems[] = []
+    i.push({
+      type: 'header',
+      key: 'viskoe-members-header',
+      title: l`People on Viskoe`,
+      icon: Person,
+      iconSize: 'md',
+      searchButton: {
+        label: l`Search for more accounts`,
+        metricsTag: 'suggestedAccounts',
+        tab: 'user',
+      },
+    })
+    if (viskoeMembersIsLoading) {
+      i.push({type: 'profilePlaceholder', key: 'viskoeMembersPlaceholder'})
+    } else if (viskoeMembersError) {
+      i.push({
+        type: 'error',
+        key: 'viskoeMembersError',
+        message: l`Failed to load people on Viskoe`,
+        error: cleanError(viskoeMembersError),
+      })
+    } else if (!viskoeMembers?.length || !moderationOpts) {
+      i.push({type: 'profileEmpty', key: 'profileEmpty'})
+    } else {
+      for (const member of viskoeMembers) {
+        i.push({
+          type: 'profile',
+          key: `viskoe-${member.did}`,
+          profile: member as unknown as app.bsky.actor.defs.ProfileView,
+        })
+      }
+    }
+    return i
+  }, [
+    l,
+    moderationOpts,
+    viskoeMembers,
+    viskoeMembersIsLoading,
+    viskoeMembersError,
+  ])
+
   const trendingTopicsModule = useMemo(
     () =>
       ({
@@ -724,6 +780,12 @@ export function Explore({
     // Dynamic module ordering
 
     i.push(topBorder)
+
+    if (!SHOW_BLUESKY_EXPLORE) {
+      i.push(...viskoeMembersModule)
+      return i
+    }
+
     i.push(...interestsNuxModule)
 
     i.push({type: 'liveEventFeedsBanner', key: 'liveEventFeedsBanner'})
@@ -741,6 +803,7 @@ export function Explore({
     return i
   }, [
     topBorder,
+    viskoeMembersModule,
     suggestedFollowsModule,
     suggestedStarterPacksModule,
     suggestedFeedsModule,

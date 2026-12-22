@@ -15,6 +15,7 @@ const PER_ACCOUNT = 50
 const MAX_POSTS = 2000
 
 let posts = [] // [{uri, createdAt}] newest first
+let members = [] // DIDs of active Viskoe accounts
 let lastRefresh = 0
 
 async function getJson(path) {
@@ -55,6 +56,7 @@ async function refresh() {
     posts = all.filter(p => p.createdAt && p.createdAt <= now)
       .sort((a, b) => (a.createdAt < b.createdAt ? 1 : a.createdAt > b.createdAt ? -1 : 0))
       .slice(0, MAX_POSTS)
+    members = dids
     lastRefresh = Date.now()
     console.log(new Date().toISOString(), `accounts=${dids.length} posts=${posts.length}`)
   } catch (e) {
@@ -95,6 +97,7 @@ const server = http.createServer((req, res) => {
     if (last && start + limit < posts.length) body.cursor = `${last.createdAt}::${last.uri}`
     return send(res, 200, body)
   }
+  if (url.pathname === '/members') return send(res, 200, {dids: members})
   if (url.pathname === '/health') return send(res, 200, {ok: true, posts: posts.length, lastRefresh})
   send(res, 404, {error: 'NotFound'})
 })
