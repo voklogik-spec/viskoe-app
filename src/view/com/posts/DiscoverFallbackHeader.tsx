@@ -27,11 +27,11 @@ export function DiscoverFallbackHeader() {
       <View style={{flex: 1}}>
         <Text type="md" style={pal.text}>
           <Trans>
-            We ran out of posts from your follows. Here's the latest from{' '}
+            We ran out of Visks from people you follow. Here's the latest from{' '}
             <TextLink
               type="md-medium"
-              href="/profile/bsky.app/feed/whats-hot"
-              text="Discover"
+              href="/profile/viskoe.com/feed/viskoe"
+              text="Viskoe"
               style={pal.link}
             />
             .
