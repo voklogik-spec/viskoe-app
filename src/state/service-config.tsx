@@ -62,8 +62,17 @@ export function Provider({children}: {children: React.ReactNode}) {
   )
 }
 
+/**
+ * Viskoe: Bluesky's trending topics and videos come from the whole Bluesky
+ * network and send people out of Viskoe, so they stay off until Viskoe has
+ * its own trending service.
+ */
+const SHOW_BLUESKY_TRENDING = false
+const TRENDING_OFF: TrendingContext = {enabled: false}
+
 export function useTrendingConfig() {
-  return useContext(TrendingContext)
+  const ctx = useContext(TrendingContext)
+  return SHOW_BLUESKY_TRENDING ? ctx : TRENDING_OFF
 }
 
 export function useCheckEmailConfirmed() {

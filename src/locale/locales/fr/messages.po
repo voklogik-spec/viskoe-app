@@ -31,7 +31,7 @@ msgstr "« {0} »"
 #. placeholder {0}: info.displayName
 #. placeholder {1}: info.creatorHandle
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:434
-msgid "“{0}” feed by @{1} on Bluesky"
+msgid "“{0}” feed by @{1} on Viskoe"
 msgstr "Fil « {0} » par @{1} sur Viskoe"
 
 #. Prefilled subject line when sharing a list to email or Reddit
@@ -17558,7 +17558,7 @@ msgid "You must be a chat owner to remove a member."
 msgstr "Vous devez être propriétaire de la discussion pour en retirer un membre."
 
 #: src/components/dialogs/BirthDateSettings.tsx:177
-msgid "You must be at least 13 years old to use Viskoe. Read our <0>Terms of Service</0> for more information."
+msgid "You must be at least 18 years old to use Viskoe. Read our <0>Terms of Service</0> for more information."
 msgstr "Vous devez avoir au moins 18 ans pour utiliser Viskoe. Lisez nos <0>conditions d’utilisation</0> pour en savoir plus."
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:362
@@ -18094,9 +18094,3 @@ msgstr "Vos Viskers"
 #: src/view/com/composer/Composer.tsx:1292
 msgid "Your Visks were sent"
 msgstr "Vos Visks ont été envoyés"
-
-msgid "“{0}” feed by @{1} on Viskoe"
-msgstr "Fil « {0} » par @{1} sur Viskoe"
-
-msgid "You must be at least 18 years old to use Viskoe. Read our <0>Terms of Service</0> for more information."
-msgstr "Vous devez avoir au moins 18 ans pour utiliser Viskoe. Lisez nos <0>conditions d’utilisation</0> pour en savoir plus."

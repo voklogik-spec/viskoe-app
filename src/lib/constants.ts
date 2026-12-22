@@ -13,8 +13,9 @@ export const BSKY_SERVICE_DID = 'did:web:bsky.social'
 export const PUBLIC_BSKY_SERVICE = 'https://public.api.bsky.app'
 export const VISKOE_SERVICE = 'https://pds.viskoe.com'
 export const DEFAULT_SERVICE = VISKOE_SERVICE
-const HELP_DESK_LANG = 'en-us'
-export const HELP_DESK_URL = `https://blueskyweb.zendesk.com/hc/${HELP_DESK_LANG}`
+// Viskoe: help and feedback go to the founder's inbox during the beta
+export const VISKOE_SUPPORT_EMAIL = 'voka@voklogik.com'
+export const HELP_DESK_URL = `mailto:${VISKOE_SUPPORT_EMAIL}?subject=${encodeURIComponent('Viskoe help')}`
 export const CHAT_SERVICE = 'https://api.bsky.chat'
 export const EMBED_SERVICE = 'https://embed.bsky.app'
 export const EMBED_SCRIPT = `${EMBED_SERVICE}/static/embed.js`
@@ -43,7 +44,6 @@ export const DISCOVER_DEBUG_DIDS: Record<string, true> = {
   'did:plc:2dzyut5lxna5ljiaasgeuffz': true, // darrin.bsky.team
 }
 
-const BASE_FEEDBACK_FORM_URL = `${HELP_DESK_URL}/requests/new`
 export function FEEDBACK_FORM_URL({
   email,
   handle,
@@ -51,14 +51,12 @@ export function FEEDBACK_FORM_URL({
   email?: string
   handle?: string
 }): string {
-  let str = BASE_FEEDBACK_FORM_URL
-  if (email) {
-    str += `?tf_anonymous_requester_email=${encodeURIComponent(email)}`
-    if (handle) {
-      str += `&tf_17205412673421=${encodeURIComponent(handle)}`
-    }
-  }
-  return str
+  const lines = ['Your feedback:', '', '', '---']
+  if (handle) lines.push(`Handle: @${handle}`)
+  if (email) lines.push(`Email: ${email}`)
+  return `mailto:${VISKOE_SUPPORT_EMAIL}?subject=${encodeURIComponent(
+    'Viskoe feedback',
+  )}&body=${encodeURIComponent(lines.join('\n'))}`
 }
 
 export const MAX_DISPLAY_NAME = 64
