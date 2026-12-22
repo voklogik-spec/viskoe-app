@@ -20,7 +20,7 @@ msgstr ""
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:71
 msgid "Your account may already be suspended or at risk of suspension. See your notices for details."
-msgstr ""
+msgstr "Votre compte est peut-être déjà suspendu ou risque de l’être. Consultez vos avis pour plus de détails."
 
 #. placeholder {0}: record.text
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:104
@@ -32,14 +32,14 @@ msgstr "« {0} »"
 #. placeholder {1}: info.creatorHandle
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:434
 msgid "“{0}” feed by @{1} on Bluesky"
-msgstr ""
+msgstr "Fil « {0} » par @{1} sur Viskoe"
 
 #. Prefilled subject line when sharing a list to email or Reddit
 #. placeholder {0}: list.name
 #. placeholder {1}: list.creator.handle
 #: src/screens/ProfileList/components/MoreOptionsMenu.tsx:392
 msgid "“{0}” list by @{1} on Viskoe"
-msgstr ""
+msgstr "Liste « {0} » par @{1} sur Viskoe"
 
 #. Accessibility label for a category (e.g. Art, Video Games, Sports, etc.) that shows suggested accounts for the user to follow. The tab is currently selected.
 #: src/components/InterestTabs.tsx:333
@@ -56,7 +56,7 @@ msgstr "« {post} »"
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/BskyRecordSnapshotPreview.tsx:129
 msgid "“{text}”"
-msgstr ""
+msgstr "« {text} »"
 
 #. A reply summary in chat
 #: src/components/dms/MessageItem.tsx:917
@@ -113,7 +113,7 @@ msgstr "(post cité)"
 #. placeholder {2}: formatCount(i18n, view.subscriptionCount)
 #: src/components/atmosphere/SiteStandard/Publication.tsx:200
 msgid "{0, plural, one {{1} subscriber} other {{2} subscribers}}"
-msgstr ""
+msgstr "{0, plural, one {{1} abonné} other {{2} abonnés}}"
 
 #. placeholder {0}: labels.length
 #: src/components/moderation/LabelsOnMe.tsx:57
@@ -213,7 +213,7 @@ msgstr "{0, plural, one {# élément non lu} other {# éléments non lus}}"
 #. placeholder {0}: knownFollowers.count
 #: src/screens/Atmosphere/components/AppKnownFollowers.tsx:48
 msgid "{0, plural, one {# Visker you know} other {# Viskers you know}}"
-msgstr ""
+msgstr "{0, plural, one {# Visker que vous connaissez} other {# Viskers que vous connaissez}}"
 
 #. How long it takes to read an article, in minutes. Displayed in a short form, e.g. "5m" for 5 minutes.
 #. How long it takes to read an article, in minutes. Displayed in a short form, e.g. "5m" for 5 minutes.
@@ -237,7 +237,7 @@ msgstr "{0, plural, one {un autre post} other {# autres posts}}"
 #. placeholder {0}: 8 - items.length
 #: src/screens/StarterPack/Wizard/index.tsx:611
 msgid "{0, plural, one {Add # more to continue} other {Add # more to continue}}"
-msgstr ""
+msgstr "{0, plural, one {Ajoutez-en # de plus pour continuer} other {Ajoutez-en # de plus pour continuer}}"
 
 #. placeholder {0}: profile.followersCount || 0
 #: src/components/ProfileHoverCard/index.web.tsx:478
@@ -270,7 +270,7 @@ msgstr "{0, plural, one {Règle enfreinte :} other {Règles enfreintes :}}"
 #. placeholder {0}: starterPack.joinedAllTimeCount || 0
 #: src/screens/StarterPack/StarterPackScreen.tsx:494
 msgid "{0, plural, other {# people have}} joined Viskoe via this Starter Pack!"
-msgstr ""
+msgstr "{0, plural, other {# personnes ont}} rejoint Viskoe grâce à ce kit de démarrage !"
 
 #. placeholder {0}: starterPack.list.listItemCount - 4
 #: src/components/dialogs/StarterPackDialog.tsx:351
@@ -320,7 +320,7 @@ msgstr "{0} et {1} ajouté·e·s à la discussion"
 #. placeholder {0}: app.title
 #: src/screens/Atmosphere/components/AppDialog.tsx:45
 msgid "{0} details"
-msgstr ""
+msgstr "Détails de {0}"
 
 #. placeholder {0}: profile.followsCount || 0
 #: src/screens/Profile/Header/Metrics.tsx:50
@@ -550,55 +550,55 @@ msgstr "{accountCount, plural, one {# compte} other {# comptes}}, {feedCount, pl
 
 #: src/screens/Atmosphere/ActivityTab/components/ActivitySentence.tsx:41
 msgid "{actor} and <0>{others, plural, one {# other} other {# others}}</0> recommended an article"
-msgstr ""
+msgstr "{actor} et <0>{others, plural, one {# autre personne} other {# autres personnes}}</0> ont recommandé un article"
 
 #: src/screens/Atmosphere/ActivityTab/components/ActivitySentence.tsx:64
 msgid "{actor} and <0>{others, plural, one {# other} other {# others}}</0> subscribed to a publication"
-msgstr ""
+msgstr "{actor} et <0>{others, plural, one {# autre personne} other {# autres personnes}}</0> se sont abonnés à une publication"
 
 #: src/screens/Atmosphere/ActivityTab/components/ActivitySentence.tsx:98
 msgid "{actor} is live"
-msgstr ""
+msgstr "{actor} est en direct"
 
 #: src/screens/Atmosphere/ActivityTab/components/ActivitySentence.tsx:86
 msgid "{actor} posted <0>{count, plural, one {# gallery} other {# galleries}}</0>"
-msgstr ""
+msgstr "{actor} a publié <0>{count, plural, one {# galerie} other {# galeries}}</0>"
 
 #: src/screens/Atmosphere/ActivityTab/components/ActivitySentence.tsx:93
 msgid "{actor} posted a gallery"
-msgstr ""
+msgstr "{actor} a publié une galerie"
 
 #: src/screens/Atmosphere/ActivityTab/components/ActivitySentence.tsx:28
 msgid "{actor} published <0>{count, plural, one {# article} other {# articles}}</0>"
-msgstr ""
+msgstr "{actor} a publié <0>{count, plural, one {# article} other {# articles}}</0>"
 
 #: src/screens/Atmosphere/ActivityTab/components/ActivitySentence.tsx:35
 msgid "{actor} published an article"
-msgstr ""
+msgstr "{actor} a publié un article"
 
 #: src/screens/Atmosphere/ActivityTab/components/ActivitySentence.tsx:51
 msgid "{actor} recommended <0>{count, plural, one {# article} other {# articles}}</0>"
-msgstr ""
+msgstr "{actor} a recommandé <0>{count, plural, one {# article} other {# articles}}</0>"
 
 #: src/screens/Atmosphere/ActivityTab/components/ActivitySentence.tsx:58
 msgid "{actor} recommended an article"
-msgstr ""
+msgstr "{actor} a recommandé un article"
 
 #: src/screens/Atmosphere/ActivityTab/components/ActivitySentence.tsx:74
 msgid "{actor} subscribed to <0>{count, plural, one {# publication} other {# publications}}</0>"
-msgstr ""
+msgstr "{actor} s’est abonné à <0>{count, plural, one {# publication} other {# publications}}</0>"
 
 #: src/screens/Atmosphere/ActivityTab/components/ActivitySentence.tsx:81
 msgid "{actor} subscribed to a publication"
-msgstr ""
+msgstr "{actor} s’est abonné à une publication"
 
 #: src/screens/Atmosphere/ActivityTab/components/ActivitySentence.tsx:108
 msgid "{actor} was live"
-msgstr ""
+msgstr "{actor} était en direct"
 
 #: src/screens/Atmosphere/ActivityTab/components/ActivitySentence.tsx:101
 msgid "{actor} was live <0>{count, plural, one {# time} other {# times}}</0>"
-msgstr ""
+msgstr "{actor} était en direct <0>{count, plural, one {# fois} other {# fois}}</0>"
 
 #: src/screens/Moderation/index.tsx:178
 msgid "{badge, plural, one {# update} other {# updates}}"
@@ -641,7 +641,7 @@ msgstr "{count, plural, one {# élément non lu} other {# éléments non lus}}"
 #. Post view count.
 #: src/screens/PostThread/components/PostViewCount.tsx:45
 msgid "{count, plural, one {# view} other {# views}}"
-msgstr ""
+msgstr "{count, plural, one {# vue} other {# vues}}"
 
 #: src/features/profileLinks/components/ProfileLinks.tsx:363
 msgid "{count, plural, one {Show # more link} other {Show # more links}}"
@@ -719,7 +719,7 @@ msgstr "{handle} ne peut être contacté·e par message"
 
 #: src/components/moderation/BlockDialog.tsx:199
 msgid "{hiddenCount, plural, one {See # more} other {See # more}}"
-msgstr ""
+msgstr "{hiddenCount, plural, one {Voir # de plus} other {Voir # de plus}}"
 
 #: src/features/liveNow/utils.ts:40
 msgid "{hours, plural, one {# hour {minutesString}} other {# hours {minutesString}}}"
@@ -739,7 +739,7 @@ msgstr "{index}/{count}"
 #: src/view/com/pager/TabBar.tsx:452
 #: src/view/com/pager/TabBar.web.tsx:132
 msgid "{item}, unread"
-msgstr ""
+msgstr "{item}, non lu"
 
 #. Displayed when the number of requests is greater than 20
 #: src/screens/Messages/components/RequestStatus.tsx:69
@@ -764,7 +764,7 @@ msgstr "{label}, Bêta"
 #. Screen reader label for the carousel position. {label} is the carousel name, {position} is the 1-based number of the current item, and {count} is the total number of items.
 #: src/components/Gallery/PageDots.tsx:42
 msgid "{label}, item {position} of {count}"
-msgstr ""
+msgstr "{label}, élément {position} sur {count}"
 
 #: src/screens/ModerationInbox/Settings.tsx:129
 msgid "{label}. {description}"
@@ -772,17 +772,17 @@ msgstr "{label}. {description}"
 
 #: src/screens/Profile/Header/PronounsDialog.tsx:184
 msgid "{length} out of {MAX_PRONOUNS} characters"
-msgstr ""
+msgstr "{length} caractères sur {MAX_PRONOUNS}"
 
 #. Number of likes on a photo gallery. {likes} is already abbreviated and formatted, e.g. "1.2K".
 #: src/screens/Atmosphere/components/PhotoDialog/index.tsx:165
 msgid "{likeCount, plural, one {{likes} like} other {{likes} likes}}"
-msgstr ""
+msgstr "{likeCount, plural, one {{likes} j’aime} other {{likes} j’aime}}"
 
 #. Accessibility label for a like count on a card.
 #: src/screens/Atmosphere/ActivityTab/components/CardStats.tsx:31
 msgid "{likeCount, plural, one {# like} other {# likes}}"
-msgstr ""
+msgstr "{likeCount, plural, one {# j’aime} other {# j’aime}}"
 
 #: src/view/com/composer/videos/SubtitleDialog.tsx:138
 msgid "{MAX_ALT_TEXT, plural, other {Alt text must be less than # characters.}}"
@@ -790,11 +790,11 @@ msgstr "{MAX_ALT_TEXT, plural, other {Le texte alt ne peut contenir que # caract
 
 #: src/screens/Profile/Header/EditProfileDialog.tsx:488
 msgid "{MAX_DESCRIPTION, plural, other {Bio is too long. The maximum number of characters is #.}}"
-msgstr ""
+msgstr "{MAX_DESCRIPTION, plural, other {La bio est trop longue. Le nombre maximum de caractères est de #.}}"
 
 #: src/screens/Profile/Header/EditProfileDialog.tsx:437
 msgid "{MAX_DISPLAY_NAME, plural, other {Name is too long. The maximum number of characters is #.}}"
-msgstr ""
+msgstr "{MAX_DISPLAY_NAME, plural, other {Le nom est trop long. Le nombre maximum de caractères est de #.}}"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:389
 msgid "{MAX_HIDDEN_REPLIES, plural, other {You can hide a maximum of # replies.}}"
@@ -802,7 +802,7 @@ msgstr "{MAX_HIDDEN_REPLIES, plural, other {Vous ne pouvez masquer que # répons
 
 #: src/screens/Profile/Header/PronounsDialog.tsx:204
 msgid "{MAX_PRONOUNS, plural, other {Pronouns can be up to # characters.}}"
-msgstr ""
+msgstr "{MAX_PRONOUNS, plural, other {Les pronoms peuvent compter jusqu’à # caractères.}}"
 
 #. The number of group chat members out of the total number of permitted users.
 #: src/screens/Messages/ConversationSettings/MembersAndRequests.tsx:39
@@ -851,7 +851,7 @@ msgstr "{name} et {secondName} ont aimé votre repost"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:86
 msgid "{name} and {secondName} liked your Visk"
-msgstr ""
+msgstr "{name} et {secondName} ont aimé votre Visk"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:238
 msgid "{name} and {secondName} reposted your repost"
@@ -859,7 +859,7 @@ msgstr "{name} et {secondName} ont republié votre repost"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:136
 msgid "{name} and {secondName} reposted your Visk"
-msgstr ""
+msgstr "{name} et {secondName} ont republié votre Visk"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:196
 msgid "{name} followed you back"
@@ -887,7 +887,7 @@ msgstr "{name} a aimé votre repost"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:92
 msgid "{name} liked your Visk"
-msgstr ""
+msgstr "{name} a aimé votre Visk"
 
 #. placeholder {0}: reaction.value
 #: src/components/dms/getReactionInfo.ts:70
@@ -912,7 +912,7 @@ msgstr "{name} a republié votre repost"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:142
 msgid "{name} reposted your Visk"
-msgstr ""
+msgstr "{name} a republié votre Visk"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:233
 msgid "{name} verified you"
@@ -942,12 +942,12 @@ msgstr "{numMatches, plural, one {Un contact trouvé} other {# contacts trouvés
 #. Number of photos in a gallery. {photos} is already formatted.
 #: src/screens/Atmosphere/components/PhotoDialog/index.tsx:178
 msgid "{photoCount, plural, one {{photos} photo} other {{photos} photos}}"
-msgstr ""
+msgstr "{photoCount, plural, one {{photos} photo} other {{photos} photos}}"
 
 #. Accessibility label for the number of photos in a gallery.
 #: src/screens/Atmosphere/ActivityTab/components/CardStats.tsx:44
 msgid "{photoCount, plural, one {# photo} other {# photos}}"
-msgstr ""
+msgstr "{photoCount, plural, one {# photo} other {# photos}}"
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:92
 msgid "{policyLabel} – {duration}"
@@ -959,19 +959,19 @@ msgstr "{policyLabel} – {duration}, expiré désormais"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:47
 msgid "{profileName} joined Viskoe {timeAgoString} ago"
-msgstr ""
+msgstr "{profileName} a rejoint Viskoe il y a {timeAgoString}"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:32
 msgid "{profileName} joined Viskoe just now"
-msgstr ""
+msgstr "{profileName} vient de rejoindre Viskoe"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:45
 msgid "{profileName} joined Viskoe using a Starter Pack {timeAgoString} ago"
-msgstr ""
+msgstr "{profileName} a rejoint Viskoe avec un kit de démarrage il y a {timeAgoString}"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:31
 msgid "{profileName} joined Viskoe using a Starter Pack just now"
-msgstr ""
+msgstr "{profileName} vient de rejoindre Viskoe avec un kit de démarrage"
 
 #. The trending topic rank, i.e. "1. March Madness", "2. The Bachelor"
 #. The trending topic rank, i.e. "1. March Madness", "2. The Bachelor"
@@ -1013,12 +1013,12 @@ msgstr "{serviceName} a supprimé votre contenu pour non-respect de nos <0>règl
 #. When and on which app the activity happened, e.g. "6h ago on pckt". {timeElapsed} is already translated. The app name includes its icon. You can reorder the time and app name, e.g. "<0>{appName}</0>で{timeElapsed}".
 #: src/screens/Atmosphere/ActivityTab/components/ActivityHeader.tsx:84
 msgid "{timeElapsed} on <0>{appName}</0>"
-msgstr ""
+msgstr "{timeElapsed} sur <0>{appName}</0>"
 
 #. Accessibility label for a scrollable row of photos. The number is how many photos are in it.
 #: src/screens/Atmosphere/components/PhotoDialog/PhotoDialogGallery.tsx:93
 msgid "{total, plural, one {# photo} other {# photos}}"
-msgstr ""
+msgstr "{total, plural, one {# photo} other {# photos}}"
 
 #: src/screens/Settings/Settings.tsx:205
 #: src/view/shell/Drawer.tsx:771
@@ -1042,7 +1042,7 @@ msgstr "Vérifications de {userName}"
 #. placeholder {0}: profile.handle
 #: src/view/com/profile/ProfileMenu.tsx:617
 msgid "@{0} on Viskoe"
-msgstr ""
+msgstr "@{0} sur Viskoe"
 
 #: src/components/Post/Embed/AtCard/index.tsx:160
 msgid "@{displayedHandle}"
@@ -1075,7 +1075,7 @@ msgstr "<0/> et <1/> ont aimé votre repost"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:96
 msgid "<0/> and <1/> liked your Visk"
-msgstr ""
+msgstr "<0/> et <1/> ont aimé votre Visk"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:248
 msgid "<0/> and <1/> reposted your repost"
@@ -1083,7 +1083,7 @@ msgstr "<0/> et <1/> ont republié votre repost"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:146
 msgid "<0/> and <1/> reposted your Visk"
-msgstr ""
+msgstr "<0/> et <1/> ont republié votre Visk"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:157
 msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> followed you"
@@ -1099,7 +1099,7 @@ msgstr "<0/> et <1>{others, plural, one {# autre} other {# autres}}</1> ont aim�
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:101
 msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> liked your Visk"
-msgstr ""
+msgstr "<0/> et <1>{others, plural, one {# autre personne} other {# autres personnes}}</1> ont aimé votre Visk"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:253
 msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> reposted your repost"
@@ -1107,7 +1107,7 @@ msgstr "<0/> et <1>{others, plural, one {# autre} other {# autres}}</1> ont repo
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:151
 msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> reposted your Visk"
-msgstr ""
+msgstr "<0/> et <1>{others, plural, one {# autre personne} other {# autres personnes}}</1> ont republié votre Visk"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:79
 msgid "<0/> followed you"
@@ -1218,7 +1218,7 @@ msgstr "<0>{0}</0> {1, plural, one {conservé} other {conservés}}"
 #. placeholder {0}: formatCount(count)
 #: src/screens/PostThread/components/PostViewCount.tsx:60
 msgid "<0>{0}</0> {count, plural, one {view} other {views}}"
-msgstr ""
+msgstr "<0>{0}</0> {count, plural, one {vue} other {vues}}"
 
 #. Like count display, the <0> tags enclose the number of likes in bold (will never be 0)
 #. placeholder {0}: formatPostStatCount(likeCount)
@@ -1252,11 +1252,11 @@ msgstr "<0>{displayName}</0><1/><2> vous a ajouté·e</2>"
 #: src/screens/Hashtag.tsx:232
 #: src/screens/Search/SearchResults.tsx:398
 msgid "<0>Sign in</0><1> or </1><2>create an account</2><3> </3><4>to search for news, sports, politics, and everything else happening on Viskoe.</4>"
-msgstr ""
+msgstr "<0>Connectez-vous</0><1> ou </1><2>créez un compte</2><3> </3><4>pour rechercher l’actualité, le sport, la politique et tout ce qui se passe sur Viskoe.</4>"
 
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:251
 msgid "<0>Tap here to update your approximate location via GPS.</0>"
-msgstr ""
+msgstr "<0>Touchez ici pour mettre à jour votre position approximative par GPS.</0>"
 
 #. placeholder {0}: getName(items[1] /* [0] is self, skip it */)
 #: src/screens/StarterPack/Wizard/index.tsx:500
@@ -1270,7 +1270,7 @@ msgstr "⚠Pseudo invalide"
 
 #: src/components/WelcomeModal.tsx:150
 msgid "140 characters at a time."
-msgstr ""
+msgstr "140 caractères à la fois."
 
 #: src/components/dialogs/MutedWords.tsx:204
 #: src/components/dialogs/MutedWords.tsx:553
@@ -1319,7 +1319,7 @@ msgstr "Une étiquette a été ajoutée à votre contenu"
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:70
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:89
 msgid "A label was added to your Visk"
-msgstr ""
+msgstr "Une étiquette a été ajoutée à votre Visk"
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:112
 msgid "A label was removed from your account"
@@ -1327,15 +1327,15 @@ msgstr "Une étiquette a été retirée de votre compte"
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:115
 msgid "A label was removed from your content"
-msgstr ""
+msgstr "Une étiquette a été retirée de votre contenu"
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:114
 msgid "A label was removed from your Visk"
-msgstr ""
+msgstr "Une étiquette a été retirée de votre Visk"
 
 #: src/components/Gallery/Storybook.tsx:422
 msgid "A little more content than the first card."
-msgstr ""
+msgstr "Un peu plus de contenu que la première carte."
 
 #. If last message does not contain text, fall back to "{user} reacted to {a message}"
 #: src/components/dms/getReactionInfo.ts:58
@@ -1348,7 +1348,7 @@ msgstr "Une personne de l’équipe de modération a examiné votre appel et a a
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:45
 msgid "A moderator reviewed your appeal and reversed the original decision. Your Visk has been restored and is visible again."
-msgstr ""
+msgstr "Un modérateur a examiné votre appel et annulé la décision initiale. Votre Visk a été rétabli et est de nouveau visible."
 
 #: src/components/contacts/screens/PhoneInput.tsx:103
 msgid "A network error occurred. Please check your internet connection"
@@ -1383,7 +1383,7 @@ msgstr "Une réponse à un message envoyé avant votre arrivée"
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:147
 msgid "A screenshot of a post from @esb.lol, showing the user is currently livestreaming content on Twitch. The post reads: \"Hello! I'm live on Twitch, and I'm testing Viskoe's latest feature too!\""
-msgstr ""
+msgstr "Capture d’écran d’un message de @esb.lol indiquant que l’utilisateur est en direct sur Twitch. Le message dit : « Bonjour ! Je suis en direct sur Twitch et je teste aussi la nouvelle fonctionnalité de Viskoe ! »"
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:121
@@ -1397,7 +1397,7 @@ msgstr "Une capture d’écran d’une page de profil avec une icône de cloche 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/DraftsAnnouncement.tsx:98
 msgid "A screenshot of the post composer with a new button next to the post button that says \"Drafts\", with a rainbow firework effect. Below, the text in the composer reads \"Hey, did you hear the news? Viskoe has drafts now!!!\"."
-msgstr ""
+msgstr "Capture d’écran de l’éditeur de message avec un nouveau bouton « Brouillons » à côté du bouton de publication, avec un effet de feu d’artifice arc-en-ciel. En dessous, le texte de l’éditeur dit : « Tu as entendu la nouvelle ? Viskoe a maintenant des brouillons !!! »"
 
 #: src/components/dms/dialogs/NewChatDialog.tsx:102
 #: src/components/dms/dialogs/ShareViaChatDialog.tsx:118
@@ -1485,11 +1485,11 @@ msgstr "Compte bloqué"
 
 #: src/screens/ModerationInbox/components/util/reportedSubjectStatus.ts:23
 msgid "Account deactivated"
-msgstr ""
+msgstr "Compte désactivé"
 
 #: src/screens/ModerationInbox/components/util/reportedSubjectStatus.ts:21
 msgid "Account deleted"
-msgstr ""
+msgstr "Compte supprimé"
 
 #: src/view/com/profile/ProfileMenu.tsx:239
 msgctxt "toast"
@@ -1544,7 +1544,7 @@ msgstr "État du compte"
 
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:39
 msgid "Account status by {authorName}"
-msgstr ""
+msgstr "Statut du compte par {authorName}"
 
 #: src/screens/ModerationInbox/components/util/reportActionLabel.ts:30
 #: src/screens/ModerationInbox/components/util/reportedSubjectStatus.ts:19
@@ -1585,11 +1585,11 @@ msgstr "Compte réaffiché"
 
 #: src/components/verification/VerifierDialog.tsx:101
 msgid "Accounts with a scalloped blue check mark <0><1/></0> can verify others. These trusted verifiers are selected by Viskoe."
-msgstr ""
+msgstr "Les comptes avec une coche bleue festonnée <0><1/></0> peuvent vérifier les autres. Ces vérificateurs de confiance sont choisis par Viskoe."
 
 #: src/screens/ModerationInbox/components/AccountActionTimeline.tsx:107
 msgid "Action reversed"
-msgstr ""
+msgstr "Action annulée"
 
 #: src/screens/ModerationInbox/components/util/reportActionLabel.ts:46
 #: src/screens/ModerationInbox/components/util/reportActionLabel.ts:51
@@ -1685,11 +1685,11 @@ msgstr "Ajouter un autre filtre de recherche"
 
 #: src/view/com/composer/Composer.tsx:1681
 msgid "Add another Visk"
-msgstr ""
+msgstr "Ajouter un autre Visk"
 
 #: src/view/com/composer/Composer.tsx:2354
 msgid "Add another Visk to thread"
-msgstr ""
+msgstr "Ajouter un autre Visk au fil"
 
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:102
 msgid "Add app password"
@@ -1780,7 +1780,7 @@ msgstr "Ajouter des personnes via un lien"
 #: src/screens/Profile/Header/PronounsDialog.tsx:102
 #: src/screens/Profile/Header/PronounsDialog.tsx:125
 msgid "Add pronouns"
-msgstr ""
+msgstr "Ajouter des pronoms"
 
 #: src/components/dms/EmojiPopup.android.tsx:56
 msgid "Add Reaction"
@@ -1815,7 +1815,7 @@ msgstr "Ajouter à des listes"
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:162
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:89
 msgid "Add to saved Visks"
-msgstr ""
+msgstr "Ajouter aux Visks enregistrés"
 
 #: src/components/dialogs/StarterPackDialog.tsx:178
 #: src/view/com/profile/ProfileMenu.tsx:383
@@ -1847,7 +1847,7 @@ msgstr "Ajouté à la liste"
 
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:151
 msgid "Added to saved Visks"
-msgstr ""
+msgstr "Ajouté aux Visks enregistrés"
 
 #: src/components/dialogs/StarterPackDialog.tsx:268
 msgid "Added to Starter Pack"
@@ -1948,7 +1948,7 @@ msgstr "Toutes"
 #: src/screens/Notifications/index.tsx:106
 msgctxt "notifications tab"
 msgid "All"
-msgstr ""
+msgstr "Tout"
 
 #. Tab label showing the total count of reactions on a chat message.
 #. placeholder {0}: tab.count
@@ -2008,7 +2008,7 @@ msgstr "Autoriser la géolocalisation"
 #: src/screens/Settings/ActivityPrivacySettings.tsx:53
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:94
 msgid "Allow others to be notified of your Visks"
-msgstr ""
+msgstr "Autoriser les autres à être notifiés de vos Visks"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:506
 msgid "Allow people you follow to reply"
@@ -2020,7 +2020,7 @@ msgstr "Autoriser qui vous mentionnez à répondre"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:638
 msgid "Allow quote Visks"
-msgstr ""
+msgstr "Autoriser les citations"
 
 #. placeholder {0}: list.name
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:600
@@ -2029,7 +2029,7 @@ msgstr "Autoriser les membres de {0} à répondre"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:492
 msgid "Allow your Viskers to reply"
-msgstr ""
+msgstr "Autoriser vos Viskers à répondre"
 
 #: src/screens/Settings/AppPasswords.tsx:202
 msgid "Allows access to direct messages"
@@ -2092,7 +2092,7 @@ msgstr "Un e-mail a été envoyé à {0}. Il comprend un code de confirmation qu
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:63
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:65
 msgid "An email was sent about your account"
-msgstr ""
+msgstr "Un e-mail a été envoyé au sujet de votre compte"
 
 #: src/components/Gallery/Storybook.tsx:804
 msgid "An empty gallery takes up no space. A single item behaves like any other, without dragging or arrow key navigation to go anywhere."
@@ -2172,20 +2172,20 @@ msgstr "Une erreur s’est produite. {0}"
 #: src/components/contacts/components/HeroImage.tsx:28
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:79
 msgid "An illustration depicting user avatars flowing from a contact book into the Viskoe app"
-msgstr ""
+msgstr "Illustration montrant des avatars qui passent d’un carnet d’adresses à l’application Viskoe"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:45
 msgid "An illustration of several Viskoe Visks alongside repost, like, and comment icons"
-msgstr ""
+msgstr "Illustration de plusieurs Visks avec les icônes republier, aimer et commenter"
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:111
 msgid "An illustration of the Viskoe app with a paper airplane flying out of it, representing inviting friends"
-msgstr ""
+msgstr "Illustration de l’application Viskoe avec un avion en papier qui en sort, représentant l’invitation d’amis"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:87
 #: src/components/verification/VerifierDialog.tsx:89
 msgid "An illustration showing that Viskoe selects trusted verifiers, and trusted verifiers in turn verify individual user accounts."
-msgstr ""
+msgstr "Illustration montrant que Viskoe choisit des vérificateurs de confiance, qui vérifient à leur tour les comptes des utilisateurs."
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:196
 msgid "An invite link lets people join this group chat without being added directly. You control who can join the chat. You can disable the link at any time."
@@ -2215,7 +2215,7 @@ msgstr "Un problème est survenu, veuillez réessayer."
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:122
 msgid "An mockup of a iPhone showing the Viskoe app open to the profile of a verified user with a blue checkmark next to their display name."
-msgstr ""
+msgstr "Maquette d’un iPhone montrant l’application Viskoe ouverte sur le profil d’un utilisateur vérifié, avec une coche bleue à côté de son nom."
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:154
 #: src/lib/moderation/useModerationCauseDescription.ts:142
@@ -2248,7 +2248,7 @@ msgstr "Annonce"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:39
 msgid "Announcing verification on Viskoe"
-msgstr ""
+msgstr "La vérification arrive sur Viskoe"
 
 #. Placeholder text for a date picker
 #: src/screens/Search/components/AdvancedSearchDialog/ClearableDateField.tsx:43
@@ -2274,7 +2274,7 @@ msgstr "N’importe qui peut rejoindre directement"
 
 #: src/components/WhoCanReply.tsx:83
 msgid "Anyone can reply"
-msgstr ""
+msgstr "Tout le monde peut répondre"
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:156
 #: src/screens/Messages/components/InviteLinkDialog.tsx:157
@@ -2437,7 +2437,7 @@ msgstr "Appliquer la mise à jour venant de ce canal"
 
 #: src/screens/Atmosphere/index.tsx:60
 msgid "Apps"
-msgstr ""
+msgstr "Applications"
 
 #. placeholder {0}: niceDate(i18n, createdAt, 'medium')
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:655
@@ -2447,7 +2447,7 @@ msgstr "Archive datée du {0}"
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:626
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:664
 msgid "Archived Visk"
-msgstr ""
+msgstr "Visk archivé"
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:329
 msgid "Are you really, really sure?"
@@ -2469,7 +2469,7 @@ msgstr "Recherchez-vous des posts en {0}ou {1} ?"
 #. placeholder {0}: link(languages[0])
 #: src/screens/Search/components/DetectedLanguagesAdmonition.tsx:95
 msgid "Are you searching for Visks in {0}?"
-msgstr ""
+msgstr "Cherchez-vous des Visks en {0} ?"
 
 #. placeholder {0}: appPassword.name
 #: src/screens/Settings/AppPasswords.tsx:211
@@ -2513,7 +2513,7 @@ msgstr "Êtes-vous sûr de vouloir retirer votre demande à rejoindre {0} ?"
 
 #: src/view/com/composer/Composer.tsx:1819
 msgid "Are you sure you'd like to discard this Visk?"
-msgstr ""
+msgstr "Voulez-vous vraiment supprimer ce Visk ?"
 
 #: src/components/dialogs/MutedWords.tsx:454
 msgid "Are you sure?"
@@ -2533,15 +2533,15 @@ msgstr "Art"
 
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:44
 msgid "Article"
-msgstr ""
+msgstr "Article"
 
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:44
 msgid "Article by {authorName}"
-msgstr ""
+msgstr "Article de {authorName}"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:142
 msgid "Article options"
-msgstr ""
+msgstr "Options de l’article"
 
 #: src/view/com/composer/labels/LabelsBtn.tsx:163
 msgid "Artistic or non-erotic nudity."
@@ -2555,7 +2555,7 @@ msgstr "Demander aux applis et sites de ne pas afficher mon compte aux personnes
 #: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:32
 #: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:35
 msgid "Ask apps to hide my Visks from algorithmic recommendations"
-msgstr ""
+msgstr "Demander aux applications de ne pas inclure mes Visks dans leurs recommandations algorithmiques"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:621
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:623
@@ -2579,7 +2579,7 @@ msgstr "Atmosphère"
 
 #: src/screens/Atmosphere/components/appCategories.ts:16
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 #: src/screens/Settings/AppIconSettings/useAppIconSets.ts:48
 msgctxt "Name of app icon variant"
@@ -2704,7 +2704,7 @@ msgstr "Veuillez vérifier votre e-mail avant de créer un kit de démarrage."
 
 #: src/lib/hooks/useOpenComposer.tsx:14
 msgid "Before creating a Visk or replying, you must first verify your email."
-msgstr ""
+msgstr "Avant de publier un Visk ou de répondre, vous devez d’abord vérifier votre e-mail."
 
 #: src/screens/Messages/components/RequestButtons.tsx:260
 msgid "Before you can accept this chat request, you must first verify your email."
@@ -2763,17 +2763,17 @@ msgstr "Fonctionnalités bêta activées"
 #: src/screens/Settings/BetaFeaturesSettings.tsx:154
 msgctxt "web"
 msgid "Beta features may be unstable. Some changes may require reloading the app. Some beta features may not work properly with ad blockers or VPNs enabled."
-msgstr ""
+msgstr "Les fonctionnalités bêta peuvent être instables. Certains changements peuvent nécessiter de recharger l’application. Certaines fonctionnalités bêta peuvent mal fonctionner avec un bloqueur de publicités ou un VPN."
 
 #: src/screens/Settings/BetaFeaturesSettings.tsx:159
 msgctxt "native"
 msgid "Beta features may be unstable. Some changes may require restarting the app. Some beta features may not work properly with ad blockers or VPNs enabled."
-msgstr ""
+msgstr "Les fonctionnalités bêta peuvent être instables. Certains changements peuvent nécessiter de redémarrer l’application. Certaines fonctionnalités bêta peuvent mal fonctionner avec un bloqueur de publicités ou un VPN."
 
 #: src/screens/Profile/Header/EditProfileDialog.tsx:468
 #: src/screens/Profile/Header/EditProfileDialog.tsx:475
 msgid "Bio"
-msgstr ""
+msgstr "Bio"
 
 #: src/components/dialogs/BirthDateSettings.tsx:163
 msgid "Birthdate"
@@ -2898,7 +2898,7 @@ msgstr "Blog"
 
 #: src/screens/Atmosphere/components/appCategories.ts:9
 msgid "Blogging"
-msgstr ""
+msgstr "Blogs"
 
 #. Advanced search: Examples of hashtags
 #: src/screens/Search/components/AdvancedSearchDialog/hooks.tsx:17
@@ -3005,11 +3005,11 @@ msgstr "Parcourir le sujet {displayName}"
 
 #: src/components/TrendingTopics.tsx:152
 msgid "Browse Visks about {displayName}"
-msgstr ""
+msgstr "Parcourir les Visks sur {displayName}"
 
 #: src/components/TrendingTopics.tsx:160
 msgid "Browse Visks tagged with {displayName}"
-msgstr ""
+msgstr "Parcourir les Visks avec le tag {displayName}"
 
 #: src/view/com/auth/SplashScreen.web.tsx:160
 msgid "Business"
@@ -3161,7 +3161,7 @@ msgstr "Annuler l’appel"
 
 #: src/components/PostControls/RepostButton.tsx:206
 msgid "Cancel quote Visk"
-msgstr ""
+msgstr "Annuler la citation"
 
 #: src/screens/Deactivated.tsx:148
 msgid "Cancel reactivation and sign out"
@@ -3205,7 +3205,7 @@ msgstr "Carte {0}"
 
 #: src/components/Gallery/Storybook.tsx:418
 msgid "Card {index}"
-msgstr ""
+msgstr "Carte {index}"
 
 #: src/components/Gallery/Storybook.tsx:324
 msgid "Cards and images of different sizes"
@@ -3221,7 +3221,7 @@ msgstr "Cartes de différentes largeurs et hauteurs, une image et une carte plus
 
 #: src/components/Gallery/Storybook.tsx:372
 msgid "Cards stretch to the tallest sibling. Shortening or removing the tall card should let the whole row shrink again."
-msgstr ""
+msgstr "Les cartes s’étirent à la hauteur de la plus grande. Raccourcir ou retirer la grande carte devrait permettre à toute la rangée de se réduire."
 
 #: src/components/Gallery/Storybook.tsx:787
 msgid "Cards that bleed to the container edges"
@@ -3329,7 +3329,7 @@ msgstr "Modification du contenu"
 
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:185
 msgid "Changing your password will sign you out. You’ll need to sign in again with your new password."
-msgstr ""
+msgstr "Changer votre mot de passe vous déconnectera. Vous devrez vous reconnecter avec votre nouveau mot de passe."
 
 #: src/components/OTAChannelNotice.tsx:203
 #: src/components/OTAChannelNotice.tsx:207
@@ -3519,7 +3519,7 @@ msgstr "Choisir cette couleur comme avatar"
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:75
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:135
 msgid "Choose Visk languages"
-msgstr ""
+msgstr "Choisir les langues du Visk"
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:241
 msgid "Choose who can join this group chat and how."
@@ -3555,20 +3555,20 @@ msgstr "Effacer"
 #: src/screens/Search/components/SearchHistory.tsx:150
 msgctxt "action"
 msgid "Clear"
-msgstr ""
+msgstr "Effacer"
 
 #: src/screens/Search/components/SearchHistory.tsx:78
 msgctxt "action"
 msgid "Clear all"
-msgstr ""
+msgstr "Tout effacer"
 
 #: src/screens/Search/components/SearchHistory.tsx:71
 msgid "Clear all recent searches"
-msgstr ""
+msgstr "Effacer toutes les recherches récentes"
 
 #: src/screens/Search/components/SearchHistory.tsx:147
 msgid "Clear all recent searches?"
-msgstr ""
+msgstr "Effacer toutes les recherches récentes ?"
 
 #: src/screens/Settings/Settings.tsx:530
 msgid "Clear all storage data"
@@ -3784,7 +3784,7 @@ msgstr "Ferme la notification de mise à jour du mot de passe"
 
 #: src/view/com/composer/Composer.tsx:1906
 msgid "Closes Visk composer and discards Visk draft"
-msgstr ""
+msgstr "Ferme l’éditeur et supprime le brouillon du Visk"
 
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:286
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:493
@@ -3838,7 +3838,7 @@ msgstr "Compléter le défi"
 #: src/view/com/feeds/ComposerPrompt.tsx:161
 #: src/view/shell/desktop/LeftNav.tsx:653
 msgid "Compose new Visk"
-msgstr ""
+msgstr "Écrire un nouveau Visk"
 
 #: src/screens/PostThread/components/ThreadComposePrompt.tsx:66
 msgid "Compose reply"
@@ -3847,7 +3847,7 @@ msgstr "Rédiger une réponse"
 #. placeholder {0}: MAX_GRAPHEME_LENGTH || 0
 #: src/view/com/composer/Composer.tsx:1781
 msgid "Compose Visks up to {0, plural, other {# characters}} in length"
-msgstr ""
+msgstr "Écrivez des Visks de {0, plural, other {# caractères}} maximum"
 
 #: src/view/com/composer/Composer.tsx:2743
 msgid "Compressing GIF..."
@@ -3962,7 +3962,7 @@ msgstr "Contenu de {authorName}"
 
 #: src/screens/ModerationInbox/components/util/reportedSubjectStatus.ts:27
 msgid "Content deleted"
-msgstr ""
+msgstr "Contenu supprimé"
 
 #: src/screens/Moderation/index.tsx:415
 msgid "Content filters"
@@ -3991,7 +3991,7 @@ msgstr "Contenu restauré"
 
 #: src/screens/ModerationInbox/components/util/reportedSubjectStatus.ts:26
 msgid "Content taken down by moderation"
-msgstr ""
+msgstr "Contenu retiré par la modération"
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/AtmosphereSubjectPreview.tsx:74
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/index.tsx:140
@@ -4130,7 +4130,7 @@ msgstr "Copier le mot de passe d’application"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:173
 msgid "Copy article AT URI"
-msgstr ""
+msgstr "Copier l’URI AT de l’article"
 
 #: src/view/com/profile/ProfileMenu.tsx:560
 #: src/view/com/profile/ProfileMenu.tsx:563
@@ -4155,7 +4155,7 @@ msgstr "Copier le DID"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:177
 msgid "Copy gallery AT URI"
-msgstr ""
+msgstr "Copier l’URI AT de la galerie"
 
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:436
 msgid "Copy host"
@@ -4199,11 +4199,11 @@ msgstr "Copier le lien vers le kit de démarrage"
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:134
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:137
 msgid "Copy link to Visk"
-msgstr ""
+msgstr "Copier le lien du Visk"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:179
 msgid "Copy livestream AT URI"
-msgstr ""
+msgstr "Copier l’URI AT du direct"
 
 #: src/components/dms/MessageContextMenu.tsx:197
 #: src/components/dms/MessageContextMenu.tsx:201
@@ -4212,7 +4212,7 @@ msgstr "Copier le texte du message"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:175
 msgid "Copy publication AT URI"
-msgstr ""
+msgstr "Copier l’URI AT de la publication"
 
 #: src/components/StarterPack/QrCodeDialog.tsx:178
 msgid "Copy QR code"
@@ -4225,12 +4225,12 @@ msgstr "Copier la valeur du registre TXT"
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:206
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:209
 msgid "Copy Visk at:// URI"
-msgstr ""
+msgstr "Copier l’URI at:// du Visk"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:576
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:578
 msgid "Copy Visk text"
-msgstr ""
+msgstr "Copier le texte du Visk"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:41
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:108
@@ -4261,7 +4261,7 @@ msgstr "Impossible de télécharger – veuillez réessayer"
 
 #: src/screens/Messages/components/MessageInputEmbed.tsx:212
 msgid "Could not fetch Visk"
-msgstr ""
+msgstr "Impossible de récupérer le Visk"
 
 #: src/view/com/feeds/MissingFeed.tsx:183
 msgid "Could not find profile"
@@ -4291,17 +4291,17 @@ msgstr "Impossible de partir de la discussion."
 #: src/screens/Atmosphere/ActivityList/index.tsx:118
 #: src/screens/Atmosphere/ActivityTab/index.tsx:63
 msgid "Could not load activity. Please try again."
-msgstr ""
+msgstr "Impossible de charger l’activité. Veuillez réessayer."
 
 #: src/screens/Atmosphere/AppsTab.tsx:81
 #: src/screens/Atmosphere/ExploreTab.tsx:107
 msgid "Could not load Atmosphere content. Please try again."
-msgstr ""
+msgstr "Impossible de charger le contenu de l’Atmosphère. Veuillez réessayer."
 
 #: src/view/com/composer/drafts/DraftsListDialog.tsx:190
 #: src/view/com/composer/drafts/DraftsListDialog.tsx:227
 msgid "Could not load drafts. Please try again."
-msgstr ""
+msgstr "Impossible de charger les brouillons. Veuillez réessayer."
 
 #: src/screens/CustomFeed/index.tsx:72
 msgid "Could not load feed"
@@ -4319,7 +4319,7 @@ msgstr "Impossible de charger le profil"
 
 #: src/screens/Atmosphere/DiscoverTab/index.tsx:74
 msgid "Could not load recommendations. Please try again."
-msgstr ""
+msgstr "Impossible de charger les recommandations. Veuillez réessayer."
 
 #: src/components/dms/ConvoMenu.tsx:212
 msgid "Could not mute chat"
@@ -4327,7 +4327,7 @@ msgstr "Impossible de mettre la discussion en sourdine"
 
 #: src/view/com/composer/drafts/DraftsListDialog.tsx:290
 msgid "Could not refresh drafts. Some may be out of date."
-msgstr ""
+msgstr "Impossible d’actualiser les brouillons. Certains ne sont peut-être pas à jour."
 
 #: src/components/moderation/BlockDialog.tsx:433
 msgid "Could not remove member."
@@ -4368,15 +4368,15 @@ msgstr "Échec du chargement de plus de comptes, veuillez réessayer"
 #: src/features/followingV2/home/GapRow.tsx:58
 #: src/features/followingV2/home/GapRow.tsx:83
 msgid "Couldn’t load more Visks. Try again"
-msgstr ""
+msgstr "Impossible de charger plus de Visks. Réessayez"
 
 #: src/view/com/composer/Composer.tsx:400
 msgid "Couldn’t load the Visk to quote"
-msgstr ""
+msgstr "Impossible de charger le Visk à citer"
 
 #: src/components/ShareDialog/ShareRow.tsx:127
 msgid "Couldn’t open {label}"
-msgstr ""
+msgstr "Impossible d’ouvrir {label}"
 
 #: src/components/Gallery/Storybook.tsx:469
 msgid "Counter"
@@ -4514,7 +4514,7 @@ msgstr "Créer une liste de comptes"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:251
 msgid "Create Visk"
-msgstr ""
+msgstr "Créer un Visk"
 
 #. placeholder {0}: formatDateTime(i18n, appPassword.createdAt, { year: 'numeric', month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', })
 #. placeholder {0}: formatDateTime(i18n, createdAt, { dateStyle: 'long', timeStyle: 'short', })
@@ -4557,11 +4557,11 @@ msgstr "Discussion actuelle"
 
 #: src/screens/ModerationInbox/components/ReportedSubjectStatus.tsx:25
 msgid "Current status:"
-msgstr ""
+msgstr "Statut actuel :"
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:152
 msgid "Current version of Visk"
-msgstr ""
+msgstr "Version actuelle du Visk"
 
 #: src/components/dialogs/ServerInput.tsx:152
 #: src/components/dialogs/ServerInput.tsx:154
@@ -4574,7 +4574,7 @@ msgstr "Paramètres de personnalisation"
 
 #: src/screens/Onboarding/Layout.tsx:126
 msgid "Customizes your Viskoe experience"
-msgstr ""
+msgstr "Personnalise votre expérience Viskoe"
 
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:199
 msgid "Dangerous challenges or activities"
@@ -4724,13 +4724,13 @@ msgstr "Supprimer cette liste ?"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:823
 msgid "Delete this Visk?"
-msgstr ""
+msgstr "Supprimer ce Visk ?"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:810
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:812
 #: src/view/com/composer/Composer.tsx:1793
 msgid "Delete Visk"
-msgstr ""
+msgstr "Supprimer le Visk"
 
 #: src/components/Post/Embed/index.tsx:259
 msgid "Deleted"
@@ -4786,11 +4786,11 @@ msgstr "Détacher la citation"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:860
 msgid "Detach quote Visk?"
-msgstr ""
+msgstr "Détacher la citation ?"
 
 #: src/screens/Atmosphere/components/appCategories.ts:15
 msgid "Dev"
-msgstr ""
+msgstr "Dév"
 
 #: src/screens/Settings/AboutSettings.tsx:159
 msgctxt "toast"
@@ -4813,7 +4813,7 @@ msgstr "L’appareil n’arrive pas à traduire :("
 
 #: src/components/WhoCanReply.tsx:244
 msgid "Dialog: adjust who can interact with this Visk"
-msgstr ""
+msgstr "Fenêtre : choisir qui peut interagir avec ce Visk"
 
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:233
 msgid "Dialog: Set search filters"
@@ -4865,7 +4865,7 @@ msgstr "Désactiver le lien"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:630
 msgid "Disable quote Visks of this Visk"
-msgstr ""
+msgstr "Désactiver les citations de ce Visk"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:467
 msgid "Disable replies entirely"
@@ -4906,7 +4906,7 @@ msgstr "Abandonner le brouillon ?"
 #: src/view/com/composer/Composer.tsx:1586
 #: src/view/com/composer/Composer.tsx:1818
 msgid "Discard Visk?"
-msgstr ""
+msgstr "Abandonner le Visk ?"
 
 #: src/screens/Profile/components/GermButton.tsx:302
 #: src/screens/Profile/components/GermButton.tsx:309
@@ -4915,7 +4915,7 @@ msgstr "Déconnecter de Germ DM"
 
 #: src/screens/Atmosphere/index.tsx:47
 msgid "Discover"
-msgstr ""
+msgstr "Découvrir"
 
 #: src/lib/strings/feed-names.ts:16
 msgctxt "feed-name"
@@ -4939,7 +4939,7 @@ msgstr "Découvrir de nouveaux fils d’actu"
 
 #: src/screens/Atmosphere/components/AtmosphereNux.tsx:94
 msgid "Discover the Atmosphere"
-msgstr ""
+msgstr "Découvrir l’Atmosphère"
 
 #: src/components/Dialog/index.tsx:606
 #: src/features/inviteFriends/components/FollowersPromoBanner.tsx:86
@@ -4960,7 +4960,7 @@ msgstr "Annuler le guide de démarrage"
 
 #: src/screens/Atmosphere/components/AtmosphereNux.tsx:129
 msgid "Dismiss info banner"
-msgstr ""
+msgstr "Fermer la bannière d’information"
 
 #: src/screens/Search/modules/ExploreInterestsCard.tsx:42
 msgid "Dismiss interests"
@@ -5110,7 +5110,7 @@ msgstr "Télécharger les données de profil"
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:321
 msgid "Download Viskoe"
-msgstr ""
+msgstr "Télécharger Viskoe"
 
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:113
 msgid "Doxxing"
@@ -5129,7 +5129,7 @@ msgstr "Déposer pour ajouter des images"
 
 #: src/components/ageAssurance/useAgeAssuranceCopy.ts:20
 msgid "Due to laws in your region, certain features on Viskoe are currently restricted until you're able to verify you're an adult."
-msgstr ""
+msgstr "En raison des lois de votre région, certaines fonctionnalités de Viskoe sont restreintes jusqu’à ce que vous puissiez prouver que vous êtes majeur."
 
 #: src/components/dialogs/MutedWords.tsx:164
 msgid "Duration:"
@@ -5174,7 +5174,7 @@ msgstr "ex. Ces comptes qui ne ratent jamais leur coup."
 #. Example pronouns in the pronouns field
 #: src/screens/Profile/Header/PronounsDialog.tsx:171
 msgid "e.g. they/them"
-msgstr ""
+msgstr "ex. iel/ellui"
 
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:385
 msgid "e.g. Users that repeatedly reply with ads."
@@ -5304,11 +5304,11 @@ msgstr "Modifier le profil"
 #: src/screens/Profile/Header/PronounsDialog.tsx:102
 #: src/screens/Profile/Header/PronounsDialog.tsx:123
 msgid "Edit pronouns"
-msgstr ""
+msgstr "Modifier les pronoms"
 
 #: src/screens/Profile/Header/EditProfileDialog.tsx:509
 msgid "Edit pronouns: {pronouns}"
-msgstr ""
+msgstr "Modifier les pronoms : {pronouns}"
 
 #: src/screens/StarterPack/StarterPackScreen.tsx:613
 msgid "Edit Starter Pack"
@@ -5326,7 +5326,7 @@ msgstr "Modifier la liste de comptes"
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:113
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:262
 msgid "Edit Visk interaction settings"
-msgstr ""
+msgstr "Modifier les paramètres d’interaction du Visk"
 
 #: src/components/WhoCanReply.tsx:119
 msgid "Edit who can reply"
@@ -5390,14 +5390,14 @@ msgstr "Code HTML à intégrer"
 
 #: src/components/dialogs/Embed.tsx:114
 msgid "Embed this Visk in your website. Simply copy the following snippet and paste it into the HTML code of your website."
-msgstr ""
+msgstr "Intégrez ce Visk à votre site web. Copiez simplement le code suivant et collez-le dans le code HTML de votre site."
 
 #: src/components/dialogs/Embed.tsx:106
 #: src/components/dialogs/Embed.tsx:110
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:169
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:174
 msgid "Embed Visk"
-msgstr ""
+msgstr "Intégrer le Visk"
 
 #: src/components/Post/Embed/VideoEmbed/VideoEmbedInner/VideoEmbedInnerWeb.tsx:81
 msgid "Embedded video player"
@@ -5460,7 +5460,7 @@ msgstr "Activer les alertes (notifs push)"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:631
 msgid "Enable quote Visks of this Visk"
-msgstr ""
+msgstr "Activer les citations de ce Visk"
 
 #: src/components/dialogs/EmbedConsent.tsx:90
 msgid "Enable this source only"
@@ -5495,7 +5495,7 @@ msgstr "Fin du fil d’actu"
 #. Badge on a livestream thumbnail after the stream has ended. Keep it very short.
 #: src/screens/Atmosphere/ActivityTab/components/LivestreamCard.tsx:168
 msgid "ENDED"
-msgstr ""
+msgstr "TERMINÉ"
 
 #: src/view/com/composer/videos/SubtitleDialog.tsx:182
 msgid "Ensure you have selected a language for each caption file."
@@ -5530,7 +5530,7 @@ msgstr "Entrez le code à 6 chiffres envoyé à {prettyNumber}"
 
 #: src/screens/Login/LoginForm.tsx:437
 msgid "Enter the code from your email or authenticator app"
-msgstr ""
+msgstr "Entrez le code reçu par e-mail ou dans votre application d’authentification"
 
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:382
 msgid "Enter the domain you want to use"
@@ -5542,7 +5542,7 @@ msgstr "Saisissez l’e-mail que vous avez utilisé pour créer votre compte. No
 
 #: src/screens/Login/LoginForm.tsx:440
 msgid "Enter the sign in code from your email or authenticator app."
-msgstr ""
+msgstr "Entrez le code de connexion reçu par e-mail ou dans votre application d’authentification."
 
 #: src/screens/Login/LoginForm.tsx:333
 msgid "Enter the username or email address you used when you created your account"
@@ -5576,7 +5576,7 @@ msgstr "Divertissement"
 
 #: src/components/Gallery/Storybook.tsx:401
 msgid "Equal-height cards"
-msgstr ""
+msgstr "Cartes de même hauteur"
 
 #: src/view/com/composer/Composer.tsx:2763
 #: src/view/com/util/error/ErrorScreen.tsx:40
@@ -5593,7 +5593,7 @@ msgstr "Erreur lors du chargement des préférences"
 
 #: src/screens/PostThread/components/ThreadError.tsx:27
 msgid "Error loading Visk"
-msgstr ""
+msgstr "Erreur de chargement du Visk"
 
 #: src/view/com/feeds/MissingFeed.tsx:201
 msgid "Error message"
@@ -5614,7 +5614,7 @@ msgstr "Erreur : {error}"
 
 #: src/screens/Atmosphere/components/appCategories.ts:17
 msgid "Events"
-msgstr ""
+msgstr "Événements"
 
 #: src/components/WhoCanReply.tsx:84
 msgid "Everybody can reply"
@@ -5622,7 +5622,7 @@ msgstr "Tout le monde peut répondre"
 
 #: src/components/WhoCanReply.tsx:301
 msgid "Everybody can reply to this Visk."
-msgstr ""
+msgstr "Tout le monde peut répondre à ce Visk."
 
 #: src/screens/Settings/NotificationSettings/components/PreferenceControls.tsx:170
 #: src/screens/Settings/NotificationSettings/components/PreferenceControls.tsx:173
@@ -5682,11 +5682,11 @@ msgstr "Développer la liste des comptes"
 
 #: src/view/com/composer/ComposerReplyTo.tsx:101
 msgid "Expand or collapse the full Visk you are replying to"
-msgstr ""
+msgstr "Afficher ou masquer le Visk complet auquel vous répondez"
 
 #: src/components/Post/ShowMoreTextButton.tsx:40
 msgid "Expand Visk text"
-msgstr ""
+msgstr "Afficher tout le texte du Visk"
 
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:304
 msgid "Expands list of users"
@@ -5694,7 +5694,7 @@ msgstr "Développe la liste des comptes"
 
 #: src/screens/VideoFeed/index.tsx:1178
 msgid "Expands or collapses Visk text"
-msgstr ""
+msgstr "Affiche ou masque le texte du Visk"
 
 #: src/lib/api/index.ts:504
 msgid "Expected uri to resolve to a record"
@@ -5858,7 +5858,7 @@ msgstr "Échec de la suppression du kit de démarrage"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:223
 msgid "Failed to delete Visk, please try again"
-msgstr ""
+msgstr "Échec de la suppression du Visk, veuillez réessayer"
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:130
 msgid "Failed to disable invite link"
@@ -5984,7 +5984,7 @@ msgstr "Échec de la mise en sourdine de la discussion de groupe"
 
 #: src/state/queries/pinned-post.ts:107
 msgid "Failed to pin Visk"
-msgstr ""
+msgstr "Échec de l’épinglage du Visk"
 
 #. placeholder {0}: e?.message
 #: src/screens/Profile/components/GermButton.tsx:203
@@ -6140,25 +6140,25 @@ msgstr "Fausses infos concernant des élections"
 #: src/screens/Atmosphere/components/FeaturedApps.tsx:28
 #: src/screens/Atmosphere/components/FeaturedApps.tsx:38
 msgid "Featured apps"
-msgstr ""
+msgstr "Applications à la une"
 
 #: src/screens/Atmosphere/components/FeaturedArticles.tsx:36
 msgid "Featured articles"
-msgstr ""
+msgstr "Articles à la une"
 
 #: src/screens/Atmosphere/components/FeaturedLivestreams.tsx:26
 #: src/screens/Atmosphere/components/FeaturedLivestreams.tsx:29
 msgid "Featured livestreams"
-msgstr ""
+msgstr "Directs à la une"
 
 #: src/screens/Atmosphere/components/FeaturedPhotos.tsx:33
 #: src/screens/Atmosphere/components/FeaturedPhotos.tsx:36
 msgid "Featured photos"
-msgstr ""
+msgstr "Photos à la une"
 
 #: src/screens/Atmosphere/components/FeaturedPublications.tsx:26
 msgid "Featured publications"
-msgstr ""
+msgstr "Publications à la une"
 
 #: src/Navigation.tsx:344
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/FeedSubjectPreview.tsx:51
@@ -6206,7 +6206,7 @@ msgstr "Menu du fil d’actu"
 #. Name for a feature flag
 #: src/analytics/features/index.ts:150
 msgid "Feed rendering improvements"
-msgstr ""
+msgstr "Amélioration de l’affichage des fils"
 
 #: src/components/StarterPack/Wizard/WizardListCard.tsx:58
 msgid "Feed toggle"
@@ -6251,7 +6251,7 @@ msgstr "Fils d’actu ✨"
 #. Description of a feature flag (Feed rendering improvements)
 #: src/analytics/features/index.ts:156
 msgid "Feeds and lists keep only nearby posts in the page, so performance stays steady however far you scroll."
-msgstr ""
+msgstr "Les fils et les listes ne gardent que les messages proches dans la page, pour que tout reste fluide, peu importe jusqu’où vous faites défiler."
 
 #: src/screens/SavedFeeds.tsx:227
 #: src/screens/SavedFeeds.tsx:398
@@ -6323,7 +6323,7 @@ msgstr "Enfin !"
 
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:156
 msgid "Finally! Keep track of Visks that matter to you. Save them to revisit anytime."
-msgstr ""
+msgstr "Enfin ! Gardez les Visks qui comptent pour vous. Enregistrez-les pour y revenir à tout moment."
 
 #: src/lib/interests.ts:60
 msgid "Finance"
@@ -6378,7 +6378,7 @@ msgstr "Retrouvez des amis pour commencer à recevoir des notifications !"
 
 #: src/screens/Search/Shell.tsx:790
 msgid "Find Visks, users, and feeds on Viskoe"
-msgstr ""
+msgstr "Trouvez des Visks, des utilisateurs et des fils sur Viskoe"
 
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:98
 msgid "Find your friends"
@@ -6387,7 +6387,7 @@ msgstr "Retrouver vos amis"
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:46
 #: src/screens/Settings/FindContactsSettings.tsx:139
 msgid "Find your friends on Viskoe by verifying your phone number and matching with your contacts. We protect your information and you control what happens next. <0>Learn more</0>"
-msgstr ""
+msgstr "Retrouvez vos amis sur Viskoe en vérifiant votre numéro de téléphone et en le comparant à vos contacts. Nous protégeons vos informations et vous gardez le contrôle. <0>En savoir plus</0>"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:31
 msgid "Find your people"
@@ -6594,7 +6594,7 @@ msgstr "Préférences du fil Abonnements"
 #: src/screens/Notifications/index.tsx:133
 msgctxt "notifications tab"
 msgid "Follows"
-msgstr ""
+msgstr "Abonnements"
 
 #: src/components/Pills.tsx:215
 #: src/screens/Profile/Header/Handle.tsx:39
@@ -6662,7 +6662,7 @@ msgstr "Mot de passe oublié ?"
 #. This is alt text for a marketing image which transcribes English text that appears in the image
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:147
 msgid "Four message bubbles representing a group chat. First message: \"Did you hear the news? Viskoe has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
-msgstr ""
+msgstr "Quatre bulles de discussion représentant une conversation de groupe. Premier message : « Tu as entendu la nouvelle ? Viskoe a maintenant des discussions de groupe ! » Deuxième message : « Non, sérieux ? » Troisième message : « Waouh, 50 personnes dans une seule discussion ! » Quatrième message : « Et on peut aussi envoyer des liens d’invitation ! »"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:22
 msgid "Free your feed"
@@ -6693,7 +6693,7 @@ msgstr "De ces comptes"
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:66
 msgid "Further violations of our Community Guidelines could lead to permanent suspension."
-msgstr ""
+msgstr "D’autres infractions à nos règles de la communauté peuvent entraîner une suspension définitive."
 
 #: src/components/Gallery/Storybook.tsx:43
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:48
@@ -6702,7 +6702,7 @@ msgstr "Galerie"
 
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:48
 msgid "Gallery by {authorName}"
-msgstr ""
+msgstr "Galerie de {authorName}"
 
 #: src/components/Gallery/Storybook.tsx:487
 msgid "Gallery text field"
@@ -6714,7 +6714,7 @@ msgstr "Galerie avec un élément"
 
 #: src/screens/Atmosphere/components/appCategories.ts:12
 msgid "Games"
-msgstr ""
+msgstr "Jeux"
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:335
 msgid "Generate a Starter Pack"
@@ -6774,7 +6774,7 @@ msgstr "Notifier quand des comptes aiment vos reposts."
 
 #: src/screens/Settings/NotificationSettings/index.tsx:319
 msgid "Get notifications when people like your Visks."
-msgstr ""
+msgstr "Recevez une notification quand on aime vos Visks."
 
 #: src/screens/Settings/NotificationSettings/index.tsx:343
 msgid "Get notifications when people mention you."
@@ -6782,11 +6782,11 @@ msgstr "Notifier quand des comptes vous mentionnent."
 
 #: src/screens/Settings/NotificationSettings/index.tsx:351
 msgid "Get notifications when people quote your Visks."
-msgstr ""
+msgstr "Recevez une notification quand on cite vos Visks."
 
 #: src/screens/Settings/NotificationSettings/index.tsx:335
 msgid "Get notifications when people reply to your Visks."
-msgstr ""
+msgstr "Recevez une notification quand on répond à vos Visks."
 
 #: src/screens/Settings/NotificationSettings/index.tsx:378
 msgid "Get notifications when people repost your reposts."
@@ -6794,7 +6794,7 @@ msgstr "Notifier quand des comptes repostent vos reposts."
 
 #: src/screens/Settings/NotificationSettings/index.tsx:360
 msgid "Get notifications when people repost your Visks."
-msgstr ""
+msgstr "Recevez une notification quand on republie vos Visks."
 
 #: src/screens/Settings/NotificationSettings/components/ChatNotificationDialogs.tsx:33
 msgid "Get notifications when people send you message requests."
@@ -6812,11 +6812,11 @@ msgstr "Recevoir des notifications quand des sanctions sont prises vous concerna
 #: src/components/activity-notifications/SubscribeProfileButton.tsx:89
 #: src/components/activity-notifications/SubscribeProfileButton.tsx:90
 msgid "Get notified about new Visks"
-msgstr ""
+msgstr "Être notifié des nouveaux Visks"
 
 #: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:106
 msgid "Get notified about Visks and replies from accounts you choose."
-msgstr ""
+msgstr "Soyez notifié des Visks et réponses des comptes que vous choisissez."
 
 #: src/screens/ModerationInbox/Settings.tsx:63
 msgctxt "moderation-inbox-setting"
@@ -6825,7 +6825,7 @@ msgstr "Recevoir des notifications quand vos signalements sont traités."
 
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:223
 msgid "Get notified of new Visks from {name}"
-msgstr ""
+msgstr "Être notifié des nouveaux Visks de {name}"
 
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:230
 msgid "Get notified of this account’s activity"
@@ -6833,7 +6833,7 @@ msgstr "Recevoir des notifications pour l’activité de ce compte"
 
 #: src/components/activity-notifications/SubscribeProfileButton.tsx:84
 msgid "Get notified when {name} Visks"
-msgstr ""
+msgstr "Être notifié quand {name} publie un Visk"
 
 #: src/screens/ModerationInbox/Settings.tsx:93
 msgctxt "moderation-inbox-setting"
@@ -6842,7 +6842,7 @@ msgstr "Recevoir des notifications quand une étiquette est ajoutée à votre co
 
 #: src/components/dialogs/nuxs/ActivitySubscriptions.tsx:139
 msgid "Get notified when someone Visks"
-msgstr ""
+msgstr "Être notifié quand quelqu’un publie un Visk"
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:71
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:81
@@ -7171,11 +7171,11 @@ msgstr "Un souci ?"
 #. Suggested pronouns in Edit Profile. Keep the “subject/object” shape if your language has one: picking several suggestions combines the part before the slash, e.g. “he/they”.
 #: src/screens/Profile/Header/PronounsDialog.tsx:35
 msgid "he/him"
-msgstr ""
+msgstr "il/lui"
 
 #: src/components/contacts/screens/PhoneInput.tsx:290
 msgid "Held by Viskoe for 7 days to prevent abuse, then deleted"
-msgstr ""
+msgstr "Conservé par Viskoe pendant 7 jours pour éviter les abus, puis supprimé"
 
 #: src/screens/Settings/Settings.tsx:277
 #: src/screens/Settings/Settings.tsx:281
@@ -7278,7 +7278,7 @@ msgstr "Cacher cette réponse ?"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:831
 msgid "Hide this Visk?"
-msgstr ""
+msgstr "Masquer ce Visk ?"
 
 #: src/components/Post/Translated/index.tsx:213
 #: src/components/Post/Translated/index.tsx:347
@@ -7303,7 +7303,7 @@ msgstr "Masquer les badges de vérification"
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:674
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:677
 msgid "Hide Visk for me"
-msgstr ""
+msgstr "Masquer le Visk pour moi"
 
 #: src/components/moderation/ContentHider.tsx:159
 #: src/components/moderation/PostHider.tsx:91
@@ -7316,7 +7316,7 @@ msgstr "Masque la bannière promo d’invitation d’amis"
 
 #: src/screens/Atmosphere/components/AtmosphereNux.tsx:130
 msgid "Hides this banner permanently"
-msgstr ""
+msgstr "Masque cette bannière définitivement"
 
 #: src/components/dialogs/BirthDateSettings.tsx:76
 msgid "Hmm, it looks like you're signed in with an <0>App Password</0>. To set your birthdate, you'll need to sign in with your main account password, or ask whomever controls this account to do so."
@@ -7388,7 +7388,7 @@ msgstr "Hébergeur : {0}"
 
 #: src/screens/Login/LoginForm.tsx:595
 msgid "Hosting provider: Viskoe"
-msgstr ""
+msgstr "Hébergeur : Viskoe"
 
 #: src/components/contacts/components/InviteInfo.tsx:54
 msgid "How it works:"
@@ -7409,7 +7409,7 @@ msgstr "Trafic d’êtres humains"
 
 #: src/components/contacts/screens/GetContacts.tsx:269
 msgid "I consent to Viskoe using my contacts for mutual friend discovery and to retain hashed data for matching until I opt out."
-msgstr ""
+msgstr "J’accepte que Viskoe utilise mes contacts pour trouver des amis en commun et conserve des données chiffrées pour la correspondance jusqu’à ce que je m’y oppose."
 
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:142
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:145
@@ -7464,7 +7464,7 @@ msgstr "Si vous avez besoin de mettre à jour votre adresse e-mail, <0>cliquez i
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:824
 msgid "If you remove this Visk, you won't be able to recover it."
-msgstr ""
+msgstr "Si vous supprimez ce Visk, vous ne pourrez pas le récupérer."
 
 #: src/components/dialogs/EmailDialog/screens/Update.tsx:206
 msgid "If you update your email address, email 2FA will be disabled."
@@ -7599,16 +7599,16 @@ msgstr "en réponse à <0>{subject}</0> : {previewNode}"
 
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:168
 msgid "in reply to a blocked Visk"
-msgstr ""
+msgstr "en réponse à un Visk bloqué"
 
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:173
 msgid "in reply to a deleted Visk"
-msgstr ""
+msgstr "en réponse à un Visk supprimé"
 
 #. In a notification about a mention or quote, the post is a reply to the viewer’s own post. Followed by a preview of that post
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:260
 msgid "in reply to you: {previewNode}"
-msgstr ""
+msgstr "en réponse à vous : {previewNode}"
 
 #: src/screens/Settings/NotificationSettings/components/SettingPreview.tsx:30
 msgid "In-app"
@@ -7660,7 +7660,7 @@ msgstr "Inclure"
 #. placeholder {0}: filter.mode === 'exclude' ? l({message: 'Exclude', comment: 'Advanced search filter'}) : l({message: 'Include', comment: 'Advanced search filter'})
 #: src/screens/Search/components/AdvancedSearchDialog/FilterBlock.tsx:44
 msgid "Include or exclude matching Visks (currently: {0})"
-msgstr ""
+msgstr "Inclure ou exclure les Visks correspondants (actuellement : {0})"
 
 #. Advanced search filter
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:305
@@ -7679,7 +7679,7 @@ msgstr "Inclure la position dans la vidéo ({videoTimestamp})"
 
 #: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:32
 msgid "Include Visks and/or replies (currently: {currentLabel})"
-msgstr ""
+msgstr "Inclure les Visks et/ou les réponses (actuellement : {currentLabel})"
 
 #: src/screens/Login/LoginForm.tsx:160
 msgid "Incorrect username or password"
@@ -7735,7 +7735,7 @@ msgstr "Et voici les discussions de groupe"
 
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:38
 msgid "Introducing saved Visks AKA bookmarks"
-msgstr ""
+msgstr "Voici les Visks enregistrés, autrement dit les signets"
 
 #: src/screens/Login/LoginForm.tsx:151
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:80
@@ -7779,7 +7779,7 @@ msgstr "Inviter"
 
 #: src/components/contacts/screens/ViewMatches.tsx:575
 msgid "Invite {name} to join Viskoe"
-msgstr ""
+msgstr "Inviter {name} à rejoindre Viskoe"
 
 #: src/screens/Signup/StepInfo/index.tsx:207
 msgid "Invite code"
@@ -7909,7 +7909,7 @@ msgstr "Participez à la conversation"
 #: src/screens/StarterPack/StarterPackScreen.tsx:468
 #: src/screens/StarterPack/StarterPackScreen.tsx:478
 msgid "Join Viskoe"
-msgstr ""
+msgstr "Rejoindre Viskoe"
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/AccountSubjectPreview.tsx:61
 msgid "Joined {createdAt}"
@@ -7976,7 +7976,7 @@ msgstr "Étiquettes ajoutées"
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:78
 msgid "Labels applied to this Visk"
-msgstr ""
+msgstr "Étiquettes appliquées à ce Visk"
 
 #: src/screens/Profile/Sections/Labels.tsx:195
 msgid "Labels are annotations on users and content. They can be used to hide, warn, and categorize the network."
@@ -8028,7 +8028,7 @@ msgstr "Dernier"
 #: src/screens/Atmosphere/components/AtmosphereNux.tsx:112
 #: src/screens/Atmosphere/components/AtmosphereNux.tsx:124
 msgid "Learn more"
-msgstr ""
+msgstr "En savoir plus"
 
 #: src/components/verification/VerificationsDialog.tsx:169
 #: src/components/verification/VerifierDialog.tsx:136
@@ -8091,16 +8091,16 @@ msgstr "En savoir plus sur cet avertissement"
 #: src/components/verification/VerifierDialog.tsx:122
 msgctxt "english-only-resource"
 msgid "Learn more about verification on Viskoe"
-msgstr ""
+msgstr "En savoir plus sur la vérification sur Viskoe"
 
 #: src/view/com/auth/SplashScreen.web.tsx:158
 msgid "Learn more about Viskoe"
-msgstr ""
+msgstr "En savoir plus sur Viskoe"
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:129
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:131
 msgid "Learn more about what is public on Viskoe."
-msgstr ""
+msgstr "En savoir plus sur ce qui est public sur Viskoe."
 
 #: src/screens/Profile/components/GermButton.tsx:251
 msgid "Learn more about your Germ DM link"
@@ -8168,7 +8168,7 @@ msgstr "Partir de cette discussion la verrouillera définitivement et vous ne po
 #: src/components/dialogs/LinkWarning.tsx:83
 #: src/components/dialogs/LinkWarning.tsx:91
 msgid "Leaving Viskoe"
-msgstr ""
+msgstr "Vous quittez Viskoe"
 
 #: src/components/moderation/BlockDialog.tsx:396
 msgid "Left group chat."
@@ -8214,12 +8214,12 @@ msgstr "Aimer ({0, plural, one {# ont aimé} other {# ont aimé}})"
 
 #: src/components/ProgressGuide/List.tsx:108
 msgid "Like 10 Visks"
-msgstr ""
+msgstr "Aimer 10 Visks"
 
 #: src/state/shell/progress-guide.tsx:215
 #: src/state/shell/progress-guide.tsx:220
 msgid "Like 10 Visks to train the Discover feed"
-msgstr ""
+msgstr "Aimez 10 Visks pour personnaliser le fil Découvrir"
 
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:595
 msgid "Like this feed"
@@ -8287,7 +8287,7 @@ msgstr "« J’aime » de vos reposts"
 
 #: src/screens/PostThread/components/LikesStat.tsx:31
 msgid "Likes on this Visk"
-msgstr ""
+msgstr "J’aime sur ce Visk"
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:96
 msgid "Limited profile"
@@ -8309,7 +8309,7 @@ msgstr "Lien copié"
 
 #: src/components/ShareDialog/ShareRow.tsx:130
 msgid "Link copied – paste it in {label}"
-msgstr ""
+msgstr "Lien copié – collez-le dans {label}"
 
 #: src/components/Lightbox/Lightbox.web.tsx:306
 msgid "Link copied to clipboard"
@@ -8458,7 +8458,7 @@ msgstr "Listes qui bloquent ce compte :"
 
 #: src/screens/Atmosphere/components/LivestreamCard.tsx:144
 msgid "Live"
-msgstr ""
+msgstr "En direct"
 
 #. Badge on a livestream thumbnail while it is streaming. Keep it very short.
 #. Live status indicator on avatar. Should be extremely short, not much space for more than 4 characters
@@ -8514,7 +8514,7 @@ msgstr "Diffusion en direct par {authorName}"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:163
 msgid "Livestream options"
-msgstr ""
+msgstr "Options du direct"
 
 #: src/screens/Search/Explore.tsx:84
 msgid "Load more"
@@ -8542,7 +8542,7 @@ msgstr "Charger de nouveaux posts d’abonnements"
 #: src/screens/ProfileList/FeedSection.tsx:113
 #: src/view/com/feeds/FeedPage.tsx:180
 msgid "Load new Visks"
-msgstr ""
+msgstr "Charger les nouveaux Visks"
 
 #: src/screens/ModerationInbox/Notice.tsx:168
 #: src/screens/ModerationInbox/Notice.tsx:177
@@ -8552,7 +8552,7 @@ msgstr "Charger des mesures plus anciennes"
 #: src/screens/Atmosphere/AppsTab.tsx:100
 #: src/screens/Atmosphere/ExploreTab.tsx:126
 msgid "Loading Atmosphere content"
-msgstr ""
+msgstr "Chargement du contenu de l’Atmosphère"
 
 #: src/screens/Messages/components/MessageComposer.tsx:309
 msgctxt "placeholder"
@@ -8565,7 +8565,7 @@ msgstr "Chargement des listes…"
 
 #: src/features/followingV2/home/GapRow.tsx:56
 msgid "Loading more Visks"
-msgstr ""
+msgstr "Chargement d’autres Visks"
 
 #: src/screens/ModerationInbox/Settings.tsx:164
 msgid "Loading notification settings"
@@ -8573,11 +8573,11 @@ msgstr "Chargement des paramètres de notification"
 
 #: src/screens/Atmosphere/DiscoverTab/index.tsx:113
 msgid "Loading recommendations"
-msgstr ""
+msgstr "Chargement des recommandations"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:275
 msgid "Loading Visk interaction settings..."
-msgstr ""
+msgstr "Chargement des paramètres d’interaction du Visk..."
 
 #: src/view/com/composer/text-input/mobile/Autocomplete.tsx:60
 msgid "Loading..."
@@ -8589,7 +8589,7 @@ msgstr "Charge plus de personnes dans cette liste"
 
 #: src/features/followingV2/home/GapRow.tsx:61
 msgid "Loads the Visks missing between here and the Visks below"
-msgstr ""
+msgstr "Charge les Visks manquants entre ici et les Visks ci-dessous"
 
 #: src/screens/Messages/ConversationSettings/index.tsx:575
 msgid "Lock"
@@ -8803,11 +8803,11 @@ msgstr "Les membres pourront continuer à lire l’historique de la discussion m
 
 #: src/components/dms/getAddGroupMembersErrorMessage.ts:12
 msgid "Members could not be added because one of the selected accounts has blocked you."
-msgstr ""
+msgstr "Impossible d’ajouter les membres : l’un des comptes sélectionnés vous a bloqué."
 
 #: src/components/dms/getAddGroupMembersErrorMessage.ts:10
 msgid "Members could not be added because you have blocked one of the selected accounts."
-msgstr ""
+msgstr "Impossible d’ajouter les membres : vous avez bloqué l’un des comptes sélectionnés."
 
 #: src/components/WhoCanReply.tsx:342
 msgid "mentioned users"
@@ -9008,7 +9008,7 @@ msgstr "La modération a choisi d’ajouter un avertissement général sur le co
 #. Share menu item that opens the system share sheet with every other way to share
 #: src/components/ShareDialog/ShareSheet.tsx:182
 msgid "More"
-msgstr ""
+msgstr "Plus"
 
 #: src/view/shell/desktop/Feeds.tsx:108
 #: src/view/shell/desktop/Feeds.tsx:155
@@ -9029,7 +9029,7 @@ msgstr "Plus d’options"
 
 #: src/components/ShareDialog/ShareSheet.tsx:187
 msgid "More ways to share"
-msgstr ""
+msgstr "Autres façons de partager"
 
 #: src/features/profileLinks/components/ProfileLinksEditor.tsx:64
 msgid "Move earlier"
@@ -9122,7 +9122,7 @@ msgstr "Masquer ce mot dans les mots-clés uniquement"
 
 #: src/components/dialogs/MutedWords.tsx:269
 msgid "Mute this word in Visk text and tags"
-msgstr ""
+msgstr "Masquer ce mot dans le texte et les tags des Visks"
 
 #: src/components/dialogs/MutedWords.tsx:181
 msgid "Mute this word until you unmute it"
@@ -9157,7 +9157,7 @@ msgstr "Comptes masqués"
 
 #: src/view/screens/ModerationMutedAccounts.tsx:191
 msgid "Muted accounts have their Visks removed from your feed and from your notifications. Mutes are completely private."
-msgstr ""
+msgstr "Les Visks des comptes masqués sont retirés de votre fil et de vos notifications. Le masquage est entièrement privé."
 
 #. placeholder {0}: cause.source.list.name
 #: src/lib/moderation/useModerationCauseDescription.ts:90
@@ -9170,7 +9170,7 @@ msgstr "Mots et mots-clés masqués"
 
 #: src/screens/ProfileList/components/SubscribeMenu.tsx:106
 msgid "Muting is private. Muted accounts can interact with you, but you will not see their Visks or receive notifications from them."
-msgstr ""
+msgstr "Le masquage est privé. Les comptes masqués peuvent interagir avec vous, mais vous ne verrez pas leurs Visks et ne recevrez pas leurs notifications."
 
 #: src/components/moderation/BlockDialog.tsx:174
 #: src/components/moderation/BlockDialog.tsx:325
@@ -9377,7 +9377,7 @@ msgstr "Nouveau kit de démarrage"
 
 #: src/screens/Login/LoginForm.tsx:546
 msgid "New to Viskoe? <0>Sign up</0>"
-msgstr ""
+msgstr "Nouveau sur Viskoe ? <0>Inscrivez-vous</0>"
 
 #: src/components/dialogs/NewskieDialog/index.tsx:100
 msgid "New user info dialog"
@@ -9389,30 +9389,30 @@ msgstr "Dialogue d’information sur un nouveau compte"
 #: src/view/screens/Feeds.tsx:546
 #: src/view/screens/Profile.tsx:660
 msgid "New Visk"
-msgstr ""
+msgstr "Nouveau Visk"
 
 #: src/view/shell/desktop/LeftNav.tsx:661
 msgctxt "action"
 msgid "New Visk"
-msgstr ""
+msgstr "Nouveau Visk"
 
 #: src/lib/hooks/useNotificationHandler.ts:194
 #: src/screens/Settings/NotificationSettings/index.tsx:173
 #: src/screens/Settings/NotificationSettings/index.tsx:326
 msgid "New Viskers"
-msgstr ""
+msgstr "Nouveaux Viskers"
 
 #: src/components/NewPostsPill/index.tsx:236
 msgid "New Visks"
-msgstr ""
+msgstr "Nouveaux Visks"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:559
 msgid "New Visks from {name} and {others, plural, one {# other} other {# others}}"
-msgstr ""
+msgstr "Nouveaux Visks de {name} et {others, plural, one {# autre personne} other {# autres personnes}}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:557
 msgid "New Visks from {name} and {secondName}"
-msgstr ""
+msgstr "Nouveaux Visks de {name} et {secondName}"
 
 #: src/screens/PostThread/components/HeaderDropdown.tsx:95
 #: src/screens/PostThread/components/HeaderDropdown.tsx:100
@@ -9470,11 +9470,11 @@ msgstr "Aucune mesure correspondant à ce filtre"
 
 #: src/screens/Atmosphere/ActivityTab/index.tsx:110
 msgid "No activity yet."
-msgstr ""
+msgstr "Aucune activité pour l’instant."
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:42
 msgid "No ads, no invasive tracking, no engagement traps. Viskoe respects your time and attention."
-msgstr ""
+msgstr "Pas de publicité, pas de pistage intrusif, pas de pièges à engagement. Viskoe respecte votre temps et votre attention."
 
 #: src/screens/Settings/AppPasswords.tsx:109
 msgid "No app passwords yet"
@@ -9482,7 +9482,7 @@ msgstr "Aucun mot de passe d’application"
 
 #: src/screens/Atmosphere/AppsTab.tsx:168
 msgid "No apps in this category yet."
-msgstr ""
+msgstr "Aucune application dans cette catégorie pour l’instant."
 
 #: src/screens/Search/components/AdvancedSearchDialog/FromDropdown.tsx:22
 #: src/screens/Search/components/AdvancedSearchDialog/FromDropdown.tsx:30
@@ -9495,7 +9495,7 @@ msgstr "Pas de fonctionnalité bêta pour le moment."
 
 #: src/components/ShareDialog/RecentChats.tsx:330
 msgid "No chats yet"
-msgstr ""
+msgstr "Aucune discussion pour l’instant"
 
 #: src/components/contacts/screens/ViewMatches.tsx:689
 msgid "No contacts found"
@@ -9587,7 +9587,7 @@ msgstr "Libérez-vous des algorithmes toxiques pleins de contenus nuisibles. Opt
 #. Shown only in the rare case where we cannot fully populate the replies feed for a user. "Activity" means posts, replies, reposts, etc. This variant appears after some posts or replies have been shown.
 #: src/components/feeds/RepliesFeedLimited.tsx:15
 msgid "No more posts or replies found in recent activity. Older posts are unavailable at this time."
-msgstr ""
+msgstr "Aucun autre message ou réponse dans l’activité récente. Les messages plus anciens ne sont pas disponibles pour le moment."
 
 #: src/components/contacts/screens/ViewMatches.tsx:571
 msgid "No name"
@@ -9621,7 +9621,7 @@ msgstr "Personne"
 
 #: src/components/WhoCanReply.tsx:325
 msgid "No one but the author can quote this Visk."
-msgstr ""
+msgstr "Seul l’auteur peut citer ce Visk."
 
 #: src/screens/Messages/components/ChatLocked.tsx:84
 msgid "No one can send messages"
@@ -9638,7 +9638,7 @@ msgstr "Aucun post ici pour l’instant. Tapez sur l’icône de {bell} cloche s
 #. Shown only in the rare case where we cannot fully populate the replies feed for a user. "Activity" means posts, replies, reposts, etc. This variant appears when no posts or replies could be shown.
 #: src/components/feeds/RepliesFeedLimited.tsx:21
 msgid "No posts or replies found in recent activity. Older posts are unavailable at this time."
-msgstr ""
+msgstr "Aucun message ou réponse dans l’activité récente. Les messages plus anciens ne sont pas disponibles pour le moment."
 
 #: src/view/com/post-thread/PostQuotes.tsx:140
 msgid "No quotes yet"
@@ -9651,7 +9651,7 @@ msgstr "Pas de GIFs récents pour l’instant. Choisissez-en un pour le voir ici
 
 #: src/screens/Atmosphere/DiscoverTab/index.tsx:189
 msgid "No recommendations right now. Check back soon."
-msgstr ""
+msgstr "Aucune recommandation pour le moment. Revenez bientôt."
 
 #: src/screens/Notifications/components/PageList.tsx:631
 msgid "No replies to show yet"
@@ -9713,7 +9713,7 @@ msgstr "Aucun résultat."
 
 #: src/components/WelcomeModal.tsx:148
 msgid "No shouting required."
-msgstr ""
+msgstr "Pas besoin de crier."
 
 #: src/view/screens/Profile.tsx:624
 msgid "No Starter Packs yet"
@@ -9730,33 +9730,33 @@ msgstr "Aucune traduction reçue depuis votre appareil."
 
 #: src/features/trendingWidget/Sync.native.tsx:40
 msgid "No trending topics are available right now."
-msgstr ""
+msgstr "Aucune tendance disponible pour le moment."
 
 #: src/view/screens/Profile.tsx:565
 msgid "No video Visks yet"
-msgstr ""
+msgstr "Aucun Visk vidéo pour l’instant"
 
 #: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:22
 #: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:27
 msgid "No Visk filter"
-msgstr ""
+msgstr "Aucun filtre de Visk"
 
 #: src/screens/Notifications/components/PageList.tsx:628
 msgid "No Viskers to show yet"
-msgstr ""
+msgstr "Aucun Visker à afficher pour l’instant"
 
 #: src/view/com/profile/ProfileFollowers.tsx:215
 msgid "No Viskers yet"
-msgstr ""
+msgstr "Aucun Visker pour l’instant"
 
 #: src/screens/Notifications/ActivityList.tsx:41
 msgid "No Visks here"
-msgstr ""
+msgstr "Aucun Visk ici"
 
 #: src/screens/Profile/Sections/Feed.tsx:84
 #: src/view/screens/Profile.tsx:496
 msgid "No Visks yet"
-msgstr ""
+msgstr "Aucun Visk pour l’instant"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:473
 msgid "Nobody"
@@ -9820,7 +9820,7 @@ msgstr "Introuvable"
 
 #: src/components/dialogs/nuxs/DraftsAnnouncement.tsx:131
 msgid "Not ready to hit Visk? Keep your best ideas in Drafts until the timing is just right."
-msgstr ""
+msgstr "Pas encore prêt à publier ? Gardez vos meilleures idées dans les brouillons jusqu’au bon moment."
 
 #: src/view/com/profile/ProfileMenu.tsx:630
 msgid "Note about sharing"
@@ -9828,11 +9828,11 @@ msgstr "Note sur le partage"
 
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:196
 msgid "Note: This Visk is only visible to logged-in users."
-msgstr ""
+msgstr "Remarque : ce Visk n’est visible que par les utilisateurs connectés."
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:120
 msgid "Note: Viskoe is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
-msgstr ""
+msgstr "Remarque : Viskoe fait partie de l’Atmosphère, un réseau public ouvert. Ces paramètres demandent aux autres applications et sites de limiter votre visibilité, mais ils peuvent choisir de ne pas le faire. Votre contenu public peut encore apparaître ailleurs."
 
 #: src/screens/Bookmarks.tsx:294
 msgid "Nothing saved yet"
@@ -9852,7 +9852,7 @@ msgstr "Paramètres de notification"
 
 #: src/screens/Settings/NotificationSettings/index.tsx:128
 msgid "Notification Settings"
-msgstr ""
+msgstr "Paramètres de notification"
 
 #: src/screens/Messages/Settings.tsx:305
 #: src/screens/Messages/Settings.tsx:318
@@ -9930,11 +9930,11 @@ msgstr "Activé"
 
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:58
 msgid "On this screen, you can discover apps, explore what people are making, and keep up with people you follow."
-msgstr ""
+msgstr "Sur cet écran, vous pouvez découvrir des applications, explorer ce que les gens créent et suivre les personnes auxquelles vous êtes abonné."
 
 #: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:43
 msgid "On Viskoe, this means your Visks will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
-msgstr ""
+msgstr "Sur Viskoe, cela signifie que vos Visks n’apparaîtront dans le fil Découvrir que pour les personnes qui vous suivent. D’autres applications peuvent choisir d’appliquer cette préférence à leurs propres recommandations."
 
 #: src/components/StarterPack/QrCode.tsx:78
 msgid "on<0><1/><2><3/></2></0>"
@@ -9980,7 +9980,7 @@ msgstr "Une ou plusieurs vidéos n’ont pas de texte alt."
 
 #: src/view/com/composer/Composer.tsx:802
 msgid "One or more Visks are too long to save as a draft. {MAX_DRAFT_GRAPHEME_LENGTH, plural, one {The maximum number of characters is # character.} other {The maximum number of characters is # characters.}}"
-msgstr ""
+msgstr "Un ou plusieurs Visks sont trop longs pour être enregistrés comme brouillon. {MAX_DRAFT_GRAPHEME_LENGTH, plural, one {Le nombre maximum de caractères est de # caractère.} other {Le nombre maximum de caractères est de # caractères.}}"
 
 #: src/components/Gallery/Storybook.tsx:822
 msgid "Only"
@@ -10035,25 +10035,25 @@ msgstr "Seuls les liens sécurisés peuvent être ajoutés. Utilisez un lien qui
 
 #: src/components/intents/GroupChatJoinDialog.tsx:154
 msgid "Only Viskers can join this group chat."
-msgstr ""
+msgstr "Seuls les Viskers peuvent rejoindre cette discussion de groupe."
 
 #: src/screens/Settings/ActivityPrivacySettings.tsx:121
 #: src/screens/Settings/ActivityPrivacySettings.tsx:126
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:158
 msgid "Only Viskers who I follow"
-msgstr ""
+msgstr "Seulement les Viskers que je suis"
 
 #: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:23
 msgid "Only Visks"
-msgstr ""
+msgstr "Seulement les Visks"
 
 #: src/screens/Search/components/AdvancedSearchDialog/MediaDropdown.tsx:23
 msgid "Only Visks with media"
-msgstr ""
+msgstr "Seulement les Visks avec médias"
 
 #: src/screens/Search/components/AdvancedSearchDialog/MediaDropdown.tsx:24
 msgid "Only Visks with videos"
-msgstr ""
+msgstr "Seulement les Visks avec vidéos"
 
 #: src/view/com/composer/videos/SubtitleFilePicker.tsx:39
 msgid "Only WebVTT (.vtt) files are supported"
@@ -10185,15 +10185,15 @@ msgstr "Ouvrir la liste"
 #. placeholder {0}: view.title
 #: src/screens/Atmosphere/ActivityTab/components/LivestreamCard.tsx:39
 msgid "Open livestream: {0}"
-msgstr ""
+msgstr "Ouvrir le direct : {0}"
 
 #: src/screens/Atmosphere/components/LivestreamCard.tsx:60
 msgid "Open livestream: {title}"
-msgstr ""
+msgstr "Ouvrir le direct : {title}"
 
 #: src/screens/Atmosphere/components/LivestreamCard.tsx:59
 msgid "Open livestream: {title}, live"
-msgstr ""
+msgstr "Ouvrir le direct : {title}, en direct"
 
 #: src/components/dms/ActionsWrapper.tsx:41
 msgid "Open message options"
@@ -10253,18 +10253,18 @@ msgstr "Ouvrir cette discussion de groupe"
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:173
 #: src/screens/ModerationInbox/components/SubjectPreview.tsx:51
 msgid "Open Visk"
-msgstr ""
+msgstr "Ouvrir le Visk"
 
 #: src/components/PostControls/PostMenu/index.tsx:65
 msgid "Open Visk options menu"
-msgstr ""
+msgstr "Ouvrir le menu d’options du Visk"
 
 #. placeholder {0}: getLinkHost(link.url)
 #. placeholder {0}: link.url
 #: src/features/profileLinks/components/LinkPreviewSheet.tsx:85
 #: src/features/profileLinks/components/ProfileLinks.tsx:164
 msgid "Opens {0} outside Viskoe"
-msgstr ""
+msgstr "Ouvre {0} en dehors de Viskoe"
 
 #: src/view/shell/desktop/Feeds.tsx:188
 msgid "Opens {displayName} feed"
@@ -10272,7 +10272,7 @@ msgstr "Ouvre le fil d’actu {displayName}"
 
 #: src/view/com/composer/labels/LabelsBtn.tsx:59
 msgid "Opens a dialog to add a content warning to your Visk"
-msgstr ""
+msgstr "Ouvre une fenêtre pour ajouter un avertissement de contenu à votre Visk"
 
 #: src/screens/Login/LoginForm.tsx:583
 msgid "Opens a dialog to change the hosting provider you sign in to"
@@ -10280,11 +10280,11 @@ msgstr "Ouvre une boîte de dialogue pour changer l’hébergeur auquel vous vou
 
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:152
 msgid "Opens a dialog to choose who can interact with this Visk"
-msgstr ""
+msgstr "Ouvre une fenêtre pour choisir qui peut interagir avec ce Visk"
 
 #: src/screens/Atmosphere/components/AtmosphereNux.tsx:113
 msgid "Opens a dialog with more information about the Atmosphere"
-msgstr ""
+msgstr "Ouvre une fenêtre avec plus d’informations sur l’Atmosphère"
 
 #: src/features/inviteFriends/components/ThemePicker.tsx:40
 msgid "Opens a list of color themes for the QR card"
@@ -10292,7 +10292,7 @@ msgstr "Ouvre une liste de thèmes de couleurs pour la carte QR"
 
 #: src/components/ShareDialog/ShareSheet.tsx:346
 msgid "Opens a list of people and chats to send it to"
-msgstr ""
+msgstr "Ouvre une liste de personnes et de discussions à qui l’envoyer"
 
 #: src/screens/Log.tsx:74
 msgid "Opens additional details for a debug entry"
@@ -10331,13 +10331,13 @@ msgstr "Ouvre la galerie de l’appareil pour sélectionner jusqu’à {MAX_GALL
 #: src/view/com/auth/NativeSplashScreen.tsx:141
 #: src/view/com/auth/SplashScreen.web.tsx:101
 msgid "Opens flow to create a new Viskoe account"
-msgstr ""
+msgstr "Ouvre la création d’un nouveau compte Viskoe"
 
 #: src/screens/Messages/JoinRequest.tsx:295
 #: src/view/com/auth/NativeSplashScreen.tsx:170
 #: src/view/com/auth/SplashScreen.web.tsx:115
 msgid "Opens flow to sign in to your existing Viskoe account"
-msgstr ""
+msgstr "Ouvre la connexion à votre compte Viskoe existant"
 
 #: src/components/images/Gallery/index.tsx:305
 msgid "Opens full image"
@@ -10381,11 +10381,11 @@ msgstr "Ouvre la fenêtre d’invitation d’amis pour partager votre profil"
 #: src/screens/Atmosphere/ActivityTab/components/GalleryCard.tsx:63
 #: src/screens/Atmosphere/components/PhotoCard.tsx:82
 msgid "Opens the photos in a dialog"
-msgstr ""
+msgstr "Ouvre les photos dans une fenêtre"
 
 #: src/view/com/feeds/ComposerPrompt.tsx:162
 msgid "Opens the Visk composer"
-msgstr ""
+msgstr "Ouvre l’éditeur de Visk"
 
 #: src/view/com/composer/drafts/DraftItem.tsx:71
 msgid "Opens this draft in the composer"
@@ -10397,7 +10397,7 @@ msgstr "Ouvre ce profil"
 
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:198
 msgid "Opens Visk language settings"
-msgstr ""
+msgstr "Ouvre les paramètres de langue du Visk"
 
 #: src/screens/StarterPack/StarterPackScreen.tsx:795
 msgid "Opt out"
@@ -10559,7 +10559,7 @@ msgstr "Le mot de passe doit comporter au moins 8 caractères."
 
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:143
 msgid "Password successfully reset. Please sign in with your new password."
-msgstr ""
+msgstr "Mot de passe réinitialisé. Veuillez vous connecter avec votre nouveau mot de passe."
 
 #: src/screens/Login/index.tsx:206
 msgid "Password updated"
@@ -10630,7 +10630,7 @@ msgstr "Mes abonnements"
 #: src/screens/Notifications/index.tsx:115
 msgctxt "notifications tab"
 msgid "People I follow"
-msgstr ""
+msgstr "Les personnes que je suis"
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:161
 msgid "People I follow can join instantly"
@@ -10676,16 +10676,16 @@ msgstr "Numéro de téléphone vérifié"
 
 #: src/screens/Atmosphere/components/appCategories.ts:10
 msgid "Photo"
-msgstr ""
+msgstr "Photo"
 
 #. Accessibility label for a photo that has no description. {position} is its 1-based number in the gallery and {total} is how many photos the gallery has.
 #: src/screens/Atmosphere/components/PhotoDialog/PhotoDialogGallery.tsx:57
 msgid "Photo {position} of {total}"
-msgstr ""
+msgstr "Photo {position} sur {total}"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:149
 msgid "Photo options"
-msgstr ""
+msgstr "Options de la photo"
 
 #: src/lib/interests.ts:69
 msgid "Photography"
@@ -10694,7 +10694,7 @@ msgstr "Photographie"
 #. Accessibility label for a dialog (a popup window) showing a photo gallery. {title} is the gallery title, written by its author.
 #: src/screens/Atmosphere/components/PhotoDialog/index.tsx:57
 msgid "Photos: {title}"
-msgstr ""
+msgstr "Photos : {title}"
 
 #: src/features/inviteFriends/components/ThemePicker.tsx:39
 msgid "Pick a color theme"
@@ -10802,7 +10802,7 @@ msgstr "Veuillez choisir votre mot de passe."
 
 #: src/components/dialogs/EmailDialog/screens/Update.tsx:283
 msgid "Please click on the link in the email we just sent you to verify your new email address. This is an important step to allow you to continue enjoying all the features of Viskoe."
-msgstr ""
+msgstr "Veuillez cliquer sur le lien dans l’e-mail que nous venons de vous envoyer pour vérifier votre nouvelle adresse. C’est une étape importante pour continuer à profiter de toutes les fonctionnalités de Viskoe."
 
 #: src/screens/Signup/state.ts:325
 msgid "Please complete the verification captcha."
@@ -10942,7 +10942,7 @@ msgstr "Veuillez utiliser l’app native pour synchroniser vos contacts."
 
 #: src/features/inviteFriends/InviteScannerScreen.web.tsx:40
 msgid "Please use the Viskoe mobile app to scan a QR code."
-msgstr ""
+msgstr "Veuillez utiliser l’application mobile Viskoe pour scanner un code QR."
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:59
 msgid "Please verify your email"
@@ -10979,13 +10979,13 @@ msgstr "Post {index} sur {count}"
 #: src/screens/Notifications/index.tsx:142
 msgctxt "notifications tab"
 msgid "Post alerts"
-msgstr ""
+msgstr "Alertes de publication"
 
 #. Prefilled subject line when sharing a post to email or Reddit
 #. placeholder {0}: postAuthor.handle
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:63
 msgid "Post by @{0} on Viskoe"
-msgstr ""
+msgstr "Visk de @{0} sur Viskoe"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:203
 msgctxt "toast"
@@ -11014,7 +11014,7 @@ msgstr "Post désépinglé"
 #. Name for a feature flag
 #: src/analytics/features/index.ts:132
 msgid "Post view counts"
-msgstr ""
+msgstr "Nombre de vues des Visks"
 
 #. Shown in place of the text of a post that has no text, only images, video, a link or a quoted post
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:214
@@ -11031,7 +11031,7 @@ msgstr "Posté le {0}"
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/BskyRecordSnapshotPreview.tsx:115
 msgid "Posted {date}"
-msgstr ""
+msgstr "Publié le {date}"
 
 #: src/view/com/posts/PostFeedErrorMessage.tsx:74
 msgid "Posts hidden"
@@ -11048,12 +11048,12 @@ msgstr "Avertissement de lien potentiellement trompeur"
 #. Shown right before the Grain logo, as in "Powered by Grain". Grain is a photo-sharing app built on the AT Protocol.
 #: src/screens/Atmosphere/components/PhotoDialog/index.tsx:113
 msgid "Powered by"
-msgstr ""
+msgstr "Propulsé par"
 
 #. placeholder {0}: articlePublisher.name
 #: src/components/atmosphere/SiteStandard/Publication.tsx:214
 msgid "Powered by {0}"
-msgstr ""
+msgstr "Propulsé par {0}"
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:301
 msgid "Preferred language"
@@ -11073,7 +11073,7 @@ msgstr "Appuyer pour réessayer"
 
 #: src/components/KnownFollowers.tsx:124
 msgid "Press to view Viskers of this account that you also follow"
-msgstr ""
+msgstr "Appuyez pour voir les Viskers de ce compte que vous suivez aussi"
 
 #: src/components/Gallery/Storybook.tsx:533
 msgid "Pressed {pressCount} times"
@@ -11085,15 +11085,15 @@ msgstr "Aperçu"
 
 #: src/screens/ModerationInbox/components/YourAccountRow.tsx:39
 msgid "Previous appeal approved"
-msgstr ""
+msgstr "Appel précédent accepté"
 
 #: src/screens/ModerationInbox/components/YourAccountRow.tsx:41
 msgid "Previous appeal denied"
-msgstr ""
+msgstr "Appel précédent refusé"
 
 #: src/screens/ModerationInbox/components/YourAccountRow.tsx:42
 msgid "Previous appeal resolved"
-msgstr ""
+msgstr "Appel précédent traité"
 
 #: src/components/Lightbox/Lightbox.web.tsx:203
 msgid "Previous image"
@@ -11194,12 +11194,12 @@ msgstr "Promotion ou vente de produits ou services interdits"
 #: src/screens/Profile/Header/PronounsDialog.tsx:140
 #: src/screens/Profile/Header/PronounsDialog.tsx:170
 msgid "Pronouns"
-msgstr ""
+msgstr "Pronoms"
 
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:161
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:162
 msgid "Psst! You can edit who can interact with this Visk."
-msgstr ""
+msgstr "Psst ! Vous pouvez choisir qui peut interagir avec ce Visk."
 
 #: src/view/com/lists/MyLists.tsx:80
 msgid "Public, sharable lists of users to mute or block in bulk."
@@ -11207,15 +11207,15 @@ msgstr "Listes publiques et partageables de comptes à masquer ou à bloquer."
 
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:46
 msgid "Publication"
-msgstr ""
+msgstr "Publication"
 
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:46
 msgid "Publication by {authorName}"
-msgstr ""
+msgstr "Publication de {authorName}"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:156
 msgid "Publication options"
-msgstr ""
+msgstr "Options de la publication"
 
 #. Accessibility label for button to publish a single post
 #: src/view/com/composer/Composer.tsx:1957
@@ -11273,15 +11273,15 @@ msgstr "Code QR enregistré dans votre photothèque !"
 #: src/components/PostControls/RepostButtonMenu.tsx:99
 #: src/view/com/composer/drafts/DraftItem.tsx:138
 msgid "Quote Visk"
-msgstr ""
+msgstr "Citer le Visk"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:345
 msgid "Quote Visk was re-attached"
-msgstr ""
+msgstr "La citation a été rattachée"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:344
 msgid "Quote Visk was successfully detached"
-msgstr ""
+msgstr "La citation a bien été détachée"
 
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:158
 #: src/components/PostControls/RepostButton.tsx:176
@@ -11289,7 +11289,7 @@ msgstr ""
 #: src/components/PostControls/RepostButtonMenu.tsx:94
 #: src/components/PostControls/RepostButtonMenu.tsx:99
 msgid "Quote Visks disabled"
-msgstr ""
+msgstr "Citations désactivées"
 
 #: src/lib/hooks/useNotificationHandler.ts:187
 #: src/screens/Post/PostQuotes.tsx:33
@@ -11300,7 +11300,7 @@ msgstr "Citations"
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:446
 msgid "Quotes of this Visk"
-msgstr ""
+msgstr "Citations de ce Visk"
 
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:618
 msgid "Rate limit exceeded – you've tried to change your handle too many times in a short period. Please wait a minute before trying again."
@@ -11431,11 +11431,11 @@ msgstr "Utilisé récemment"
 
 #: src/screens/Atmosphere/ActivityTab/components/RelatedActivityPill.tsx:62
 msgid "Recommended by <0>{name}</0>"
-msgstr ""
+msgstr "Recommandé par <0>{name}</0>"
 
 #: src/screens/Atmosphere/ActivityTab/components/RelatedActivityPill.tsx:54
 msgid "Recommended by <0>{name}</0> +{others}"
-msgstr ""
+msgstr "Recommandé par <0>{name}</0> +{others}"
 
 #: src/screens/Messages/components/MessageListError.tsx:19
 msgid "Reconnect"
@@ -11598,7 +11598,7 @@ msgstr "Supprimer des fils d’actu enregistrés"
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:88
 #: src/screens/Bookmarks.tsx:254
 msgid "Remove from saved Visks"
-msgstr ""
+msgstr "Retirer des Visks enregistrés"
 
 #: src/components/FeedCard.tsx:401
 msgid "Remove from your feeds?"
@@ -11642,7 +11642,7 @@ msgstr "Supprimer le profil"
 #: src/screens/Profile/Header/PronounsDialog.tsx:229
 #: src/screens/Profile/Header/PronounsDialog.tsx:234
 msgid "Remove pronouns"
-msgstr ""
+msgstr "Retirer les pronoms"
 
 #: src/components/PostControls/RepostButton.tsx:154
 #: src/components/PostControls/RepostButton.tsx:164
@@ -11701,7 +11701,7 @@ msgstr "Supprimé de vos fils d’actu enregistrés"
 #: src/components/PostControls/BookmarkButton.tsx:129
 #: src/screens/Bookmarks.tsx:213
 msgid "Removed from saved Visks"
-msgstr ""
+msgstr "Retiré des Visks enregistrés"
 
 #: src/components/dialogs/StarterPackDialog.tsx:281
 #: src/components/StarterPack/Main/ProfilesList.tsx:170
@@ -11724,7 +11724,7 @@ msgstr "Vérification retirée"
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:100
 msgid "Removed Visk"
-msgstr ""
+msgstr "Visk retiré"
 
 #: src/components/dialogs/MutedWords.tsx:543
 msgid "Renew"
@@ -11760,21 +11760,21 @@ msgstr "en réponse à <0><1/></0>"
 
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:166
 msgid "replied to a blocked Visk"
-msgstr ""
+msgstr "a répondu à un Visk bloqué"
 
 #: src/components/Post/PostRepliedTo.tsx:28
 msgctxt "description"
 msgid "Replied to a blocked Visk"
-msgstr ""
+msgstr "A répondu à un Visk bloqué"
 
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:171
 msgid "replied to a deleted Visk"
-msgstr ""
+msgstr "a répondu à un Visk supprimé"
 
 #: src/components/Post/PostRepliedTo.tsx:30
 msgctxt "description"
 msgid "Replied to a Visk"
-msgstr ""
+msgstr "A répondu à un Visk"
 
 #: src/components/Post/PostRepliedTo.tsx:36
 msgctxt "description"
@@ -11784,7 +11784,7 @@ msgstr "en réponse à vous"
 #. In a notification, someone replied to the viewer’s own post. Followed by a preview of that post
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:249
 msgid "replied to you: {previewNode}"
-msgstr ""
+msgstr "vous a répondu : {previewNode}"
 
 #: src/components/dms/MessageItem.tsx:943
 msgid "Replied-to message from {senderName}, tap to scroll to it"
@@ -11812,7 +11812,7 @@ msgstr "Réponses"
 #: src/screens/Notifications/index.tsx:124
 msgctxt "notifications tab"
 msgid "Replies"
-msgstr ""
+msgstr "Réponses"
 
 #: src/components/WhoCanReply.tsx:86
 msgid "Replies disabled"
@@ -11820,7 +11820,7 @@ msgstr "Les réponses sont désactivées"
 
 #: src/components/WhoCanReply.tsx:303
 msgid "Replies to this Visk are disabled."
-msgstr ""
+msgstr "Les réponses à ce Visk sont désactivées."
 
 #: src/components/dms/MessageContextMenu.tsx:181
 #: src/components/dms/MessageContextMenu.tsx:184
@@ -11898,7 +11898,7 @@ msgstr "Signaler le compte"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:144
 msgid "Report article"
-msgstr ""
+msgstr "Signaler l’article"
 
 #: src/components/dms/ConvoMenu.tsx:295
 #: src/components/dms/ConvoMenu.tsx:299
@@ -11929,7 +11929,7 @@ msgstr "Signaler la liste"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:165
 msgid "Report livestream"
-msgstr ""
+msgstr "Signaler le direct"
 
 #: src/components/dms/MessageContextMenu.tsx:216
 msgid "Report message"
@@ -11937,11 +11937,11 @@ msgstr "Signaler le message"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:151
 msgid "Report photo"
-msgstr ""
+msgstr "Signaler la photo"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:158
 msgid "Report publication"
-msgstr ""
+msgstr "Signaler la publication"
 
 #: src/screens/ModerationInbox/components/util/reportActionLabel.ts:59
 msgid "Report resolved"
@@ -11965,7 +11965,7 @@ msgstr "Signalement envoyé"
 
 #: src/components/moderation/ReportDialog/copy.ts:56
 msgid "Report this article"
-msgstr ""
+msgstr "Signaler cet article"
 
 #: src/components/moderation/ReportDialog/copy.ts:94
 #: src/components/moderation/ReportDialog/copy.ts:108
@@ -11978,7 +11978,7 @@ msgstr "Signaler ce fil d’actu"
 
 #: src/components/moderation/ReportDialog/copy.ts:74
 msgid "Report this gallery"
-msgstr ""
+msgstr "Signaler cette galerie"
 
 #: src/screens/Messages/ConversationSettings/index.tsx:586
 msgid "Report this group chat"
@@ -12003,15 +12003,15 @@ msgstr "Signaler ce message"
 
 #: src/components/moderation/ReportDialog/copy.ts:62
 msgid "Report this photo"
-msgstr ""
+msgstr "Signaler cette photo"
 
 #: src/components/moderation/ReportDialog/copy.ts:68
 msgid "Report this publication"
-msgstr ""
+msgstr "Signaler cette publication"
 
 #: src/components/moderation/ReportDialog/copy.ts:80
 msgid "Report this record"
-msgstr ""
+msgstr "Signaler cet enregistrement"
 
 #: src/components/moderation/ReportDialog/copy.ts:86
 msgid "Report this Starter Pack"
@@ -12023,12 +12023,12 @@ msgstr "Signaler ce compte"
 
 #: src/components/moderation/ReportDialog/copy.ts:32
 msgid "Report this Visk"
-msgstr ""
+msgstr "Signaler ce Visk"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:779
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:781
 msgid "Report Visk"
-msgstr ""
+msgstr "Signaler le Visk"
 
 #: src/screens/ModerationInbox/components/util/reportActionLabel.ts:42
 msgid "Reporting restricted"
@@ -12054,7 +12054,7 @@ msgstr "Republier ({0, plural, one {# repost} other {# reposts}})"
 #: src/components/PostControls/RepostButtonMenu.tsx:112
 #: src/screens/StarterPack/StarterPackScreen.tsx:594
 msgid "Repost or quote Visk"
-msgstr ""
+msgstr "Republier ou citer le Visk"
 
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:85
 msgctxt "Toast after undoing a repost"
@@ -12092,7 +12092,7 @@ msgstr "Reposts masqués"
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:425
 msgid "Reposts of this Visk"
-msgstr ""
+msgstr "Republications de ce Visk"
 
 #: src/lib/hooks/useNotificationHandler.ts:208
 #: src/screens/Settings/NotificationSettings/index.tsx:254
@@ -12238,7 +12238,7 @@ msgstr "Rétablis le canal {defaultChannel}"
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:102
 msgid "Restored Visk"
-msgstr ""
+msgstr "Visk rétabli"
 
 #: src/screens/Settings/FindContactsSettings.tsx:556
 #: src/screens/Settings/FindContactsSettings.tsx:572
@@ -12287,7 +12287,7 @@ msgstr "Réessayer"
 
 #: src/view/com/composer/drafts/DraftsListDialog.tsx:193
 msgid "Retry loading drafts"
-msgstr ""
+msgstr "Réessayer de charger les brouillons"
 
 #: src/components/moderation/ReportDialog/index.tsx:378
 #: src/view/screens/Storybook/Admonitions.tsx:61
@@ -12296,7 +12296,7 @@ msgstr "Réessayer le chargement des options de signalement"
 
 #: src/view/com/composer/drafts/DraftsListDialog.tsx:295
 msgid "Retry refreshing drafts"
-msgstr ""
+msgstr "Réessayer d’actualiser les brouillons"
 
 #: src/components/Error.tsx:116
 #: src/screens/List/ListHiddenScreen.tsx:222
@@ -12444,7 +12444,7 @@ msgstr "Enregistre votre position dans le fil d’actu Abonnements entre les ses
 #. Share menu toggle label once the post is in saved posts; tapping again removes it
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:78
 msgid "Saved"
-msgstr ""
+msgstr "Enregistrés"
 
 #: src/view/shell/desktop/LeftNav.tsx:804
 #: src/view/shell/Drawer.tsx:716
@@ -12466,12 +12466,12 @@ msgstr "Enregistré à mes fils d’actu"
 #: src/Navigation.tsx:630
 #: src/screens/Bookmarks.tsx:61
 msgid "Saved Visks"
-msgstr ""
+msgstr "Visks enregistrés"
 
 #: src/view/com/composer/drafts/DraftsButton.tsx:68
 #: src/view/com/composer/drafts/DraftsButton.tsx:77
 msgid "Saving draft…"
-msgstr ""
+msgstr "Enregistrement du brouillon…"
 
 #: src/components/dialogs/NewskieDialog/index.tsx:119
 #: src/screens/Notifications/components/NotificationItem/Item/profile.tsx:295
@@ -12485,7 +12485,7 @@ msgstr "Dites bonjour à quelqu’un"
 
 #: src/components/WelcomeModal.tsx:146
 msgid "Say what you mean."
-msgstr ""
+msgstr "Dites ce que vous pensez."
 
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:43
 msgid "Scam"
@@ -12504,7 +12504,7 @@ msgstr "Scanner un QR code"
 #. placeholder {0}: i18n.date(new Date(enforcement.expiresAt), { dateStyle: 'medium', timeStyle: 'short', })
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:88
 msgid "Scheduled end: {0}"
-msgstr ""
+msgstr "Fin prévue : {0}"
 
 #: src/lib/interests.ts:71
 msgid "Science"
@@ -12546,7 +12546,7 @@ msgstr "Recherche"
 #: src/Navigation.tsx:310
 #: src/screens/Profile/ProfileSearch.tsx:37
 msgid "Search @{0}'s Visks"
-msgstr ""
+msgstr "Rechercher dans les Visks de @{0}"
 
 #: src/components/ProgressGuide/FollowDialog.tsx:693
 msgid "Search by name or interest"
@@ -12555,7 +12555,7 @@ msgstr "Rechercher par nom ou intérêt"
 #: src/components/ShareDialog/ShareSheet.tsx:345
 #: src/components/ShareDialog/ShareSheet.tsx:364
 msgid "Search chats"
-msgstr ""
+msgstr "Rechercher des discussions"
 
 #: src/components/contacts/screens/ViewMatches.tsx:364
 msgid "Search contacts"
@@ -12621,7 +12621,7 @@ msgstr "Rechercher une langue"
 
 #: src/screens/Profile/ProfileSearch.tsx:36
 msgid "Search my Visks"
-msgstr ""
+msgstr "Rechercher dans mes Visks"
 
 #: src/components/dialogs/SearchablePeopleList.tsx:683
 #: src/components/dms/components/UserSearchInput.tsx:62
@@ -12636,7 +12636,7 @@ msgstr "Requête de recherche"
 #: src/view/com/profile/ProfileMenu.tsx:341
 #: src/view/com/profile/ProfileMenu.tsx:344
 msgid "Search Visks"
-msgstr ""
+msgstr "Rechercher des Visks"
 
 #: src/screens/Profile/ProfileSearch.tsx:38
 msgid "Search..."
@@ -12655,33 +12655,33 @@ msgstr "Étape de sécurité requise"
 #. placeholder {0}: isCashtag ? tag : `#${tag}`
 #: src/components/RichTextTag.tsx:114
 msgid "See {0} Visks"
-msgstr ""
+msgstr "Voir les Visks {0}"
 
 #. placeholder {0}: isCashtag ? tag : `#${tag}`
 #: src/components/RichTextTag.tsx:131
 msgid "See {0} Visks by user"
-msgstr ""
+msgstr "Voir les Visks {0} de cet utilisateur"
 
 #: src/components/RichTextTag.tsx:122
 msgid "See {tag} Visks"
-msgstr ""
+msgstr "Voir les Visks {tag}"
 
 #: src/components/RichTextTag.tsx:140
 msgid "See {tag} Visks by user"
-msgstr ""
+msgstr "Voir les Visks {tag} de cet utilisateur"
 
 #: src/components/RichTextTag.tsx:124
 msgid "See #{tag} Visks"
-msgstr ""
+msgstr "Voir les Visks #{tag}"
 
 #: src/components/RichTextTag.tsx:142
 msgid "See #{tag} Visks by user"
-msgstr ""
+msgstr "Voir les Visks #{tag} de cet utilisateur"
 
 #. Description of a feature flag (Post view counts)
 #: src/analytics/features/index.ts:138
 msgid "See how often your posts were seen."
-msgstr ""
+msgstr "Voyez combien de fois vos Visks ont été vus."
 
 #: src/view/com/auth/SplashScreen.web.tsx:168
 msgid "See jobs at Bluesky"
@@ -12698,7 +12698,7 @@ msgstr "Voir plus"
 
 #: src/screens/Atmosphere/components/FeaturedApps.tsx:31
 msgid "See more apps"
-msgstr ""
+msgstr "Voir plus d’applications"
 
 #: src/components/FeedInterstitials.tsx:476
 msgid "See more suggested profiles"
@@ -12750,7 +12750,7 @@ msgstr "Sélectionner {langName}"
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:126
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:130
 msgid "Select a beta feature"
-msgstr ""
+msgstr "Choisir une fonctionnalité bêta"
 
 #: src/screens/Onboarding/StepProfile/AvatarCreatorItems.tsx:67
 msgid "Select a color"
@@ -12876,11 +12876,11 @@ msgstr "Sélectionner la langue source"
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:77
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:136
 msgid "Select up to 3 languages used in this Visk"
-msgstr ""
+msgstr "Choisissez jusqu’à 3 langues utilisées dans ce Visk"
 
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:91
 msgid "Select Visk language"
-msgstr ""
+msgstr "Choisir la langue du Visk"
 
 #: src/components/dialogs/MutedWords.tsx:253
 msgid "Select what content this mute word should apply to."
@@ -12972,12 +12972,12 @@ msgstr "Envoyer par message privé"
 
 #: src/components/ShareDialog/RecentChats.tsx:221
 msgid "Send Visk to {name}"
-msgstr ""
+msgstr "Envoyer le Visk à {name}"
 
 #: src/components/dms/dialogs/ShareViaChatDialog.tsx:160
 #: src/components/dms/dialogs/ShareViaChatDialog.tsx:169
 msgid "Send Visk to..."
-msgstr ""
+msgstr "Envoyer le Visk à..."
 
 #. placeholder {0}: formatDateTime(i18n, new Date(message.sentAt), { timeStyle: 'short', })
 #: src/components/dms/MessageContextMenu.tsx:174
@@ -12999,7 +12999,7 @@ msgstr "Défini {createdAt}"
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/BskyRecordSnapshotPreview.tsx:117
 msgid "Set {date}"
-msgstr ""
+msgstr "Défini le {date}"
 
 #. placeholder {0}: icon.name
 #: src/screens/Settings/AppIconSettings/index.tsx:176
@@ -13012,7 +13012,7 @@ msgstr "Définir un nouveau mot de passe"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:483
 msgid "Set precisely which groups of people can reply to your Visk"
-msgstr ""
+msgstr "Choisissez précisément quels groupes de personnes peuvent répondre à votre Visk"
 
 #: src/screens/Onboarding/Layout.tsx:95
 msgid "Set up your account"
@@ -13020,7 +13020,7 @@ msgstr "Créez votre compte"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:433
 msgid "Set who can reply to your Visk"
-msgstr ""
+msgstr "Choisissez qui peut répondre à votre Visk"
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:290
 msgid "Set your birthdate below and we'll get you back to posting and exploring in no time!"
@@ -13051,7 +13051,7 @@ msgstr "Paramètres des notifications d’activité d’autres comptes"
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:87
 msgid "Settings for allowing others to be notified of your Visks"
-msgstr ""
+msgstr "Paramètres pour permettre aux autres d’être notifiés de vos Visks"
 
 #: src/screens/Settings/NotificationSettings/index.tsx:157
 msgid "Settings for like notifications"
@@ -13063,7 +13063,7 @@ msgstr "Paramètres des notifications de mentions"
 
 #: src/screens/Settings/NotificationSettings/index.tsx:168
 msgid "Settings for new Visker notifications"
-msgstr ""
+msgstr "Paramètres des notifications de nouveaux Viskers"
 
 #: src/screens/Settings/NotificationSettings/index.tsx:296
 msgid "Settings for notifications for everything else"
@@ -13200,11 +13200,11 @@ msgstr "Partager ce kit de démarrage"
 
 #: src/components/StarterPack/ShareDialog.tsx:87
 msgid "Share this Starter Pack and help people join your community on Viskoe."
-msgstr ""
+msgstr "Partagez ce kit de démarrage pour aider les gens à rejoindre votre communauté sur Viskoe."
 
 #: src/components/ShareDialog/ShareRow.tsx:277
 msgid "Share to {label}"
-msgstr ""
+msgstr "Partager sur {label}"
 
 #: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:178
 #: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:181
@@ -13220,14 +13220,14 @@ msgstr "Partager via…"
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:182
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:185
 msgid "Share via…"
-msgstr ""
+msgstr "Partager via…"
 
 #: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:213
 #: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:216
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:116
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:119
 msgid "Share Visk at:// URI"
-msgstr ""
+msgstr "Partager l’URI at:// du Visk"
 
 #: src/components/contacts/screens/GetContacts.tsx:234
 msgid "Share your contacts to find friends"
@@ -13254,7 +13254,7 @@ msgstr "Partager votre tranche d’âge ne révèle que celle associée à votre
 #. Suggested pronouns in Edit Profile. Keep the “subject/object” shape if your language has one: picking several suggestions combines the part before the slash, e.g. “she/they”.
 #: src/screens/Profile/Header/PronounsDialog.tsx:30
 msgid "she/her"
-msgstr ""
+msgstr "elle"
 
 #: src/features/profileLinks/components/LinkFormDialog.tsx:251
 msgid "Short links can’t be added. Use the full link instead."
@@ -13311,7 +13311,7 @@ msgstr "Afficher les évènements de discussion"
 #. placeholder {0}: index + 1
 #: src/components/Gallery/PageDots.tsx:54
 msgid "Show item {0} of {count}"
-msgstr ""
+msgstr "Afficher l’élément {0} sur {count}"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:607
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:609
@@ -13352,7 +13352,7 @@ msgstr "Afficher plus de réponses"
 #: src/features/followingV2/home/GapRow.tsx:59
 #: src/features/followingV2/home/GapRow.tsx:85
 msgid "Show more Visks"
-msgstr ""
+msgstr "Afficher plus de Visks"
 
 #: src/components/Gallery/Storybook.tsx:651
 msgid "Show or hide the intro card"
@@ -13361,7 +13361,7 @@ msgstr "Afficher ou masquer la carte d'introduction"
 #: src/screens/Settings/FollowingFeedPreferences.tsx:108
 #: src/screens/Settings/FollowingFeedPreferences.tsx:118
 msgid "Show quote Visks"
-msgstr ""
+msgstr "Afficher les citations"
 
 #: src/screens/Settings/FollowingFeedPreferences.tsx:72
 #: src/screens/Settings/FollowingFeedPreferences.tsx:82
@@ -13394,7 +13394,7 @@ msgstr "Afficher des extraits de vos fils d’actu enregistrés dans votre fil A
 
 #: src/screens/Settings/ThreadPreferences.tsx:99
 msgid "Show Visk replies in a threaded tree view"
-msgstr ""
+msgstr "Afficher les réponses aux Visks sous forme d’arborescence"
 
 #: src/lib/moderation/useLabelBehaviorDescription.ts:61
 msgid "Show warning"
@@ -13412,7 +13412,7 @@ msgstr "Rendez visibles vos streams"
 #. placeholder {0}: tab.label
 #: src/screens/Atmosphere/AppsTab.tsx:145
 msgid "Shows {0} apps"
-msgstr ""
+msgstr "Affiche {0} applications"
 
 #. placeholder {0}: tab.label
 #: src/screens/Notifications/components/TabPills.tsx:431
@@ -13421,11 +13421,11 @@ msgstr "Affiche {0} notifications"
 
 #: src/screens/PostThread/components/PostViewCount.tsx:49
 msgid "Shows how view counts work"
-msgstr ""
+msgstr "Explique le fonctionnement du nombre de vues"
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:627
 msgid "Shows information about when this Visk was created"
-msgstr ""
+msgstr "Affiche quand ce Visk a été créé"
 
 #: src/screens/Settings/Settings.tsx:136
 msgid "Shows other accounts you can switch to"
@@ -13496,11 +13496,11 @@ msgstr "Connectez-vous pour demander à rejoindre cette discussion de groupe."
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:585
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:587
 msgid "Sign in to view Visk"
-msgstr ""
+msgstr "Connectez-vous pour voir le Visk"
 
 #: src/components/dialogs/Signin.tsx:46
 msgid "Sign in to Viskoe or create a new account"
-msgstr ""
+msgstr "Connectez-vous à Viskoe ou créez un compte"
 
 #: src/ageAssurance/components/DataUnavailableScreen.tsx:22
 #: src/screens/Settings/Settings.tsx:295
@@ -13567,7 +13567,7 @@ msgstr "Sauter le partage de contacts et continuer vers l’app"
 
 #: src/view/com/composer/Composer.tsx:1626
 msgid "Skip empty Visks?"
-msgstr ""
+msgstr "Ignorer les Visks vides ?"
 
 #: src/screens/Onboarding/StepFinished/index.tsx:295
 #: src/screens/Onboarding/StepFinished/index.tsx:321
@@ -13598,7 +13598,7 @@ msgstr "Plus petite"
 #. Share target on Android that opens the phone’s text messaging app
 #: src/components/ShareDialog/SharePlatformIcon.tsx:177
 msgid "SMS"
-msgstr ""
+msgstr "SMS"
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:86
 msgid "Snoozes the reminder"
@@ -13606,11 +13606,11 @@ msgstr "Repousse le rappel"
 
 #: src/view/com/composer/drafts/DraftsListDialog.tsx:218
 msgid "So many thoughts, you should Visk one"
-msgstr ""
+msgstr "Tant d’idées… vous devriez en faire un Visk"
 
 #: src/screens/Atmosphere/components/appCategories.ts:14
 msgid "Social"
-msgstr ""
+msgstr "Réseaux sociaux"
 
 #. Name for a feature flag
 #: src/analytics/features/index.ts:96
@@ -13623,15 +13623,15 @@ msgstr "Développement de logiciels"
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:109
 msgid "Some account features may be restricted."
-msgstr ""
+msgstr "Certaines fonctionnalités du compte peuvent être restreintes."
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:103
 msgid "Some account features may be restricted. Strikes come off your record over time."
-msgstr ""
+msgstr "Certaines fonctionnalités du compte peuvent être restreintes. Les avertissements s’effacent de votre dossier avec le temps."
 
 #: src/components/WhoCanReply.tsx:88
 msgid "Some can reply"
-msgstr ""
+msgstr "Certains peuvent répondre"
 
 #: src/screens/Moderation/index.tsx:517
 msgid "Some moderation services in your list are no longer available."
@@ -13755,7 +13755,7 @@ msgstr "Trier les réponses par"
 
 #: src/screens/Settings/ThreadPreferences.tsx:49
 msgid "Sort replies to the same Visk by:"
-msgstr ""
+msgstr "Trier les réponses à un même Visk par :"
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:197
 #: src/components/moderation/ModerationDetailsDialog.tsx:272
@@ -13828,7 +13828,7 @@ msgstr "Kit de démarrage"
 #. placeholder {0}: sanitizeDisplayName(snapshot.name)
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/BskyRecordSnapshotPreview.tsx:50
 msgid "Starter Pack “{0}”"
-msgstr ""
+msgstr "Kit de démarrage « {0} »"
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StarterPackSubjectPreview.tsx:64
 msgid "Starter Pack “{name}”"
@@ -13921,11 +13921,11 @@ msgstr "Historique"
 
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:182
 msgid "Streaming on Twitch? Set your live status on Viskoe to add a badge to your avatar. Tapping it takes people straight to your stream."
-msgstr ""
+msgstr "Vous diffusez sur Twitch ? Indiquez votre statut en direct sur Viskoe pour ajouter un badge à votre avatar. En le touchant, les gens arrivent directement sur votre direct."
 
 #: src/components/Gallery/Storybook.tsx:370
 msgid "Stretching cards"
-msgstr ""
+msgstr "Cartes extensibles"
 
 #: src/components/ageAssurance/AgeAssuranceAppealDialog.tsx:123
 #: src/components/ageAssurance/AgeAssuranceAppealDialog.tsx:129
@@ -14154,7 +14154,7 @@ msgstr "Carte haute"
 
 #: src/components/dialogs/DeviceLocationRequestDialog.tsx:110
 msgid "Tap below to allow Viskoe to access your approximate location via GPS. We will then use that data to more accurately determine the content and features available in your region."
-msgstr ""
+msgstr "Touchez ci-dessous pour autoriser Viskoe à accéder à votre position approximative par GPS. Nous l’utiliserons pour déterminer plus précisément le contenu et les fonctionnalités disponibles dans votre région."
 
 #: src/components/dms/MessageItem.tsx:697
 msgid "Tap for details"
@@ -14170,7 +14170,7 @@ msgstr "Tapez pour plus d’infos"
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:216
 msgid "Tap here to update your approximate location via GPS."
-msgstr ""
+msgstr "Touchez ici pour mettre à jour votre position approximative par GPS."
 
 #: src/screens/Signup/StepInfo/index.tsx:348
 msgid "Tap here to update your location with GPS."
@@ -14178,7 +14178,7 @@ msgstr "Tapez ici pour mettre à jour votre position via GPS."
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:165
 msgid "Tap to acknowledge that you understand and agree to these updates and continue using Viskoe"
-msgstr ""
+msgstr "Touchez pour confirmer que vous comprenez et acceptez ces changements et continuer à utiliser Viskoe"
 
 #: src/components/ContextMenu/Backdrop.ios.tsx:54
 #: src/components/ContextMenu/Backdrop.ios.tsx:80
@@ -14315,11 +14315,11 @@ msgstr "Merci pour vos commentaires ! Ils seront envoyés au fournisseur du fil
 
 #: src/screens/ModerationInbox/components/ReportActionSummary.tsx:117
 msgid "Thanks for helping keep Viskoe safe. This post violated our <0>Community Guidelines</0>."
-msgstr ""
+msgstr "Merci de nous aider à garder Viskoe sûr. Ce message enfreignait nos <0>règles de la communauté</0>."
 
 #: src/screens/ModerationInbox/components/ReportActionSummary.tsx:130
 msgid "Thanks for helping keep Viskoe safe. We reviewed your report and took action. Read our <0>Community Guidelines</0>."
-msgstr ""
+msgstr "Merci de nous aider à garder Viskoe sûr. Nous avons examiné votre signalement et pris des mesures. Lisez nos <0>règles de la communauté</0>."
 
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:92
 msgid "Thanks for your feedback!"
@@ -14397,7 +14397,7 @@ msgstr "La fenêtre d’appel est maintenant close."
 
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:36
 msgid "The Atmosphere is an open network of connected apps. Viskoe is one of them, so you’re already part of it!"
-msgstr ""
+msgstr "L’Atmosphère est un réseau ouvert d’applications connectées. Viskoe en fait partie, donc vous y êtes déjà !"
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:139
 #: src/lib/moderation/useModerationCauseDescription.ts:126
@@ -14410,7 +14410,7 @@ msgstr "La date de naissance que vous avez saisie implique que vous avez moins d
 
 #: src/components/Gallery/Storybook.tsx:290
 msgid "The carousel used for Visk images. Tap an image to open the lightbox, change images, and close it: it should land on the right thumbnail. The first and last images are cropped, and the third learns its size when it loads."
-msgstr ""
+msgstr "Le carrousel utilisé pour les images des Visks. Touchez une image pour ouvrir la visionneuse, changer d’image et la fermer : elle doit revenir sur la bonne miniature. La première et la dernière images sont recadrées, et la troisième découvre sa taille en se chargeant."
 
 #: src/view/screens/CommunityGuidelines.tsx:32
 msgid "The Community Guidelines have been moved to <0/>"
@@ -14434,7 +14434,7 @@ msgstr "Le fil d’actu « Découvertes » sait désormais ce que vous aimez"
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:324
 msgid "The experience is better in the app. Download Viskoe now and we'll pick back up where you left off."
-msgstr ""
+msgstr "L’expérience est meilleure dans l’application. Téléchargez Viskoe maintenant et nous reprendrons là où vous vous étiez arrêté."
 
 #: src/view/com/posts/FeedShutdownMsg.tsx:70
 msgid "The feed has been replaced with Discover."
@@ -14442,7 +14442,7 @@ msgstr "Ce fil d’actu a été remplacé par Découvertes."
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:64
 msgid "The following labels were applied to this Visk."
-msgstr ""
+msgstr "Les étiquettes suivantes ont été appliquées à ce Visk."
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:63
 msgid "The following labels were applied to your account."
@@ -14454,7 +14454,7 @@ msgstr "Les services suivants sont activés sur votre compte : {allowedServices
 
 #: src/screens/ModerationInteractionSettings/index.tsx:44
 msgid "The following settings will be used as your defaults when creating new Visks. You can edit these for a specific Visk from the composer."
-msgstr ""
+msgstr "Les paramètres suivants seront utilisés par défaut pour vos nouveaux Visks. Vous pouvez les modifier pour un Visk précis depuis l’éditeur."
 
 #: src/components/Gallery/Storybook.tsx:744
 msgid "The gallery fills whatever width it has. Inside a bleed ancestor, the first and last items line up with the padded content while the rest run to the outer edge."
@@ -14551,7 +14551,7 @@ msgstr "La vidéo n’a pas pu être envoyée à votre hébergeur. Veuillez rée
 
 #: src/screens/Moderation/index.tsx:468
 msgid "The Viskoe web application"
-msgstr ""
+msgstr "L’application web Viskoe"
 
 #: src/screens/Settings/AppearanceSettings.tsx:137
 msgid "Theme"
@@ -14606,7 +14606,7 @@ msgstr "Il y a eu un problème lors de la récupération de la liste. Appuyez ic
 #: src/screens/Search/Explore.tsx:1052
 #: src/view/com/posts/PostFeed.tsx:828
 msgid "There was an issue fetching Visks. Tap here to try again."
-msgstr ""
+msgstr "Un problème est survenu lors du chargement des Visks. Touchez ici pour réessayer."
 
 #: src/screens/Settings/AppPasswords.tsx:61
 msgid "There was an issue fetching your app passwords"
@@ -14677,11 +14677,11 @@ msgstr "Un problème inattendu s’est produit dans l’application. N’hésite
 
 #: src/screens/SignupQueued.tsx:148
 msgid "There's been a rush of new users to Viskoe! We'll activate your account as soon as we can."
-msgstr ""
+msgstr "Beaucoup de nouveaux utilisateurs rejoignent Viskoe ! Nous activerons votre compte dès que possible."
 
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:50
 msgid "These apps are built on the AT Protocol, a shared technology that lets them work together. Instead of keeping your identity, connections, and content locked inside one platform, the Atmosphere gives you choice in where and how you connect."
-msgstr ""
+msgstr "Ces applications reposent sur l’AT Protocol, une technologie commune qui leur permet de fonctionner ensemble. Au lieu de garder votre identité, vos relations et votre contenu enfermés dans une seule plateforme, l’Atmosphère vous laisse choisir où et comment vous connecter."
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:662
 msgid "These are your default settings"
@@ -14717,7 +14717,7 @@ msgstr "Ce compte ne pourra pas revenir à moins qu’il soit à nouveau réinvi
 #. Suggested pronouns in Edit Profile. Keep the “subject/object” shape if your language has one: picking several suggestions combines the part before the slash, e.g. “they/she”.
 #: src/screens/Profile/Header/PronounsDialog.tsx:40
 msgid "they/them"
-msgstr ""
+msgstr "iel"
 
 #: src/components/moderation/ScreenHider.tsx:117
 msgid "This {screenDescription} has been flagged:"
@@ -14734,7 +14734,7 @@ msgstr "Ce compte a été marqué comme automatisé par la personne qui le contr
 #: src/components/dms/components/GroupChatProfileCard.tsx:34
 #: src/components/dms/InitiateChatFlow.tsx:1145
 msgid "This account has blocked you and can’t be added."
-msgstr ""
+msgstr "Ce compte vous a bloqué et ne peut pas être ajouté."
 
 #: src/components/verification/VerificationsDialog.tsx:95
 msgid "This account has one or more attempted verifications, but it is not currently verified."
@@ -14754,7 +14754,7 @@ msgstr "Cette action peut être annulée à tout moment."
 
 #: src/screens/Atmosphere/ActivityTab/components/ActivityRow.tsx:88
 msgid "This activity can’t be shown right now."
-msgstr ""
+msgstr "Cette activité ne peut pas être affichée pour le moment."
 
 #. placeholder {0}: currentChannel ?? defaultChannel
 #: src/components/OTAChannelNotice.tsx:87
@@ -14777,19 +14777,19 @@ msgstr "Cet appel sera envoyé au service de modération de Bluesky."
 #: src/screens/PostThread/components/ThreadItemAnchorNoUnauthenticated.tsx:27
 #: src/screens/PostThread/components/ThreadItemPostNoUnauthenticated.tsx:47
 msgid "This author has chosen to make their Visks visible only to people who are signed in."
-msgstr ""
+msgstr "L’auteur a choisi de rendre ses Visks visibles uniquement aux personnes connectées."
 
 #: src/screens/Profile/components/GermButton.tsx:284
 msgid "This button lets others open the Germ DM app to send you a message. You can manage its visibility from the Germ DM app, or you can disconnect your Viskoe account from Germ DM altogether by clicking the button below."
-msgstr ""
+msgstr "Ce bouton permet aux autres d’ouvrir l’application Germ DM pour vous envoyer un message. Vous pouvez gérer sa visibilité depuis Germ DM, ou déconnecter complètement votre compte Viskoe de Germ DM avec le bouton ci-dessous."
 
 #: src/screens/Search/components/SearchHistory.tsx:148
 msgid "This can’t be undone, and all of your recent searches will be removed."
-msgstr ""
+msgstr "Cette action est irréversible et toutes vos recherches récentes seront effacées."
 
 #: src/components/Gallery/Storybook.tsx:426
 msgid "This card has enough text to wrap over many lines. Its siblings should stretch to match its height without stretching any images or imposing a fixed height. When this text disappears, all of the cards should shrink again."
-msgstr ""
+msgstr "Cette carte contient assez de texte pour tenir sur plusieurs lignes. Les autres cartes doivent s’étirer à sa hauteur sans déformer les images ni imposer de hauteur fixe. Quand ce texte disparaît, toutes les cartes doivent se réduire."
 
 #: src/screens/Messages/components/ChatEnded.tsx:55
 msgid "This chat has ended"
@@ -14846,7 +14846,7 @@ msgstr "Ce contenu n’est pas disponible car l’un des comptes impliqués a bl
 
 #: src/view/com/posts/PostFeedErrorMessage.tsx:120
 msgid "This content is not viewable without a Viskoe account."
-msgstr ""
+msgstr "Ce contenu n’est pas visible sans compte Viskoe."
 
 #: src/components/intents/GroupChatJoinDialog.tsx:151
 msgid "This conversation is locked."
@@ -14871,7 +14871,7 @@ msgstr "Cette phrase exacte"
 
 #: src/screens/Settings/ActivityPrivacySettings.tsx:56
 msgid "This feature allows users to receive notifications for your new Visks and replies. Who do you want to enable this for?"
-msgstr ""
+msgstr "Cette fonctionnalité permet aux utilisateurs d’être notifiés de vos nouveaux Visks et réponses. Pour qui voulez-vous l’activer ?"
 
 #: src/screens/Settings/components/ExportCarDialog.tsx:170
 msgid "This feature is in beta. You can read more about repository exports in <0>this blogpost</0>."
@@ -14938,7 +14938,7 @@ msgstr "Ce n’est pas un lien valide"
 
 #: src/screens/Settings/AutomationLabelSettings.tsx:174
 msgid "This label lets the world know that this account is automated. If turned on, this label appears next to the account's name on their profile and Visks. It can be turned on or off at any time."
-msgstr ""
+msgstr "Cette étiquette indique que ce compte est automatisé. Si elle est activée, elle apparaît à côté du nom du compte sur son profil et ses Visks. Vous pouvez l’activer ou la désactiver à tout moment."
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:254
 msgid "This label was applied by the author."
@@ -14951,7 +14951,7 @@ msgstr "Cette étiquette a été apposée par vous."
 #: src/components/moderation/LabelsOnMeDialog.tsx:156
 #: src/components/moderation/ModerationDetailsDialog.tsx:231
 msgid "This label was applied to the entire user account and will appear on all Visks."
-msgstr ""
+msgstr "Cette étiquette a été appliquée à l’ensemble du compte et apparaîtra sur tous ses Visks."
 
 #: src/screens/Profile/Sections/Labels.tsx:219
 msgid "This labeler hasn't declared what labels it publishes, and may not be active."
@@ -14959,7 +14959,7 @@ msgstr "Cet étiqueteur n’a pas déclaré les étiquettes qu’il publie et pe
 
 #: src/features/profileLinks/components/LinkFormDialog.tsx:249
 msgid "This link can’t be added. It goes to a site that’s blocked on Viskoe."
-msgstr ""
+msgstr "Ce lien ne peut pas être ajouté. Il mène à un site bloqué sur Viskoe."
 
 #: src/components/dialogs/LinkWarning.tsx:95
 msgid "This link is taking you to the following website:"
@@ -14968,11 +14968,11 @@ msgstr "Ce lien vous conduit au site Web suivant :"
 #. placeholder {0}: sanitizeHandle(list.creator.handle, '@')
 #: src/screens/List/ListHiddenScreen.tsx:154
 msgid "This list – created by <0>{0}</0> – contains possible violations of Viskoe's community guidelines in its name or description."
-msgstr ""
+msgstr "Cette liste, créée par <0>{0}</0>, contient peut-être des infractions aux règles de la communauté de Viskoe dans son nom ou sa description."
 
 #: src/screens/List/ListHiddenScreen.tsx:149
 msgid "This list – created by you – contains possible violations of Viskoe's community guidelines in its name or description."
-msgstr ""
+msgstr "Cette liste, créée par vous, contient peut-être des infractions aux règles de la communauté de Viskoe dans son nom ou sa description."
 
 #: src/screens/ProfileList/AboutSection.tsx:100
 msgid "This list is empty."
@@ -15008,16 +15008,16 @@ msgstr "Cette personne vous a bloquée"
 #. placeholder {1}: niceDate(i18n, indexedAt)
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:667
 msgid "This post claims to have been created on <0>{0}</0>, but was first seen by Viskoe on <1>{1}</1>."
-msgstr ""
+msgstr "Ce message prétend avoir été créé le <0>{0}</0>, mais Viskoe l’a vu pour la première fois le <1>{1}</1>."
 
 #: src/view/com/composer/Composer.tsx:397
 #: src/view/com/composer/Composer.tsx:1197
 msgid "This post's author has disabled quote Visks."
-msgstr ""
+msgstr "L’auteur de ce message a désactivé les citations."
 
 #: src/view/com/profile/ProfileMenu.tsx:623
 msgid "This profile is only visible to logged-in users."
-msgstr ""
+msgstr "Ce profil n’est visible que par les utilisateurs connectés."
 
 #: src/view/com/profile/ProfileMenu.tsx:631
 msgid "This profile is only visible to logged-in users. It won't be visible to people who aren't signed in."
@@ -15062,7 +15062,7 @@ msgstr "Ce compte n’a pas de nom d’affichage, et ne peut donc pas être vér
 
 #: src/view/com/profile/ProfileFollowers.tsx:215
 msgid "This user doesn't have any Viskers."
-msgstr ""
+msgstr "Cet utilisateur n’a aucun Visker."
 
 #: src/components/dms/dialogs/NewChatDialog.tsx:61
 #: src/components/dms/dialogs/ShareViaChatDialog.tsx:76
@@ -15111,24 +15111,24 @@ msgstr "Cette vidéo ne peut pas être prévisualisée dans votre navigateur. El
 
 #: src/screens/PostThread/components/PostViewCount.tsx:22
 msgid "This view count estimates how often your Visk was seen in Viskoe’s apps. Only you can see this number."
-msgstr ""
+msgstr "Ce nombre de vues estime combien de fois votre Visk a été vu dans les applications Viskoe. Vous seul voyez ce chiffre."
 
 #: src/components/WhoCanReply.tsx:296
 msgid "This Visk has an unknown type of threadgate on it. Your app may be out of date."
-msgstr ""
+msgstr "Ce Visk a un type de restriction de réponses inconnu. Votre application n’est peut-être pas à jour."
 
 #: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:203
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:68
 msgid "This Visk is only visible to logged-in users."
-msgstr ""
+msgstr "Ce Visk n’est visible que par les utilisateurs connectés."
 
 #: src/screens/Bookmarks.tsx:250
 msgid "This Visk was deleted by its author"
-msgstr ""
+msgstr "Ce Visk a été supprimé par son auteur"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:832
 msgid "This Visk will be hidden from feeds and threads. This cannot be undone."
-msgstr ""
+msgstr "Ce Visk sera masqué des fils et des discussions. Cette action est irréversible."
 
 #: src/components/dialogs/lists/CreateListFromStarterPackDialog.tsx:155
 msgid "This will create a new list with the same name, description, and members as this Starter Pack."
@@ -15141,7 +15141,7 @@ msgstr "Cela supprimera « {0} » de vos mots masqués. Vous pourrez toujours 
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:332
 msgid "This will irreversibly delete your Viskoe account <0>{currentHandle}</0> and all associated data. Note that this will affect any other <1>AT Protocol</1> services you use with this account."
-msgstr ""
+msgstr "Cela supprimera définitivement votre compte Viskoe <0>{currentHandle}</0> et toutes les données associées. Cela affectera aussi les autres services <1>AT Protocol</1> que vous utilisez avec ce compte."
 
 #. placeholder {0}: account.handle
 #: src/screens/Settings/Settings.tsx:701
@@ -15150,7 +15150,7 @@ msgstr "Cela supprimera @{0} de la liste d’accès rapide."
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:861
 msgid "This will remove your Visk from this quote Visk for all users, and replace it with a placeholder."
-msgstr ""
+msgstr "Cela retirera votre Visk de cette citation pour tous les utilisateurs et le remplacera par un espace réservé."
 
 #: src/screens/PostThread/components/HeaderDropdown.tsx:25
 #: src/screens/PostThread/components/HeaderDropdown.tsx:28
@@ -15190,7 +15190,7 @@ msgstr "Temps restant : {0, plural, one {# seconde} other {# secondes}}"
 
 #: src/screens/ModerationInbox/components/AccountActionTimeline.tsx:24
 msgid "Timeline"
-msgstr ""
+msgstr "Fil chronologique"
 
 #: src/components/SendErrorReportDialog.tsx:68
 #: src/features/profileLinks/components/LinkFormDialog.tsx:370
@@ -15235,12 +15235,12 @@ msgstr "Activer/désactiver l'intro"
 #: src/components/Gallery/Storybook.tsx:379
 #: src/components/Gallery/Storybook.tsx:385
 msgid "Toggle tall content"
-msgstr ""
+msgstr "Afficher/masquer le contenu long"
 
 #: src/components/Gallery/Storybook.tsx:389
 #: src/components/Gallery/Storybook.tsx:395
 msgid "Toggle tallest card"
-msgstr ""
+msgstr "Afficher/masquer la plus grande carte"
 
 #: src/screens/Moderation/index.tsx:443
 msgid "Toggle to enable or disable adult content"
@@ -15326,7 +15326,7 @@ msgstr "GIFs tendance"
 
 #: src/features/trendingWidget/Sync.native.tsx:46
 msgid "Trending on Viskoe"
-msgstr ""
+msgstr "Tendances sur Viskoe"
 
 #: src/components/interstitials/FeedTrendingTopics.tsx:126
 #: src/screens/Search/modules/ExploreTrendingTopics.tsx:94
@@ -15408,7 +15408,7 @@ msgstr "Type :"
 
 #: src/components/dialogs/DeviceLocationRequestDialog.tsx:87
 msgid "Unable to access location. You'll need to visit your system settings to enable location services for Viskoe."
-msgstr ""
+msgstr "Impossible d’accéder à la position. Activez les services de localisation pour Viskoe dans les réglages de votre appareil."
 
 #: src/lib/hooks/useCleanError.ts:32
 #: src/lib/strings/errors.ts:44
@@ -15584,11 +15584,11 @@ msgstr "Malheureusement, aucun des étiqueteurs auxquels vous êtes abonnés ne 
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:267
 msgid "Unfortunately, the birthdate you have saved to your profile makes you too young to access Viskoe."
-msgstr ""
+msgstr "Malheureusement, la date de naissance enregistrée sur votre profil indique que vous êtes trop jeune pour utiliser Viskoe."
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:251
 msgid "Unfortunately, your declared age indicates that you are not old enough to access Viskoe in your region."
-msgstr ""
+msgstr "Malheureusement, l’âge que vous avez déclaré indique que vous n’avez pas l’âge requis pour utiliser Viskoe dans votre région."
 
 #: src/screens/ModerationInbox/Report.tsx:184
 msgid "Unknown report reason"
@@ -15799,7 +15799,7 @@ msgstr "Mettre à jour votre position"
 
 #: src/screens/ModerationInbox/components/YourAccountRow.tsx:67
 msgid "Updated"
-msgstr ""
+msgstr "Mis à jour"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:350
 msgctxt "toast"
@@ -15858,7 +15858,7 @@ msgstr "Envoi de la vidéo en cours…"
 
 #: src/screens/Settings/AppPasswords.tsx:68
 msgid "Use app passwords to sign in to other Viskoe clients without giving full access to your account or password."
-msgstr ""
+msgstr "Utilisez des mots de passe d’application pour vous connecter à d’autres clients Viskoe sans donner un accès complet à votre compte ni votre mot de passe."
 
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:576
 msgid "Use default provider"
@@ -15889,7 +15889,7 @@ msgstr "Utilisez-le pour vous connecter à l’autre application avec votre pseu
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:287
 msgid "Use your account email address, or another real email address you control, in case KWS or Viskoe needs to contact you."
-msgstr ""
+msgstr "Utilisez l’adresse e-mail de votre compte, ou une autre adresse que vous contrôlez, au cas où KWS ou Viskoe aurait besoin de vous contacter."
 
 #: src/view/screens/Profile.tsx:447
 msgid "user"
@@ -15961,7 +15961,7 @@ msgstr "Le pseudo ne doit pas commencer ou se terminer par un trait d’union"
 
 #: src/screens/Signup/StepHandle/index.tsx:200
 msgid "Username is available"
-msgstr ""
+msgstr "Nom d’utilisateur disponible"
 
 #: src/screens/Signup/StepHandle/index.tsx:254
 msgid "Username must only contain letters (a-z), numbers, and hyphens"
@@ -15987,7 +15987,7 @@ msgstr "comptes abonnés à <0>@{0}</0>"
 
 #: src/screens/Atmosphere/components/appCategories.ts:18
 msgid "Utils"
-msgstr ""
+msgstr "Utilitaires"
 
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:451
 msgid "Value:"
@@ -16008,7 +16008,7 @@ msgstr "Paramètres de vérification"
 
 #: src/screens/Moderation/VerificationSettings.tsx:43
 msgid "Verifications on Viskoe work differently than on other platforms. <0>Learn more here.</0>"
-msgstr ""
+msgstr "Sur Viskoe, la vérification fonctionne différemment des autres plateformes. <0>En savoir plus.</0>"
 
 #: src/components/verification/VerificationsDialog.tsx:106
 msgid "Verified by:"
@@ -16172,7 +16172,7 @@ msgstr "Les vidéos doivent durer moins de 10 minutes."
 #: src/view/com/composer/Composer.tsx:1304
 msgctxt "Action to view the Visk the user just created"
 msgid "View"
-msgstr ""
+msgstr "Voir"
 
 #. placeholder {0}: view.source.title
 #. placeholder {0}: view.title
@@ -16212,7 +16212,7 @@ msgstr "Afficher {publicationTitle}"
 
 #: src/screens/Atmosphere/components/FeaturedAppCard.tsx:165
 msgid "View {title} profile"
-msgstr ""
+msgstr "Voir le profil de {title}"
 
 #: src/screens/Atmosphere/ActivityTab/components/ActivityRow.tsx:148
 #: src/screens/Notifications/components/NotificationItem/Item/aggregate.tsx:127
@@ -16221,15 +16221,15 @@ msgstr "Tout voir"
 
 #: src/screens/Atmosphere/ActivityTab/components/ActivityRow.tsx:137
 msgid "View all activity"
-msgstr ""
+msgstr "Voir toute l’activité"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:607
 msgid "View all new Visks"
-msgstr ""
+msgstr "Voir tous les nouveaux Visks"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:608
 msgid "View all new Visks from {name}"
-msgstr ""
+msgstr "Voir tous les nouveaux Visks de {name}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:419
 msgid "View all reposts {name} liked"
@@ -16245,24 +16245,24 @@ msgstr "Voir tous les sites pris en charge"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:135
 msgid "View all Viskers"
-msgstr ""
+msgstr "Voir tous les Viskers"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:356
 msgid "View all Visks {name} liked"
-msgstr ""
+msgstr "Voir tous les Visks aimés par {name}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:387
 msgid "View all Visks {name} reposted"
-msgstr ""
+msgstr "Voir tous les Visks republiés par {name}"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:143
 msgid "View article"
-msgstr ""
+msgstr "Voir l’article"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:325
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:338
 msgid "View author profile"
-msgstr ""
+msgstr "Voir le profil de l’auteur"
 
 #: src/components/ProfileHoverCard/index.web.tsx:513
 msgid "View blocked user's profile"
@@ -16284,7 +16284,7 @@ msgstr "Voir les détails"
 #. placeholder {0}: app.title
 #: src/screens/Atmosphere/components/AppCard.tsx:42
 msgid "View details for {0}"
-msgstr ""
+msgstr "Voir les détails de {0}"
 
 #: src/view/com/posts/ViewFullThread.tsx:31
 #: src/view/com/posts/ViewFullThread.tsx:65
@@ -16313,7 +16313,7 @@ msgstr "Voir les informations sur ces étiquettes"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:164
 msgid "View livestream"
-msgstr ""
+msgstr "Voir le direct"
 
 #: src/components/interstitials/TrendingVideos.tsx:201
 #: src/components/interstitials/TrendingVideos.tsx:223
@@ -16331,22 +16331,22 @@ msgstr "Voir plus de vidéos tendances"
 #: src/screens/Atmosphere/components/PhotoDialog/index.tsx:202
 #: src/screens/Atmosphere/components/PhotoDialog/index.tsx:223
 msgid "View on Grain"
-msgstr ""
+msgstr "Voir sur Grain"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:150
 msgid "View photo"
-msgstr ""
+msgstr "Voir la photo"
 
 #. Accessibility label for a card that opens a photo gallery. {view.title} is the gallery title, written by its author.
 #. placeholder {0}: view.title
 #: src/screens/Atmosphere/ActivityTab/components/GalleryCard.tsx:58
 msgid "View photos in {0}"
-msgstr ""
+msgstr "Voir les photos de {0}"
 
 #. Accessibility label for a card that opens a photo gallery. {title} is the gallery title, written by its author.
 #: src/screens/Atmosphere/components/PhotoCard.tsx:77
 msgid "View photos in {title}"
-msgstr ""
+msgstr "Voir les photos de {title}"
 
 #: src/components/ProfileHoverCard/index.web.tsx:499
 #: src/components/ProfileHoverCard/index.web.tsx:519
@@ -16404,7 +16404,7 @@ msgstr "Voir la vidéo"
 
 #: src/view/com/composer/Composer.tsx:1299
 msgid "View Visk"
-msgstr ""
+msgstr "Voir le Visk"
 
 #: src/screens/Moderation/index.tsx:378
 msgid "View your blocked accounts"
@@ -16412,7 +16412,7 @@ msgstr "Consulter vos comptes bloqués"
 
 #: src/screens/Moderation/index.tsx:318
 msgid "View your default Visk interaction settings"
-msgstr ""
+msgstr "Voir vos paramètres d’interaction par défaut"
 
 #: src/view/com/home/HomeHeaderLayout.web.tsx:58
 #: src/view/com/home/HomeHeaderLayoutMobile.tsx:104
@@ -16476,52 +16476,52 @@ msgstr "Visiter le site sur {0}"
 #. placeholder {0}: app.title
 #: src/screens/Atmosphere/components/AppDialog.tsx:157
 msgid "Visit the {0} website"
-msgstr ""
+msgstr "Visiter le site de {0}"
 
 #: src/screens/Atmosphere/components/FeaturedAppCard.tsx:149
 msgid "Visit the {title} website"
-msgstr ""
+msgstr "Visiter le site de {title}"
 
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:36
 msgid "Visk"
-msgstr ""
+msgstr "Visk"
 
 #: src/view/com/composer/Composer.tsx:1973
 msgctxt "action"
 msgid "Visk"
-msgstr ""
+msgstr "Visk"
 
 #: src/screens/PostThread/index.tsx:578
 msgctxt "description"
 msgid "Visk"
-msgstr ""
+msgstr "Visk"
 
 #: src/view/screens/Profile.tsx:542
 #: src/view/screens/Profile.tsx:543
 msgid "Visk a photo"
-msgstr ""
+msgstr "Publier une photo"
 
 #: src/view/screens/Profile.tsx:569
 #: src/view/screens/Profile.tsx:570
 msgid "Visk a video"
-msgstr ""
+msgstr "Publier une vidéo"
 
 #: src/view/com/composer/Composer.tsx:1971
 msgctxt "action"
 msgid "Visk All"
-msgstr ""
+msgstr "Tout publier"
 
 #: src/view/com/composer/Composer.tsx:1628
 msgid "Visk anyway"
-msgstr ""
+msgstr "Publier quand même"
 
 #: src/screens/PostThread/components/ThreadItemPostTombstone.tsx:22
 msgid "Visk blocked"
-msgstr ""
+msgstr "Visk bloqué"
 
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:36
 msgid "Visk by {authorName}"
-msgstr ""
+msgstr "Visk de {authorName}"
 
 #. placeholder {0}: author.handle
 #. placeholder {0}: route.params.name
@@ -16531,126 +16531,126 @@ msgstr ""
 #: src/Navigation.tsx:331
 #: src/Navigation.tsx:338
 msgid "Visk by @{0}"
-msgstr ""
+msgstr "Visk de @{0}"
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:135
 #: src/screens/PostThread/components/ThreadItemPost.tsx:121
 #: src/screens/PostThread/components/ThreadItemTreePost.tsx:112
 #: src/screens/VideoFeed/index.tsx:593
 msgid "Visk has been deleted"
-msgstr ""
+msgstr "Le Visk a été supprimé"
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:127
 #: src/lib/moderation/useModerationCauseDescription.ts:104
 msgid "Visk Hidden by Muted Word"
-msgstr ""
+msgstr "Visk masqué par un mot masqué"
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:130
 #: src/lib/moderation/useModerationCauseDescription.ts:113
 msgid "Visk Hidden by You"
-msgstr ""
+msgstr "Visk masqué par vous"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:687
 msgid "Visk interaction settings"
-msgstr ""
+msgstr "Paramètres d’interaction du Visk"
 
 #: src/Navigation.tsx:251
 #: src/screens/ModerationInteractionSettings/index.tsx:36
 msgid "Visk Interaction Settings"
-msgstr ""
+msgstr "Paramètres d’interaction du Visk"
 
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:187
 msgid "Visk it to Viskoe or share anywhere."
-msgstr ""
+msgstr "Publiez-le sur Viskoe ou partagez-le où vous voulez."
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:393
 #: src/screens/Messages/components/InviteLinkDialog.tsx:409
 msgid "Visk link"
-msgstr ""
+msgstr "Lien du Visk"
 
 #: src/screens/PostThread/components/ThreadError.tsx:33
 #: src/screens/PostThread/components/ThreadItemPostTombstone.tsx:25
 msgid "Visk not found"
-msgstr ""
+msgstr "Visk introuvable"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:258
 msgid "Visk to Viskoe"
-msgstr ""
+msgstr "Publier sur Viskoe"
 
 #. Include search results with or without replies
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:392
 msgid "Visk type"
-msgstr ""
+msgstr "Type de Visk"
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:182
 msgid "Visk unavailable"
-msgstr ""
+msgstr "Visk indisponible"
 
 #: src/components/intents/GroupChatJoinDialog.tsx:360
 msgid "Viskers can join"
-msgstr ""
+msgstr "Les Viskers peuvent rejoindre"
 
 #. placeholder {0}: route.params.name
 #: src/Navigation.tsx:298
 msgid "Viskers of @{0} that you know"
-msgstr ""
+msgstr "Viskers de @{0} que vous connaissez"
 
 #: src/screens/Profile/KnownFollowers.tsx:98
 #: src/screens/Profile/KnownFollowers.tsx:115
 msgid "Viskers you know"
-msgstr ""
+msgstr "Viskers que vous connaissez"
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:680
 msgid "Viskoe cannot confirm the authenticity of the claimed date."
-msgstr ""
+msgstr "Viskoe ne peut pas confirmer l’authenticité de la date indiquée."
 
 #: src/components/contacts/screens/GetContacts.tsx:237
 msgid "Viskoe helps friends find each other by creating an encoded digital fingerprint, called a \"hash\", and then looking for matching hashes."
-msgstr ""
+msgstr "Viskoe aide les amis à se retrouver en créant une empreinte numérique chiffrée, appelée « hachage », puis en recherchant les hachages correspondants."
 
 #: src/components/ProgressGuide/List.tsx:115
 msgid "Viskoe is better with friends!"
-msgstr ""
+msgstr "Viskoe, c’est mieux entre amis !"
 
 #: src/screens/Signup/StepInfo/index.tsx:330
 msgid "Viskoe is for adults. You must be 18 or older to create an account."
-msgstr ""
+msgstr "Viskoe est réservé aux adultes. Vous devez avoir 18 ans ou plus pour créer un compte."
 
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:43
 msgid "Viskoe is more fun with friends"
-msgstr ""
+msgstr "Viskoe, c’est plus sympa entre amis"
 
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:108
 msgid "Viskoe is more fun with friends! Import your contacts to see who’s already here."
-msgstr ""
+msgstr "Viskoe, c’est plus sympa entre amis ! Importez vos contacts pour voir qui est déjà là."
 
 #: src/components/contacts/screens/ViewMatches.tsx:323
 msgid "Viskoe is more fun with friends. Do you want to invite some of yours? <0/>"
-msgstr ""
+msgstr "Viskoe, c’est plus sympa entre amis. Voulez-vous inviter quelques-uns des vôtres ? <0/>"
 
 #: src/screens/Atmosphere/components/AtmosphereNux.tsx:106
 msgid "Viskoe is part of an open ecosystem of hundreds of apps and integrations. Your account unlocks them all."
-msgstr ""
+msgstr "Viskoe fait partie d’un écosystème ouvert de centaines d’applications et d’intégrations. Votre compte vous ouvre l’accès à toutes."
 
 #: src/features/inviteFriends/InviteScannerScreen.tsx:109
 msgid "Viskoe needs camera access to scan QR codes from other profiles."
-msgstr ""
+msgstr "Viskoe a besoin d’accéder à l’appareil photo pour scanner les codes QR d’autres profils."
 
 #: src/screens/Settings/FindContactsSettings.tsx:582
 msgid "Viskoe stores your contacts as encoded data. Removing your contacts will immediately delete this data."
-msgstr ""
+msgstr "Viskoe stocke vos contacts sous forme de données chiffrées. Supprimer vos contacts efface immédiatement ces données."
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:338
 msgid "Viskoe will choose a set of recommended accounts from people in your network."
-msgstr ""
+msgstr "Viskoe choisira des comptes recommandés parmi les personnes de votre réseau."
 
 #: src/screens/Settings/components/PwiOptOut.tsx:102
 msgid "Viskoe will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
-msgstr ""
+msgstr "Viskoe ne montrera pas votre compte aux utilisateurs non connectés et demandera aux autres applications de faire de même. Elles ne respecteront peut-être pas cette demande. Cela ne rend pas votre compte privé."
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:137
 msgid "Viskoe will proactively verify notable and authentic accounts."
-msgstr ""
+msgstr "Viskoe vérifiera de lui-même les comptes connus et authentiques."
 
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:254
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:266
@@ -16659,15 +16659,15 @@ msgstr ""
 #: src/screens/StarterPack/StarterPackScreen.tsx:195
 #: src/view/screens/Profile.tsx:269
 msgid "Visks"
-msgstr ""
+msgstr "Visks"
 
 #: src/components/dialogs/MutedWords.tsx:125
 msgid "Visks can be muted based on their text, their tags, or both. We recommend avoiding common words that appear in many Visks, since it can result in no Visks being shown."
-msgstr ""
+msgstr "Les Visks peuvent être masqués selon leur texte, leurs tags ou les deux. Évitez les mots courants qui apparaissent dans beaucoup de Visks, sinon aucun Visk ne risque de s’afficher."
 
 #: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:214
 msgid "Visks, Replies"
-msgstr ""
+msgstr "Visks, réponses"
 
 #: src/components/Post/Embed/VideoEmbed/VideoEmbedInner/web-controls/VolumeControl.tsx:80
 msgid "Volume"
@@ -16754,7 +16754,7 @@ msgstr "Nous estimons que votre compte sera prêt dans {estimatedTime}."
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:206
 msgid "We have partnered with <0>KWS</0> to handle age verification. When you click \"Begin\" below, KWS will email you instructions to complete the verification process. If your email address has already been used to verify your age for another game or service that uses KWS, you won’t need to do it again. When you’re done, you'll be brought back to continue using Viskoe."
-msgstr ""
+msgstr "Nous travaillons avec <0>KWS</0> pour la vérification de l’âge. Quand vous cliquerez sur « Commencer » ci-dessous, KWS vous enverra par e-mail les instructions pour terminer la vérification. Si votre adresse e-mail a déjà servi à vérifier votre âge pour un autre jeu ou service utilisant KWS, vous n’aurez pas à recommencer. Une fois terminé, vous reviendrez sur Viskoe."
 
 #. placeholder {0}: currentAccount?.email
 #: src/components/intents/VerifyEmailIntentDialog.tsx:104
@@ -16775,7 +16775,7 @@ msgstr "Nous ne suggérons les comptes que si les deux l’acceptent"
 
 #: src/view/com/posts/DiscoverFallbackHeader.tsx:29
 msgid "We ran out of Visks from people you follow. Here's the latest from <0/>."
-msgstr ""
+msgstr "Il n’y a plus de Visks des personnes que vous suivez. Voici les derniers de <0/>."
 
 #: src/screens/Settings/InterestsSettings.tsx:184
 msgid "We recommend selecting at least two interests."
@@ -16873,7 +16873,7 @@ msgstr "Nous avons des soucis de réseau, réessayez"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:98
 msgid "We’re introducing a new layer of verification on Viskoe — an easy-to-see checkmark."
-msgstr ""
+msgstr "Nous ajoutons un nouveau niveau de vérification sur Viskoe : une coche facile à repérer."
 
 #: src/screens/Signup/index.tsx:140
 msgid "We’re so excited to have you join us!"
@@ -16881,7 +16881,7 @@ msgstr "Nous sommes ravis de vous accueillir !"
 
 #: src/ageAssurance/useVerificationFlow.ts:117
 msgid "We're sorry, but based on the data shared by your device, you are not old enough to access Viskoe."
-msgstr ""
+msgstr "Désolé, d’après les données partagées par votre appareil, vous n’avez pas l’âge requis pour utiliser Viskoe."
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:231
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:219
@@ -16914,7 +16914,7 @@ msgstr "Nous sommes désolés, vous ne pouvez pas accéder à cet écran actuell
 
 #: src/view/com/composer/Composer.tsx:1195
 msgid "We're sorry! The Visk you are replying to has been deleted."
-msgstr ""
+msgstr "Désolé ! Le Visk auquel vous répondez a été supprimé."
 
 #: src/components/Lists.tsx:223
 #: src/view/screens/NotFound.tsx:45
@@ -16956,12 +16956,12 @@ msgstr "Nous avons pris des mesures sur votre compte pour non-respect de nos rè
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:82
 msgid "We’ve taken action on your account. See your notices for details."
-msgstr ""
+msgstr "Nous avons pris des mesures sur votre compte. Consultez vos avis pour plus de détails."
 
 #: src/screens/Atmosphere/components/AppDialog.tsx:165
 #: src/screens/Atmosphere/components/FeaturedAppCard.tsx:157
 msgid "Website"
-msgstr ""
+msgstr "Site web"
 
 #: src/screens/Deactivated.tsx:121
 msgid "Welcome back!"
@@ -16969,7 +16969,7 @@ msgstr "Bienvenue !"
 
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:64
 msgid "Welcome to the social internet 😀"
-msgstr ""
+msgstr "Bienvenue sur l’internet social 😀"
 
 #: src/components/dialogs/NewskieDialog/index.tsx:119
 msgid "Welcome, friend!"
@@ -16986,7 +16986,7 @@ msgstr "Quel est le nom de votre kit de démarrage ?"
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:21
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:33
 msgid "What is the Atmosphere?"
-msgstr ""
+msgstr "Qu’est-ce que l’Atmosphère ?"
 
 #: src/screens/ModerationInbox/Report.tsx:191
 msgid "What you reported"
@@ -17004,7 +17004,7 @@ msgstr "Quoi de neuf ?"
 #: src/view/com/composer/Composer.tsx:1682
 #: src/view/com/feeds/ComposerPrompt.tsx:206
 msgid "What's your Visk?"
-msgstr ""
+msgstr "Quel est votre Visk ?"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:150
 msgid "When you tap on a check, you’ll see which organizations have granted verification."
@@ -17016,7 +17016,7 @@ msgstr "Quel lien voulez-vous signaler ?"
 
 #: src/components/WhoCanReply.tsx:248
 msgid "Who can interact with this Visk?"
-msgstr ""
+msgstr "Qui peut interagir avec ce Visk ?"
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:245
 msgid "Who can join this group chat and how"
@@ -17048,7 +17048,7 @@ msgstr "Pourquoi faites-vous appel ?"
 
 #: src/components/moderation/ReportDialog/copy.ts:57
 msgid "Why should this article be reviewed?"
-msgstr ""
+msgstr "Pourquoi cet article devrait-il être examiné ?"
 
 #: src/components/moderation/ReportDialog/copy.ts:95
 #: src/components/moderation/ReportDialog/copy.ts:109
@@ -17061,7 +17061,7 @@ msgstr "Pourquoi ce fil d’actu doit-il être examiné ?"
 
 #: src/components/moderation/ReportDialog/copy.ts:75
 msgid "Why should this gallery be reviewed?"
-msgstr ""
+msgstr "Pourquoi cette galerie devrait-elle être examinée ?"
 
 #: src/components/moderation/ReportDialog/copy.ts:51
 msgid "Why should this link be reviewed?"
@@ -17081,15 +17081,15 @@ msgstr "Pourquoi ce message devrait-il être examiné ?"
 
 #: src/components/moderation/ReportDialog/copy.ts:63
 msgid "Why should this photo be reviewed?"
-msgstr ""
+msgstr "Pourquoi cette photo devrait-elle être examinée ?"
 
 #: src/components/moderation/ReportDialog/copy.ts:69
 msgid "Why should this publication be reviewed?"
-msgstr ""
+msgstr "Pourquoi cette publication devrait-elle être examinée ?"
 
 #: src/components/moderation/ReportDialog/copy.ts:81
 msgid "Why should this record be reviewed?"
-msgstr ""
+msgstr "Pourquoi cet enregistrement devrait-il être examiné ?"
 
 #: src/components/moderation/ReportDialog/copy.ts:87
 msgid "Why should this Starter Pack be reviewed?"
@@ -17101,7 +17101,7 @@ msgstr "Pourquoi ce compte doit-il être examiné ?"
 
 #: src/components/moderation/ReportDialog/copy.ts:33
 msgid "Why should this Visk be reviewed?"
-msgstr ""
+msgstr "Pourquoi ce Visk devrait-il être examiné ?"
 
 #: src/components/Gallery/Storybook.tsx:345
 msgid "Wide"
@@ -17134,11 +17134,11 @@ msgstr "Voulez-vous enregistrer ça comme brouillon à modifier plus tard ?"
 #: src/view/screens/Profile.tsx:500
 #: src/view/screens/Profile.tsx:501
 msgid "Write a Visk"
-msgstr ""
+msgstr "Écrire un Visk"
 
 #: src/view/com/composer/Composer.tsx:1780
 msgid "Write Visk"
-msgstr ""
+msgstr "Écrire un Visk"
 
 #: src/screens/PostThread/components/ThreadComposePrompt.tsx:98
 #: src/view/com/composer/Composer.tsx:1680
@@ -17210,7 +17210,7 @@ msgstr "Vous êtes un vérificateur de confiance"
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:177
 msgid "You are accessing Viskoe from a region that legally requires us to verify your age before allowing you to access the app."
-msgstr ""
+msgstr "Vous accédez à Viskoe depuis une région où la loi nous oblige à vérifier votre âge avant de vous donner accès à l’application."
 
 #. placeholder {0}: sanitizeHandle(profile.handle, '@')
 #: src/components/dms/MessageItem.tsx:735
@@ -17236,7 +17236,7 @@ msgstr "Vous n’avez plus le droit d’accéder à la fonctionnalité de passag
 #: src/ageAssurance/components/NoAccessScreen.tsx:404
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:125
 msgid "You are currently unable to access Viskoe's Age Assurance flow. Please <0>contact our moderation team</0> if you believe this is an error."
-msgstr ""
+msgstr "Vous ne pouvez pas accéder à la vérification de l’âge de Viskoe pour le moment. Veuillez <0>contacter notre équipe de modération</0> si vous pensez qu’il s’agit d’une erreur."
 
 #: src/screens/SignupQueued.tsx:175
 msgid "You are in line."
@@ -17281,7 +17281,7 @@ msgstr "Vous pouvez modifier vos centres d’intérêt à tout moment depuis les
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:219
 msgid "You can also <0>temporarily deactivate</0> your account instead. Your profile, Visks, feeds, and lists will no longer be visible to other Viskoe users. You can reactivate your account at any time by logging in."
-msgstr ""
+msgstr "Vous pouvez aussi <0>désactiver temporairement</0> votre compte. Votre profil, vos Visks, vos fils et vos listes ne seront plus visibles par les autres utilisateurs de Viskoe. Vous pourrez réactiver votre compte à tout moment en vous connectant."
 
 #: src/view/com/posts/FollowingEmptyState.tsx:61
 #: src/view/com/posts/FollowingEndOfFeed.tsx:62
@@ -17311,11 +17311,11 @@ msgstr "Vous pouvez poursuivre les conversations en cours quel que soit le param
 
 #: src/components/dialogs/nuxs/ActivitySubscriptions.tsx:150
 msgid "You can now choose to be notified when specific people Visk. If there’s someone you want timely updates from, go to their profile and find the new bell icon near the follow button."
-msgstr ""
+msgstr "Vous pouvez maintenant choisir d’être notifié quand certaines personnes publient un Visk. Pour suivre quelqu’un de près, allez sur son profil et touchez la nouvelle cloche près du bouton S’abonner."
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:154
 msgid "You can now invite friends with a link or QR code. Share the link anywhere, or let them scan the code to join you on Viskoe."
-msgstr ""
+msgstr "Vous pouvez maintenant inviter vos amis avec un lien ou un code QR. Partagez le lien n’importe où, ou faites-leur scanner le code pour vous rejoindre sur Viskoe."
 
 #: src/screens/Login/index.tsx:207
 #: src/screens/Login/PasswordUpdatedForm.tsx:25
@@ -17333,7 +17333,7 @@ msgstr "Les brouillons enregistrés ne peuvent contenir que 1000 caractères max
 
 #: src/view/com/composer/drafts/DraftsButton.tsx:112
 msgid "You can only save drafts up to 1000 characters. Would you like to discard this Visk before viewing your drafts?"
-msgstr ""
+msgstr "Les brouillons sont limités à 1000 caractères. Voulez-vous abandonner ce Visk avant de voir vos brouillons ?"
 
 #: src/view/com/composer/SelectMediaButton.tsx:449
 msgid "You can only select one GIF at a time."
@@ -17345,7 +17345,7 @@ msgstr "Vous ne pouvez sélectionner qu’une vidéo à la fois."
 
 #: src/screens/Deactivated.tsx:129
 msgid "You can reactivate your account to continue logging in. Your profile and Visks will be visible to other users."
-msgstr ""
+msgstr "Vous pouvez réactiver votre compte pour continuer à vous connecter. Votre profil et vos Visks seront visibles par les autres utilisateurs."
 
 #: src/components/dms/MessagesListBlockedFooter.tsx:93
 msgid "You can read chat history but can’t send new messages."
@@ -17367,7 +17367,7 @@ msgstr "Vous pourrez changer ça plus tard depuis vos paramètres."
 
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:43
 msgid "You can use your Viskoe account to explore other Atmosphere apps for blogging, photos, livestreams, and more. You don't have to start over with a new account every time you try something new."
-msgstr ""
+msgstr "Votre compte Viskoe vous permet d’explorer d’autres applications de l’Atmosphère pour les blogs, les photos, les directs et plus encore. Pas besoin de repartir de zéro avec un nouveau compte à chaque fois."
 
 #: src/components/dms/ActionsWrapper.web.tsx:82
 #: src/components/dms/MessageContextMenu.tsx:128
@@ -17413,7 +17413,7 @@ msgstr "Vous avez été retiré·e de ce groupe par le passé et ne pouvez pas l
 #: src/components/dms/components/GroupChatProfileCard.tsx:32
 #: src/components/dms/InitiateChatFlow.tsx:1143
 msgid "You have blocked this account and can’t add them."
-msgstr ""
+msgstr "Vous avez bloqué ce compte et ne pouvez pas l’ajouter."
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:93
 #: src/lib/moderation/useModerationCauseDescription.ts:55
@@ -17423,7 +17423,7 @@ msgstr "Vous avez bloqué ce compte. Vous ne pouvez pas voir son contenu."
 
 #: src/components/ageAssurance/useAgeAssuranceCopy.ts:17
 msgid "You have completed the Age Assurance process, but based on the results, we cannot be sure that you are 18 years of age or older. Due to laws in your region, certain features on Viskoe must remain restricted until you're able to verify you're an adult."
-msgstr ""
+msgstr "Vous avez terminé la vérification de l’âge, mais d’après les résultats, nous ne pouvons pas confirmer que vous avez 18 ans ou plus. En raison des lois de votre région, certaines fonctionnalités de Viskoe resteront restreintes jusqu’à ce que vous puissiez prouver que vous êtes majeur."
 
 #: src/screens/Login/SetNewPasswordForm.tsx:49
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:110
@@ -17432,11 +17432,11 @@ msgstr "Vous avez introduit un code non valide. Il devrait ressembler à XXXXX-X
 
 #: src/lib/moderation/useModerationCauseDescription.ts:114
 msgid "You have hidden this Visk"
-msgstr ""
+msgstr "Vous avez masqué ce Visk"
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:131
 msgid "You have hidden this Visk."
-msgstr ""
+msgstr "Vous avez masqué ce Visk."
 
 #: src/components/BotAccountAlert.tsx:26
 msgid "You have marked this account as automated. You can remove it at any time from your account settings."
@@ -17520,19 +17520,19 @@ msgstr "Vous avez déjà démarré ce processus, il y a {0}. Cela peut prendre j
 
 #: src/components/dialogs/NewskieDialog/utils.ts:40
 msgid "You joined Viskoe {timeAgoString} ago"
-msgstr ""
+msgstr "Vous avez rejoint Viskoe il y a {timeAgoString}"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:27
 msgid "You joined Viskoe just now"
-msgstr ""
+msgstr "Vous venez de rejoindre Viskoe"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:39
 msgid "You joined Viskoe using a Starter Pack {timeAgoString} ago"
-msgstr ""
+msgstr "Vous avez rejoint Viskoe avec un kit de démarrage il y a {timeAgoString}"
 
 #: src/components/dialogs/NewskieDialog/utils.ts:26
 msgid "You joined Viskoe using a Starter Pack just now"
-msgstr ""
+msgstr "Vous venez de rejoindre Viskoe avec un kit de démarrage"
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:83
 msgid "You may appeal non-self labels if you feel they were placed in error."
@@ -17559,7 +17559,7 @@ msgstr "Vous devez être propriétaire de la discussion pour en retirer un membr
 
 #: src/components/dialogs/BirthDateSettings.tsx:177
 msgid "You must be at least 13 years old to use Viskoe. Read our <0>Terms of Service</0> for more information."
-msgstr ""
+msgstr "Vous devez avoir au moins 18 ans pour utiliser Viskoe. Lisez nos <0>conditions d’utilisation</0> pour en savoir plus."
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:362
 msgid "You must be following at least seven other people to generate a Starter Pack."
@@ -17683,7 +17683,7 @@ msgstr "Vous serez abonné·e à ces personnes immédiatement"
 
 #: src/components/contacts/screens/GetContacts.tsx:316
 msgid "You'll need to go to the System Settings for Viskoe and give permission if you want to use this feature."
-msgstr ""
+msgstr "Vous devez accorder l’autorisation à Viskoe dans les réglages de votre appareil pour utiliser cette fonctionnalité."
 
 #. placeholder {0}: sanitizeHandle(profile.handle, '@')
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:169
@@ -17726,7 +17726,7 @@ msgstr "Vous avez déjà fait appel de cet étiquetage, qui sera réévalué par
 #: src/components/moderation/ModerationDetailsDialog.tsx:128
 #: src/lib/moderation/useModerationCauseDescription.ts:106
 msgid "You've chosen to hide a word or tag within this Visk."
-msgstr ""
+msgstr "Vous avez choisi de masquer un mot ou un tag dans ce Visk."
 
 #: src/components/contacts/screens/GetContacts.tsx:315
 msgid "You've denied access to your contacts"
@@ -17801,7 +17801,7 @@ msgstr "Votre compte a été suspendu"
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:48
 msgid "Your account has moderation actions"
-msgstr ""
+msgstr "Votre compte fait l’objet de mesures de modération"
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:47
 msgid "Your account has strikes against it"
@@ -17809,7 +17809,7 @@ msgstr "Vous avez eu des avertissements sur votre compte"
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:98
 msgid "Your account has strikes against it. Strikes come off your record over time."
-msgstr ""
+msgstr "Votre compte a reçu des avertissements. Ils s’effacent de votre dossier avec le temps."
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:43
 msgid "Your account is at risk of permanent suspension"
@@ -17822,21 +17822,21 @@ msgstr "Votre compte n’est pas encore assez ancien pour envoyer des vidéos. V
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:57
 #: src/screens/ModerationInbox/components/YourAccountRow.tsx:23
 msgid "Your account is suspended"
-msgstr ""
+msgstr "Votre compte est suspendu"
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:50
 msgid "Your account is suspended on Viskoe. See your notices for details and available appeal options."
-msgstr ""
+msgstr "Votre compte est suspendu sur Viskoe. Consultez vos avis pour les détails et les possibilités d’appel."
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:41
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:59
 #: src/screens/ModerationInbox/components/YourAccountRow.tsx:25
 msgid "Your account is temporarily suspended"
-msgstr ""
+msgstr "Votre compte est temporairement suspendu"
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:55
 msgid "Your account is temporarily suspended on Viskoe. See your notices for details and available appeal options."
-msgstr ""
+msgstr "Votre compte est temporairement suspendu sur Viskoe. Consultez vos avis pour les détails et les possibilités d’appel."
 
 #: src/components/dms/InitiateChatFlow.tsx:836
 msgid "Your account is too new"
@@ -17844,7 +17844,7 @@ msgstr "Votre compte est trop récent"
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:45
 msgid "Your account may be suspended or at risk of suspension"
-msgstr ""
+msgstr "Votre compte est peut-être suspendu ou risque de l’être"
 
 #: src/components/dms/InitiateChatFlow.tsx:837
 msgid "Your account must be at least 7 days old to create a new group chat."
@@ -17865,7 +17865,7 @@ msgstr "Votre compte a été considéré comme violant les <0>Conditions génér
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:60
 msgid "Your account was restored"
-msgstr ""
+msgstr "Votre compte a été rétabli"
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:75
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:99
@@ -17903,7 +17903,7 @@ msgstr "Votre contact {name}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:355
 msgid "Your contact <0/> is on Viskoe"
-msgstr ""
+msgstr "Votre contact <0/> est sur Viskoe"
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:104
 msgid "Your content"
@@ -17916,7 +17916,7 @@ msgstr "Votre contenu a été supprimé"
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:57
 msgid "Your content was restored"
-msgstr ""
+msgstr "Votre contenu a été rétabli"
 
 #. placeholder {0}: sanitizeHandle(currentAccount?.handle || '', '@')
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:531
@@ -17942,7 +17942,7 @@ msgstr "Votre e-mail semble être invalide."
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:62
 msgid "Your email has not yet been verified. Please verify your email in order to enjoy all the features of Viskoe."
-msgstr ""
+msgstr "Votre e-mail n’a pas encore été vérifié. Veuillez le vérifier pour profiter de toutes les fonctionnalités de Viskoe."
 
 #: src/state/shell/progress-guide.tsx:214
 msgid "Your first like!"
@@ -18021,11 +18021,11 @@ msgstr "Votre photo de profil entourée de cercles concentriques d’autres phot
 
 #: src/screens/Settings/components/DeactivateAccountDialog.tsx:75
 msgid "Your profile, Visks, feeds, and lists will no longer be visible to other Viskoe users. You can reactivate your account at any time by logging in."
-msgstr ""
+msgstr "Votre profil, vos Visks, vos fils et vos listes ne seront plus visibles par les autres utilisateurs de Viskoe. Vous pourrez réactiver votre compte à tout moment en vous connectant."
 
 #: src/screens/Profile/Header/PronounsDialog.tsx:129
 msgid "Your pronouns show next to your handle on your profile."
-msgstr ""
+msgstr "Vos pronoms s’affichent à côté de votre identifiant sur votre profil."
 
 #: src/view/com/composer/Composer.tsx:1294
 msgid "Your reply was sent"
@@ -18060,7 +18060,7 @@ msgstr "Votre sélection de centres d’intérêt nous aide à vous proposer des
 
 #: src/view/com/composer/Composer.tsx:1627
 msgid "Your thread has empty Visks that will be skipped. The remaining Visks will be published as a thread."
-msgstr ""
+msgstr "Votre fil contient des Visks vides qui seront ignorés. Les autres Visks seront publiés sous forme de fil."
 
 #: src/screens/Login/components/ConfirmHostingProviderDialog.tsx:80
 msgid "Your username and password will be shared with <0>{host}</0>. If you don’t recognize this provider, double-check your username."
@@ -18072,25 +18072,31 @@ msgstr "Vos vérifications"
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:103
 msgid "Your Visk"
-msgstr ""
+msgstr "Votre Visk"
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:49
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:84
 msgid "Your Visk was removed"
-msgstr ""
+msgstr "Votre Visk a été retiré"
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:56
 msgid "Your Visk was restored"
-msgstr ""
+msgstr "Votre Visk a été rétabli"
 
 #: src/view/com/composer/Composer.tsx:1295
 msgid "Your Visk was sent"
-msgstr ""
+msgstr "Votre Visk a été envoyé"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:498
 msgid "Your Viskers"
-msgstr ""
+msgstr "Vos Viskers"
 
 #: src/view/com/composer/Composer.tsx:1292
 msgid "Your Visks were sent"
-msgstr ""
+msgstr "Vos Visks ont été envoyés"
+
+msgid "“{0}” feed by @{1} on Viskoe"
+msgstr "Fil « {0} » par @{1} sur Viskoe"
+
+msgid "You must be at least 18 years old to use Viskoe. Read our <0>Terms of Service</0> for more information."
+msgstr "Vous devez avoir au moins 18 ans pour utiliser Viskoe. Lisez nos <0>conditions d’utilisation</0> pour en savoir plus."
