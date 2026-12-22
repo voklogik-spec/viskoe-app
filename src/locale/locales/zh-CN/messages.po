@@ -1986,7 +1986,7 @@ msgstr "以下是你已保存的动态源。"
 msgid "Allow access to your direct messages"
 msgstr "允许读取你的私人信息"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:453
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:459
 msgid "Allow anyone to reply"
 msgstr "允许任何人回复"
 
@@ -2010,24 +2010,24 @@ msgstr "允许读取位置信息"
 msgid "Allow others to be notified of your Visks"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:506
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:518
 msgid "Allow people you follow to reply"
 msgstr "允许你关注的人回复"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:520
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:532
 msgid "Allow people you mention to reply"
 msgstr "允许你提及的人回复"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:638
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:652
 msgid "Allow quote Visks"
 msgstr ""
 
 #. placeholder {0}: list.name
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:600
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:612
 msgid "Allow users in {0} to reply"
 msgstr "允许在 {0} 中的用户回复"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:492
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:498
 msgid "Allow your Viskers to reply"
 msgstr ""
 
@@ -2138,7 +2138,7 @@ msgstr "播放视频时发生错误，请重试。"
 msgid "An error occurred while loading the video. Please try again."
 msgstr "播放视频时发生错误，请重试。"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:583
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:595
 msgid "An error occurred while loading your lists :/"
 msgstr "加载列表时发生错误 :/"
 
@@ -2255,7 +2255,7 @@ msgstr ""
 msgid "Any date"
 msgstr "任何日期"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:459
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:465
 msgid "Anyone"
 msgstr "任何人"
 
@@ -3031,7 +3031,7 @@ msgstr ""
 #: src/components/moderation/ReportDialog/index.tsx:1104
 #: src/screens/Messages/JoinRequest.tsx:185
 #: src/screens/Search/components/StarterPackCard.tsx:114
-#: src/screens/Search/Explore.tsx:996
+#: src/screens/Search/Explore.tsx:1059
 msgid "By {0}"
 msgstr "来自 {0}"
 
@@ -4863,11 +4863,11 @@ msgstr "停用触觉反馈"
 msgid "Disable link"
 msgstr "禁用链接"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:630
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:644
 msgid "Disable quote Visks of this Visk"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:467
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:473
 msgid "Disable replies entirely"
 msgstr "完全停用回复"
 
@@ -4922,7 +4922,7 @@ msgctxt "feed-name"
 msgid "Discover"
 msgstr "Discover"
 
-#: src/screens/Search/Explore.tsx:457
+#: src/screens/Search/Explore.tsx:513
 msgid "Discover feeds"
 msgstr "探索动态源"
 
@@ -5323,8 +5323,8 @@ msgstr "编辑此群组对话的名称"
 msgid "Edit user list"
 msgstr "编辑用户列表"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:113
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:262
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:119
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:268
 msgid "Edit Visk interaction settings"
 msgstr ""
 
@@ -5458,7 +5458,7 @@ msgstr "转到其个人主页，点击 <0>提醒图标</0> 即可接收该账户
 msgid "Enable push notifications"
 msgstr "启用推送通知"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:631
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:645
 msgid "Enable quote Visks of this Visk"
 msgstr ""
 
@@ -5913,16 +5913,16 @@ msgstr "无法离开群组对话"
 msgid "Failed to load conversations"
 msgstr "无法加载对话"
 
-#: src/screens/Search/Explore.tsx:528
-#: src/screens/Search/Explore.tsx:573
-#: src/screens/Search/Explore.tsx:619
+#: src/screens/Search/Explore.tsx:584
+#: src/screens/Search/Explore.tsx:629
+#: src/screens/Search/Explore.tsx:675
 msgid "Failed to load feeds"
 msgstr "无法加载动态源"
 
-#: src/screens/Search/Explore.tsx:498
-#: src/screens/Search/Explore.tsx:542
-#: src/screens/Search/Explore.tsx:587
-#: src/screens/Search/Explore.tsx:633
+#: src/screens/Search/Explore.tsx:554
+#: src/screens/Search/Explore.tsx:598
+#: src/screens/Search/Explore.tsx:643
+#: src/screens/Search/Explore.tsx:689
 msgid "Failed to load feeds preferences"
 msgstr "无法加载动态源偏好设置"
 
@@ -5940,6 +5940,10 @@ msgstr "无法加载通知设置。"
 msgid "Failed to load past messages"
 msgstr "无法加载之前的信息"
 
+#: src/screens/Search/Explore.tsx:398
+msgid "Failed to load people on Viskoe"
+msgstr ""
+
 #: src/screens/Settings/ActivityPrivacySettings.tsx:66
 msgid "Failed to load preference."
 msgstr "无法加载首选项。"
@@ -5948,14 +5952,14 @@ msgstr "无法加载首选项。"
 msgid "Failed to load profiles"
 msgstr "无法加载个人资料"
 
-#: src/screens/Search/Explore.tsx:491
-#: src/screens/Search/Explore.tsx:535
-#: src/screens/Search/Explore.tsx:580
-#: src/screens/Search/Explore.tsx:626
+#: src/screens/Search/Explore.tsx:547
+#: src/screens/Search/Explore.tsx:591
+#: src/screens/Search/Explore.tsx:636
+#: src/screens/Search/Explore.tsx:682
 msgid "Failed to load suggested feeds"
 msgstr "无法加载建议的动态源"
 
-#: src/screens/Search/Explore.tsx:395
+#: src/screens/Search/Explore.tsx:451
 msgid "Failed to load suggested follows"
 msgstr "无法加载建议关注"
 
@@ -7244,7 +7248,7 @@ msgstr "隐藏自定义选项"
 msgid "Hide group chat updates"
 msgstr "隐藏群组对话更新"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:535
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:547
 msgid "Hide lists"
 msgstr "隐藏列表"
 
@@ -8516,12 +8520,12 @@ msgstr ""
 msgid "Livestream options"
 msgstr ""
 
-#: src/screens/Search/Explore.tsx:84
+#: src/screens/Search/Explore.tsx:85
 msgid "Load more"
 msgstr "加载更多"
 
-#: src/screens/Search/Explore.tsx:517
-#: src/screens/Search/Explore.tsx:608
+#: src/screens/Search/Explore.tsx:573
+#: src/screens/Search/Explore.tsx:664
 msgid "Load more suggested feeds"
 msgstr "加载更多建议的动态源"
 
@@ -8559,7 +8563,7 @@ msgctxt "placeholder"
 msgid "Loading chat…"
 msgstr "正在加载对话……"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:577
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:589
 msgid "Loading lists..."
 msgstr "正在加载列表……"
 
@@ -8575,7 +8579,7 @@ msgstr ""
 msgid "Loading recommendations"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:275
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:281
 msgid "Loading Visk interaction settings..."
 msgstr ""
 
@@ -9682,7 +9686,7 @@ msgid "No results"
 msgstr "没有结果"
 
 #. placeholder {0}: interestsDisplayNames[selectedInterest]
-#: src/screens/Search/Explore.tsx:823
+#: src/screens/Search/Explore.tsx:886
 msgid "No results for \"{0}\"."
 msgstr "找不到符合“{0}”的结果。"
 
@@ -9707,7 +9711,7 @@ msgstr "找不到符合 “<0>{query}</0>” 的结果。"
 msgid "No results found for your query with advanced search filters applied."
 msgstr "应用高级搜索筛选后，未找到匹配的结果。"
 
-#: src/screens/Search/Explore.tsx:827
+#: src/screens/Search/Explore.tsx:890
 msgid "No results."
 msgstr "没有结果。"
 
@@ -9758,7 +9762,7 @@ msgstr ""
 msgid "No Visks yet"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:473
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:479
 msgid "Nobody"
 msgstr "没有人"
 
@@ -10640,11 +10644,15 @@ msgstr "我关注的人可以直接加入"
 msgid "People I follow can request to join"
 msgstr "我关注的人可以申请加入"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:512
+#: src/screens/Search/Explore.tsx:383
+msgid "People on Viskoe"
+msgstr ""
+
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:524
 msgid "People you follow"
 msgstr "你关注的人"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:526
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:538
 msgid "People you mention"
 msgstr "你提及的人"
 
@@ -11840,7 +11848,7 @@ msgstr "已被这条讨论串的发布者隐藏回复"
 msgid "Reply Hidden by You"
 msgstr "你已隐藏这则回复"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:420
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:426
 msgid "Reply settings are chosen by the author of the thread"
 msgstr "由这条讨论串的发布者设置的回复选项"
 
@@ -12343,8 +12351,8 @@ msgstr "悲伤 GIFs"
 #: src/components/dialogs/BirthDateSettings.tsx:200
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:319
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:334
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:670
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:675
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:684
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:689
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:83
 #: src/components/StarterPack/QrCodeDialog.tsx:204
 #: src/features/liveNow/components/EditLiveDialog.tsx:199
@@ -12417,8 +12425,8 @@ msgstr "保存新的账户代码"
 msgid "Save QR code"
 msgstr "保存二维码"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:651
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:657
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:665
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:671
 msgid "Save these options for next time"
 msgstr "保存这些选项以供下次使用"
 
@@ -12578,11 +12586,12 @@ msgstr "搜索 {q}"
 msgid "Search for feeds that you want to suggest to others."
 msgstr "通过搜索来添加你想分享的动态源。"
 
-#: src/screens/Search/Explore.tsx:382
+#: src/screens/Search/Explore.tsx:387
+#: src/screens/Search/Explore.tsx:438
 msgid "Search for more accounts"
 msgstr "搜索更多账户"
 
-#: src/screens/Search/Explore.tsx:461
+#: src/screens/Search/Explore.tsx:517
 msgid "Search for more feeds"
 msgstr "搜索更多动态源"
 
@@ -12803,11 +12812,11 @@ msgstr "选择搜索筛选条件类型（目前：{0}）"
 msgid "Select from an existing account"
 msgstr "从现有账户中选择"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:555
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:567
 msgid "Select from your lists"
 msgstr "从你的列表中选择"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:557
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:569
 msgid "Select from your lists <0>{numberOfListsSelected, plural, other {(# selected)}}</0>"
 msgstr "从你的列表中选择<0>{numberOfListsSelected, plural, other {（已选择# 人）}}</0>"
 
@@ -13001,7 +13010,7 @@ msgstr "将应用图标更改为 {0}"
 msgid "Set new password"
 msgstr "设置新密码"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:483
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:489
 msgid "Set precisely which groups of people can reply to your Visk"
 msgstr ""
 
@@ -13009,7 +13018,7 @@ msgstr ""
 msgid "Set up your account"
 msgstr "设置你的账户"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:433
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:439
 msgid "Set who can reply to your Visk"
 msgstr ""
 
@@ -13319,7 +13328,7 @@ msgstr ""
 msgid "Show list anyway"
 msgstr "仍然显示列表"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:536
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:548
 msgid "Show lists of users to select from"
 msgstr "显示可供选择的用户列表"
 
@@ -13860,7 +13869,7 @@ msgstr "无效的新手包"
 msgid "Starter pack unavailable"
 msgstr ""
 
-#: src/screens/Search/Explore.tsx:663
+#: src/screens/Search/Explore.tsx:719
 #: src/screens/Search/SearchResults.tsx:114
 #: src/view/screens/Profile.tsx:275
 msgid "Starter Packs"
@@ -14016,7 +14025,7 @@ msgstr "成功认证"
 msgid "Suggested"
 msgstr "建议"
 
-#: src/screens/Search/Explore.tsx:378
+#: src/screens/Search/Explore.tsx:434
 msgid "Suggested accounts"
 msgstr "建议账户"
 
@@ -14585,7 +14594,7 @@ msgid "There was an issue fetching the list. Tap here to try again."
 msgstr "刷新列表时出现问题，点击重试。"
 
 #: src/features/followingV2/home/PostFeed.tsx:1104
-#: src/screens/Search/Explore.tsx:1052
+#: src/screens/Search/Explore.tsx:1115
 #: src/view/com/posts/PostFeed.tsx:828
 msgid "There was an issue fetching Visks. Tap here to try again."
 msgstr ""
@@ -14637,7 +14646,7 @@ msgstr "更新动态源时出现问题。请检查网络连接并重试。"
 msgid "There was an issue! {0}"
 msgstr "出现问题了！{0}"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:238
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:244
 #: src/screens/List/ListHiddenScreen.tsx:67
 #: src/screens/List/ListHiddenScreen.tsx:81
 #: src/screens/List/ListHiddenScreen.tsx:103
@@ -14665,7 +14674,7 @@ msgstr ""
 msgid "These apps are built on the AT Protocol, a shared technology that lets them work together. Instead of keeping your identity, connections, and content locked inside one platform, the Atmosphere gives you choice in where and how you connect."
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:662
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:676
 msgid "These are your default settings"
 msgstr "这些是你的默认设置"
 
@@ -16532,7 +16541,7 @@ msgstr ""
 msgid "Visk Hidden by You"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:687
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:701
 msgid "Visk interaction settings"
 msgstr ""
 
@@ -17004,7 +17013,7 @@ msgstr ""
 msgid "Who can join this group chat and how"
 msgstr "谁可以加入此群组及加入策略"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:429
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:435
 #: src/components/WhoCanReply.tsx:119
 msgid "Who can reply"
 msgstr "哪些人可以回复"
@@ -17370,7 +17379,7 @@ msgstr "使用应用密码登录时，无法更改出生日期，请改用主密
 msgid "You don't follow any users who follow @{name}."
 msgstr "你没有关注任何同样关注 @{name} 的用户。"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:591
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:603
 msgid "You don't have any lists yet."
 msgstr "你还没有任何列表。"
 
@@ -18069,7 +18078,7 @@ msgstr ""
 msgid "Your Visk was sent"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:498
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:508
 msgid "Your Viskers"
 msgstr ""
 

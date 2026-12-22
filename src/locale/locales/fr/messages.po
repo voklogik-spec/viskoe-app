@@ -1986,7 +1986,7 @@ msgstr "Tous les fils d’actu que vous avez enregistrés, au même endroit."
 msgid "Allow access to your direct messages"
 msgstr "Autoriser l’accès à vos messages privés"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:453
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:459
 msgid "Allow anyone to reply"
 msgstr "Autoriser n’importe qui à répondre"
 
@@ -2010,24 +2010,24 @@ msgstr "Autoriser la géolocalisation"
 msgid "Allow others to be notified of your Visks"
 msgstr "Autoriser les autres à être notifiés de vos Visks"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:506
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:518
 msgid "Allow people you follow to reply"
 msgstr "Autoriser vos abonnements à répondre"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:520
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:532
 msgid "Allow people you mention to reply"
 msgstr "Autoriser qui vous mentionnez à répondre"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:638
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:652
 msgid "Allow quote Visks"
 msgstr "Autoriser les citations"
 
 #. placeholder {0}: list.name
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:600
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:612
 msgid "Allow users in {0} to reply"
 msgstr "Autoriser les membres de {0} à répondre"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:492
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:498
 msgid "Allow your Viskers to reply"
 msgstr "Autoriser vos Viskers à répondre"
 
@@ -2138,7 +2138,7 @@ msgstr "Une erreur s’est produite lors du chargement de la vidéo. Veuillez r�
 msgid "An error occurred while loading the video. Please try again."
 msgstr "Une erreur s’est produite lors du chargement de la vidéo. Veuillez réessayer."
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:583
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:595
 msgid "An error occurred while loading your lists :/"
 msgstr "Une erreur s’est produite lors du chargement de vos listes :/"
 
@@ -2255,7 +2255,7 @@ msgstr "La vérification arrive sur Viskoe"
 msgid "Any date"
 msgstr "N’importe quelle date"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:459
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:465
 msgid "Anyone"
 msgstr "N’importe qui"
 
@@ -3031,7 +3031,7 @@ msgstr "Les boutons et les champs de texte fonctionnent sans démarrer de glisse
 #: src/components/moderation/ReportDialog/index.tsx:1104
 #: src/screens/Messages/JoinRequest.tsx:185
 #: src/screens/Search/components/StarterPackCard.tsx:114
-#: src/screens/Search/Explore.tsx:996
+#: src/screens/Search/Explore.tsx:1059
 msgid "By {0}"
 msgstr "Par {0}"
 
@@ -4863,11 +4863,11 @@ msgstr "Désactiver le retour haptique"
 msgid "Disable link"
 msgstr "Désactiver le lien"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:630
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:644
 msgid "Disable quote Visks of this Visk"
 msgstr "Désactiver les citations de ce Visk"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:467
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:473
 msgid "Disable replies entirely"
 msgstr "Désactiver complètement les réponses"
 
@@ -4922,7 +4922,7 @@ msgctxt "feed-name"
 msgid "Discover"
 msgstr "Découvertes"
 
-#: src/screens/Search/Explore.tsx:457
+#: src/screens/Search/Explore.tsx:513
 msgid "Discover feeds"
 msgstr "Découvrir des fils d’actu"
 
@@ -5323,8 +5323,8 @@ msgstr "Modifier le nom de cette discussion de groupe"
 msgid "Edit user list"
 msgstr "Modifier la liste de comptes"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:113
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:262
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:119
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:268
 msgid "Edit Visk interaction settings"
 msgstr "Modifier les paramètres d’interaction du Visk"
 
@@ -5458,7 +5458,7 @@ msgstr "Activez les notifications pour un compte en visitant leur profil puis en
 msgid "Enable push notifications"
 msgstr "Activer les alertes (notifs push)"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:631
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:645
 msgid "Enable quote Visks of this Visk"
 msgstr "Activer les citations de ce Visk"
 
@@ -5913,16 +5913,16 @@ msgstr "Échec du retrait de la discussion de groupe"
 msgid "Failed to load conversations"
 msgstr "Échec du chargement des conversations"
 
-#: src/screens/Search/Explore.tsx:528
-#: src/screens/Search/Explore.tsx:573
-#: src/screens/Search/Explore.tsx:619
+#: src/screens/Search/Explore.tsx:584
+#: src/screens/Search/Explore.tsx:629
+#: src/screens/Search/Explore.tsx:675
 msgid "Failed to load feeds"
 msgstr "Échec du chargement des fils d’actu"
 
-#: src/screens/Search/Explore.tsx:498
-#: src/screens/Search/Explore.tsx:542
-#: src/screens/Search/Explore.tsx:587
-#: src/screens/Search/Explore.tsx:633
+#: src/screens/Search/Explore.tsx:554
+#: src/screens/Search/Explore.tsx:598
+#: src/screens/Search/Explore.tsx:643
+#: src/screens/Search/Explore.tsx:689
 msgid "Failed to load feeds preferences"
 msgstr "Échec du chargement des fils d’actu"
 
@@ -5940,6 +5940,10 @@ msgstr "Échec du chargement des paramètres de notification."
 msgid "Failed to load past messages"
 msgstr "Échec du chargement de l’historique"
 
+#: src/screens/Search/Explore.tsx:398
+msgid "Failed to load people on Viskoe"
+msgstr ""
+
 #: src/screens/Settings/ActivityPrivacySettings.tsx:66
 msgid "Failed to load preference."
 msgstr "Échec du chargement des préférences."
@@ -5948,14 +5952,14 @@ msgstr "Échec du chargement des préférences."
 msgid "Failed to load profiles"
 msgstr "Échec du chargement des profils"
 
-#: src/screens/Search/Explore.tsx:491
-#: src/screens/Search/Explore.tsx:535
-#: src/screens/Search/Explore.tsx:580
-#: src/screens/Search/Explore.tsx:626
+#: src/screens/Search/Explore.tsx:547
+#: src/screens/Search/Explore.tsx:591
+#: src/screens/Search/Explore.tsx:636
+#: src/screens/Search/Explore.tsx:682
 msgid "Failed to load suggested feeds"
 msgstr "Échec du chargement des fils d’actu suggerés"
 
-#: src/screens/Search/Explore.tsx:395
+#: src/screens/Search/Explore.tsx:451
 msgid "Failed to load suggested follows"
 msgstr "Échec du chargement des abonnements suggérés"
 
@@ -7244,7 +7248,7 @@ msgstr "Masquer les paramètres de personnalisation"
 msgid "Hide group chat updates"
 msgstr "Masquer les évènements de discussion"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:535
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:547
 msgid "Hide lists"
 msgstr "Masquer les listes"
 
@@ -8516,12 +8520,12 @@ msgstr "Diffusion en direct par {authorName}"
 msgid "Livestream options"
 msgstr "Options du direct"
 
-#: src/screens/Search/Explore.tsx:84
+#: src/screens/Search/Explore.tsx:85
 msgid "Load more"
 msgstr "Charger plus"
 
-#: src/screens/Search/Explore.tsx:517
-#: src/screens/Search/Explore.tsx:608
+#: src/screens/Search/Explore.tsx:573
+#: src/screens/Search/Explore.tsx:664
 msgid "Load more suggested feeds"
 msgstr "Charger d’autres fils d’actu suggérés"
 
@@ -8559,7 +8563,7 @@ msgctxt "placeholder"
 msgid "Loading chat…"
 msgstr "Chargement de la discussion…"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:577
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:589
 msgid "Loading lists..."
 msgstr "Chargement des listes…"
 
@@ -8575,7 +8579,7 @@ msgstr "Chargement des paramètres de notification"
 msgid "Loading recommendations"
 msgstr "Chargement des recommandations"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:275
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:281
 msgid "Loading Visk interaction settings..."
 msgstr "Chargement des paramètres d’interaction du Visk..."
 
@@ -9682,7 +9686,7 @@ msgid "No results"
 msgstr "Aucun résultat"
 
 #. placeholder {0}: interestsDisplayNames[selectedInterest]
-#: src/screens/Search/Explore.tsx:823
+#: src/screens/Search/Explore.tsx:886
 msgid "No results for \"{0}\"."
 msgstr "Aucun résultat pour « {0} »."
 
@@ -9707,7 +9711,7 @@ msgstr "Aucun résultat trouvé pour « <0>{query}</0> »."
 msgid "No results found for your query with advanced search filters applied."
 msgstr "Aucun résultat trouvé pour votre requête en utilisant les filtres de recherche avancés."
 
-#: src/screens/Search/Explore.tsx:827
+#: src/screens/Search/Explore.tsx:890
 msgid "No results."
 msgstr "Aucun résultat."
 
@@ -9758,7 +9762,7 @@ msgstr "Aucun Visk ici"
 msgid "No Visks yet"
 msgstr "Aucun Visk pour l’instant"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:473
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:479
 msgid "Nobody"
 msgstr "Personne"
 
@@ -10640,11 +10644,15 @@ msgstr "Les personnes auxquelles je suis abonné·e peuvent rejoindre directemen
 msgid "People I follow can request to join"
 msgstr "Les personnes auxquelles je suis abonné·e peuvent demander à rejoindre"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:512
+#: src/screens/Search/Explore.tsx:383
+msgid "People on Viskoe"
+msgstr ""
+
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:524
 msgid "People you follow"
 msgstr "Vos abonnements"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:526
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:538
 msgid "People you mention"
 msgstr "Comptes que vous mentionnez"
 
@@ -11840,7 +11848,7 @@ msgstr "Réponse cachée par l’auteur·ice du fil de discussion"
 msgid "Reply Hidden by You"
 msgstr "Réponse cachée par vous"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:420
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:426
 msgid "Reply settings are chosen by the author of the thread"
 msgstr "Les paramètres de réponse sont choisis par l’auteur·ice du fil de discussion"
 
@@ -12343,8 +12351,8 @@ msgstr "GIFs tristes"
 #: src/components/dialogs/BirthDateSettings.tsx:200
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:319
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:334
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:670
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:675
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:684
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:689
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:83
 #: src/components/StarterPack/QrCodeDialog.tsx:204
 #: src/features/liveNow/components/EditLiveDialog.tsx:199
@@ -12417,8 +12425,8 @@ msgstr "Enregistrer votre nouveau pseudo"
 msgid "Save QR code"
 msgstr "Enregistrer le code QR"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:651
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:657
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:665
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:671
 msgid "Save these options for next time"
 msgstr "Enregistrer ces choix pour la prochaine fois"
 
@@ -12578,11 +12586,12 @@ msgstr "Rechercher {q}"
 msgid "Search for feeds that you want to suggest to others."
 msgstr "Recherchez des fils d’actu que vous voulez suggérer à d’autres personnes."
 
-#: src/screens/Search/Explore.tsx:382
+#: src/screens/Search/Explore.tsx:387
+#: src/screens/Search/Explore.tsx:438
 msgid "Search for more accounts"
 msgstr "Rechercher plus de comptes"
 
-#: src/screens/Search/Explore.tsx:461
+#: src/screens/Search/Explore.tsx:517
 msgid "Search for more feeds"
 msgstr "Rechercher plus de fils d’actu"
 
@@ -12803,11 +12812,11 @@ msgstr "Sélectionner un type de filtre (actuellement : {0})"
 msgid "Select from an existing account"
 msgstr "Sélectionner un compte existant"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:555
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:567
 msgid "Select from your lists"
 msgstr "Choisir au sein de vos listes"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:557
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:569
 msgid "Select from your lists <0>{numberOfListsSelected, plural, other {(# selected)}}</0>"
 msgstr "Choisir au sein de vos listes <0>{numberOfListsSelected, plural, one {(une choisie)} other {(# choisies)}}</0>"
 
@@ -13001,7 +13010,7 @@ msgstr "Définir l’icône de l’application comme {0}"
 msgid "Set new password"
 msgstr "Définir un nouveau mot de passe"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:483
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:489
 msgid "Set precisely which groups of people can reply to your Visk"
 msgstr "Choisissez précisément quels groupes de personnes peuvent répondre à votre Visk"
 
@@ -13009,7 +13018,7 @@ msgstr "Choisissez précisément quels groupes de personnes peuvent répondre à
 msgid "Set up your account"
 msgstr "Créez votre compte"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:433
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:439
 msgid "Set who can reply to your Visk"
 msgstr "Choisissez qui peut répondre à votre Visk"
 
@@ -13319,7 +13328,7 @@ msgstr "Voir les détails du lien"
 msgid "Show list anyway"
 msgstr "Afficher quand même la liste"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:536
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:548
 msgid "Show lists of users to select from"
 msgstr "Afficher des listes au sein desquels choisir"
 
@@ -13860,7 +13869,7 @@ msgstr "Le kit de démarrage n’est pas valide"
 msgid "Starter pack unavailable"
 msgstr "Kit de démarrage indisponible"
 
-#: src/screens/Search/Explore.tsx:663
+#: src/screens/Search/Explore.tsx:719
 #: src/screens/Search/SearchResults.tsx:114
 #: src/view/screens/Profile.tsx:275
 msgid "Starter Packs"
@@ -14016,7 +14025,7 @@ msgstr "Vérification réussie"
 msgid "Suggested"
 msgstr "Suggestion"
 
-#: src/screens/Search/Explore.tsx:378
+#: src/screens/Search/Explore.tsx:434
 msgid "Suggested accounts"
 msgstr "Comptes suggérés"
 
@@ -14585,7 +14594,7 @@ msgid "There was an issue fetching the list. Tap here to try again."
 msgstr "Il y a eu un problème lors de la récupération de la liste. Appuyez ici pour réessayer."
 
 #: src/features/followingV2/home/PostFeed.tsx:1104
-#: src/screens/Search/Explore.tsx:1052
+#: src/screens/Search/Explore.tsx:1115
 #: src/view/com/posts/PostFeed.tsx:828
 msgid "There was an issue fetching Visks. Tap here to try again."
 msgstr "Un problème est survenu lors du chargement des Visks. Touchez ici pour réessayer."
@@ -14637,7 +14646,7 @@ msgstr "Il y a eu un problème lors de la mise-à-jour de vos fils d’actu. Vé
 msgid "There was an issue! {0}"
 msgstr "Il y a eu un problème ! {0}"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:238
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:244
 #: src/screens/List/ListHiddenScreen.tsx:67
 #: src/screens/List/ListHiddenScreen.tsx:81
 #: src/screens/List/ListHiddenScreen.tsx:103
@@ -14665,7 +14674,7 @@ msgstr "Beaucoup de nouveaux utilisateurs rejoignent Viskoe ! Nous activerons vo
 msgid "These apps are built on the AT Protocol, a shared technology that lets them work together. Instead of keeping your identity, connections, and content locked inside one platform, the Atmosphere gives you choice in where and how you connect."
 msgstr "Ces applications reposent sur l’AT Protocol, une technologie commune qui leur permet de fonctionner ensemble. Au lieu de garder votre identité, vos relations et votre contenu enfermés dans une seule plateforme, l’Atmosphère vous laisse choisir où et comment vous connecter."
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:662
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:676
 msgid "These are your default settings"
 msgstr "Ce sont vos paramètres par défaut"
 
@@ -16532,7 +16541,7 @@ msgstr "Visk masqué par un mot masqué"
 msgid "Visk Hidden by You"
 msgstr "Visk masqué par vous"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:687
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:701
 msgid "Visk interaction settings"
 msgstr "Paramètres d’interaction du Visk"
 
@@ -17004,7 +17013,7 @@ msgstr "Qui peut interagir avec ce Visk ?"
 msgid "Who can join this group chat and how"
 msgstr "Qui peut rejoindre cette discussion de groupe et comment"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:429
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:435
 #: src/components/WhoCanReply.tsx:119
 msgid "Who can reply"
 msgstr "Qui peut répondre ?"
@@ -17370,7 +17379,7 @@ msgstr "Vous ne pouvez pas modifier votre date de naissance si vous êtes connec
 msgid "You don't follow any users who follow @{name}."
 msgstr "Vous n’êtes abonné·e à aucun des comptes abonnés à @{name}."
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:591
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:603
 msgid "You don't have any lists yet."
 msgstr "Vous n’avez aucune liste pour l’instant."
 
@@ -18069,7 +18078,7 @@ msgstr "Votre Visk a été rétabli"
 msgid "Your Visk was sent"
 msgstr "Votre Visk a été envoyé"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:498
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:508
 msgid "Your Viskers"
 msgstr "Vos Viskers"
 

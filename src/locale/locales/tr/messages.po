@@ -1986,7 +1986,7 @@ msgstr "Kaydettiğiniz akışların tümü bir yerde."
 msgid "Allow access to your direct messages"
 msgstr "Doğrudan mesajlarınıza erişime izin verin"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:453
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:459
 msgid "Allow anyone to reply"
 msgstr "Herkesin yanıt vermesine izin ver"
 
@@ -2010,24 +2010,24 @@ msgstr "Konum erişimine izin ver"
 msgid "Allow others to be notified of your Visks"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:506
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:518
 msgid "Allow people you follow to reply"
 msgstr "Takip ettiklerinizin yanıt vermesine izin ver"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:520
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:532
 msgid "Allow people you mention to reply"
 msgstr "Bahsettiklerinizin yanıt vermesine izin ver"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:638
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:652
 msgid "Allow quote Visks"
 msgstr ""
 
 #. placeholder {0}: list.name
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:600
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:612
 msgid "Allow users in {0} to reply"
 msgstr "{0} listesindekilerin yanıt vermesine izin ver"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:492
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:498
 msgid "Allow your Viskers to reply"
 msgstr ""
 
@@ -2138,7 +2138,7 @@ msgstr "Video yüklenirken bir hata oluştu. Lütfen daha sonra tekrar deneyin."
 msgid "An error occurred while loading the video. Please try again."
 msgstr "Video yüklenirken bir hata oluştu. Lütfen tekrar deneyin."
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:583
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:595
 msgid "An error occurred while loading your lists :/"
 msgstr "Listeleriniz yüklenirken bir hata oluştu :/"
 
@@ -2255,7 +2255,7 @@ msgstr ""
 msgid "Any date"
 msgstr "Herhangi bir tarih"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:459
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:465
 msgid "Anyone"
 msgstr "Herkes"
 
@@ -3031,7 +3031,7 @@ msgstr ""
 #: src/components/moderation/ReportDialog/index.tsx:1104
 #: src/screens/Messages/JoinRequest.tsx:185
 #: src/screens/Search/components/StarterPackCard.tsx:114
-#: src/screens/Search/Explore.tsx:996
+#: src/screens/Search/Explore.tsx:1059
 msgid "By {0}"
 msgstr "{0} tarafından"
 
@@ -4863,11 +4863,11 @@ msgstr "Dokunsal geribildirimi devre dışı bırak"
 msgid "Disable link"
 msgstr "Bağlantıyı devre dışı bırak"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:630
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:644
 msgid "Disable quote Visks of this Visk"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:467
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:473
 msgid "Disable replies entirely"
 msgstr "Yanıtları tümden devre dışı bırak"
 
@@ -4922,7 +4922,7 @@ msgctxt "feed-name"
 msgid "Discover"
 msgstr ""
 
-#: src/screens/Search/Explore.tsx:457
+#: src/screens/Search/Explore.tsx:513
 msgid "Discover feeds"
 msgstr "Akışları keşfet"
 
@@ -5323,8 +5323,8 @@ msgstr "Bu grup sohbetinin adını düzenle"
 msgid "Edit user list"
 msgstr "Kullanıcı listesini düzenle"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:113
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:262
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:119
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:268
 msgid "Edit Visk interaction settings"
 msgstr ""
 
@@ -5458,7 +5458,7 @@ msgstr "Bir hesabın bildirimlerini etkinleştirmek için profilini ziyaret edin
 msgid "Enable push notifications"
 msgstr "Anında bildirimleri etkinleştir"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:631
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:645
 msgid "Enable quote Visks of this Visk"
 msgstr ""
 
@@ -5913,16 +5913,16 @@ msgstr "Grup sohbetinden çıkılamadı"
 msgid "Failed to load conversations"
 msgstr "Yazışmalar yüklenemedi"
 
-#: src/screens/Search/Explore.tsx:528
-#: src/screens/Search/Explore.tsx:573
-#: src/screens/Search/Explore.tsx:619
+#: src/screens/Search/Explore.tsx:584
+#: src/screens/Search/Explore.tsx:629
+#: src/screens/Search/Explore.tsx:675
 msgid "Failed to load feeds"
 msgstr "Akışlar yüklenemedi"
 
-#: src/screens/Search/Explore.tsx:498
-#: src/screens/Search/Explore.tsx:542
-#: src/screens/Search/Explore.tsx:587
-#: src/screens/Search/Explore.tsx:633
+#: src/screens/Search/Explore.tsx:554
+#: src/screens/Search/Explore.tsx:598
+#: src/screens/Search/Explore.tsx:643
+#: src/screens/Search/Explore.tsx:689
 msgid "Failed to load feeds preferences"
 msgstr "Akış tercihleri ​​yüklenemedi"
 
@@ -5940,6 +5940,10 @@ msgstr "Bildirim ayarları yüklenemedi."
 msgid "Failed to load past messages"
 msgstr "Eski mesajlar yüklenemedi"
 
+#: src/screens/Search/Explore.tsx:398
+msgid "Failed to load people on Viskoe"
+msgstr ""
+
 #: src/screens/Settings/ActivityPrivacySettings.tsx:66
 msgid "Failed to load preference."
 msgstr "Tercih yüklenemedi."
@@ -5948,14 +5952,14 @@ msgstr "Tercih yüklenemedi."
 msgid "Failed to load profiles"
 msgstr "Profiller yüklenemedi"
 
-#: src/screens/Search/Explore.tsx:491
-#: src/screens/Search/Explore.tsx:535
-#: src/screens/Search/Explore.tsx:580
-#: src/screens/Search/Explore.tsx:626
+#: src/screens/Search/Explore.tsx:547
+#: src/screens/Search/Explore.tsx:591
+#: src/screens/Search/Explore.tsx:636
+#: src/screens/Search/Explore.tsx:682
 msgid "Failed to load suggested feeds"
 msgstr "Önerilen akışlar yüklenemedi"
 
-#: src/screens/Search/Explore.tsx:395
+#: src/screens/Search/Explore.tsx:451
 msgid "Failed to load suggested follows"
 msgstr "Önerilen takipler yüklenemedi"
 
@@ -7244,7 +7248,7 @@ msgstr "Özelleştirme seçeneklerini gizle"
 msgid "Hide group chat updates"
 msgstr "Grup sohbeti güncellemelerini gizle"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:535
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:547
 msgid "Hide lists"
 msgstr "Listeleri gizle"
 
@@ -8516,12 +8520,12 @@ msgstr ""
 msgid "Livestream options"
 msgstr ""
 
-#: src/screens/Search/Explore.tsx:84
+#: src/screens/Search/Explore.tsx:85
 msgid "Load more"
 msgstr "Daha fazlasını yükle"
 
-#: src/screens/Search/Explore.tsx:517
-#: src/screens/Search/Explore.tsx:608
+#: src/screens/Search/Explore.tsx:573
+#: src/screens/Search/Explore.tsx:664
 msgid "Load more suggested feeds"
 msgstr "Daha çok önerilen akış yükle"
 
@@ -8559,7 +8563,7 @@ msgctxt "placeholder"
 msgid "Loading chat…"
 msgstr "Sohbet yükleniyor…"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:577
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:589
 msgid "Loading lists..."
 msgstr "Listeler yükleniyor..."
 
@@ -8575,7 +8579,7 @@ msgstr ""
 msgid "Loading recommendations"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:275
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:281
 msgid "Loading Visk interaction settings..."
 msgstr ""
 
@@ -9682,7 +9686,7 @@ msgid "No results"
 msgstr "Sonuç yok"
 
 #. placeholder {0}: interestsDisplayNames[selectedInterest]
-#: src/screens/Search/Explore.tsx:823
+#: src/screens/Search/Explore.tsx:886
 msgid "No results for \"{0}\"."
 msgstr "\"{0}\" için sonuç bulunamadı."
 
@@ -9707,7 +9711,7 @@ msgstr "\"<0>{query}</0>\" için sonuç bulunamadı."
 msgid "No results found for your query with advanced search filters applied."
 msgstr "Gelişmiş arama filtreleri uygulanmış sorgunuz için sonuç bulunamadı."
 
-#: src/screens/Search/Explore.tsx:827
+#: src/screens/Search/Explore.tsx:890
 msgid "No results."
 msgstr "Sonuç bulunamadı."
 
@@ -9758,7 +9762,7 @@ msgstr ""
 msgid "No Visks yet"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:473
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:479
 msgid "Nobody"
 msgstr "Hiç kimse"
 
@@ -10640,11 +10644,15 @@ msgstr "Takip ettiklerim anında katılabilir"
 msgid "People I follow can request to join"
 msgstr "Takip ettiklerim katılmayı talep edebilir"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:512
+#: src/screens/Search/Explore.tsx:383
+msgid "People on Viskoe"
+msgstr ""
+
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:524
 msgid "People you follow"
 msgstr "Takip ettiğiniz kişiler"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:526
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:538
 msgid "People you mention"
 msgstr "Bahsettiğiniz kişiler"
 
@@ -11840,7 +11848,7 @@ msgstr "Konu Yazarı Tarafından Gizlenmiş Yanıt"
 msgid "Reply Hidden by You"
 msgstr "Yanıt Tarafınızdan Gizlenmiş"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:420
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:426
 msgid "Reply settings are chosen by the author of the thread"
 msgstr "Yanıt ayarları konu yazarı tarafından belirlenir"
 
@@ -12343,8 +12351,8 @@ msgstr "Üzgün GIFler"
 #: src/components/dialogs/BirthDateSettings.tsx:200
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:319
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:334
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:670
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:675
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:684
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:689
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:83
 #: src/components/StarterPack/QrCodeDialog.tsx:204
 #: src/features/liveNow/components/EditLiveDialog.tsx:199
@@ -12417,8 +12425,8 @@ msgstr "Yeni kullanıcı adını kaydet"
 msgid "Save QR code"
 msgstr "QR kodu kaydet"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:651
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:657
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:665
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:671
 msgid "Save these options for next time"
 msgstr "Bu seçimleri sonrası için sakla"
 
@@ -12578,11 +12586,12 @@ msgstr "{q} ara"
 msgid "Search for feeds that you want to suggest to others."
 msgstr "Başkalarına önermek istediğiniz akışları aratın."
 
-#: src/screens/Search/Explore.tsx:382
+#: src/screens/Search/Explore.tsx:387
+#: src/screens/Search/Explore.tsx:438
 msgid "Search for more accounts"
 msgstr "Daha fazla hesap arayın"
 
-#: src/screens/Search/Explore.tsx:461
+#: src/screens/Search/Explore.tsx:517
 msgid "Search for more feeds"
 msgstr "Daha fazla akış arayın"
 
@@ -12803,11 +12812,11 @@ msgstr "Filtre türünü seçin (şu anda: {0})"
 msgid "Select from an existing account"
 msgstr "Mevcut bir hesaptan seç"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:555
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:567
 msgid "Select from your lists"
 msgstr "Listelerinizden seçin"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:557
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:569
 msgid "Select from your lists <0>{numberOfListsSelected, plural, other {(# selected)}}</0>"
 msgstr "Listelerinizden seçin <0>{numberOfListsSelected, plural, other {(# seçili)}}</0>"
 
@@ -13001,7 +13010,7 @@ msgstr "Uygulama simgesini {0} olarak belirle"
 msgid "Set new password"
 msgstr "Yeni şifre ayarla"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:483
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:489
 msgid "Set precisely which groups of people can reply to your Visk"
 msgstr ""
 
@@ -13009,7 +13018,7 @@ msgstr ""
 msgid "Set up your account"
 msgstr "Hesabınızı ayarlayın"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:433
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:439
 msgid "Set who can reply to your Visk"
 msgstr ""
 
@@ -13319,7 +13328,7 @@ msgstr ""
 msgid "Show list anyway"
 msgstr "Yine de listeyi göster"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:536
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:548
 msgid "Show lists of users to select from"
 msgstr "Kullanıcıların seçileceği listeleri göster"
 
@@ -13860,7 +13869,7 @@ msgstr ""
 msgid "Starter pack unavailable"
 msgstr ""
 
-#: src/screens/Search/Explore.tsx:663
+#: src/screens/Search/Explore.tsx:719
 #: src/screens/Search/SearchResults.tsx:114
 #: src/view/screens/Profile.tsx:275
 msgid "Starter Packs"
@@ -14016,7 +14025,7 @@ msgstr "Başarıyla doğrulandı"
 msgid "Suggested"
 msgstr "Önerilen"
 
-#: src/screens/Search/Explore.tsx:378
+#: src/screens/Search/Explore.tsx:434
 msgid "Suggested accounts"
 msgstr "Önerilen hesaplar"
 
@@ -14585,7 +14594,7 @@ msgid "There was an issue fetching the list. Tap here to try again."
 msgstr "Listeyi almakta bir sorun oluştu. Tekrar denemek için buraya dokunun."
 
 #: src/features/followingV2/home/PostFeed.tsx:1104
-#: src/screens/Search/Explore.tsx:1052
+#: src/screens/Search/Explore.tsx:1115
 #: src/view/com/posts/PostFeed.tsx:828
 msgid "There was an issue fetching Visks. Tap here to try again."
 msgstr ""
@@ -14637,7 +14646,7 @@ msgstr "Akışlarınızı güncellerken bir sorun oldu, lütfen internet bağlan
 msgid "There was an issue! {0}"
 msgstr "Bir sorun oluştu! {0}"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:238
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:244
 #: src/screens/List/ListHiddenScreen.tsx:67
 #: src/screens/List/ListHiddenScreen.tsx:81
 #: src/screens/List/ListHiddenScreen.tsx:103
@@ -14665,7 +14674,7 @@ msgstr ""
 msgid "These apps are built on the AT Protocol, a shared technology that lets them work together. Instead of keeping your identity, connections, and content locked inside one platform, the Atmosphere gives you choice in where and how you connect."
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:662
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:676
 msgid "These are your default settings"
 msgstr "Bunlar varsayılan ayarlarınız"
 
@@ -16532,7 +16541,7 @@ msgstr ""
 msgid "Visk Hidden by You"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:687
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:701
 msgid "Visk interaction settings"
 msgstr ""
 
@@ -17004,7 +17013,7 @@ msgstr ""
 msgid "Who can join this group chat and how"
 msgstr "Kim bu grup sohbetine katılabilir ve nasıl"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:429
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:435
 #: src/components/WhoCanReply.tsx:119
 msgid "Who can reply"
 msgstr "Kimler yanıtlayabilir"
@@ -17370,7 +17379,7 @@ msgstr "Doğum tarihinizi bir uygulama şifresi kullanırkan güncelleyemezsiniz
 msgid "You don't follow any users who follow @{name}."
 msgstr "@{name} kullanıcısını takip eden hiçbir kullanıcıyı takip etmiyorsunuz."
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:591
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:603
 msgid "You don't have any lists yet."
 msgstr "Henüz bir listeniz yok."
 
@@ -18069,7 +18078,7 @@ msgstr ""
 msgid "Your Visk was sent"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:498
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:508
 msgid "Your Viskers"
 msgstr ""
 

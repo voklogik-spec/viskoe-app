@@ -1986,7 +1986,7 @@ msgstr "저장한 모든 피드를 한 곳에서 확인하세요."
 msgid "Allow access to your direct messages"
 msgstr "다이렉트 메시지 접근 허용"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:453
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:459
 msgid "Allow anyone to reply"
 msgstr "누구나 답글을 달 수 있도록 허용"
 
@@ -2010,24 +2010,24 @@ msgstr "위치 접근 허용"
 msgid "Allow others to be notified of your Visks"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:506
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:518
 msgid "Allow people you follow to reply"
 msgstr "내가 팔로우하는 사용자가 답글을 달 수 있도록 허용"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:520
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:532
 msgid "Allow people you mention to reply"
 msgstr "내가 멘션한 사용자가 답글을 달 수 있도록 허용"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:638
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:652
 msgid "Allow quote Visks"
 msgstr ""
 
 #. placeholder {0}: list.name
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:600
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:612
 msgid "Allow users in {0} to reply"
 msgstr "{0}에 있는 사용자가 답글을 달 수 있도록 허용"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:492
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:498
 msgid "Allow your Viskers to reply"
 msgstr ""
 
@@ -2138,7 +2138,7 @@ msgstr "동영상을 불러오는 동안 오류가 발생했습니다. 나중에
 msgid "An error occurred while loading the video. Please try again."
 msgstr "동영상을 불러오는 동안 오류가 발생했습니다. 다시 시도해 주세요."
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:583
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:595
 msgid "An error occurred while loading your lists :/"
 msgstr "리스트를 불러오는 동안 오류가 발생했습니다 :/"
 
@@ -2255,7 +2255,7 @@ msgstr ""
 msgid "Any date"
 msgstr "모든 날짜"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:459
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:465
 msgid "Anyone"
 msgstr "누구나"
 
@@ -3031,7 +3031,7 @@ msgstr "드래그를 시작하지 않고도 버튼과 텍스트 필드가 작동
 #: src/components/moderation/ReportDialog/index.tsx:1104
 #: src/screens/Messages/JoinRequest.tsx:185
 #: src/screens/Search/components/StarterPackCard.tsx:114
-#: src/screens/Search/Explore.tsx:996
+#: src/screens/Search/Explore.tsx:1059
 msgid "By {0}"
 msgstr "{0}"
 
@@ -4863,11 +4863,11 @@ msgstr "햅틱 피드백 끄기"
 msgid "Disable link"
 msgstr "링크 비활성화"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:630
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:644
 msgid "Disable quote Visks of this Visk"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:467
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:473
 msgid "Disable replies entirely"
 msgstr "답글을 완전히 비활성화"
 
@@ -4922,7 +4922,7 @@ msgctxt "feed-name"
 msgid "Discover"
 msgstr "둘러보기"
 
-#: src/screens/Search/Explore.tsx:457
+#: src/screens/Search/Explore.tsx:513
 msgid "Discover feeds"
 msgstr "피드 둘러보기"
 
@@ -5323,8 +5323,8 @@ msgstr "이 그룹 대화의 이름을 편집하기"
 msgid "Edit user list"
 msgstr "사용자 리스트 편집"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:113
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:262
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:119
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:268
 msgid "Edit Visk interaction settings"
 msgstr ""
 
@@ -5458,7 +5458,7 @@ msgstr "계정의 프로필을 방문하여 <0>종 모양 아이콘</0> <1/> 을
 msgid "Enable push notifications"
 msgstr "푸시 알림 사용"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:631
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:645
 msgid "Enable quote Visks of this Visk"
 msgstr ""
 
@@ -5913,16 +5913,16 @@ msgstr "그룹 대화에서 나가지 못했습니다"
 msgid "Failed to load conversations"
 msgstr "대화를 불러오지 못했습니다"
 
-#: src/screens/Search/Explore.tsx:528
-#: src/screens/Search/Explore.tsx:573
-#: src/screens/Search/Explore.tsx:619
+#: src/screens/Search/Explore.tsx:584
+#: src/screens/Search/Explore.tsx:629
+#: src/screens/Search/Explore.tsx:675
 msgid "Failed to load feeds"
 msgstr "피드를 불러오지 못했습니다"
 
-#: src/screens/Search/Explore.tsx:498
-#: src/screens/Search/Explore.tsx:542
-#: src/screens/Search/Explore.tsx:587
-#: src/screens/Search/Explore.tsx:633
+#: src/screens/Search/Explore.tsx:554
+#: src/screens/Search/Explore.tsx:598
+#: src/screens/Search/Explore.tsx:643
+#: src/screens/Search/Explore.tsx:689
 msgid "Failed to load feeds preferences"
 msgstr "피드 환경설정을 불러오지 못했습니다"
 
@@ -5940,6 +5940,10 @@ msgstr "알림 설정을 불러오지 못했습니다."
 msgid "Failed to load past messages"
 msgstr "지난 메시지를 불러오지 못했습니다"
 
+#: src/screens/Search/Explore.tsx:398
+msgid "Failed to load people on Viskoe"
+msgstr ""
+
 #: src/screens/Settings/ActivityPrivacySettings.tsx:66
 msgid "Failed to load preference."
 msgstr "환경설정을 불러오지 못했습니다."
@@ -5948,14 +5952,14 @@ msgstr "환경설정을 불러오지 못했습니다."
 msgid "Failed to load profiles"
 msgstr "프로필을 불러오지 못했습니다"
 
-#: src/screens/Search/Explore.tsx:491
-#: src/screens/Search/Explore.tsx:535
-#: src/screens/Search/Explore.tsx:580
-#: src/screens/Search/Explore.tsx:626
+#: src/screens/Search/Explore.tsx:547
+#: src/screens/Search/Explore.tsx:591
+#: src/screens/Search/Explore.tsx:636
+#: src/screens/Search/Explore.tsx:682
 msgid "Failed to load suggested feeds"
 msgstr "추천 피드를 불러오지 못했습니다"
 
-#: src/screens/Search/Explore.tsx:395
+#: src/screens/Search/Explore.tsx:451
 msgid "Failed to load suggested follows"
 msgstr "추천 팔로우를 불러오지 못했습니다"
 
@@ -7244,7 +7248,7 @@ msgstr "사용자 지정 옵션 숨기기"
 msgid "Hide group chat updates"
 msgstr "그룹 대화 업데이트를 숨깁니다"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:535
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:547
 msgid "Hide lists"
 msgstr "리스트 숨기기"
 
@@ -8516,12 +8520,12 @@ msgstr "{authorName} 님의 라이브 방송"
 msgid "Livestream options"
 msgstr ""
 
-#: src/screens/Search/Explore.tsx:84
+#: src/screens/Search/Explore.tsx:85
 msgid "Load more"
 msgstr "더 불러오기"
 
-#: src/screens/Search/Explore.tsx:517
-#: src/screens/Search/Explore.tsx:608
+#: src/screens/Search/Explore.tsx:573
+#: src/screens/Search/Explore.tsx:664
 msgid "Load more suggested feeds"
 msgstr "추천 피드 더 불러오기"
 
@@ -8559,7 +8563,7 @@ msgctxt "placeholder"
 msgid "Loading chat…"
 msgstr "대화를 불러오는 중…"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:577
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:589
 msgid "Loading lists..."
 msgstr "리스트 불러오는 중…"
 
@@ -8575,7 +8579,7 @@ msgstr "알림 설정 불러오는 중"
 msgid "Loading recommendations"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:275
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:281
 msgid "Loading Visk interaction settings..."
 msgstr ""
 
@@ -9682,7 +9686,7 @@ msgid "No results"
 msgstr "결과 없음"
 
 #. placeholder {0}: interestsDisplayNames[selectedInterest]
-#: src/screens/Search/Explore.tsx:823
+#: src/screens/Search/Explore.tsx:886
 msgid "No results for \"{0}\"."
 msgstr "‘{0}’에 대한 결과가 없습니다."
 
@@ -9707,7 +9711,7 @@ msgstr "‘<0>{query}</0>’에 대한 결과를 찾을 수 없습니다."
 msgid "No results found for your query with advanced search filters applied."
 msgstr "고급 검색 필터가 적용된 검색어에 대한 결과를 찾을 수 없습니다."
 
-#: src/screens/Search/Explore.tsx:827
+#: src/screens/Search/Explore.tsx:890
 msgid "No results."
 msgstr "결과가 없습니다."
 
@@ -9758,7 +9762,7 @@ msgstr ""
 msgid "No Visks yet"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:473
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:479
 msgid "Nobody"
 msgstr "없음"
 
@@ -10640,11 +10644,15 @@ msgstr "내가 팔로우하는 사람은 바로 참여할 수 있음"
 msgid "People I follow can request to join"
 msgstr "내가 팔로우하는 사람은 참여 요청할 수 있음"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:512
+#: src/screens/Search/Explore.tsx:383
+msgid "People on Viskoe"
+msgstr ""
+
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:524
 msgid "People you follow"
 msgstr "내가 팔로우하는 사용자"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:526
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:538
 msgid "People you mention"
 msgstr "내가 멘션한 사용자"
 
@@ -11840,7 +11848,7 @@ msgstr "스레드 작성자에 의해 답글 숨겨짐"
 msgid "Reply Hidden by You"
 msgstr "나에 의해 답글 숨겨짐"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:420
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:426
 msgid "Reply settings are chosen by the author of the thread"
 msgstr "답글 설정은 스레드 작성자가 선택합니다"
 
@@ -12343,8 +12351,8 @@ msgstr "슬픈 GIF"
 #: src/components/dialogs/BirthDateSettings.tsx:200
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:319
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:334
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:670
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:675
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:684
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:689
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:83
 #: src/components/StarterPack/QrCodeDialog.tsx:204
 #: src/features/liveNow/components/EditLiveDialog.tsx:199
@@ -12417,8 +12425,8 @@ msgstr "새 핸들 저장"
 msgid "Save QR code"
 msgstr "QR 코드 저장"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:651
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:657
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:665
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:671
 msgid "Save these options for next time"
 msgstr "다음에도 이 옵션 저장하기"
 
@@ -12578,11 +12586,12 @@ msgstr "{q}에 대한 검색 결과"
 msgid "Search for feeds that you want to suggest to others."
 msgstr "다른 사람에게 추천할 피드를 검색하세요."
 
-#: src/screens/Search/Explore.tsx:382
+#: src/screens/Search/Explore.tsx:387
+#: src/screens/Search/Explore.tsx:438
 msgid "Search for more accounts"
 msgstr "더 많은 계정 검색하기"
 
-#: src/screens/Search/Explore.tsx:461
+#: src/screens/Search/Explore.tsx:517
 msgid "Search for more feeds"
 msgstr "더 많은 피드 검색하기"
 
@@ -12803,11 +12812,11 @@ msgstr "필터 유형 선택 (현재: {0})"
 msgid "Select from an existing account"
 msgstr "기존 계정에서 선택하기"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:555
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:567
 msgid "Select from your lists"
 msgstr "내 리스트에서 선택하기"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:557
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:569
 msgid "Select from your lists <0>{numberOfListsSelected, plural, other {(# selected)}}</0>"
 msgstr "내 리스트에서 선택하기 <0>{numberOfListsSelected, plural, other {(#개 선택됨)}}</0>"
 
@@ -13001,7 +13010,7 @@ msgstr "앱 아이콘을 {0}(으)로 설정"
 msgid "Set new password"
 msgstr "새 비밀번호 설정"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:483
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:489
 msgid "Set precisely which groups of people can reply to your Visk"
 msgstr ""
 
@@ -13009,7 +13018,7 @@ msgstr ""
 msgid "Set up your account"
 msgstr "계정 설정하기"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:433
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:439
 msgid "Set who can reply to your Visk"
 msgstr ""
 
@@ -13319,7 +13328,7 @@ msgstr "링크 세부 정보 표시"
 msgid "Show list anyway"
 msgstr "무시하고 리스트 표시하기"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:536
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:548
 msgid "Show lists of users to select from"
 msgstr "선택할 수 있는 사용자 리스트 표시"
 
@@ -13860,7 +13869,7 @@ msgstr "스타터 팩이 유효하지 않습니다"
 msgid "Starter pack unavailable"
 msgstr "사용할 수 없는 스타터 팩"
 
-#: src/screens/Search/Explore.tsx:663
+#: src/screens/Search/Explore.tsx:719
 #: src/screens/Search/SearchResults.tsx:114
 #: src/view/screens/Profile.tsx:275
 msgid "Starter Packs"
@@ -14016,7 +14025,7 @@ msgstr "성공적으로 인증했습니다"
 msgid "Suggested"
 msgstr "추천"
 
-#: src/screens/Search/Explore.tsx:378
+#: src/screens/Search/Explore.tsx:434
 msgid "Suggested accounts"
 msgstr "추천 계정"
 
@@ -14585,7 +14594,7 @@ msgid "There was an issue fetching the list. Tap here to try again."
 msgstr "리스트를 가져오는 동안 문제가 발생했습니다. 다시 시도하려면 이곳을 탭하세요."
 
 #: src/features/followingV2/home/PostFeed.tsx:1104
-#: src/screens/Search/Explore.tsx:1052
+#: src/screens/Search/Explore.tsx:1115
 #: src/view/com/posts/PostFeed.tsx:828
 msgid "There was an issue fetching Visks. Tap here to try again."
 msgstr ""
@@ -14637,7 +14646,7 @@ msgstr "피드를 업데이트하는 동안 문제가 발생했습니다. 인터
 msgid "There was an issue! {0}"
 msgstr "문제가 발생했습니다! {0}"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:238
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:244
 #: src/screens/List/ListHiddenScreen.tsx:67
 #: src/screens/List/ListHiddenScreen.tsx:81
 #: src/screens/List/ListHiddenScreen.tsx:103
@@ -14665,7 +14674,7 @@ msgstr ""
 msgid "These apps are built on the AT Protocol, a shared technology that lets them work together. Instead of keeping your identity, connections, and content locked inside one platform, the Atmosphere gives you choice in where and how you connect."
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:662
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:676
 msgid "These are your default settings"
 msgstr "내 기본 설정"
 
@@ -16532,7 +16541,7 @@ msgstr ""
 msgid "Visk Hidden by You"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:687
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:701
 msgid "Visk interaction settings"
 msgstr ""
 
@@ -17004,7 +17013,7 @@ msgstr ""
 msgid "Who can join this group chat and how"
 msgstr "그룹 대화 참여 대상 및 방식"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:429
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:435
 #: src/components/WhoCanReply.tsx:119
 msgid "Who can reply"
 msgstr "답글을 달 수 있는 사용자"
@@ -17370,7 +17379,7 @@ msgstr "앱 비밀번호를 사용 중이므로 생년월일을 업데이트할 
 msgid "You don't follow any users who follow @{name}."
 msgstr "@{name} 님을 팔로우하는 사용자를 팔로우하고 있지 않습니다."
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:591
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:603
 msgid "You don't have any lists yet."
 msgstr "아직 리스트가 없습니다."
 
@@ -18069,7 +18078,7 @@ msgstr ""
 msgid "Your Visk was sent"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:498
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:508
 msgid "Your Viskers"
 msgstr ""
 

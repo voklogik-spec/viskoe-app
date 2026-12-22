@@ -1986,7 +1986,7 @@ msgstr "Itt egy helyen megtalálod az összes elmentett hírfolyamot."
 msgid "Allow access to your direct messages"
 msgstr "Hozzáférés megadása a személyes üzenetekhez"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:453
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:459
 msgid "Allow anyone to reply"
 msgstr "Bárki válaszolhat"
 
@@ -2010,24 +2010,24 @@ msgstr "Tartózkodási hely megosztása"
 msgid "Allow others to be notified of your Visks"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:506
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:518
 msgid "Allow people you follow to reply"
 msgstr "Az Általad követett személyek közül bárki válaszolhat"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:520
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:532
 msgid "Allow people you mention to reply"
 msgstr "Az Általad megemlített személyek közül bárki válaszolhat"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:638
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:652
 msgid "Allow quote Visks"
 msgstr ""
 
 #. placeholder {0}: list.name
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:600
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:612
 msgid "Allow users in {0} to reply"
 msgstr "A(z) {0} listáról bárki válaszolhat"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:492
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:498
 msgid "Allow your Viskers to reply"
 msgstr ""
 
@@ -2138,7 +2138,7 @@ msgstr "A videó betöltése meghiúsult. Próbáld újra később."
 msgid "An error occurred while loading the video. Please try again."
 msgstr "A videó betöltése meghiúsult. Próbáld újra."
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:583
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:595
 msgid "An error occurred while loading your lists :/"
 msgstr "A listák betöltése meghiúsult :/"
 
@@ -2255,7 +2255,7 @@ msgstr ""
 msgid "Any date"
 msgstr "Bármikor"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:459
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:465
 msgid "Anyone"
 msgstr "Bárki"
 
@@ -3031,7 +3031,7 @@ msgstr "Gombokról és szövegmezőkről nem lehet lapozni, így a kijelölés �
 #: src/components/moderation/ReportDialog/index.tsx:1104
 #: src/screens/Messages/JoinRequest.tsx:185
 #: src/screens/Search/components/StarterPackCard.tsx:114
-#: src/screens/Search/Explore.tsx:996
+#: src/screens/Search/Explore.tsx:1059
 msgid "By {0}"
 msgstr "Szerző: {0}"
 
@@ -4863,11 +4863,11 @@ msgstr "Rezgés letiltása"
 msgid "Disable link"
 msgstr "Meghívó letiltása"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:630
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:644
 msgid "Disable quote Visks of this Visk"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:467
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:473
 msgid "Disable replies entirely"
 msgstr "Válaszadás letiltása"
 
@@ -4922,7 +4922,7 @@ msgctxt "feed-name"
 msgid "Discover"
 msgstr "Felfedezés"
 
-#: src/screens/Search/Explore.tsx:457
+#: src/screens/Search/Explore.tsx:513
 msgid "Discover feeds"
 msgstr "Hírfolyamok felfedezése"
 
@@ -5323,8 +5323,8 @@ msgstr "A csoport nevének szerkesztése"
 msgid "Edit user list"
 msgstr "Felhasználólista szerkesztése"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:113
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:262
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:119
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:268
 msgid "Edit Visk interaction settings"
 msgstr ""
 
@@ -5458,7 +5458,7 @@ msgstr "Egy fiók értesítéseit a profilján, a <0>harang ikonon</0> <1/> kere
 msgid "Enable push notifications"
 msgstr "Leküldéses értesítések engedélyezése"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:631
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:645
 msgid "Enable quote Visks of this Visk"
 msgstr ""
 
@@ -5913,16 +5913,16 @@ msgstr "A csoportbeszélgetés elhagyása meghiúsult"
 msgid "Failed to load conversations"
 msgstr "A csevegések betöltése meghiúsult"
 
-#: src/screens/Search/Explore.tsx:528
-#: src/screens/Search/Explore.tsx:573
-#: src/screens/Search/Explore.tsx:619
+#: src/screens/Search/Explore.tsx:584
+#: src/screens/Search/Explore.tsx:629
+#: src/screens/Search/Explore.tsx:675
 msgid "Failed to load feeds"
 msgstr "A hírfolyamok betöltése meghiúsult"
 
-#: src/screens/Search/Explore.tsx:498
-#: src/screens/Search/Explore.tsx:542
-#: src/screens/Search/Explore.tsx:587
-#: src/screens/Search/Explore.tsx:633
+#: src/screens/Search/Explore.tsx:554
+#: src/screens/Search/Explore.tsx:598
+#: src/screens/Search/Explore.tsx:643
+#: src/screens/Search/Explore.tsx:689
 msgid "Failed to load feeds preferences"
 msgstr "A hírfolyambeállítások betöltése meghiúsult"
 
@@ -5940,6 +5940,10 @@ msgstr "Az értesítési beállítások betöltése meghiúsult."
 msgid "Failed to load past messages"
 msgstr "A korábbi üzenetek betöltése meghiúsult"
 
+#: src/screens/Search/Explore.tsx:398
+msgid "Failed to load people on Viskoe"
+msgstr ""
+
 #: src/screens/Settings/ActivityPrivacySettings.tsx:66
 msgid "Failed to load preference."
 msgstr "A betöltés meghiúsult."
@@ -5948,14 +5952,14 @@ msgstr "A betöltés meghiúsult."
 msgid "Failed to load profiles"
 msgstr "A profilok betöltése meghiúsult"
 
-#: src/screens/Search/Explore.tsx:491
-#: src/screens/Search/Explore.tsx:535
-#: src/screens/Search/Explore.tsx:580
-#: src/screens/Search/Explore.tsx:626
+#: src/screens/Search/Explore.tsx:547
+#: src/screens/Search/Explore.tsx:591
+#: src/screens/Search/Explore.tsx:636
+#: src/screens/Search/Explore.tsx:682
 msgid "Failed to load suggested feeds"
 msgstr "Az ajánlott hírfolyamok betöltése meghiúsult"
 
-#: src/screens/Search/Explore.tsx:395
+#: src/screens/Search/Explore.tsx:451
 msgid "Failed to load suggested follows"
 msgstr "A javasolt személyek betöltése meghiúsult"
 
@@ -7244,7 +7248,7 @@ msgstr "Testreszabási lehetőségek elrejtése"
 msgid "Hide group chat updates"
 msgstr "Csoportbeszélgetéses események elrejtése"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:535
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:547
 msgid "Hide lists"
 msgstr "Listák elrejtése"
 
@@ -8516,12 +8520,12 @@ msgstr "Élő adás – Közvetítő: {authorName}"
 msgid "Livestream options"
 msgstr ""
 
-#: src/screens/Search/Explore.tsx:84
+#: src/screens/Search/Explore.tsx:85
 msgid "Load more"
 msgstr "Továbbiak"
 
-#: src/screens/Search/Explore.tsx:517
-#: src/screens/Search/Explore.tsx:608
+#: src/screens/Search/Explore.tsx:573
+#: src/screens/Search/Explore.tsx:664
 msgid "Load more suggested feeds"
 msgstr "További javasolt hírfolyamok"
 
@@ -8559,7 +8563,7 @@ msgctxt "placeholder"
 msgid "Loading chat…"
 msgstr "Csevegés betöltése…"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:577
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:589
 msgid "Loading lists..."
 msgstr "Listák betöltése…"
 
@@ -8575,7 +8579,7 @@ msgstr "Értesítési beállítások betöltése"
 msgid "Loading recommendations"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:275
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:281
 msgid "Loading Visk interaction settings..."
 msgstr ""
 
@@ -9682,7 +9686,7 @@ msgid "No results"
 msgstr "Nincsenek találatok"
 
 #. placeholder {0}: interestsDisplayNames[selectedInterest]
-#: src/screens/Search/Explore.tsx:823
+#: src/screens/Search/Explore.tsx:886
 msgid "No results for \"{0}\"."
 msgstr "A(z) „{0}” kifejezésre nincsenek találatok."
 
@@ -9707,7 +9711,7 @@ msgstr "A(z) „<0>{query}</0>” kifejezésre nincsenek találatok."
 msgid "No results found for your query with advanced search filters applied."
 msgstr "A jelenlegi szűrőkkel nincsenek találatok a keresett kifejezésre."
 
-#: src/screens/Search/Explore.tsx:827
+#: src/screens/Search/Explore.tsx:890
 msgid "No results."
 msgstr "Nincsenek találatok."
 
@@ -9758,7 +9762,7 @@ msgstr ""
 msgid "No Visks yet"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:473
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:479
 msgid "Nobody"
 msgstr "Senki"
 
@@ -10640,11 +10644,15 @@ msgstr "Az Általad követett személyek kézi jóváhagyás nélkül csatlakozh
 msgid "People I follow can request to join"
 msgstr "Az Általad követett személyek kérelmezhetik a csatlakozást"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:512
+#: src/screens/Search/Explore.tsx:383
+msgid "People on Viskoe"
+msgstr ""
+
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:524
 msgid "People you follow"
 msgstr "Az Általad követett személyek"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:526
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:538
 msgid "People you mention"
 msgstr "Az Általad megemlített személyek"
 
@@ -11840,7 +11848,7 @@ msgstr "Elrejtve a válaszlánc szerzője által"
 msgid "Reply Hidden by You"
 msgstr "Elrejtve Általad"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:420
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:426
 msgid "Reply settings are chosen by the author of the thread"
 msgstr "A teljes válaszlánc beállításait az eredeti szerző kezeli"
 
@@ -12343,8 +12351,8 @@ msgstr "Szomorú GIF-ek"
 #: src/components/dialogs/BirthDateSettings.tsx:200
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:319
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:334
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:670
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:675
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:684
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:689
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:83
 #: src/components/StarterPack/QrCodeDialog.tsx:204
 #: src/features/liveNow/components/EditLiveDialog.tsx:199
@@ -12417,8 +12425,8 @@ msgstr "Felhasználónév mentése"
 msgid "Save QR code"
 msgstr "QR-kód mentése"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:651
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:657
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:665
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:671
 msgid "Save these options for next time"
 msgstr "Beállítások megjegyzése"
 
@@ -12578,11 +12586,12 @@ msgstr "Keresés: {q}"
 msgid "Search for feeds that you want to suggest to others."
 msgstr "Keresd meg az ajánlani kívánt hírfolyamokat!"
 
-#: src/screens/Search/Explore.tsx:382
+#: src/screens/Search/Explore.tsx:387
+#: src/screens/Search/Explore.tsx:438
 msgid "Search for more accounts"
 msgstr "További fiókok keresése"
 
-#: src/screens/Search/Explore.tsx:461
+#: src/screens/Search/Explore.tsx:517
 msgid "Search for more feeds"
 msgstr "További hírfolyamok keresése"
 
@@ -12803,11 +12812,11 @@ msgstr "Szűrőtípus megadása (jelenleg: {0})"
 msgid "Select from an existing account"
 msgstr "Fiók kiválasztása"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:555
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:567
 msgid "Select from your lists"
 msgstr "Listák megadása"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:557
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:569
 msgid "Select from your lists <0>{numberOfListsSelected, plural, other {(# selected)}}</0>"
 msgstr "Listák megadása <0>{numberOfListsSelected, plural, other {(# kiválasztva)}}</0>"
 
@@ -13001,7 +13010,7 @@ msgstr "Alkalmazásikon megváltoztatása erre: {0}"
 msgid "Set new password"
 msgstr "Új jelszó beállítása"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:483
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:489
 msgid "Set precisely which groups of people can reply to your Visk"
 msgstr ""
 
@@ -13009,7 +13018,7 @@ msgstr ""
 msgid "Set up your account"
 msgstr "Fiók beállítása"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:433
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:439
 msgid "Set who can reply to your Visk"
 msgstr ""
 
@@ -13319,7 +13328,7 @@ msgstr "Hivatkozás részletei"
 msgid "Show list anyway"
 msgstr "Lista megjelenítése mégis"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:536
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:548
 msgid "Show lists of users to select from"
 msgstr "Választható felhasználólisták megjelenítése"
 
@@ -13860,7 +13869,7 @@ msgstr "Ez a kezdőcsomag érvénytelen"
 msgid "Starter pack unavailable"
 msgstr "A kezdőcsomag nem elérhető"
 
-#: src/screens/Search/Explore.tsx:663
+#: src/screens/Search/Explore.tsx:719
 #: src/screens/Search/SearchResults.tsx:114
 #: src/view/screens/Profile.tsx:275
 msgid "Starter Packs"
@@ -14016,7 +14025,7 @@ msgstr "Fiók hitelesítve"
 msgid "Suggested"
 msgstr "Javasolt"
 
-#: src/screens/Search/Explore.tsx:378
+#: src/screens/Search/Explore.tsx:434
 msgid "Suggested accounts"
 msgstr "Javasolt fiókok"
 
@@ -14587,7 +14596,7 @@ msgid "There was an issue fetching the list. Tap here to try again."
 msgstr "A lista lekérése meghiúsult. Koppints ide az újrapróbálkozáshoz."
 
 #: src/features/followingV2/home/PostFeed.tsx:1104
-#: src/screens/Search/Explore.tsx:1052
+#: src/screens/Search/Explore.tsx:1115
 #: src/view/com/posts/PostFeed.tsx:828
 msgid "There was an issue fetching Visks. Tap here to try again."
 msgstr ""
@@ -14639,7 +14648,7 @@ msgstr "A hírfolyamok frissítése meghiúsult. Ellenőrizd az internetkapcsola
 msgid "There was an issue! {0}"
 msgstr "Hiba történt! {0}"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:238
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:244
 #: src/screens/List/ListHiddenScreen.tsx:67
 #: src/screens/List/ListHiddenScreen.tsx:81
 #: src/screens/List/ListHiddenScreen.tsx:103
@@ -14667,7 +14676,7 @@ msgstr ""
 msgid "These apps are built on the AT Protocol, a shared technology that lets them work together. Instead of keeping your identity, connections, and content locked inside one platform, the Atmosphere gives you choice in where and how you connect."
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:662
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:676
 msgid "These are your default settings"
 msgstr "Ezek az alapértelmezett beállítások"
 
@@ -16534,7 +16543,7 @@ msgstr ""
 msgid "Visk Hidden by You"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:687
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:701
 msgid "Visk interaction settings"
 msgstr ""
 
@@ -17006,7 +17015,7 @@ msgstr ""
 msgid "Who can join this group chat and how"
 msgstr "A csatlakozás körei és módja"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:429
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:435
 #: src/components/WhoCanReply.tsx:119
 msgid "Who can reply"
 msgstr "Ki válaszolhat?"
@@ -17372,7 +17381,7 @@ msgstr "Alkalmazásjelszó használata mellett nem változtathatod meg a szület
 msgid "You don't follow any users who follow @{name}."
 msgstr "Egy olyan felhasználót sem követsz, aki követné őt: @{name}."
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:591
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:603
 msgid "You don't have any lists yet."
 msgstr "Még egy listával sem rendelkezel."
 
@@ -18071,7 +18080,7 @@ msgstr ""
 msgid "Your Visk was sent"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:498
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:508
 msgid "Your Viskers"
 msgstr ""
 
