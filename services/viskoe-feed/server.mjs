@@ -1,12 +1,12 @@
 // Viskoe feed: Visks from everyone hosted on pds.viskoe.com, newest first.
 // No dependencies. Run with Node 20+:  node server.mjs
 // Env: PDS_URL (default https://pds.viskoe.com), PORT (default 3010),
-//      FEED_HOST (default feed.viskoe.com), PUBLISHER_DID (the brand account).
+//      FEED_HOST (default feed.svc.viskoe.com), PUBLISHER_DID (the brand account).
 import http from 'node:http'
 
 const PDS_URL = process.env.PDS_URL || 'https://pds.viskoe.com'
 const PORT = Number(process.env.PORT || 3010)
-const FEED_HOST = process.env.FEED_HOST || 'feed.viskoe.com'
+const FEED_HOST = process.env.FEED_HOST || 'feed.svc.viskoe.com'
 const SERVICE_DID = `did:web:${FEED_HOST}`
 const PUBLISHER_DID = process.env.PUBLISHER_DID || 'did:plc:jrodzgfq3gqti3dwygmsykdo'
 const FEED_URI = `at://${PUBLISHER_DID}/app.bsky.feed.generator/viskoe`

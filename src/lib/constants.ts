@@ -177,9 +177,16 @@ export const VIDEO_FEED_URI =
 export const STAGING_VIDEO_FEED_URI =
   'at://did:plc:yofh3kx63drvfljkibw5zuxo/app.bsky.feed.generator/thevids'
 export const VIDEO_FEED_URIS = [VIDEO_FEED_URI, STAGING_VIDEO_FEED_URI]
+/**
+ * Viskoe: Visks from everyone hosted on pds.viskoe.com, served by
+ * services/viskoe-feed at feed.svc.viskoe.com. Replaces Bluesky's Discover
+ * as the second home tab and the logged-out home feed.
+ */
+export const VISKOE_FEED_URI =
+  'at://did:plc:jrodzgfq3gqti3dwygmsykdo/app.bsky.feed.generator/viskoe'
 export const DISCOVER_SAVED_FEED = {
   type: 'feed',
-  value: DISCOVER_FEED_URI,
+  value: VISKOE_FEED_URI,
   pinned: true,
 }
 export const TIMELINE_SAVED_FEED = {
