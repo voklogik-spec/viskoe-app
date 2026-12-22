@@ -125,11 +125,6 @@ msgstr "{0, plural, one {# etiqueta del compte} other {# etiquetes del compte}}"
 msgid "{0, plural, one {# day} other {# days}}"
 msgstr "{0, plural, one {# dia} other {# dies}}"
 
-#. placeholder {0}: knownFollowers.count
-#: src/screens/Atmosphere/components/AppKnownFollowers.tsx:48
-msgid "{0, plural, one {# follower you know} other {# followers you know}}"
-msgstr ""
-
 #. placeholder {0}: profile.followersCount ?? 0
 #: src/screens/Profile/ProfileFollowers.tsx:33
 msgid "{0, plural, one {# follower} other {# followers}}"
@@ -214,6 +209,11 @@ msgstr "{0, plural, one {# segon} other {# segons}}"
 #: src/view/shell/Drawer.tsx:624
 msgid "{0, plural, one {# unread item} other {# unread items}}"
 msgstr "{0, plural, one {# element sense llegir} other {# elements sense llegir}}"
+
+#. placeholder {0}: knownFollowers.count
+#: src/screens/Atmosphere/components/AppKnownFollowers.tsx:48
+msgid "{0, plural, one {# Visker you know} other {# Viskers you know}}"
+msgstr ""
 
 #. How long it takes to read an article, in minutes. Displayed in a short form, e.g. "5m" for 5 minutes.
 #. How long it takes to read an article, in minutes. Displayed in a short form, e.g. "5m" for 5 minutes.
@@ -845,21 +845,21 @@ msgstr "{name} i {secondName} t'han començat a seguir"
 msgid "{name} and {secondName} liked your custom feed"
 msgstr "A {name} i {secondName} els ha agradat el teu canal personalitzat"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:86
-msgid "{name} and {secondName} liked your post"
-msgstr "A {name} i {secondName} els ha agradat la teva publicació"
-
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:187
 msgid "{name} and {secondName} liked your repost"
 msgstr "A {name} i {secondName} els ha agradat la teva republicació"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:136
-msgid "{name} and {secondName} reposted your post"
-msgstr "{name} i {secondName} han republicat la teva publicació"
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:86
+msgid "{name} and {secondName} liked your Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:238
 msgid "{name} and {secondName} reposted your repost"
 msgstr "{name} i {secondName} han republicat la teva republicació"
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:136
+msgid "{name} and {secondName} reposted your Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:196
 msgid "{name} followed you back"
@@ -881,13 +881,13 @@ msgstr "A {name} li ha agradat {count} de les teves {count, plural, one {republi
 msgid "{name} liked your custom feed"
 msgstr "A {name} li ha agradat el teu canal personalitzat"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:92
-msgid "{name} liked your post"
-msgstr "A {name} li ha agradat la teva publicació"
-
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:193
 msgid "{name} liked your repost"
 msgstr "A {name} li ha agradat la teva republicació"
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:92
+msgid "{name} liked your Visk"
+msgstr ""
 
 #. placeholder {0}: reaction.value
 #: src/components/dms/getReactionInfo.ts:70
@@ -906,13 +906,13 @@ msgstr "{name} ha republicat {count} de les teves {count, plural, one {publicaci
 msgid "{name} reposted {count} of your {count, plural, one {repost} other {reposts}}"
 msgstr "{name} ha republicat {count} {count, plural, one {de la teva republicació} other {de les teves republicacions}}"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:142
-msgid "{name} reposted your post"
-msgstr "{name} ha republicat la teva publicació"
-
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:244
 msgid "{name} reposted your repost"
 msgstr "{name} ha republicat la teva republicació"
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:142
+msgid "{name} reposted your Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:233
 msgid "{name} verified you"
@@ -1069,21 +1069,21 @@ msgstr "<0/> i <1/> t'han seguit"
 msgid "<0/> and <1/> liked your custom feed"
 msgstr "A <0/> i <1/> els ha agradat el teu canal personalitzat"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:96
-msgid "<0/> and <1/> liked your post"
-msgstr "A <0/> i <1/> els ha agradat la teva publicació"
-
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:197
 msgid "<0/> and <1/> liked your repost"
 msgstr "A <0/> i <1/> els ha agradat la teva republicació"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:146
-msgid "<0/> and <1/> reposted your post"
-msgstr "<0/> i <1/> han republicat la teva publicació"
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:96
+msgid "<0/> and <1/> liked your Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:248
 msgid "<0/> and <1/> reposted your repost"
 msgstr "<0/> i <1/> han republicat la teva republicació"
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:146
+msgid "<0/> and <1/> reposted your Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:157
 msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> followed you"
@@ -1093,21 +1093,21 @@ msgstr "<0/> i <1>{others, plural, one {# altre} other {# altres}}</1> t'han com
 msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> liked your custom feed"
 msgstr "A <0/> i <1>{others, plural, one {# altre} other {# altres}}</1> els agrada el teu canal personalitzat"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:101
-msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> liked your post"
-msgstr "A <0/> i <1>{others, plural, one {# altre} other {# altres}}</1> els ha agradat la teva publicació"
-
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:202
 msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> liked your repost"
 msgstr "A <0/> i <1>{others, plural, one {# altre} other {# altres}}</1> els ha agradat la teva republicació"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:151
-msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> reposted your post"
-msgstr "<0/> i <1>{others, plural, one {# altre} other {# altres}}</1> han republicat la teva publicació"
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:101
+msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> liked your Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:253
 msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> reposted your repost"
 msgstr "<0/> i <1>{others, plural, one {# altre} other {# altres}}</1> han republicat la teva republicació"
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:151
+msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> reposted your Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:79
 msgid "<0/> followed you"
@@ -1318,8 +1318,8 @@ msgstr "S'ha afegit una etiqueta al teu contingut"
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:70
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:89
-msgid "A label was added to your post"
-msgstr "S'ha afegit una etiqueta a la teva publicació"
+msgid "A label was added to your Visk"
+msgstr ""
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:112
 msgid "A label was removed from your account"
@@ -1330,8 +1330,8 @@ msgid "A label was removed from your content"
 msgstr ""
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:114
-msgid "A label was removed from your post"
-msgstr "S'ha eliminat una etiqueta de la teva publicació"
+msgid "A label was removed from your Visk"
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:422
 msgid "A little more content than the first card."
@@ -1347,8 +1347,8 @@ msgid "A moderator reviewed your appeal and reversed the original decision."
 msgstr "Un moderador ha revisat la teva apel·lació i ha revocat la decisió original."
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:45
-msgid "A moderator reviewed your appeal and reversed the original decision. Your post has been restored and is visible again."
-msgstr "Un moderador ha revisat la teva apel·lació i ha revocat la decisió original. La teva publicació s'ha restaurat i torna a ser visible."
+msgid "A moderator reviewed your appeal and reversed the original decision. Your Visk has been restored and is visible again."
+msgstr ""
 
 #: src/components/contacts/screens/PhoneInput.tsx:103
 msgid "A network error occurred. Please check your internet connection"
@@ -1679,17 +1679,17 @@ msgstr "Afegeix text alternatiu (opcional)"
 msgid "Add another account"
 msgstr "Afegeix un altre compte"
 
-#: src/view/com/composer/Composer.tsx:1681
-msgid "Add another post"
-msgstr "Afegeix una altra publicació"
-
-#: src/view/com/composer/Composer.tsx:2354
-msgid "Add another post to thread"
-msgstr "Afegeix una altra publicació al fil"
-
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:439
 msgid "Add another search filter"
 msgstr "Afegeix un altre filtre de cerca"
+
+#: src/view/com/composer/Composer.tsx:1681
+msgid "Add another Visk"
+msgstr ""
+
+#: src/view/com/composer/Composer.tsx:2354
+msgid "Add another Visk to thread"
+msgstr ""
 
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:102
 msgid "Add app password"
@@ -1814,8 +1814,8 @@ msgstr "Afegeix a les llistes"
 #: src/components/PostControls/BookmarkButton.tsx:48
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:162
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:89
-msgid "Add to saved posts"
-msgstr "Desa la publicació"
+msgid "Add to saved Visks"
+msgstr ""
 
 #: src/components/dialogs/StarterPackDialog.tsx:178
 #: src/view/com/profile/ProfileMenu.tsx:383
@@ -1846,8 +1846,8 @@ msgid "Added to list"
 msgstr "Afegit a la llista"
 
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:151
-msgid "Added to saved posts"
-msgstr "S'ha afegit a les publicacions desades"
+msgid "Added to saved Visks"
+msgstr ""
 
 #: src/components/dialogs/StarterPackDialog.tsx:268
 msgid "Added to Starter Pack"
@@ -2007,8 +2007,8 @@ msgstr "Permet l'accés a la ubicació"
 
 #: src/screens/Settings/ActivityPrivacySettings.tsx:53
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:94
-msgid "Allow others to be notified of your posts"
-msgstr "Permet que altres persones rebin notificacions de les teves publicacions"
+msgid "Allow others to be notified of your Visks"
+msgstr ""
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:506
 msgid "Allow people you follow to reply"
@@ -2019,8 +2019,8 @@ msgid "Allow people you mention to reply"
 msgstr "Permet respondre a la gent que menciones"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:638
-msgid "Allow quote posts"
-msgstr "Permet citacions"
+msgid "Allow quote Visks"
+msgstr ""
 
 #. placeholder {0}: list.name
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:600
@@ -2028,8 +2028,8 @@ msgid "Allow users in {0} to reply"
 msgstr "Permet respondre als usuaris de {0}"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:492
-msgid "Allow your followers to reply"
-msgstr "Permet respondre als teus seguidors"
+msgid "Allow your Viskers to reply"
+msgstr ""
 
 #: src/screens/Settings/AppPasswords.tsx:202
 msgid "Allows access to direct messages"
@@ -2175,7 +2175,7 @@ msgid "An illustration depicting user avatars flowing from a contact book into t
 msgstr ""
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:45
-msgid "An illustration of several Viskoe posts alongside repost, like, and comment icons"
+msgid "An illustration of several Viskoe Visks alongside repost, like, and comment icons"
 msgstr ""
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:111
@@ -2446,8 +2446,8 @@ msgstr "Arxivat del dia {0}"
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:626
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:664
-msgid "Archived post"
-msgstr "Publicació arxivada"
+msgid "Archived Visk"
+msgstr ""
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:329
 msgid "Are you really, really sure?"
@@ -2459,17 +2459,17 @@ msgstr "N'estàs realment segur, de debò?"
 msgid "Are you searching for posts in {0} or {1}?"
 msgstr "Estàs cercant publicacions en {0} o {1}?"
 
-#. placeholder {0}: link(languages[0])
-#: src/screens/Search/components/DetectedLanguagesAdmonition.tsx:95
-msgid "Are you searching for posts in {0}?"
-msgstr "Estàs cercant publicacions en {0}?"
-
 #. List formatting: {0}, {1}, or {2}
 #. placeholder {0}: head.map(lang => ( <Trans key={lang.code} comment="List formatting: {0}, {1}, {2}"> {link(lang)},{' '} </Trans> ))
 #. placeholder {1}: link(last)
 #: src/screens/Search/components/DetectedLanguagesAdmonition.tsx:110
 msgid "Are you searching for posts in {0}or {1}?"
 msgstr "Estàs cercant publicacions en {0}o {1}?"
+
+#. placeholder {0}: link(languages[0])
+#: src/screens/Search/components/DetectedLanguagesAdmonition.tsx:95
+msgid "Are you searching for Visks in {0}?"
+msgstr ""
 
 #. placeholder {0}: appPassword.name
 #: src/screens/Settings/AppPasswords.tsx:211
@@ -2512,8 +2512,8 @@ msgid "Are you sure you want to rescind your request to join {0}?"
 msgstr "Segur que vols retirar la teva sol·licitud per a unir-te a {0}?"
 
 #: src/view/com/composer/Composer.tsx:1819
-msgid "Are you sure you'd like to discard this post?"
-msgstr "Estàs segur que vols descartar aquesta publicació?"
+msgid "Are you sure you'd like to discard this Visk?"
+msgstr ""
 
 #: src/components/dialogs/MutedWords.tsx:454
 msgid "Are you sure?"
@@ -2554,8 +2554,8 @@ msgstr "Demana a les aplicacions i llocs web que no mostrin el meu compte als us
 
 #: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:32
 #: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:35
-msgid "Ask apps to hide my posts from algorithmic recommendations"
-msgstr "Demana a les aplicacions que amaguin les meves publicacions de les recomanacions algorítmiques"
+msgid "Ask apps to hide my Visks from algorithmic recommendations"
+msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:621
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:623
@@ -2695,16 +2695,16 @@ msgstr "Segons la teva xarxa, creiem que estàs a <0>{region}</0>. Aquesta estim
 msgid "Before creating a list, you must first verify your email."
 msgstr "Abans de crear una llista, primer has de verificar el teu correu."
 
-#: src/lib/hooks/useOpenComposer.tsx:14
-msgid "Before creating a post or replying, you must first verify your email."
-msgstr "Abans de crear una publicació o respondre-la, primer has de verificar el teu correu."
-
 #: src/components/dialogs/StarterPackDialog.tsx:67
 #: src/components/StarterPack/ProfileStarterPacks.tsx:263
 #: src/components/StarterPack/ProfileStarterPacks.tsx:273
 #: src/view/screens/Profile.tsx:403
 msgid "Before creating a Starter Pack, you must first verify your email."
 msgstr "Abans de crear un Starter Pack, primer has de verificar el teu correu electrònic."
+
+#: src/lib/hooks/useOpenComposer.tsx:14
+msgid "Before creating a Visk or replying, you must first verify your email."
+msgstr ""
 
 #: src/screens/Messages/components/RequestButtons.tsx:260
 msgid "Before you can accept this chat request, you must first verify your email."
@@ -2989,14 +2989,6 @@ msgstr "Explora més recomanacions a la pàgina Explora"
 msgid "Browse other feeds"
 msgstr "Explora altres canals"
 
-#: src/components/TrendingTopics.tsx:152
-msgid "Browse posts about {displayName}"
-msgstr "Explora les publicacions sobre {displayName}"
-
-#: src/components/TrendingTopics.tsx:160
-msgid "Browse posts tagged with {displayName}"
-msgstr "Explora les publicacions etiquetades amb {displayName}"
-
 #: src/components/TrendingTopics.tsx:169
 msgid "Browse Starter Pack {displayName}"
 msgstr "Explora l'Starter Pack de {displayName}"
@@ -3010,6 +3002,14 @@ msgstr "Explora les publicacions del tema {0}"
 #: src/components/TrendingTopics.tsx:206
 msgid "Browse topic {displayName}"
 msgstr "Explora les publicacions del tema {displayName}"
+
+#: src/components/TrendingTopics.tsx:152
+msgid "Browse Visks about {displayName}"
+msgstr ""
+
+#: src/components/TrendingTopics.tsx:160
+msgid "Browse Visks tagged with {displayName}"
+msgstr ""
 
 #: src/view/com/auth/SplashScreen.web.tsx:160
 msgid "Business"
@@ -3160,8 +3160,8 @@ msgid "Cancel appeal"
 msgstr "Cancel·la l'apel·lació"
 
 #: src/components/PostControls/RepostButton.tsx:206
-msgid "Cancel quote post"
-msgstr "Cancel·la la citació de la publicació"
+msgid "Cancel quote Visk"
+msgstr ""
 
 #: src/screens/Deactivated.tsx:148
 msgid "Cancel reactivation and sign out"
@@ -3512,14 +3512,14 @@ msgstr "Tria els idiomes"
 msgid "Choose People"
 msgstr "Tria les persones"
 
-#: src/view/com/composer/select-language/PostLanguageSelect.tsx:75
-#: src/view/com/composer/select-language/PostLanguageSelect.tsx:135
-msgid "Choose post languages"
-msgstr "Tria els idiomes de publicació"
-
 #: src/screens/Onboarding/StepProfile/AvatarCreatorItems.tsx:106
 msgid "Choose this color as your avatar"
 msgstr "Tria aquest color com el teu avatar"
+
+#: src/view/com/composer/select-language/PostLanguageSelect.tsx:75
+#: src/view/com/composer/select-language/PostLanguageSelect.tsx:135
+msgid "Choose Visk languages"
+msgstr ""
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:241
 msgid "Choose who can join this group chat and how."
@@ -3783,8 +3783,8 @@ msgid "Closes password update alert"
 msgstr "Tanca l'alerta d'actualització de contrasenya"
 
 #: src/view/com/composer/Composer.tsx:1906
-msgid "Closes post composer and discards post draft"
-msgstr "Tanca l'editor de la publicació i descarta l'esborrany"
+msgid "Closes Visk composer and discards Visk draft"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:286
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:493
@@ -3826,7 +3826,7 @@ msgstr "Comunicació enviada"
 msgid "Community Guidelines"
 msgstr "Directrius de la comunitat"
 
-#: src/screens/Onboarding/StepFinished/index.tsx:335
+#: src/screens/Onboarding/StepFinished/index.tsx:336
 msgid "Complete onboarding and start using your account"
 msgstr "Finalitza el registre i comença a utilitzar el teu compte"
 
@@ -3837,17 +3837,17 @@ msgstr "Completa la prova"
 #: src/lib/hotkeys/index.tsx:66
 #: src/view/com/feeds/ComposerPrompt.tsx:161
 #: src/view/shell/desktop/LeftNav.tsx:653
-msgid "Compose new post"
-msgstr "Crea una nova publicació"
-
-#. placeholder {0}: MAX_GRAPHEME_LENGTH || 0
-#: src/view/com/composer/Composer.tsx:1781
-msgid "Compose posts up to {0, plural, other {# characters}} in length"
-msgstr "Crear publicacions de fins a {0, plural, one {}other {# caràcters}} de longitud"
+msgid "Compose new Visk"
+msgstr ""
 
 #: src/screens/PostThread/components/ThreadComposePrompt.tsx:66
 msgid "Compose reply"
 msgstr "Redacta una resposta"
+
+#. placeholder {0}: MAX_GRAPHEME_LENGTH || 0
+#: src/view/com/composer/Composer.tsx:1781
+msgid "Compose Visks up to {0, plural, other {# characters}} in length"
+msgstr ""
 
 #: src/view/com/composer/Composer.tsx:2743
 msgid "Compressing GIF..."
@@ -4184,14 +4184,6 @@ msgstr "Copia l'enllaç"
 msgid "Copy link to list"
 msgstr "Copia l'enllaç a la llista"
 
-#: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:159
-#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:188
-#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:191
-#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:134
-#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:137
-msgid "Copy link to post"
-msgstr "Copia l'enllaç a la publicació"
-
 #: src/view/com/profile/ProfileMenu.tsx:317
 #: src/view/com/profile/ProfileMenu.tsx:330
 msgid "Copy link to profile"
@@ -4201,6 +4193,14 @@ msgstr "Copia l'enllaç al perfil"
 msgid "Copy link to Starter Pack"
 msgstr "Copia l'enllaç a l'Starter Pack"
 
+#: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:159
+#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:188
+#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:191
+#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:134
+#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:137
+msgid "Copy link to Visk"
+msgstr ""
+
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:179
 msgid "Copy livestream AT URI"
 msgstr ""
@@ -4209,16 +4209,6 @@ msgstr ""
 #: src/components/dms/MessageContextMenu.tsx:201
 msgid "Copy message text"
 msgstr "Copia el text del missatge"
-
-#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:206
-#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:209
-msgid "Copy post at:// URI"
-msgstr "Copia at:// URI de la publicació"
-
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:576
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:578
-msgid "Copy post text"
-msgstr "Copia el text de la publicació"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:175
 msgid "Copy publication AT URI"
@@ -4231,6 +4221,16 @@ msgstr "Copia el codi QR"
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:457
 msgid "Copy TXT record value"
 msgstr "Copia el valor del registre TXT"
+
+#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:206
+#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:209
+msgid "Copy Visk at:// URI"
+msgstr ""
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:576
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:578
+msgid "Copy Visk text"
+msgstr ""
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:41
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:108
@@ -4260,8 +4260,8 @@ msgid "Could not download – please try again"
 msgstr "No s'ha pogut baixar; torna-ho a provar"
 
 #: src/screens/Messages/components/MessageInputEmbed.tsx:212
-msgid "Could not fetch post"
-msgstr "No s'ha pogut recuperar la publicació"
+msgid "Could not fetch Visk"
+msgstr ""
 
 #: src/view/com/feeds/MissingFeed.tsx:183
 msgid "Could not find profile"
@@ -4367,11 +4367,11 @@ msgstr "No s'han pogut carregar més comptes. Torna-ho a provar"
 
 #: src/features/followingV2/home/GapRow.tsx:58
 #: src/features/followingV2/home/GapRow.tsx:83
-msgid "Couldn’t load more posts. Try again"
-msgstr "No s'han pogut carregar més publicacions. Torna-ho a provar"
+msgid "Couldn’t load more Visks. Try again"
+msgstr ""
 
 #: src/view/com/composer/Composer.tsx:400
-msgid "Couldn’t load the post to quote"
+msgid "Couldn’t load the Visk to quote"
 msgstr ""
 
 #: src/components/ShareDialog/ShareRow.tsx:127
@@ -4496,10 +4496,6 @@ msgstr "Crea un nou compte"
 msgid "Create or modify an invite link for this group chat"
 msgstr "Crea o modifica un enllaç d'invitació per a aquest xat de grup"
 
-#: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:251
-msgid "Create post"
-msgstr ""
-
 #. Accessibility label for button to create a moderation report for the selected option
 #. placeholder {0}: option.title
 #: src/components/moderation/ReportDialog/index.tsx:846
@@ -4515,6 +4511,10 @@ msgstr "Crea un Starter Pack"
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:376
 msgid "Create user list"
 msgstr "Crea una llista d'usuaris"
+
+#: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:251
+msgid "Create Visk"
+msgstr ""
 
 #. placeholder {0}: formatDateTime(i18n, appPassword.createdAt, { year: 'numeric', month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', })
 #. placeholder {0}: formatDateTime(i18n, createdAt, { dateStyle: 'long', timeStyle: 'short', })
@@ -4560,7 +4560,7 @@ msgid "Current status:"
 msgstr ""
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:152
-msgid "Current version of post"
+msgid "Current version of Visk"
 msgstr ""
 
 #: src/components/dialogs/ServerInput.tsx:152
@@ -4709,12 +4709,6 @@ msgstr "Elimina el missatge per mi"
 msgid "Delete my account"
 msgstr "Elimina el meu compte"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:810
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:812
-#: src/view/com/composer/Composer.tsx:1793
-msgid "Delete post"
-msgstr "Elimina la publicació"
-
 #: src/screens/StarterPack/StarterPackScreen.tsx:626
 #: src/screens/StarterPack/StarterPackScreen.tsx:868
 msgid "Delete Starter Pack"
@@ -4729,8 +4723,14 @@ msgid "Delete this list?"
 msgstr "Vols eliminar aquesta llista?"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:823
-msgid "Delete this post?"
-msgstr "Vols eliminar aquesta publicació?"
+msgid "Delete this Visk?"
+msgstr ""
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:810
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:812
+#: src/view/com/composer/Composer.tsx:1793
+msgid "Delete Visk"
+msgstr ""
 
 #: src/components/Post/Embed/index.tsx:259
 msgid "Deleted"
@@ -4785,8 +4785,8 @@ msgid "Detach quote"
 msgstr "Desenganxa la citació"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:860
-msgid "Detach quote post?"
-msgstr "Vols desenganxar la citació?"
+msgid "Detach quote Visk?"
+msgstr ""
 
 #: src/screens/Atmosphere/components/appCategories.ts:15
 msgid "Dev"
@@ -4812,8 +4812,8 @@ msgid "Device failed to translate :("
 msgstr "El dispositiu no ha pogut traduir :("
 
 #: src/components/WhoCanReply.tsx:244
-msgid "Dialog: adjust who can interact with this post"
-msgstr "Diàleg: ajusta qui pot interactuar amb aquesta publicació"
+msgid "Dialog: adjust who can interact with this Visk"
+msgstr ""
 
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:233
 msgid "Dialog: Set search filters"
@@ -4864,8 +4864,8 @@ msgid "Disable link"
 msgstr "Desactiva l'enllaç"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:630
-msgid "Disable quote posts of this post"
-msgstr "Desactiva les publicacions que citen aquesta publicació"
+msgid "Disable quote Visks of this Visk"
+msgstr ""
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:467
 msgid "Disable replies entirely"
@@ -4905,8 +4905,8 @@ msgstr "Vols descartar l'esborrany?"
 
 #: src/view/com/composer/Composer.tsx:1586
 #: src/view/com/composer/Composer.tsx:1818
-msgid "Discard post?"
-msgstr "Vols descartar la publicació?"
+msgid "Discard Visk?"
+msgstr ""
 
 #: src/screens/Profile/components/GermButton.tsx:302
 #: src/screens/Profile/components/GermButton.tsx:309
@@ -5289,11 +5289,6 @@ msgstr "Edita les notificacions de {0}"
 msgid "Edit People"
 msgstr "Edita les persones"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:113
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:262
-msgid "Edit post interaction settings"
-msgstr "Edita les preferències de les interaccions a la publicació"
-
 #: src/screens/Profile/Header/EditProfileDialog.tsx:372
 #: src/screens/Profile/Header/EditProfileDialog.tsx:379
 #: src/screens/Profile/Header/ProfileHeaderLabeler.tsx:323
@@ -5327,6 +5322,11 @@ msgstr "Edita el nom d'aquest xat de grup"
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:373
 msgid "Edit user list"
 msgstr "Edita la llista d'usuaris"
+
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:113
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:262
+msgid "Edit Visk interaction settings"
+msgstr ""
 
 #: src/components/WhoCanReply.tsx:119
 msgid "Edit who can reply"
@@ -5388,16 +5388,16 @@ msgstr "Correu verificat"
 msgid "Embed HTML code"
 msgstr "Incrusta el codi HTML"
 
+#: src/components/dialogs/Embed.tsx:114
+msgid "Embed this Visk in your website. Simply copy the following snippet and paste it into the HTML code of your website."
+msgstr ""
+
 #: src/components/dialogs/Embed.tsx:106
 #: src/components/dialogs/Embed.tsx:110
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:169
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:174
-msgid "Embed post"
-msgstr "Incrusta la publicació"
-
-#: src/components/dialogs/Embed.tsx:114
-msgid "Embed this post in your website. Simply copy the following snippet and paste it into the HTML code of your website."
-msgstr "Incrusta aquesta publicació al teu lloc web. Copia el fragment següent i enganxa'l al codi HTML del teu lloc web."
+msgid "Embed Visk"
+msgstr ""
 
 #: src/components/Post/Embed/VideoEmbed/VideoEmbedInner/VideoEmbedInnerWeb.tsx:81
 msgid "Embedded video player"
@@ -5459,8 +5459,8 @@ msgid "Enable push notifications"
 msgstr "Activa les notificacions push"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:631
-msgid "Enable quote posts of this post"
-msgstr "Activa les publicacions que citen aquesta publicació"
+msgid "Enable quote Visks of this Visk"
+msgstr ""
 
 #: src/components/dialogs/EmbedConsent.tsx:90
 msgid "Enable this source only"
@@ -5587,13 +5587,13 @@ msgstr "Error"
 msgid "Error getting the latest data."
 msgstr "Error en obtenir les dades més recents."
 
-#: src/screens/PostThread/components/ThreadError.tsx:27
-msgid "Error loading post"
-msgstr "Error carregant la publicació"
-
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:154
 msgid "Error loading preference"
 msgstr "S'ha produït un error en carregar la preferència"
+
+#: src/screens/PostThread/components/ThreadError.tsx:27
+msgid "Error loading Visk"
+msgstr ""
 
 #: src/view/com/feeds/MissingFeed.tsx:201
 msgid "Error message"
@@ -5621,8 +5621,8 @@ msgid "Everybody can reply"
 msgstr "Tothom pot respondre"
 
 #: src/components/WhoCanReply.tsx:301
-msgid "Everybody can reply to this post."
-msgstr "Tothom pot respondre a aquesta publicació."
+msgid "Everybody can reply to this Visk."
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/components/PreferenceControls.tsx:170
 #: src/screens/Settings/NotificationSettings/components/PreferenceControls.tsx:173
@@ -5681,20 +5681,20 @@ msgid "Expand list of users"
 msgstr "Expandeix la llista d'usuaris"
 
 #: src/view/com/composer/ComposerReplyTo.tsx:101
-msgid "Expand or collapse the full post you are replying to"
-msgstr "Expandeix o replega la publicació completa a la qual estàs responent"
+msgid "Expand or collapse the full Visk you are replying to"
+msgstr ""
 
 #: src/components/Post/ShowMoreTextButton.tsx:40
-msgid "Expand post text"
-msgstr "Expandeix el text de la publicació"
+msgid "Expand Visk text"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:304
 msgid "Expands list of users"
 msgstr "Expandeix la llista d'usuaris"
 
 #: src/screens/VideoFeed/index.tsx:1178
-msgid "Expands or collapses post text"
-msgstr "Amplia o redueix el text de la publicació"
+msgid "Expands or collapses Visk text"
+msgstr ""
 
 #: src/lib/api/index.ts:504
 msgid "Expected uri to resolve to a record"
@@ -5852,13 +5852,13 @@ msgstr "No s'ha pogut esborrar el xat"
 msgid "Failed to delete message"
 msgstr "No s'ha pogut esborrar el missatge"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:223
-msgid "Failed to delete post, please try again"
-msgstr "No s'ha pogut esborrar la publicació, torna-ho a provar"
-
 #: src/screens/StarterPack/StarterPackScreen.tsx:837
 msgid "Failed to delete Starter Pack"
 msgstr "No s'ha pogut eliminar l'Starter Pack"
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:223
+msgid "Failed to delete Visk, please try again"
+msgstr ""
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:130
 msgid "Failed to disable invite link"
@@ -5983,8 +5983,8 @@ msgid "Failed to mute group chat"
 msgstr "No s'ha pogut silenciar el xat de grup"
 
 #: src/state/queries/pinned-post.ts:107
-msgid "Failed to pin post"
-msgstr "No s'ha pogut fixar la publicació"
+msgid "Failed to pin Visk"
+msgstr ""
 
 #. placeholder {0}: e?.message
 #: src/screens/Profile/components/GermButton.tsx:203
@@ -6313,7 +6313,7 @@ msgctxt "search"
 msgid "Filters"
 msgstr "Filtres"
 
-#: src/screens/Onboarding/StepFinished/index.tsx:341
+#: src/screens/Onboarding/StepFinished/index.tsx:342
 msgid "Finalizing"
 msgstr "Finalitzant"
 
@@ -6322,8 +6322,8 @@ msgid "Finally!"
 msgstr "Per fi!"
 
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:156
-msgid "Finally! Keep track of posts that matter to you. Save them to revisit anytime."
-msgstr "Per fi! Tingues a mà les publicacions que t'interessen. Desa-les per a tornar-les a consultar en qualsevol moment."
+msgid "Finally! Keep track of Visks that matter to you. Save them to revisit anytime."
+msgstr ""
 
 #: src/lib/interests.ts:60
 msgid "Finance"
@@ -6372,13 +6372,13 @@ msgstr "Troba gent per seguir"
 msgid "Find people you know"
 msgstr "Troba gent que coneguis"
 
-#: src/screens/Search/Shell.tsx:790
-msgid "Find posts, users, and feeds on Viskoe"
-msgstr ""
-
 #: src/screens/Notifications/components/PageList.tsx:588
 msgid "Find some friends to start getting notifications!"
 msgstr "Troba alguns amics per començar a rebre notificacions!"
+
+#: src/screens/Search/Shell.tsx:790
+msgid "Find Visks, users, and feeds on Viskoe"
+msgstr ""
 
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:98
 msgid "Find your friends"
@@ -6540,20 +6540,6 @@ msgstr "Seguit per <0>{0}</0>, <1>{1}</1>, i {2, plural, one {# altre} other {# 
 msgctxt "Notifications section header"
 msgid "Followed you"
 msgstr "T'ha seguit"
-
-#: src/components/intents/GroupChatJoinDialog.tsx:360
-msgid "Followers can join"
-msgstr "Els seguidors es poden unir"
-
-#. placeholder {0}: route.params.name
-#: src/Navigation.tsx:298
-msgid "Followers of @{0} that you know"
-msgstr "Seguidors de @{0} que coneixes"
-
-#: src/screens/Profile/KnownFollowers.tsx:98
-#: src/screens/Profile/KnownFollowers.tsx:115
-msgid "Followers you know"
-msgstr "Seguidors que coneixes"
 
 #. User is following this account, click to unfollow
 #. User is following this account, click to unfollow
@@ -6782,33 +6768,33 @@ msgstr "Rep notificacions sobre adhesions a Starter Pack, verificacions i altres
 msgid "Get notifications when people follow you."
 msgstr "Rep notificacions quan la gent et segueixi."
 
-#: src/screens/Settings/NotificationSettings/index.tsx:319
-msgid "Get notifications when people like your posts."
-msgstr "Rep notificacions quan a la gent li agradin les teves publicacions."
-
 #: src/screens/Settings/NotificationSettings/index.tsx:369
 msgid "Get notifications when people like your reposts."
 msgstr "Rep notificacions quan a la gent li agradin les teves republicacions."
+
+#: src/screens/Settings/NotificationSettings/index.tsx:319
+msgid "Get notifications when people like your Visks."
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/index.tsx:343
 msgid "Get notifications when people mention you."
 msgstr "Rep notificacions quan la gent et mencioni."
 
 #: src/screens/Settings/NotificationSettings/index.tsx:351
-msgid "Get notifications when people quote your posts."
-msgstr "Rep notificacions quan la gent citi les teves publicacions."
+msgid "Get notifications when people quote your Visks."
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/index.tsx:335
-msgid "Get notifications when people reply to your posts."
-msgstr "Rep notificacions quan la gent respongui a les teves publicacions."
-
-#: src/screens/Settings/NotificationSettings/index.tsx:360
-msgid "Get notifications when people repost your posts."
-msgstr "Rep notificacions quan la gent republiqui les teves publicacions."
+msgid "Get notifications when people reply to your Visks."
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/index.tsx:378
 msgid "Get notifications when people repost your reposts."
 msgstr "Rep notificacions quan la gent republiqui les teves republicacions."
+
+#: src/screens/Settings/NotificationSettings/index.tsx:360
+msgid "Get notifications when people repost your Visks."
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/components/ChatNotificationDialogs.tsx:33
 msgid "Get notifications when people send you message requests."
@@ -6825,12 +6811,12 @@ msgstr "Rep notificacions sobre les accions preses contra tu."
 
 #: src/components/activity-notifications/SubscribeProfileButton.tsx:89
 #: src/components/activity-notifications/SubscribeProfileButton.tsx:90
-msgid "Get notified about new posts"
-msgstr "Rep notificacions sobre noves publicacions"
+msgid "Get notified about new Visks"
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:106
-msgid "Get notified about posts and replies from accounts you choose."
-msgstr "Rep notificacions sobre publicacions i respostes dels comptes que triïs."
+msgid "Get notified about Visks and replies from accounts you choose."
+msgstr ""
 
 #: src/screens/ModerationInbox/Settings.tsx:63
 msgctxt "moderation-inbox-setting"
@@ -6838,16 +6824,16 @@ msgid "Get notified about your report outcomes."
 msgstr "Rep notificacions sobre els resultats dels teus informes."
 
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:223
-msgid "Get notified of new posts from {name}"
-msgstr "Rep notificacions de les noves publicacions de {name}"
+msgid "Get notified of new Visks from {name}"
+msgstr ""
 
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:230
 msgid "Get notified of this account’s activity"
 msgstr "Rep notificacions de l'activitat d'aquest compte"
 
 #: src/components/activity-notifications/SubscribeProfileButton.tsx:84
-msgid "Get notified when {name} posts"
-msgstr "Rep una notificació quan {name} publiqui"
+msgid "Get notified when {name} Visks"
+msgstr ""
 
 #: src/screens/ModerationInbox/Settings.tsx:93
 msgctxt "moderation-inbox-setting"
@@ -6855,8 +6841,8 @@ msgid "Get notified when a label is added to your account and posts."
 msgstr "Rep una notificació quan s'afegeixi una etiqueta al teu compte i a les teves publicacions."
 
 #: src/components/dialogs/nuxs/ActivitySubscriptions.tsx:139
-msgid "Get notified when someone posts"
-msgstr "Rep notificacions quan algú publiqui"
+msgid "Get notified when someone Visks"
+msgstr ""
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:71
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:81
@@ -6896,8 +6882,8 @@ msgstr "Glorificació de la violència"
 #: src/screens/VideoFeed/index.tsx:1356
 #: src/screens/VideoFeed/index.tsx:1360
 #: src/view/com/auth/LoggedOut.tsx:127
-#: src/view/com/profile/ProfileFollowers.tsx:225
-#: src/view/com/profile/ProfileFollowers.tsx:226
+#: src/view/com/profile/ProfileFollowers.tsx:223
+#: src/view/com/profile/ProfileFollowers.tsx:224
 #: src/view/screens/NotFound.tsx:52
 #: src/view/screens/NotFound.tsx:53
 #: src/view/screens/NotFound.tsx:58
@@ -7266,11 +7252,6 @@ msgstr "Amaga les llistes"
 msgid "Hide password"
 msgstr "Amaga la contrasenya"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:674
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:677
-msgid "Hide post for me"
-msgstr "Amaga'm aquesta publicació"
-
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:688
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:698
 msgid "Hide reply for everyone"
@@ -7291,13 +7272,13 @@ msgid "Hide this card"
 msgstr "Amaga aquesta targeta"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:831
-msgid "Hide this post?"
-msgstr "Vols amagar aquesta entrada?"
-
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:831
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:867
 msgid "Hide this reply?"
 msgstr "Vols amagar aquesta resposta?"
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:831
+msgid "Hide this Visk?"
+msgstr ""
 
 #: src/components/Post/Translated/index.tsx:213
 #: src/components/Post/Translated/index.tsx:347
@@ -7318,6 +7299,11 @@ msgstr "Vols amagar els vídeos populars?"
 #: src/screens/Moderation/VerificationSettings.tsx:97
 msgid "Hide verification badges"
 msgstr "Amaga les insígnies de verificació"
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:674
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:677
+msgid "Hide Visk for me"
+msgstr ""
 
 #: src/components/moderation/ContentHider.tsx:159
 #: src/components/moderation/PostHider.tsx:91
@@ -7401,8 +7387,8 @@ msgid "Hosting provider: {0}"
 msgstr "Proveïdor d'allotjament: {0}"
 
 #: src/screens/Login/LoginForm.tsx:595
-msgid "Hosting provider: Bluesky"
-msgstr "Proveïdor d'allotjament: Bluesky"
+msgid "Hosting provider: Viskoe"
+msgstr ""
 
 #: src/components/contacts/components/InviteInfo.tsx:54
 msgid "How it works:"
@@ -7477,8 +7463,8 @@ msgid "If you need to update your email, <0>click here</0>."
 msgstr "Si necessites actualitzar el teu correu, <0>clica aquí</0>."
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:824
-msgid "If you remove this post, you won't be able to recover it."
-msgstr "Si esborres aquesta publicació no la podràs recuperar."
+msgid "If you remove this Visk, you won't be able to recover it."
+msgstr ""
 
 #: src/components/dialogs/EmailDialog/screens/Update.tsx:206
 msgid "If you update your email address, email 2FA will be disabled."
@@ -7612,12 +7598,12 @@ msgid "in reply to <0>{subject}</0>: {previewNode}"
 msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:168
-msgid "in reply to a blocked post"
-msgstr "en resposta a una publicació bloquejada"
+msgid "in reply to a blocked Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:173
-msgid "in reply to a deleted post"
-msgstr "en resposta a una publicació eliminada"
+msgid "in reply to a deleted Visk"
+msgstr ""
 
 #. In a notification about a mention or quote, the post is a reply to the viewer’s own post. Followed by a preview of that post
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:260
@@ -7673,12 +7659,8 @@ msgstr "Inclou"
 
 #. placeholder {0}: filter.mode === 'exclude' ? l({message: 'Exclude', comment: 'Advanced search filter'}) : l({message: 'Include', comment: 'Advanced search filter'})
 #: src/screens/Search/components/AdvancedSearchDialog/FilterBlock.tsx:44
-msgid "Include or exclude matching posts (currently: {0})"
-msgstr "Inclou o exclou les publicacions coincidents (actualment: {0})"
-
-#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:32
-msgid "Include posts and/or replies (currently: {currentLabel})"
-msgstr "Inclou publicacions o respostes (actualment: {currentLabel})"
+msgid "Include or exclude matching Visks (currently: {0})"
+msgstr ""
 
 #. Advanced search filter
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:305
@@ -7694,6 +7676,10 @@ msgstr "Inclou publicacions fetes fins a aquesta data"
 #: src/components/moderation/ReportDialog/index.tsx:713
 msgid "Include video timestamp ({videoTimestamp})"
 msgstr "Inclou la marca de temps del vídeo ({videoTimestamp})"
+
+#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:32
+msgid "Include Visks and/or replies (currently: {currentLabel})"
+msgstr ""
 
 #: src/screens/Login/LoginForm.tsx:160
 msgid "Incorrect username or password"
@@ -7748,8 +7734,8 @@ msgid "Introducing group chats"
 msgstr "Presentem els xats de grup"
 
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:38
-msgid "Introducing saved posts AKA bookmarks"
-msgstr "Presentem les publicacions desades, més conegudes com a marcadors"
+msgid "Introducing saved Visks AKA bookmarks"
+msgstr ""
 
 #: src/screens/Login/LoginForm.tsx:151
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:80
@@ -7989,8 +7975,8 @@ msgid "Labels added"
 msgstr "Etiquetes afegides"
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:78
-msgid "Labels applied to this post"
-msgstr "Etiquetes aplicades a aquesta publicació"
+msgid "Labels applied to this Visk"
+msgstr ""
 
 #: src/screens/Profile/Sections/Labels.tsx:195
 msgid "Labels are annotations on users and content. They can be used to hide, warn, and categorize the network."
@@ -8201,7 +8187,7 @@ msgstr "Deixa'm triar"
 msgid "Let's get your password reset!"
 msgstr "Restablirem la teva contrasenya!"
 
-#: src/screens/Onboarding/StepFinished/index.tsx:343
+#: src/screens/Onboarding/StepFinished/index.tsx:344
 msgid "Let's go!"
 msgstr "Som-hi!"
 
@@ -8227,13 +8213,13 @@ msgid "Like ({0, plural, one {# like} other {# likes}})"
 msgstr "M'agrada ({0, plural, one {# m'agrada} other {# m'agrades}})"
 
 #: src/components/ProgressGuide/List.tsx:108
-msgid "Like 10 posts"
-msgstr "Fes m'agrada a 10 publicacions"
+msgid "Like 10 Visks"
+msgstr ""
 
 #: src/state/shell/progress-guide.tsx:215
 #: src/state/shell/progress-guide.tsx:220
-msgid "Like 10 posts to train the Discover feed"
-msgstr "Fes m'agrada a 10 publicacions per a entrenar el canal Discover"
+msgid "Like 10 Visks to train the Discover feed"
+msgstr ""
 
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:595
 msgid "Like this feed"
@@ -8300,8 +8286,8 @@ msgid "Likes of your reposts"
 msgstr "M'agrades de les teves republicacions"
 
 #: src/screens/PostThread/components/LikesStat.tsx:31
-msgid "Likes on this post"
-msgstr "M'agrades a aquesta publicació"
+msgid "Likes on this Visk"
+msgstr ""
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:96
 msgid "Limited profile"
@@ -8545,18 +8531,18 @@ msgstr "Carrega més canals suggerits"
 msgid "Load new notifications"
 msgstr "Carrega noves notificacions"
 
+#: src/view/screens/Storybook/NewPostsPill.tsx:137
+msgid "Load new posts from the people you follow"
+msgstr "Carrega les publicacions noves de les persones que segueixes"
+
 #: src/components/NewPostsPill/index.tsx:168
 #: src/features/followingV2/home/FeedPage.tsx:181
 #: src/screens/CustomFeed/index.tsx:208
 #: src/screens/Profile/Sections/Feed.tsx:121
 #: src/screens/ProfileList/FeedSection.tsx:113
 #: src/view/com/feeds/FeedPage.tsx:180
-msgid "Load new posts"
-msgstr "Carrega noves publicacions"
-
-#: src/view/screens/Storybook/NewPostsPill.tsx:137
-msgid "Load new posts from the people you follow"
-msgstr "Carrega les publicacions noves de les persones que segueixes"
+msgid "Load new Visks"
+msgstr ""
 
 #: src/screens/ModerationInbox/Notice.tsx:168
 #: src/screens/ModerationInbox/Notice.tsx:177
@@ -8578,19 +8564,19 @@ msgid "Loading lists..."
 msgstr "Carregant les llistes..."
 
 #: src/features/followingV2/home/GapRow.tsx:56
-msgid "Loading more posts"
-msgstr "S'estan carregant més publicacions"
+msgid "Loading more Visks"
+msgstr ""
 
 #: src/screens/ModerationInbox/Settings.tsx:164
 msgid "Loading notification settings"
 msgstr "S'està carregant la configuració de notificacions"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:275
-msgid "Loading post interaction settings..."
-msgstr "Carregant la configuració d'interaccions de la publicació..."
-
 #: src/screens/Atmosphere/DiscoverTab/index.tsx:113
 msgid "Loading recommendations"
+msgstr ""
+
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:275
+msgid "Loading Visk interaction settings..."
 msgstr ""
 
 #: src/view/com/composer/text-input/mobile/Autocomplete.tsx:60
@@ -8602,8 +8588,8 @@ msgid "Loads more people into this list"
 msgstr "Carrega més persones en aquesta llista"
 
 #: src/features/followingV2/home/GapRow.tsx:61
-msgid "Loads the posts missing between here and the posts below"
-msgstr "Carrega les publicacions que falten entre aquest punt i les publicacions de sota"
+msgid "Loads the Visks missing between here and the Visks below"
+msgstr ""
 
 #: src/screens/Messages/ConversationSettings/index.tsx:575
 msgid "Lock"
@@ -9130,13 +9116,13 @@ msgstr "Silencia aquesta paraula durant 30 dies"
 msgid "Mute this word for 7 days"
 msgstr "Silencia aquesta paraula durant 7 dies"
 
-#: src/components/dialogs/MutedWords.tsx:269
-msgid "Mute this word in post text and tags"
-msgstr "Silencia aquesta paraula en el text de les publicacions i a les etiquetes"
-
 #: src/components/dialogs/MutedWords.tsx:285
 msgid "Mute this word in tags only"
 msgstr "Silencia aquesta paraula només a les etiquetes"
+
+#: src/components/dialogs/MutedWords.tsx:269
+msgid "Mute this word in Visk text and tags"
+msgstr ""
 
 #: src/components/dialogs/MutedWords.tsx:181
 msgid "Mute this word until you unmute it"
@@ -9170,8 +9156,8 @@ msgid "Muted Accounts"
 msgstr "Comptes silenciats"
 
 #: src/view/screens/ModerationMutedAccounts.tsx:191
-msgid "Muted accounts have their posts removed from your feed and from your notifications. Mutes are completely private."
-msgstr "Les publicacions dels comptes silenciats seran eliminats del teu canal i de les teves notificacions. Silenciar comptes és completament privat."
+msgid "Muted accounts have their Visks removed from your feed and from your notifications. Mutes are completely private."
+msgstr ""
 
 #. placeholder {0}: cause.source.list.name
 #: src/lib/moderation/useModerationCauseDescription.ts:90
@@ -9183,8 +9169,8 @@ msgid "Muted words & tags"
 msgstr "Paraules i etiquetes silenciades"
 
 #: src/screens/ProfileList/components/SubscribeMenu.tsx:106
-msgid "Muting is private. Muted accounts can interact with you, but you will not see their posts or receive notifications from them."
-msgstr "Silenciar és privat. Els comptes silenciats poden interactuar amb tu, però tu no veuràs les seves publicacions ni rebràs notificacions seves."
+msgid "Muting is private. Muted accounts can interact with you, but you will not see their Visks or receive notifications from them."
+msgstr ""
 
 #: src/components/moderation/BlockDialog.tsx:174
 #: src/components/moderation/BlockDialog.tsx:325
@@ -9312,12 +9298,6 @@ msgstr "Adreça de correu nova"
 msgid "New Feature"
 msgstr "Funció nova"
 
-#: src/lib/hooks/useNotificationHandler.ts:194
-#: src/screens/Settings/NotificationSettings/index.tsx:173
-#: src/screens/Settings/NotificationSettings/index.tsx:326
-msgid "New followers"
-msgstr "Nous seguidors"
-
 #: src/components/dms/InitiateChatFlow.tsx:277
 #: src/components/dms/InitiateChatFlow.tsx:291
 msgid "New group chat"
@@ -9364,37 +9344,16 @@ msgstr "Missatges nous"
 msgid "New password"
 msgstr "Nova contrasenya"
 
-#: src/screens/CustomFeed/index.tsx:218
-#: src/screens/ProfileList/index.tsx:234
-#: src/screens/ProfileList/index.tsx:277
-#: src/view/screens/Feeds.tsx:546
-#: src/view/screens/Profile.tsx:660
-msgid "New post"
-msgstr "Nova publicació"
-
 #: src/features/followingV2/home/FeedPage.tsx:192
 #: src/screens/Notifications/index.tsx:84
 #: src/view/com/feeds/FeedPage.tsx:191
-#: src/view/shell/desktop/LeftNav.tsx:661
 msgctxt "action"
 msgid "New post"
 msgstr "Nova publicació"
 
-#: src/components/NewPostsPill/index.tsx:236
-msgid "New posts"
-msgstr "Publicacions noves"
-
 #: src/view/screens/Storybook/NewPostsPill.tsx:136
 msgid "New posts are ready to load from the people you follow"
 msgstr "Hi ha publicacions noves a punt per carregar-se de la gent que segueixes"
-
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:559
-msgid "New posts from {name} and {others, plural, one {# other} other {# others}}"
-msgstr "Noves publicacions de {name} i {others, plural, one {# altre} other {# altres}}"
-
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:557
-msgid "New posts from {name} and {secondName}"
-msgstr "Noves publicacions de {name} i {secondName}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:577
 msgid "New posts from <0/> and <1/>"
@@ -9417,12 +9376,43 @@ msgid "New Starter Pack"
 msgstr "Nou Starter Pack"
 
 #: src/screens/Login/LoginForm.tsx:546
-msgid "New to Bluesky? <0>Sign up</0>"
-msgstr "Ets nou a Bluesky? <0>Registra't</0>"
+msgid "New to Viskoe? <0>Sign up</0>"
+msgstr ""
 
 #: src/components/dialogs/NewskieDialog/index.tsx:100
 msgid "New user info dialog"
 msgstr "Diàleg d'informació d'usuari nou"
+
+#: src/screens/CustomFeed/index.tsx:218
+#: src/screens/ProfileList/index.tsx:234
+#: src/screens/ProfileList/index.tsx:277
+#: src/view/screens/Feeds.tsx:546
+#: src/view/screens/Profile.tsx:660
+msgid "New Visk"
+msgstr ""
+
+#: src/view/shell/desktop/LeftNav.tsx:661
+msgctxt "action"
+msgid "New Visk"
+msgstr ""
+
+#: src/lib/hooks/useNotificationHandler.ts:194
+#: src/screens/Settings/NotificationSettings/index.tsx:173
+#: src/screens/Settings/NotificationSettings/index.tsx:326
+msgid "New Viskers"
+msgstr ""
+
+#: src/components/NewPostsPill/index.tsx:236
+msgid "New Visks"
+msgstr ""
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:559
+msgid "New Visks from {name} and {others, plural, one {# other} other {# others}}"
+msgstr ""
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:557
+msgid "New Visks from {name} and {secondName}"
+msgstr ""
 
 #: src/screens/PostThread/components/HeaderDropdown.tsx:95
 #: src/screens/PostThread/components/HeaderDropdown.tsx:100
@@ -9444,8 +9434,8 @@ msgstr "Notícies"
 #: src/screens/Login/ForgotPasswordForm.tsx:154
 #: src/screens/Login/SetNewPasswordForm.tsx:150
 #: src/screens/Login/SetNewPasswordForm.tsx:156
-#: src/screens/Onboarding/StepFinished/index.tsx:336
-#: src/screens/Onboarding/StepFinished/index.tsx:345
+#: src/screens/Onboarding/StepFinished/index.tsx:337
+#: src/screens/Onboarding/StepFinished/index.tsx:346
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:158
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:166
 #: src/screens/Signup/BackNextButtons.tsx:68
@@ -9535,14 +9525,6 @@ msgstr "Sense caducitat definida"
 #: src/screens/StarterPack/Wizard/StepFeeds.tsx:150
 msgid "No feeds found. Try searching for something else."
 msgstr "No s'han trobat canals. Intenta cercar una altra cosa."
-
-#: src/screens/Notifications/components/PageList.tsx:628
-msgid "No followers to show yet"
-msgstr "Encara no hi ha seguidors per mostrar"
-
-#: src/view/com/profile/ProfileFollowers.tsx:216
-msgid "No followers yet"
-msgstr "Encara no hi ha seguidors"
 
 #. Empty-state message shown in the GIF picker when a search returns zero results. Placeholder is the user’s search query.
 #: src/features/gifPicker/components/GifPickerPlaceholder.tsx:25
@@ -9638,21 +9620,12 @@ msgid "No one"
 msgstr "Ningú"
 
 #: src/components/WhoCanReply.tsx:325
-msgid "No one but the author can quote this post."
-msgstr "Ningú més que l'autor pot citar aquesta publicació."
+msgid "No one but the author can quote this Visk."
+msgstr ""
 
 #: src/screens/Messages/components/ChatLocked.tsx:84
 msgid "No one can send messages"
 msgstr "Ningú pot enviar missatges"
-
-#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:22
-#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:27
-msgid "No post filter"
-msgstr "Sense filtre de publicacions"
-
-#: src/screens/Notifications/ActivityList.tsx:41
-msgid "No posts here"
-msgstr "No hi ha publicacions aquí"
 
 #: src/screens/Notifications/components/ActivityEmptyMessage.tsx:48
 msgid "No posts here yet. Click the {bell} bell icon on someone’s profile to keep up with their activity."
@@ -9666,11 +9639,6 @@ msgstr "Encara no hi ha publicacions. Toca la icona de campana {bell} al perfil 
 #: src/components/feeds/RepliesFeedLimited.tsx:21
 msgid "No posts or replies found in recent activity. Older posts are unavailable at this time."
 msgstr ""
-
-#: src/screens/Profile/Sections/Feed.tsx:84
-#: src/view/screens/Profile.tsx:496
-msgid "No posts yet"
-msgstr "Encara no hi ha publicacions"
 
 #: src/view/com/post-thread/PostQuotes.tsx:140
 msgid "No quotes yet"
@@ -9765,8 +9733,30 @@ msgid "No trending topics are available right now."
 msgstr ""
 
 #: src/view/screens/Profile.tsx:565
-msgid "No video posts yet"
-msgstr "Encara no hi ha publicacions de vídeo"
+msgid "No video Visks yet"
+msgstr ""
+
+#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:22
+#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:27
+msgid "No Visk filter"
+msgstr ""
+
+#: src/screens/Notifications/components/PageList.tsx:628
+msgid "No Viskers to show yet"
+msgstr ""
+
+#: src/view/com/profile/ProfileFollowers.tsx:215
+msgid "No Viskers yet"
+msgstr ""
+
+#: src/screens/Notifications/ActivityList.tsx:41
+msgid "No Visks here"
+msgstr ""
+
+#: src/screens/Profile/Sections/Feed.tsx:84
+#: src/view/screens/Profile.tsx:496
+msgid "No Visks yet"
+msgstr ""
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:473
 msgid "Nobody"
@@ -9829,16 +9819,16 @@ msgid "Not Found"
 msgstr "No s'ha trobat"
 
 #: src/components/dialogs/nuxs/DraftsAnnouncement.tsx:131
-msgid "Not ready to hit post? Keep your best ideas in Drafts until the timing is just right."
-msgstr "No estàs a punt per publicar? Guarda les teves millors idees a Esborranys fins que sigui el moment adequat."
+msgid "Not ready to hit Visk? Keep your best ideas in Drafts until the timing is just right."
+msgstr ""
 
 #: src/view/com/profile/ProfileMenu.tsx:630
 msgid "Note about sharing"
 msgstr "Nota sobre compartir"
 
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:196
-msgid "Note: This post is only visible to logged-in users."
-msgstr "Nota: Aquesta publicació només és visible per als usuaris que han iniciat la sessió."
+msgid "Note: This Visk is only visible to logged-in users."
+msgstr ""
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:120
 msgid "Note: Viskoe is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
@@ -9943,7 +9933,7 @@ msgid "On this screen, you can discover apps, explore what people are making, an
 msgstr ""
 
 #: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:43
-msgid "On Viskoe, this means your posts will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
+msgid "On Viskoe, this means your Visks will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
 msgstr ""
 
 #: src/components/StarterPack/QrCode.tsx:78
@@ -9984,13 +9974,13 @@ msgstr "Un o més dels fitxers seleccionats no són compatibles."
 msgid "One or more of your selected files are too large. Maximum size is {VIDEO_MAX_SIZE_MB} MB."
 msgstr "Un o més dels fitxers seleccionats són massa grans. La mida màxima és de {VIDEO_MAX_SIZE_MB} MB."
 
-#: src/view/com/composer/Composer.tsx:802
-msgid "One or more posts are too long to save as a draft. {MAX_DRAFT_GRAPHEME_LENGTH, plural, one {The maximum number of characters is # character.} other {The maximum number of characters is # characters.}}"
-msgstr "Una o més publicacions són massa llargues per desar-les com a esborrany. {MAX_DRAFT_GRAPHEME_LENGTH, plural, one {El nombre màxim de caràcters és de # caràcter.} other {El nombre màxim de caràcters és de # caràcters.}}"
-
 #: src/view/com/composer/Composer.tsx:1010
 msgid "One or more videos is missing alt text."
 msgstr "Falta el text alternatiu a un o més videos."
+
+#: src/view/com/composer/Composer.tsx:802
+msgid "One or more Visks are too long to save as a draft. {MAX_DRAFT_GRAPHEME_LENGTH, plural, one {The maximum number of characters is # character.} other {The maximum number of characters is # characters.}}"
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:822
 msgid "Only"
@@ -10021,16 +10011,6 @@ msgstr "Només els administradors poden rebutjar les sol·licituds per a unir-se
 msgid "Only card"
 msgstr "Només targeta"
 
-#: src/components/intents/GroupChatJoinDialog.tsx:154
-msgid "Only followers can join this group chat."
-msgstr "Només els seguidors poden unir-se a aquest xat grupal."
-
-#: src/screens/Settings/ActivityPrivacySettings.tsx:121
-#: src/screens/Settings/ActivityPrivacySettings.tsx:126
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:158
-msgid "Only followers who I follow"
-msgstr "Només seguidors que segueixo"
-
 #: src/lib/media/picker.shared.ts:35
 msgid "Only image files are supported"
 msgstr "Només s'admeten fitxers d'imatge"
@@ -10045,18 +10025,6 @@ msgstr "Només s'hi pot unir gent a qui {0} segueix."
 msgid "Only people the chat owner follows can join"
 msgstr "Només les persones que segueix el propietari del xat poden unir-s'hi"
 
-#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:23
-msgid "Only posts"
-msgstr "Només publicacions"
-
-#: src/screens/Search/components/AdvancedSearchDialog/MediaDropdown.tsx:23
-msgid "Only posts with media"
-msgstr "Només publicacions amb contingut multimèdia"
-
-#: src/screens/Search/components/AdvancedSearchDialog/MediaDropdown.tsx:24
-msgid "Only posts with videos"
-msgstr "Només publicacions amb vídeos"
-
 #: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:24
 msgid "Only replies"
 msgstr "Només respostes"
@@ -10064,6 +10032,28 @@ msgstr "Només respostes"
 #: src/features/profileLinks/components/LinkFormDialog.tsx:253
 msgid "Only secure links can be added. Use a link that starts with https://."
 msgstr "Només es poden afegir enllaços segurs. Utilitza un enllaç que comenci per https://."
+
+#: src/components/intents/GroupChatJoinDialog.tsx:154
+msgid "Only Viskers can join this group chat."
+msgstr ""
+
+#: src/screens/Settings/ActivityPrivacySettings.tsx:121
+#: src/screens/Settings/ActivityPrivacySettings.tsx:126
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:158
+msgid "Only Viskers who I follow"
+msgstr ""
+
+#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:23
+msgid "Only Visks"
+msgstr ""
+
+#: src/screens/Search/components/AdvancedSearchDialog/MediaDropdown.tsx:23
+msgid "Only Visks with media"
+msgstr ""
+
+#: src/screens/Search/components/AdvancedSearchDialog/MediaDropdown.tsx:24
+msgid "Only Visks with videos"
+msgstr ""
 
 #: src/view/com/composer/videos/SubtitleFilePicker.tsx:39
 msgid "Only WebVTT (.vtt) files are supported"
@@ -10221,16 +10211,6 @@ msgstr "Obre la configuració de les paraules i etiquetes silenciades"
 msgid "Open pack"
 msgstr "Obre el pack"
 
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:169
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:173
-#: src/screens/ModerationInbox/components/SubjectPreview.tsx:51
-msgid "Open post"
-msgstr "Obre la publicació"
-
-#: src/components/PostControls/PostMenu/index.tsx:65
-msgid "Open post options menu"
-msgstr "Obre el menú de les opcions de publicació"
-
 #: src/features/liveNow/components/LiveStatusDialog.tsx:216
 #: src/features/liveNow/components/LiveStatusDialog.tsx:226
 msgid "Open profile"
@@ -10269,6 +10249,16 @@ msgstr "Obre el registre del sistema"
 msgid "Open this group chat"
 msgstr "Obre aquest xat de grup"
 
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:169
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:173
+#: src/screens/ModerationInbox/components/SubjectPreview.tsx:51
+msgid "Open Visk"
+msgstr ""
+
+#: src/components/PostControls/PostMenu/index.tsx:65
+msgid "Open Visk options menu"
+msgstr ""
+
 #. placeholder {0}: getLinkHost(link.url)
 #. placeholder {0}: link.url
 #: src/features/profileLinks/components/LinkPreviewSheet.tsx:85
@@ -10281,16 +10271,16 @@ msgid "Opens {displayName} feed"
 msgstr "Obre el canal {displayName}"
 
 #: src/view/com/composer/labels/LabelsBtn.tsx:59
-msgid "Opens a dialog to add a content warning to your post"
-msgstr "Obre un diàleg per afegir un avís de contingut a la teva publicació"
+msgid "Opens a dialog to add a content warning to your Visk"
+msgstr ""
 
 #: src/screens/Login/LoginForm.tsx:583
 msgid "Opens a dialog to change the hosting provider you sign in to"
 msgstr "Obre un diàleg per canviar el proveïdor d'allotjament amb el qual inicieu sessió"
 
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:152
-msgid "Opens a dialog to choose who can interact with this post"
-msgstr "Obre un quadre de diàleg per triar qui pot interactuar amb aquesta publicació"
+msgid "Opens a dialog to choose who can interact with this Visk"
+msgstr ""
 
 #: src/screens/Atmosphere/components/AtmosphereNux.tsx:113
 msgid "Opens a dialog with more information about the Atmosphere"
@@ -10370,10 +10360,6 @@ msgstr "Obre l'enllaç {0}"
 msgid "Opens live status dialog"
 msgstr "Obre el quadre de diàleg d'estat en directe"
 
-#: src/view/com/composer/select-language/PostLanguageSelect.tsx:198
-msgid "Opens post language settings"
-msgstr "Obre la configuració d'idioma de la publicació"
-
 #: src/components/dms/SystemMessageItem.tsx:61
 msgid "Opens profile"
 msgstr "Obre el perfil"
@@ -10398,8 +10384,8 @@ msgid "Opens the photos in a dialog"
 msgstr ""
 
 #: src/view/com/feeds/ComposerPrompt.tsx:162
-msgid "Opens the post composer"
-msgstr "Obre el compositor de publicacions"
+msgid "Opens the Visk composer"
+msgstr ""
 
 #: src/view/com/composer/drafts/DraftItem.tsx:71
 msgid "Opens this draft in the composer"
@@ -10408,6 +10394,10 @@ msgstr "Obre aquest esborrany a l'editor"
 #: src/view/com/util/UserAvatar.tsx:625
 msgid "Opens this profile"
 msgstr "Obre aquest perfil"
+
+#: src/view/com/composer/select-language/PostLanguageSelect.tsx:198
+msgid "Opens Visk language settings"
+msgstr ""
 
 #: src/screens/StarterPack/StarterPackScreen.tsx:795
 msgid "Opt out"
@@ -10979,68 +10969,17 @@ msgstr "Marc vertical"
 msgid "Portrait, square, and landscape frames as plain children. The frames, not the gallery, decide the sizes."
 msgstr "Marcs vertical, quadrat i horitzontal com a elements fills simples. Els marcs, no la galeria, decideixen les mides."
 
-#: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:36
-msgid "Post"
-msgstr "Publica"
-
-#: src/view/com/composer/Composer.tsx:1973
-msgctxt "action"
-msgid "Post"
-msgstr "Publica"
-
-#: src/screens/PostThread/index.tsx:578
-msgctxt "description"
-msgid "Post"
-msgstr "Publica"
-
 #. Screen reader label indicating post count in a thread, e.g., the 3rd post of 5 total is 'Post 3 of 5'
 #: src/screens/PostThread/components/ThreadItemPostNumber.tsx:130
 msgctxt "post-number-in-thread"
 msgid "Post {index} of {count}"
 msgstr "Publicació {index} de {count}"
 
-#: src/view/screens/Profile.tsx:542
-#: src/view/screens/Profile.tsx:543
-msgid "Post a photo"
-msgstr "Publica una foto"
-
-#: src/view/screens/Profile.tsx:569
-#: src/view/screens/Profile.tsx:570
-msgid "Post a video"
-msgstr "Publica un vídeo"
-
 #. Tab label in Notifications that shows new posts from accounts you get activity notifications for. Space is tight, so keep it as short as possible.
 #: src/screens/Notifications/index.tsx:142
 msgctxt "notifications tab"
 msgid "Post alerts"
 msgstr ""
-
-#: src/view/com/composer/Composer.tsx:1971
-msgctxt "action"
-msgid "Post All"
-msgstr "Publica-ho tot"
-
-#: src/view/com/composer/Composer.tsx:1628
-msgid "Post anyway"
-msgstr "Publica de totes maneres"
-
-#: src/screens/PostThread/components/ThreadItemPostTombstone.tsx:22
-msgid "Post blocked"
-msgstr "Publicació bloquejada"
-
-#: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:36
-msgid "Post by {authorName}"
-msgstr "Publicació de {authorName}"
-
-#. placeholder {0}: author.handle
-#. placeholder {0}: route.params.name
-#: src/lib/hooks/useSetPostTitle.ts:15
-#: src/Navigation.tsx:317
-#: src/Navigation.tsx:324
-#: src/Navigation.tsx:331
-#: src/Navigation.tsx:338
-msgid "Post by @{0}"
-msgstr "Publicació per @{0}"
 
 #. Prefilled subject line when sharing a post to email or Reddit
 #. placeholder {0}: postAuthor.handle
@@ -11057,68 +10996,15 @@ msgstr "Publicació eliminada"
 msgid "Post failed to upload. Please check your Internet connection and try again."
 msgstr "No s'ha pogut penjar la publicació. Comprova la tevaa connexió a Internet i torna-ho a provar."
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:135
-#: src/screens/PostThread/components/ThreadItemPost.tsx:121
-#: src/screens/PostThread/components/ThreadItemTreePost.tsx:112
-#: src/screens/VideoFeed/index.tsx:593
-msgid "Post has been deleted"
-msgstr "La publicació s'ha eliminat"
-
-#: src/components/moderation/ModerationDetailsDialog.tsx:127
-#: src/lib/moderation/useModerationCauseDescription.ts:104
-msgid "Post Hidden by Muted Word"
-msgstr "Publicació amagada per una paraula silenciada"
-
-#: src/components/moderation/ModerationDetailsDialog.tsx:130
-#: src/lib/moderation/useModerationCauseDescription.ts:113
-msgid "Post Hidden by You"
-msgstr "Publicació amagada per tu"
-
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:687
-msgid "Post interaction settings"
-msgstr "Configuració de les interaccions de la publicació"
-
-#: src/Navigation.tsx:251
-#: src/screens/ModerationInteractionSettings/index.tsx:36
-msgid "Post Interaction Settings"
-msgstr "Configuració de les interaccions de la publicació"
-
-#: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:187
-msgid "Post it to Viskoe or share anywhere."
-msgstr ""
-
 #. Accessibility label for button that opens dialog to choose post language settings
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:193
 msgid "Post language selection"
 msgstr "Tria l'idioma de la publicació"
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:393
-#: src/screens/Messages/components/InviteLinkDialog.tsx:409
-msgid "Post link"
-msgstr "Publica l'enllaç"
-
-#: src/screens/PostThread/components/ThreadError.tsx:33
-#: src/screens/PostThread/components/ThreadItemPostTombstone.tsx:25
-msgid "Post not found"
-msgstr "Publicació no trobada"
-
 #: src/state/queries/pinned-post.ts:91
 msgctxt "toast"
 msgid "Post pinned"
 msgstr "Publicació fixada"
-
-#: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:258
-msgid "Post to Viskoe"
-msgstr ""
-
-#. Include search results with or without replies
-#: src/screens/Search/components/AdvancedSearchDialog/index.tsx:392
-msgid "Post type"
-msgstr "Tipus de publicació"
-
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:182
-msgid "Post unavailable"
-msgstr "Publicació no disponible"
 
 #: src/state/queries/pinned-post.ts:93
 msgctxt "toast"
@@ -11147,26 +11033,9 @@ msgstr "Publicat el {0}"
 msgid "Posted {date}"
 msgstr ""
 
-#: src/components/activity-notifications/SubscribeProfileDialog.tsx:254
-#: src/components/activity-notifications/SubscribeProfileDialog.tsx:266
-#: src/screens/ProfileList/index.tsx:164
-#: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:216
-#: src/screens/StarterPack/StarterPackScreen.tsx:195
-#: src/view/screens/Profile.tsx:269
-msgid "Posts"
-msgstr "Publicacions"
-
-#: src/components/dialogs/MutedWords.tsx:125
-msgid "Posts can be muted based on their text, their tags, or both. We recommend avoiding common words that appear in many posts, since it can result in no posts being shown."
-msgstr "Les publicacions es poden silenciar segons el seu text, les seves etiquetes o ambdues coses. Recomanem evitar les paraules habituals que apareixen en moltes publicacions, ja que pot provocar que no es mostri cap publicació."
-
 #: src/view/com/posts/PostFeedErrorMessage.tsx:74
 msgid "Posts hidden"
 msgstr "Publicacions amagades"
-
-#: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:214
-msgid "Posts, Replies"
-msgstr "Publicacions, Respostes"
 
 #: src/components/dialogs/LinkWarning.tsx:89
 msgid "Potentially misleading link"
@@ -11203,8 +11072,8 @@ msgid "Press to retry"
 msgstr "Prem per a tornar-ho a provar"
 
 #: src/components/KnownFollowers.tsx:124
-msgid "Press to view followers of this account that you also follow"
-msgstr "Prem per veure els seguidors d'aquest compte que també segueixes"
+msgid "Press to view Viskers of this account that you also follow"
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:533
 msgid "Pressed {pressCount} times"
@@ -11329,8 +11198,8 @@ msgstr ""
 
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:161
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:162
-msgid "Psst! You can edit who can interact with this post."
-msgstr "Psst! Pots editar qui pot interactuar amb aquesta publicació."
+msgid "Psst! You can edit who can interact with this Visk."
+msgstr ""
 
 #: src/view/com/lists/MyLists.tsx:80
 msgid "Public, sharable lists of users to mute or block in bulk."
@@ -11403,24 +11272,24 @@ msgstr "Codi QR desat a la teva galeria"
 #: src/components/PostControls/RepostButtonMenu.tsx:94
 #: src/components/PostControls/RepostButtonMenu.tsx:99
 #: src/view/com/composer/drafts/DraftItem.tsx:138
-msgid "Quote post"
-msgstr "Cita la publicació"
+msgid "Quote Visk"
+msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:345
-msgid "Quote post was re-attached"
-msgstr "La publicació citada s'ha tornat a enganxar"
+msgid "Quote Visk was re-attached"
+msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:344
-msgid "Quote post was successfully detached"
-msgstr "La publicació citada s'ha desenganxat amb èxit"
+msgid "Quote Visk was successfully detached"
+msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:158
 #: src/components/PostControls/RepostButton.tsx:176
 #: src/components/PostControls/RepostButton.tsx:198
 #: src/components/PostControls/RepostButtonMenu.tsx:94
 #: src/components/PostControls/RepostButtonMenu.tsx:99
-msgid "Quote posts disabled"
-msgstr "S'han deshabilitat les citacions"
+msgid "Quote Visks disabled"
+msgstr ""
 
 #: src/lib/hooks/useNotificationHandler.ts:187
 #: src/screens/Post/PostQuotes.tsx:33
@@ -11430,8 +11299,8 @@ msgid "Quotes"
 msgstr "Citacions"
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:446
-msgid "Quotes of this post"
-msgstr "Citacions d'aquesta publicació"
+msgid "Quotes of this Visk"
+msgstr ""
 
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:618
 msgid "Rate limit exceeded – you've tried to change your handle too many times in a short period. Please wait a minute before trying again."
@@ -11728,8 +11597,8 @@ msgstr "Elimina'l dels canals desats"
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:161
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:88
 #: src/screens/Bookmarks.tsx:254
-msgid "Remove from saved posts"
-msgstr "Elimina de les publicacions desades"
+msgid "Remove from saved Visks"
+msgstr ""
 
 #: src/components/FeedCard.tsx:401
 msgid "Remove from your feeds?"
@@ -11831,8 +11700,8 @@ msgstr "Eliminat dels canals desats"
 
 #: src/components/PostControls/BookmarkButton.tsx:129
 #: src/screens/Bookmarks.tsx:213
-msgid "Removed from saved posts"
-msgstr "S'ha eliminat de les publicacions desades"
+msgid "Removed from saved Visks"
+msgstr ""
 
 #: src/components/dialogs/StarterPackDialog.tsx:281
 #: src/components/StarterPack/Main/ProfilesList.tsx:170
@@ -11845,10 +11714,6 @@ msgstr "Eliminat de l'starter pack"
 msgid "Removed from your feeds"
 msgstr "Eliminat dels teus canals"
 
-#: src/screens/ModerationInbox/components/util/noticeLabels.ts:100
-msgid "Removed post"
-msgstr "Publicació eliminada"
-
 #: src/screens/Moderation/index.tsx:224
 msgid "Removed unavailable services"
 msgstr "S'han eliminat els serveis no disponibles"
@@ -11856,6 +11721,10 @@ msgstr "S'han eliminat els serveis no disponibles"
 #: src/components/verification/VerificationRemovePrompt.tsx:32
 msgid "Removed verification"
 msgstr "Verificació eliminada"
+
+#: src/screens/ModerationInbox/components/util/noticeLabels.ts:100
+msgid "Removed Visk"
+msgstr ""
 
 #: src/components/dialogs/MutedWords.tsx:543
 msgid "Renew"
@@ -11890,22 +11759,22 @@ msgid "Replied to <0><1/></0>"
 msgstr "Ha respost a <0><1/></0>"
 
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:166
-msgid "replied to a blocked post"
-msgstr "ha respost a una publicació bloquejada"
+msgid "replied to a blocked Visk"
+msgstr ""
 
 #: src/components/Post/PostRepliedTo.tsx:28
 msgctxt "description"
-msgid "Replied to a blocked post"
-msgstr "Ha respost a una publicació bloquejada"
+msgid "Replied to a blocked Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:171
-msgid "replied to a deleted post"
-msgstr "ha respost a una publicació eliminada"
+msgid "replied to a deleted Visk"
+msgstr ""
 
 #: src/components/Post/PostRepliedTo.tsx:30
 msgctxt "description"
-msgid "Replied to a post"
-msgstr "Ha respost a una publicació"
+msgid "Replied to a Visk"
+msgstr ""
 
 #: src/components/Post/PostRepliedTo.tsx:36
 msgctxt "description"
@@ -11950,8 +11819,8 @@ msgid "Replies disabled"
 msgstr "Respostes deshabilitades"
 
 #: src/components/WhoCanReply.tsx:303
-msgid "Replies to this post are disabled."
-msgstr "Les respostes a aquesta publicació estan deshabilitades."
+msgid "Replies to this Visk are disabled."
+msgstr ""
 
 #: src/components/dms/MessageContextMenu.tsx:181
 #: src/components/dms/MessageContextMenu.tsx:184
@@ -12070,11 +11939,6 @@ msgstr "Informa del missatge"
 msgid "Report photo"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:779
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:781
-msgid "Report post"
-msgstr "Informa de la publicació"
-
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:158
 msgid "Report publication"
 msgstr ""
@@ -12141,10 +12005,6 @@ msgstr "Informa d'aquest missatge"
 msgid "Report this photo"
 msgstr ""
 
-#: src/components/moderation/ReportDialog/copy.ts:32
-msgid "Report this post"
-msgstr "Informa d'aquesta publicació"
-
 #: src/components/moderation/ReportDialog/copy.ts:68
 msgid "Report this publication"
 msgstr ""
@@ -12160,6 +12020,15 @@ msgstr "Informa sobre aquest Starter Pack"
 #: src/components/moderation/ReportDialog/copy.ts:19
 msgid "Report this user"
 msgstr "Informa d'aquest usuari"
+
+#: src/components/moderation/ReportDialog/copy.ts:32
+msgid "Report this Visk"
+msgstr ""
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:779
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:781
+msgid "Report Visk"
+msgstr ""
 
 #: src/screens/ModerationInbox/components/util/reportActionLabel.ts:42
 msgid "Reporting restricted"
@@ -12184,8 +12053,8 @@ msgstr "Republica ({0, plural, one {# republicació} other {# republicacions}})"
 #: src/components/PostControls/RepostButtonMenu.tsx:44
 #: src/components/PostControls/RepostButtonMenu.tsx:112
 #: src/screens/StarterPack/StarterPackScreen.tsx:594
-msgid "Repost or quote post"
-msgstr "Republica o cita la publicació"
+msgid "Repost or quote Visk"
+msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:85
 msgctxt "Toast after undoing a repost"
@@ -12222,8 +12091,8 @@ msgid "Reposts Hidden"
 msgstr "Republicacions amagades"
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:425
-msgid "Reposts of this post"
-msgstr "Republicacions d'aquesta publicació"
+msgid "Reposts of this Visk"
+msgstr ""
 
 #: src/lib/hooks/useNotificationHandler.ts:208
 #: src/screens/Settings/NotificationSettings/index.tsx:254
@@ -12368,8 +12237,8 @@ msgid "Restore the {defaultChannel} deployment"
 msgstr "Restaura el desplegament {defaultChannel}"
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:102
-msgid "Restored post"
-msgstr "Publicació restaurada"
+msgid "Restored Visk"
+msgstr ""
 
 #: src/screens/Settings/FindContactsSettings.tsx:556
 #: src/screens/Settings/FindContactsSettings.tsx:572
@@ -12588,16 +12457,16 @@ msgstr "Desats"
 msgid "Saved Feeds"
 msgstr "Canals desats"
 
-#: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:145
-#: src/Navigation.tsx:630
-#: src/screens/Bookmarks.tsx:61
-msgid "Saved Posts"
-msgstr "Publicacions desades"
-
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:144
 #: src/screens/ProfileList/components/Header.tsx:93
 msgid "Saved to your feeds"
 msgstr "S'ha desat als teus canals."
+
+#: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:145
+#: src/Navigation.tsx:630
+#: src/screens/Bookmarks.tsx:61
+msgid "Saved Visks"
+msgstr ""
 
 #: src/view/com/composer/drafts/DraftsButton.tsx:68
 #: src/view/com/composer/drafts/DraftsButton.tsx:77
@@ -12676,8 +12545,8 @@ msgstr "Cerca"
 #. placeholder {0}: route.params.name
 #: src/Navigation.tsx:310
 #: src/screens/Profile/ProfileSearch.tsx:37
-msgid "Search @{0}'s posts"
-msgstr "Cerca a les publicacions de @{0}"
+msgid "Search @{0}'s Visks"
+msgstr ""
 
 #: src/components/ProgressGuide/FollowDialog.tsx:693
 msgid "Search by name or interest"
@@ -12751,13 +12620,8 @@ msgid "Search languages"
 msgstr "Idiomes de cerca"
 
 #: src/screens/Profile/ProfileSearch.tsx:36
-msgid "Search my posts"
-msgstr "Cerca a les meves publicacions"
-
-#: src/view/com/profile/ProfileMenu.tsx:341
-#: src/view/com/profile/ProfileMenu.tsx:344
-msgid "Search posts"
-msgstr "Cerca publicacions"
+msgid "Search my Visks"
+msgstr ""
 
 #: src/components/dialogs/SearchablePeopleList.tsx:683
 #: src/components/dms/components/UserSearchInput.tsx:62
@@ -12768,6 +12632,11 @@ msgstr "Cerca perfils"
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:248
 msgid "Search query"
 msgstr "Consulta de cerca"
+
+#: src/view/com/profile/ProfileMenu.tsx:341
+#: src/view/com/profile/ProfileMenu.tsx:344
+msgid "Search Visks"
+msgstr ""
 
 #: src/screens/Profile/ProfileSearch.tsx:38
 msgid "Search..."
@@ -12785,29 +12654,29 @@ msgstr "Es requereix un pas de seguretat"
 
 #. placeholder {0}: isCashtag ? tag : `#${tag}`
 #: src/components/RichTextTag.tsx:114
-msgid "See {0} posts"
-msgstr "Mostra les publicacions amb {0}"
+msgid "See {0} Visks"
+msgstr ""
 
 #. placeholder {0}: isCashtag ? tag : `#${tag}`
 #: src/components/RichTextTag.tsx:131
-msgid "See {0} posts by user"
-msgstr "Mostra les publicacions amb {0} per usuari"
+msgid "See {0} Visks by user"
+msgstr ""
 
 #: src/components/RichTextTag.tsx:122
-msgid "See {tag} posts"
-msgstr "Mostra les publicacions amb {tag}"
+msgid "See {tag} Visks"
+msgstr ""
 
 #: src/components/RichTextTag.tsx:140
-msgid "See {tag} posts by user"
-msgstr "Mostra les publicacions amb {tag} de l'usuari"
+msgid "See {tag} Visks by user"
+msgstr ""
 
 #: src/components/RichTextTag.tsx:124
-msgid "See #{tag} posts"
-msgstr "Mostra les publicacions amb #{tag}"
+msgid "See #{tag} Visks"
+msgstr ""
 
 #: src/components/RichTextTag.tsx:142
-msgid "See #{tag} posts by user"
-msgstr "Mostra les publicacions amb #{tag} de l'usuari"
+msgid "See #{tag} Visks by user"
+msgstr ""
 
 #. Description of a feature flag (Post view counts)
 #: src/analytics/features/index.ts:138
@@ -12988,10 +12857,6 @@ msgstr "Selecciona els idiomes"
 msgid "Select moderation service"
 msgstr "Selecciona un servei de moderació"
 
-#: src/view/com/composer/select-language/PostLanguageSelect.tsx:91
-msgid "Select post language"
-msgstr "Selecciona l'idioma de la publicació"
-
 #: src/screens/Settings/LanguageSettings.tsx:152
 msgid "Select primary language"
 msgstr "Selecciona l'idioma principal"
@@ -13010,8 +12875,12 @@ msgstr "Selecciona l'idioma d'origen"
 
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:77
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:136
-msgid "Select up to 3 languages used in this post"
-msgstr "Selecciona fins a 3 idiomes utilitzats en aquesta publicació"
+msgid "Select up to 3 languages used in this Visk"
+msgstr ""
+
+#: src/view/com/composer/select-language/PostLanguageSelect.tsx:91
+msgid "Select Visk language"
+msgstr ""
 
 #: src/components/dialogs/MutedWords.tsx:253
 msgid "Select what content this mute word should apply to."
@@ -13078,15 +12947,6 @@ msgstr "Envia comentari"
 msgid "Send message"
 msgstr "Envia el missatge"
 
-#: src/components/ShareDialog/RecentChats.tsx:221
-msgid "Send post to {name}"
-msgstr "Envia la publicació a {name}"
-
-#: src/components/dms/dialogs/ShareViaChatDialog.tsx:160
-#: src/components/dms/dialogs/ShareViaChatDialog.tsx:169
-msgid "Send post to..."
-msgstr "Envia el missatge a..."
-
 #: src/components/moderation/ReportDialog/index.tsx:1075
 msgid "Send report to {title}"
 msgstr "Envia l'informe a {title}"
@@ -13109,6 +12969,15 @@ msgstr "Envia un correu de verificació"
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:269
 msgid "Send via chat"
 msgstr "Envia per xat"
+
+#: src/components/ShareDialog/RecentChats.tsx:221
+msgid "Send Visk to {name}"
+msgstr ""
+
+#: src/components/dms/dialogs/ShareViaChatDialog.tsx:160
+#: src/components/dms/dialogs/ShareViaChatDialog.tsx:169
+msgid "Send Visk to..."
+msgstr ""
 
 #. placeholder {0}: formatDateTime(i18n, new Date(message.sentAt), { timeStyle: 'short', })
 #: src/components/dms/MessageContextMenu.tsx:174
@@ -13142,16 +13011,16 @@ msgid "Set new password"
 msgstr "Estableix una nova contrasenya"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:483
-msgid "Set precisely which groups of people can reply to your post"
-msgstr "Defineix amb precisió quins grups de persones poden respondre a la teva publicació"
+msgid "Set precisely which groups of people can reply to your Visk"
+msgstr ""
 
 #: src/screens/Onboarding/Layout.tsx:95
 msgid "Set up your account"
 msgstr "Configura el teu compte"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:433
-msgid "Set who can reply to your post"
-msgstr "Defineix qui pot respondre a la teva publicació"
+msgid "Set who can reply to your Visk"
+msgstr ""
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:290
 msgid "Set your birthdate below and we'll get you back to posting and exploring in no time!"
@@ -13181,8 +13050,8 @@ msgid "Settings for activity from others"
 msgstr "Configuració de l'activitat d'altres persones"
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:87
-msgid "Settings for allowing others to be notified of your posts"
-msgstr "Configuració per permetre que altres persones rebin notificacions de les teves publicacions"
+msgid "Settings for allowing others to be notified of your Visks"
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/index.tsx:157
 msgid "Settings for like notifications"
@@ -13193,8 +13062,8 @@ msgid "Settings for mention notifications"
 msgstr "Configuració de les notificacions de mencions"
 
 #: src/screens/Settings/NotificationSettings/index.tsx:168
-msgid "Settings for new follower notifications"
-msgstr "Configuració de les notificacions de nou seguidor"
+msgid "Settings for new Visker notifications"
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/index.tsx:296
 msgid "Settings for notifications for everything else"
@@ -13306,13 +13175,6 @@ msgstr "Diàleg de compartició de l'enllaç"
 msgid "Share my profile"
 msgstr "Comparteix el meu perfil"
 
-#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:213
-#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:216
-#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:116
-#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:119
-msgid "Share post at:// URI"
-msgstr "Comparteix l'URI at:// de la publicació"
-
 #: src/features/inviteFriends/InviteFriendsDialogInner.tsx:137
 #: src/features/inviteFriends/InviteFriendsDialogInner.tsx:152
 msgid "Share Profile"
@@ -13358,6 +13220,13 @@ msgstr "Comparteix a través de..."
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:182
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:185
 msgid "Share via…"
+msgstr ""
+
+#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:213
+#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:216
+#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:116
+#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:119
+msgid "Share Visk at:// URI"
 msgstr ""
 
 #: src/components/contacts/screens/GetContacts.tsx:234
@@ -13476,27 +13345,23 @@ msgstr "Mostra'n més"
 msgid "Show more like this"
 msgstr "Mostra'n més com aquest"
 
-#: src/features/followingV2/home/GapRow.tsx:59
-#: src/features/followingV2/home/GapRow.tsx:85
-msgid "Show more posts"
-msgstr "Mostra més publicacions"
-
 #: src/screens/PostThread/components/ThreadItemShowOtherReplies.tsx:15
 msgid "Show more replies"
 msgstr "Mostra més respostes"
+
+#: src/features/followingV2/home/GapRow.tsx:59
+#: src/features/followingV2/home/GapRow.tsx:85
+msgid "Show more Visks"
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:651
 msgid "Show or hide the intro card"
 msgstr "Mostra o amaga la targeta d'introducció"
 
-#: src/screens/Settings/ThreadPreferences.tsx:99
-msgid "Show post replies in a threaded tree view"
-msgstr "Mostra les respostes a les publicacions en una vista d'arbre en fils"
-
 #: src/screens/Settings/FollowingFeedPreferences.tsx:108
 #: src/screens/Settings/FollowingFeedPreferences.tsx:118
-msgid "Show quote posts"
-msgstr "Mostra les publicacions citades"
+msgid "Show quote Visks"
+msgstr ""
 
 #: src/screens/Settings/FollowingFeedPreferences.tsx:72
 #: src/screens/Settings/FollowingFeedPreferences.tsx:82
@@ -13527,6 +13392,10 @@ msgstr "Mostra les republicacions als canals"
 msgid "Show samples of your saved feeds in your Following feed"
 msgstr "Mostra mostres dels teus canals a Seguint"
 
+#: src/screens/Settings/ThreadPreferences.tsx:99
+msgid "Show Visk replies in a threaded tree view"
+msgstr ""
+
 #: src/lib/moderation/useLabelBehaviorDescription.ts:61
 msgid "Show warning"
 msgstr "Mostra l'advertiment"
@@ -13555,8 +13424,8 @@ msgid "Shows how view counts work"
 msgstr ""
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:627
-msgid "Shows information about when this post was created"
-msgstr "Mostra informació sobre quan es va crear aquesta publicació"
+msgid "Shows information about when this Visk was created"
+msgstr ""
 
 #: src/screens/Settings/Settings.tsx:136
 msgid "Shows other accounts you can switch to"
@@ -13626,8 +13495,8 @@ msgstr "Inicia la sessió per sol·licitar l'accés a aquest xat de grup."
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:585
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:587
-msgid "Sign in to view post"
-msgstr "Inicia la sessió per veure la publicació"
+msgid "Sign in to view Visk"
+msgstr ""
 
 #: src/components/dialogs/Signin.tsx:46
 msgid "Sign in to Viskoe or create a new account"
@@ -13683,8 +13552,8 @@ msgstr "Mides: 100×80, 220×160, 140×240, 180×120, i una targeta ampla de {wi
 #: src/components/contacts/screens/VerifyNumber.tsx:208
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:86
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:90
-#: src/screens/Onboarding/StepFinished/index.tsx:301
-#: src/screens/Onboarding/StepFinished/index.tsx:323
+#: src/screens/Onboarding/StepFinished/index.tsx:302
+#: src/screens/Onboarding/StepFinished/index.tsx:324
 #: src/screens/Onboarding/StepSuggestedAccounts/index.tsx:285
 #: src/screens/Onboarding/StepSuggestedStarterpacks/index.tsx:111
 #: src/screens/StarterPack/Wizard/index.tsx:205
@@ -13697,11 +13566,11 @@ msgid "Skip contact sharing and continue to the app"
 msgstr "Omet la compartició de contactes i continua a l'aplicació"
 
 #: src/view/com/composer/Composer.tsx:1626
-msgid "Skip empty posts?"
-msgstr "Vols ometre les publicacions buides?"
+msgid "Skip empty Visks?"
+msgstr ""
 
-#: src/screens/Onboarding/StepFinished/index.tsx:294
-#: src/screens/Onboarding/StepFinished/index.tsx:320
+#: src/screens/Onboarding/StepFinished/index.tsx:295
+#: src/screens/Onboarding/StepFinished/index.tsx:321
 msgid "Skip introduction and start using your account"
 msgstr "Omet la introducció i comença a utilitzar el teu compte"
 
@@ -13736,8 +13605,8 @@ msgid "Snoozes the reminder"
 msgstr "Posposa el recordatori"
 
 #: src/view/com/composer/drafts/DraftsListDialog.tsx:218
-msgid "So many thoughts, you should post one"
-msgstr "Tantes idees, n'hauries de publicar alguna"
+msgid "So many thoughts, you should Visk one"
+msgstr ""
 
 #: src/screens/Atmosphere/components/appCategories.ts:14
 msgid "Social"
@@ -13885,8 +13754,8 @@ msgid "Sort replies by"
 msgstr "Ordena les respostes per"
 
 #: src/screens/Settings/ThreadPreferences.tsx:49
-msgid "Sort replies to the same post by:"
-msgstr "Ordena les respostes a la mateixa publicació per:"
+msgid "Sort replies to the same Visk by:"
+msgstr ""
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:197
 #: src/components/moderation/ModerationDetailsDialog.tsx:272
@@ -14540,8 +14409,8 @@ msgid "The birthdate you've entered means you are under 18 years old. Certain co
 msgstr "La data de naixement que has introduït significa que ets menor de 18 anys. És possible que cert contingut i funcions no estiguin disponibles."
 
 #: src/components/Gallery/Storybook.tsx:290
-msgid "The carousel used for post images. Tap an image to open the lightbox, change images, and close it: it should land on the right thumbnail. The first and last images are cropped, and the third learns its size when it loads."
-msgstr "El carrusel utilitzat per a les imatges de les publicacions. Toca una imatge per obrir el lightbox, canviar d'imatge i tancar-lo: hauria d'aterrar a la miniatura correcta. La primera i l'última imatge estan retallades, i la tercera aprèn la seva mida quan es carrega."
+msgid "The carousel used for Visk images. Tap an image to open the lightbox, change images, and close it: it should land on the right thumbnail. The first and last images are cropped, and the third learns its size when it loads."
+msgstr ""
 
 #: src/view/screens/CommunityGuidelines.tsx:32
 msgid "The Community Guidelines have been moved to <0/>"
@@ -14572,8 +14441,8 @@ msgid "The feed has been replaced with Discover."
 msgstr "S'ha canviat el canal per Discover."
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:64
-msgid "The following labels were applied to this post."
-msgstr "Les següents etiquetes s'han aplicat a aquesta publicació."
+msgid "The following labels were applied to this Visk."
+msgstr ""
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:63
 msgid "The following labels were applied to your account."
@@ -14584,8 +14453,8 @@ msgid "The following services are enabled for your account: {allowedServices}"
 msgstr "Els serveis següents estan habilitats per al teu compte: {allowedServices}"
 
 #: src/screens/ModerationInteractionSettings/index.tsx:44
-msgid "The following settings will be used as your defaults when creating new posts. You can edit these for a specific post from the composer."
-msgstr "La configuració serà la que s'aplicarà per defecte quan facis noves publicacions. Pots editar les preferències d'una publicació específica a la finestra d'edició."
+msgid "The following settings will be used as your defaults when creating new Visks. You can edit these for a specific Visk from the composer."
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:744
 msgid "The gallery fills whatever width it has. Inside a bleed ancestor, the first and last items line up with the padded content while the rest run to the outer edge."
@@ -14729,15 +14598,15 @@ msgstr "S'ha produït un problema en contactar amb el servidor, comprova la teva
 msgid "There was an issue fetching notifications. Tap here to try again."
 msgstr "Hi ha hagut un problema en obtenir les notificacions. Toca aquí per a tornar-ho a provar."
 
-#: src/features/followingV2/home/PostFeed.tsx:1104
-#: src/screens/Search/Explore.tsx:1052
-#: src/view/com/posts/PostFeed.tsx:828
-msgid "There was an issue fetching posts. Tap here to try again."
-msgstr "Hi ha hagut un problema en obtenir les notificacions. Toca aquí per a tornar-ho a provar."
-
 #: src/view/com/lists/ListMembers.tsx:180
 msgid "There was an issue fetching the list. Tap here to try again."
 msgstr "Hi ha hagut un problema en obtenir la llista. Toca aquí per a tornar-ho a provar."
+
+#: src/features/followingV2/home/PostFeed.tsx:1104
+#: src/screens/Search/Explore.tsx:1052
+#: src/view/com/posts/PostFeed.tsx:828
+msgid "There was an issue fetching Visks. Tap here to try again."
+msgstr ""
 
 #: src/screens/Settings/AppPasswords.tsx:61
 msgid "There was an issue fetching your app passwords"
@@ -14907,8 +14776,8 @@ msgstr "Aquesta apel·lació s'enviarà al servei de moderació de Bluesky."
 
 #: src/screens/PostThread/components/ThreadItemAnchorNoUnauthenticated.tsx:27
 #: src/screens/PostThread/components/ThreadItemPostNoUnauthenticated.tsx:47
-msgid "This author has chosen to make their posts visible only to people who are signed in."
-msgstr "Aquest autor ha triat que les seves publicacions només siguin visibles per a les persones que han iniciat la sessió."
+msgid "This author has chosen to make their Visks visible only to people who are signed in."
+msgstr ""
 
 #: src/screens/Profile/components/GermButton.tsx:284
 msgid "This button lets others open the Germ DM app to send you a message. You can manage its visibility from the Germ DM app, or you can disconnect your Viskoe account from Germ DM altogether by clicking the button below."
@@ -15001,8 +14870,8 @@ msgid "This exact phrase"
 msgstr "Aquesta frase exacta"
 
 #: src/screens/Settings/ActivityPrivacySettings.tsx:56
-msgid "This feature allows users to receive notifications for your new posts and replies. Who do you want to enable this for?"
-msgstr "Aquesta funció permet als usuaris rebre notificacions de les teves noves publicacions i respostes. Per a qui vols habilitar-ho?"
+msgid "This feature allows users to receive notifications for your new Visks and replies. Who do you want to enable this for?"
+msgstr ""
 
 #: src/screens/Settings/components/ExportCarDialog.tsx:170
 msgid "This feature is in beta. You can read more about repository exports in <0>this blogpost</0>."
@@ -15068,8 +14937,8 @@ msgid "This is not a valid link"
 msgstr "Aquest enllaç no és vàlid"
 
 #: src/screens/Settings/AutomationLabelSettings.tsx:174
-msgid "This label lets the world know that this account is automated. If turned on, this label appears next to the account's name on their profile and posts. It can be turned on or off at any time."
-msgstr "Aquesta etiqueta permet que el món sàpiga que aquest compte està automatitzat. Si està activada, aquesta etiqueta apareixerà al costat del nom del compte al seu perfil i a les seves publicacions. Es pot activar o desactivar en qualsevol moment."
+msgid "This label lets the world know that this account is automated. If turned on, this label appears next to the account's name on their profile and Visks. It can be turned on or off at any time."
+msgstr ""
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:254
 msgid "This label was applied by the author."
@@ -15081,8 +14950,8 @@ msgstr "Aquesta etiqueta ha estat aplicada per tu."
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:156
 #: src/components/moderation/ModerationDetailsDialog.tsx:231
-msgid "This label was applied to the entire user account and will appear on all posts."
-msgstr "Aquesta etiqueta s'ha aplicat a tot el compte d'usuari i apareixerà en totes les publicacions."
+msgid "This label was applied to the entire user account and will appear on all Visks."
+msgstr ""
 
 #: src/screens/Profile/Sections/Labels.tsx:219
 msgid "This labeler hasn't declared what labels it publishes, and may not be active."
@@ -15141,27 +15010,10 @@ msgstr "Aquesta persona t'ha bloquejat"
 msgid "This post claims to have been created on <0>{0}</0>, but was first seen by Viskoe on <1>{1}</1>."
 msgstr ""
 
-#: src/components/WhoCanReply.tsx:296
-msgid "This post has an unknown type of threadgate on it. Your app may be out of date."
-msgstr "Aquesta publicació té un tipus de threadgate desconegut. És possible que la teva aplicació estigui obsoleta."
-
-#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:203
-#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:68
-msgid "This post is only visible to logged-in users."
-msgstr "Aquesta publicació només és visible per als usuaris que han iniciat la sessió."
-
-#: src/screens/Bookmarks.tsx:250
-msgid "This post was deleted by its author"
-msgstr "L'autor ha eliminat la publicació"
-
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:832
-msgid "This post will be hidden from feeds and threads. This cannot be undone."
-msgstr "Aquesta publicació s'amagarà dels canals i fils. Això no es pot desfer."
-
 #: src/view/com/composer/Composer.tsx:397
 #: src/view/com/composer/Composer.tsx:1197
-msgid "This post's author has disabled quote posts."
-msgstr "L'autor d'aquesta publicació ha deshabilitat les citacions."
+msgid "This post's author has disabled quote Visks."
+msgstr ""
 
 #: src/view/com/profile/ProfileMenu.tsx:623
 msgid "This profile is only visible to logged-in users."
@@ -15208,9 +15060,9 @@ msgstr "Aquest tema ja ha estat recorregut."
 msgid "This user does not have a display name, and therefore cannot be verified."
 msgstr "Aquest usuari no té un nom de visualització i, per tant, no es pot verificar."
 
-#: src/view/com/profile/ProfileFollowers.tsx:217
-msgid "This user doesn't have any followers."
-msgstr "Aquest usuari no té cap seguidor."
+#: src/view/com/profile/ProfileFollowers.tsx:215
+msgid "This user doesn't have any Viskers."
+msgstr ""
 
 #: src/components/dms/dialogs/NewChatDialog.tsx:61
 #: src/components/dms/dialogs/ShareViaChatDialog.tsx:76
@@ -15258,7 +15110,24 @@ msgid "This video can’t be previewed in your browser. It will still be uploade
 msgstr "Aquest vídeo no es pot previsualitzar al teu navegador. Tot i així, es carregarà."
 
 #: src/screens/PostThread/components/PostViewCount.tsx:22
-msgid "This view count estimates how often your post was seen in Viskoe’s apps. Only you can see this number."
+msgid "This view count estimates how often your Visk was seen in Viskoe’s apps. Only you can see this number."
+msgstr ""
+
+#: src/components/WhoCanReply.tsx:296
+msgid "This Visk has an unknown type of threadgate on it. Your app may be out of date."
+msgstr ""
+
+#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:203
+#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:68
+msgid "This Visk is only visible to logged-in users."
+msgstr ""
+
+#: src/screens/Bookmarks.tsx:250
+msgid "This Visk was deleted by its author"
+msgstr ""
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:832
+msgid "This Visk will be hidden from feeds and threads. This cannot be undone."
 msgstr ""
 
 #: src/components/dialogs/lists/CreateListFromStarterPackDialog.tsx:155
@@ -15280,8 +15149,8 @@ msgid "This will remove @{0} from the quick access list."
 msgstr "Això eliminarà @{0} de la llista d'accés ràpid."
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:861
-msgid "This will remove your post from this quote post for all users, and replace it with a placeholder."
-msgstr "Això eliminarà la teva publicació d'aquesta citació per a tots els usuaris i la substituirà per un marcador de posició."
+msgid "This will remove your Visk from this quote Visk for all users, and replace it with a placeholder."
+msgstr ""
 
 #: src/screens/PostThread/components/HeaderDropdown.tsx:25
 #: src/screens/PostThread/components/HeaderDropdown.tsx:28
@@ -16301,9 +16170,9 @@ msgid "Videos must be 10 minutes or less."
 msgstr "Els vídeos han de durar 10 minuts o menys."
 
 #: src/view/com/composer/Composer.tsx:1304
-msgctxt "Action to view the post the user just created"
+msgctxt "Action to view the Visk the user just created"
 msgid "View"
-msgstr "Veure"
+msgstr ""
 
 #. placeholder {0}: view.source.title
 #. placeholder {0}: view.title
@@ -16354,25 +16223,13 @@ msgstr "Mostra-ho tot"
 msgid "View all activity"
 msgstr ""
 
-#: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:135
-msgid "View all followers"
-msgstr "Veure tots els seguidors"
-
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:607
-msgid "View all new posts"
+msgid "View all new Visks"
 msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:608
-msgid "View all new posts from {name}"
+msgid "View all new Visks from {name}"
 msgstr ""
-
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:356
-msgid "View all posts {name} liked"
-msgstr "Mostra totes les publicacions a què {name} ha fet m'agrada"
-
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:387
-msgid "View all posts {name} reposted"
-msgstr "Mostra totes les publicacions que ha republicat {name}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:419
 msgid "View all reposts {name} liked"
@@ -16384,6 +16241,18 @@ msgstr "Veure totes les republicacions que {name} ha republicat"
 
 #: src/features/profileLinks/components/LinkFormDialog.tsx:298
 msgid "View all support sites"
+msgstr ""
+
+#: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:135
+msgid "View all Viskers"
+msgstr ""
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:356
+msgid "View all Visks {name} liked"
+msgstr ""
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:387
+msgid "View all Visks {name} reposted"
 msgstr ""
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:143
@@ -16479,10 +16348,6 @@ msgstr ""
 msgid "View photos in {title}"
 msgstr ""
 
-#: src/view/com/composer/Composer.tsx:1299
-msgid "View post"
-msgstr "Veure la publicació"
-
 #: src/components/ProfileHoverCard/index.web.tsx:499
 #: src/components/ProfileHoverCard/index.web.tsx:519
 #: src/components/ProfileHoverCard/index.web.tsx:546
@@ -16537,13 +16402,17 @@ msgstr "Veure els usuaris a qui els agrada aquest canal"
 msgid "View video"
 msgstr "Reprodueix el vídeo"
 
+#: src/view/com/composer/Composer.tsx:1299
+msgid "View Visk"
+msgstr ""
+
 #: src/screens/Moderation/index.tsx:378
 msgid "View your blocked accounts"
 msgstr "Veure els teus comptes bloquejats"
 
 #: src/screens/Moderation/index.tsx:318
-msgid "View your default post interaction settings"
-msgstr "Veure la configuració de les interaccions per defecte a les teves publicacions"
+msgid "View your default Visk interaction settings"
+msgstr ""
 
 #: src/view/com/home/HomeHeaderLayout.web.tsx:58
 #: src/view/com/home/HomeHeaderLayoutMobile.tsx:104
@@ -16613,6 +16482,124 @@ msgstr ""
 msgid "Visit the {title} website"
 msgstr ""
 
+#: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:36
+msgid "Visk"
+msgstr ""
+
+#: src/view/com/composer/Composer.tsx:1973
+msgctxt "action"
+msgid "Visk"
+msgstr ""
+
+#: src/screens/PostThread/index.tsx:578
+msgctxt "description"
+msgid "Visk"
+msgstr ""
+
+#: src/view/screens/Profile.tsx:542
+#: src/view/screens/Profile.tsx:543
+msgid "Visk a photo"
+msgstr ""
+
+#: src/view/screens/Profile.tsx:569
+#: src/view/screens/Profile.tsx:570
+msgid "Visk a video"
+msgstr ""
+
+#: src/view/com/composer/Composer.tsx:1971
+msgctxt "action"
+msgid "Visk All"
+msgstr ""
+
+#: src/view/com/composer/Composer.tsx:1628
+msgid "Visk anyway"
+msgstr ""
+
+#: src/screens/PostThread/components/ThreadItemPostTombstone.tsx:22
+msgid "Visk blocked"
+msgstr ""
+
+#: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:36
+msgid "Visk by {authorName}"
+msgstr ""
+
+#. placeholder {0}: author.handle
+#. placeholder {0}: route.params.name
+#: src/lib/hooks/useSetPostTitle.ts:15
+#: src/Navigation.tsx:317
+#: src/Navigation.tsx:324
+#: src/Navigation.tsx:331
+#: src/Navigation.tsx:338
+msgid "Visk by @{0}"
+msgstr ""
+
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:135
+#: src/screens/PostThread/components/ThreadItemPost.tsx:121
+#: src/screens/PostThread/components/ThreadItemTreePost.tsx:112
+#: src/screens/VideoFeed/index.tsx:593
+msgid "Visk has been deleted"
+msgstr ""
+
+#: src/components/moderation/ModerationDetailsDialog.tsx:127
+#: src/lib/moderation/useModerationCauseDescription.ts:104
+msgid "Visk Hidden by Muted Word"
+msgstr ""
+
+#: src/components/moderation/ModerationDetailsDialog.tsx:130
+#: src/lib/moderation/useModerationCauseDescription.ts:113
+msgid "Visk Hidden by You"
+msgstr ""
+
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:687
+msgid "Visk interaction settings"
+msgstr ""
+
+#: src/Navigation.tsx:251
+#: src/screens/ModerationInteractionSettings/index.tsx:36
+msgid "Visk Interaction Settings"
+msgstr ""
+
+#: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:187
+msgid "Visk it to Viskoe or share anywhere."
+msgstr ""
+
+#: src/screens/Messages/components/InviteLinkDialog.tsx:393
+#: src/screens/Messages/components/InviteLinkDialog.tsx:409
+msgid "Visk link"
+msgstr ""
+
+#: src/screens/PostThread/components/ThreadError.tsx:33
+#: src/screens/PostThread/components/ThreadItemPostTombstone.tsx:25
+msgid "Visk not found"
+msgstr ""
+
+#: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:258
+msgid "Visk to Viskoe"
+msgstr ""
+
+#. Include search results with or without replies
+#: src/screens/Search/components/AdvancedSearchDialog/index.tsx:392
+msgid "Visk type"
+msgstr ""
+
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:182
+msgid "Visk unavailable"
+msgstr ""
+
+#: src/components/intents/GroupChatJoinDialog.tsx:360
+msgid "Viskers can join"
+msgstr ""
+
+#. placeholder {0}: route.params.name
+#: src/Navigation.tsx:298
+msgid "Viskers of @{0} that you know"
+msgstr ""
+
+#: src/screens/Profile/KnownFollowers.tsx:98
+#: src/screens/Profile/KnownFollowers.tsx:115
+msgid "Viskers you know"
+msgstr ""
+
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:680
 msgid "Viskoe cannot confirm the authenticity of the claimed date."
 msgstr ""
@@ -16663,6 +16650,23 @@ msgstr ""
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:137
 msgid "Viskoe will proactively verify notable and authentic accounts."
+msgstr ""
+
+#: src/components/activity-notifications/SubscribeProfileDialog.tsx:254
+#: src/components/activity-notifications/SubscribeProfileDialog.tsx:266
+#: src/screens/ProfileList/index.tsx:164
+#: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:216
+#: src/screens/StarterPack/StarterPackScreen.tsx:195
+#: src/view/screens/Profile.tsx:269
+msgid "Visks"
+msgstr ""
+
+#: src/components/dialogs/MutedWords.tsx:125
+msgid "Visks can be muted based on their text, their tags, or both. We recommend avoiding common words that appear in many Visks, since it can result in no Visks being shown."
+msgstr ""
+
+#: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:214
+msgid "Visks, Replies"
 msgstr ""
 
 #: src/components/Post/Embed/VideoEmbed/VideoEmbedInner/web-controls/VolumeControl.tsx:80
@@ -16770,8 +16774,8 @@ msgid "We only suggest follows if both people consent"
 msgstr "Només suggerim seguir si ambdues persones hi estan d'acord"
 
 #: src/view/com/posts/DiscoverFallbackHeader.tsx:29
-msgid "We ran out of posts from your follows. Here's the latest from <0/>."
-msgstr "Ja no hi ha més publicacions dels usuaris que segueixes. Aquí n'hi ha altres de <0/>."
+msgid "We ran out of Visks from people you follow. Here's the latest from <0/>."
+msgstr ""
 
 #: src/screens/Settings/InterestsSettings.tsx:184
 msgid "We recommend selecting at least two interests."
@@ -16909,8 +16913,8 @@ msgid "We're sorry, you cannot access this screen at this time."
 msgstr "Ho sentim, no pots accedir a aquesta pantalla en aquest moment."
 
 #: src/view/com/composer/Composer.tsx:1195
-msgid "We're sorry! The post you are replying to has been deleted."
-msgstr "Ho sentim! La publicació a la qual estàs responent s'ha suprimit."
+msgid "We're sorry! The Visk you are replying to has been deleted."
+msgstr ""
 
 #: src/components/Lists.tsx:223
 #: src/view/screens/NotFound.tsx:45
@@ -16994,10 +16998,13 @@ msgid "what’s up"
 msgstr "què hi ha de nou"
 
 #: src/view/com/auth/SplashScreen.web.tsx:89
-#: src/view/com/composer/Composer.tsx:1682
-#: src/view/com/feeds/ComposerPrompt.tsx:206
 msgid "What's up?"
 msgstr "Què hi ha de nou"
+
+#: src/view/com/composer/Composer.tsx:1682
+#: src/view/com/feeds/ComposerPrompt.tsx:206
+msgid "What's your Visk?"
+msgstr ""
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:150
 msgid "When you tap on a check, you’ll see which organizations have granted verification."
@@ -17008,8 +17015,8 @@ msgid "Which link do you want to report?"
 msgstr "Quin enllaç vols denunciar?"
 
 #: src/components/WhoCanReply.tsx:248
-msgid "Who can interact with this post?"
-msgstr "Qui pot interactuar amb aquesta publicació?"
+msgid "Who can interact with this Visk?"
+msgstr ""
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:245
 msgid "Who can join this group chat and how"
@@ -17076,10 +17083,6 @@ msgstr "Per què s'hauria de revisar aquest missatge?"
 msgid "Why should this photo be reviewed?"
 msgstr ""
 
-#: src/components/moderation/ReportDialog/copy.ts:33
-msgid "Why should this post be reviewed?"
-msgstr "Per què s'hauria de revisar aquesta publicació?"
-
 #: src/components/moderation/ReportDialog/copy.ts:69
 msgid "Why should this publication be reviewed?"
 msgstr ""
@@ -17095,6 +17098,10 @@ msgstr "Per què s'hauria de revisar aquest Starter Pack?"
 #: src/components/moderation/ReportDialog/copy.ts:20
 msgid "Why should this user be reviewed?"
 msgstr "Per què s'hauria de revisar aquest usuari?"
+
+#: src/components/moderation/ReportDialog/copy.ts:33
+msgid "Why should this Visk be reviewed?"
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:345
 msgid "Wide"
@@ -17126,12 +17133,12 @@ msgstr "Vols desar-ho com a esborrany per editar-ho més tard?"
 
 #: src/view/screens/Profile.tsx:500
 #: src/view/screens/Profile.tsx:501
-msgid "Write a post"
-msgstr "Escriu una publicació"
+msgid "Write a Visk"
+msgstr ""
 
 #: src/view/com/composer/Composer.tsx:1780
-msgid "Write post"
-msgstr "Escriu una publicació"
+msgid "Write Visk"
+msgstr ""
 
 #: src/screens/PostThread/components/ThreadComposePrompt.tsx:98
 #: src/view/com/composer/Composer.tsx:1680
@@ -17273,7 +17280,7 @@ msgid "You can adjust your interests at any time from \"Content and media\" sett
 msgstr "Pots ajustar els teus interessos en qualsevol moment a la configuració de \"Contingut i multimèdia\"."
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:219
-msgid "You can also <0>temporarily deactivate</0> your account instead. Your profile, posts, feeds, and lists will no longer be visible to other Viskoe users. You can reactivate your account at any time by logging in."
+msgid "You can also <0>temporarily deactivate</0> your account instead. Your profile, Visks, feeds, and lists will no longer be visible to other Viskoe users. You can reactivate your account at any time by logging in."
 msgstr ""
 
 #: src/view/com/posts/FollowingEmptyState.tsx:61
@@ -17303,8 +17310,8 @@ msgid "You can continue ongoing conversations regardless of which setting you ch
 msgstr "Pots continuar les converses en curs independentment de la configuració que triïs."
 
 #: src/components/dialogs/nuxs/ActivitySubscriptions.tsx:150
-msgid "You can now choose to be notified when specific people post. If there’s someone you want timely updates from, go to their profile and find the new bell icon near the follow button."
-msgstr "Ara pots triar rebre notificacions quan publiquin persones específiques. Si hi ha algú de qui vols actualitzacions puntuals, vés al seu perfil i busca la nova icona de campana a prop del botó de seguir."
+msgid "You can now choose to be notified when specific people Visk. If there’s someone you want timely updates from, go to their profile and find the new bell icon near the follow button."
+msgstr ""
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:154
 msgid "You can now invite friends with a link or QR code. Share the link anywhere, or let them scan the code to join you on Viskoe."
@@ -17325,8 +17332,8 @@ msgid "You can only save drafts up to 1000 characters."
 msgstr "Només pots desar esborranys de fins a 1000 caràcters."
 
 #: src/view/com/composer/drafts/DraftsButton.tsx:112
-msgid "You can only save drafts up to 1000 characters. Would you like to discard this post before viewing your drafts?"
-msgstr "Només pots desar esborranys de fins a 1000 caràcters. Vols descartar aquesta publicació abans de veure els teus esborranys?"
+msgid "You can only save drafts up to 1000 characters. Would you like to discard this Visk before viewing your drafts?"
+msgstr ""
 
 #: src/view/com/composer/SelectMediaButton.tsx:449
 msgid "You can only select one GIF at a time."
@@ -17337,8 +17344,8 @@ msgid "You can only select one video at a time."
 msgstr "Només pots seleccionar un vídeo alhora."
 
 #: src/screens/Deactivated.tsx:129
-msgid "You can reactivate your account to continue logging in. Your profile and posts will be visible to other users."
-msgstr "Pots reactivar el teu compte per continuar iniciant la sessió. El teu perfil i les publicacions seran visibles per a altres usuaris."
+msgid "You can reactivate your account to continue logging in. Your profile and Visks will be visible to other users."
+msgstr ""
 
 #: src/components/dms/MessagesListBlockedFooter.tsx:93
 msgid "You can read chat history but can’t send new messages."
@@ -17424,12 +17431,12 @@ msgid "You have entered an invalid code. It should look like XXXXX-XXXXX."
 msgstr "Has entrat un codi invàlid. Hauria de ser tipus XXXXX-XXXXX."
 
 #: src/lib/moderation/useModerationCauseDescription.ts:114
-msgid "You have hidden this post"
-msgstr "Has amagat aquesta publicació"
+msgid "You have hidden this Visk"
+msgstr ""
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:131
-msgid "You have hidden this post."
-msgstr "Has amagat aquesta publicació."
+msgid "You have hidden this Visk."
+msgstr ""
 
 #: src/components/BotAccountAlert.tsx:26
 msgid "You have marked this account as automated. You can remove it at any time from your account settings."
@@ -17718,8 +17725,8 @@ msgstr "Ja has apel·lat aquesta etiqueta i el nostre equip de moderació l'est�
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:128
 #: src/lib/moderation/useModerationCauseDescription.ts:106
-msgid "You've chosen to hide a word or tag within this post."
-msgstr "Has triat amagar una paraula o una etiqueta d'aquesta publicació."
+msgid "You've chosen to hide a word or tag within this Visk."
+msgstr ""
 
 #: src/components/contacts/screens/GetContacts.tsx:315
 msgid "You've denied access to your contacts"
@@ -17941,10 +17948,6 @@ msgstr ""
 msgid "Your first like!"
 msgstr "El teu primer m'agrada!"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:498
-msgid "Your followers"
-msgstr "Els teus seguidors"
-
 #: src/view/com/posts/FollowingEmptyState.tsx:42
 msgid "Your following feed is empty! Follow more users to see what's happening."
 msgstr "El teu canal de seguint està buit! Segueix a més usuaris per a saber què està passant."
@@ -18003,27 +18006,6 @@ msgstr "La teva nota:"
 msgid "Your password must be at least 8 characters long."
 msgstr "La contrasenya ha de tenir almenys 8 caràcters."
 
-#: src/screens/ModerationInbox/components/util/noticeLabels.ts:103
-msgid "Your post"
-msgstr "La teva publicació"
-
-#: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:49
-#: src/screens/ModerationInbox/components/util/noticeLabels.ts:84
-msgid "Your post was removed"
-msgstr "S'ha eliminat la teva publicació"
-
-#: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:56
-msgid "Your post was restored"
-msgstr ""
-
-#: src/view/com/composer/Composer.tsx:1295
-msgid "Your post was sent"
-msgstr "La teva publicació s'ha enviat"
-
-#: src/view/com/composer/Composer.tsx:1292
-msgid "Your posts were sent"
-msgstr "Les teves publicacions s'han enviat"
-
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:298
 msgid "Your preferred language"
 msgstr "El teu idioma preferent"
@@ -18038,7 +18020,7 @@ msgid "Your profile picture surrounded by concentric circles of other users' pro
 msgstr "La teva foto de perfil envoltada de cercles concèntrics de les fotos de perfil d'altres usuaris"
 
 #: src/screens/Settings/components/DeactivateAccountDialog.tsx:75
-msgid "Your profile, posts, feeds, and lists will no longer be visible to other Viskoe users. You can reactivate your account at any time by logging in."
+msgid "Your profile, Visks, feeds, and lists will no longer be visible to other Viskoe users. You can reactivate your account at any time by logging in."
 msgstr ""
 
 #: src/screens/Profile/Header/PronounsDialog.tsx:129
@@ -18077,8 +18059,8 @@ msgid "Your selected interests help us serve you content you care about."
 msgstr "Seleccionar els teus interessos ens ajuda a mostrar-te el contingut que t'importa."
 
 #: src/view/com/composer/Composer.tsx:1627
-msgid "Your thread has empty posts that will be skipped. The remaining posts will be published as a thread."
-msgstr "El teu fil té publicacions buides que s'ometran. Les publicacions restants es publicaran com a fil."
+msgid "Your thread has empty Visks that will be skipped. The remaining Visks will be published as a thread."
+msgstr ""
 
 #: src/screens/Login/components/ConfirmHostingProviderDialog.tsx:80
 msgid "Your username and password will be shared with <0>{host}</0>. If you don’t recognize this provider, double-check your username."
@@ -18087,3 +18069,28 @@ msgstr "El vostre nom d'usuari i contrasenya es compartiran amb <0>{host}</0>. S
 #: src/components/verification/VerificationsDialog.tsx:67
 msgid "Your verifications"
 msgstr "Les teves verificacions"
+
+#: src/screens/ModerationInbox/components/util/noticeLabels.ts:103
+msgid "Your Visk"
+msgstr ""
+
+#: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:49
+#: src/screens/ModerationInbox/components/util/noticeLabels.ts:84
+msgid "Your Visk was removed"
+msgstr ""
+
+#: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:56
+msgid "Your Visk was restored"
+msgstr ""
+
+#: src/view/com/composer/Composer.tsx:1295
+msgid "Your Visk was sent"
+msgstr ""
+
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:498
+msgid "Your Viskers"
+msgstr ""
+
+#: src/view/com/composer/Composer.tsx:1292
+msgid "Your Visks were sent"
+msgstr ""

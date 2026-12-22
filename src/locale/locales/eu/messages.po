@@ -125,11 +125,6 @@ msgstr "{0, plural, one {kontu-etiketa #} other {# kontu-etiketa}}"
 msgid "{0, plural, one {# day} other {# days}}"
 msgstr "{0, plural, one {egun #} other {# egun}}"
 
-#. placeholder {0}: knownFollowers.count
-#: src/screens/Atmosphere/components/AppKnownFollowers.tsx:48
-msgid "{0, plural, one {# follower you know} other {# followers you know}}"
-msgstr ""
-
 #. placeholder {0}: profile.followersCount ?? 0
 #: src/screens/Profile/ProfileFollowers.tsx:33
 msgid "{0, plural, one {# follower} other {# followers}}"
@@ -214,6 +209,11 @@ msgstr "{0, plural, one {segundu #} other {# segundu}}"
 #: src/view/shell/Drawer.tsx:624
 msgid "{0, plural, one {# unread item} other {# unread items}}"
 msgstr "{0, plural, one {Elementu bat} other {# elementu}} irakurri gabe"
+
+#. placeholder {0}: knownFollowers.count
+#: src/screens/Atmosphere/components/AppKnownFollowers.tsx:48
+msgid "{0, plural, one {# Visker you know} other {# Viskers you know}}"
+msgstr ""
 
 #. How long it takes to read an article, in minutes. Displayed in a short form, e.g. "5m" for 5 minutes.
 #. How long it takes to read an article, in minutes. Displayed in a short form, e.g. "5m" for 5 minutes.
@@ -845,21 +845,21 @@ msgstr "{name}-k eta {secondName}-k jarraitzen dizute"
 msgid "{name} and {secondName} liked your custom feed"
 msgstr "{name}-k eta {secondName}-k zure neurrira egindako feeda gogoko dute"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:86
-msgid "{name} and {secondName} liked your post"
-msgstr "{name}-k eta {secondName}-k zure posta gogoko dute"
-
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:187
 msgid "{name} and {secondName} liked your repost"
 msgstr "{name}-k eta {secondName}-k zure berposta gogoko dute"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:136
-msgid "{name} and {secondName} reposted your post"
-msgstr "{name}-k eta {secondName}-k zure posta berpostatu dute"
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:86
+msgid "{name} and {secondName} liked your Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:238
 msgid "{name} and {secondName} reposted your repost"
 msgstr "{name}-k eta {secondName}-k zure berposta berpostatu dute"
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:136
+msgid "{name} and {secondName} reposted your Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:196
 msgid "{name} followed you back"
@@ -881,13 +881,13 @@ msgstr "{name}-k zure {count} {count, plural, one {berpost gogoko du} other {ber
 msgid "{name} liked your custom feed"
 msgstr "{name}-k zure feed pertsonalizatua gogoko du"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:92
-msgid "{name} liked your post"
-msgstr "{name}-k zure posta gogoko du"
-
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:193
 msgid "{name} liked your repost"
 msgstr "{name}-k zure berposta gogoko du"
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:92
+msgid "{name} liked your Visk"
+msgstr ""
 
 #. placeholder {0}: reaction.value
 #: src/components/dms/getReactionInfo.ts:70
@@ -906,13 +906,13 @@ msgstr "{name}-k zure {count} {count, plural, one {post berpostatu du} other {po
 msgid "{name} reposted {count} of your {count, plural, one {repost} other {reposts}}"
 msgstr "{name}-k zure {count} {count, plural, one {berpost berpostatu du} other {berpost berpostatu ditu}}"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:142
-msgid "{name} reposted your post"
-msgstr "{name}-k zure posta berpostatu du"
-
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:244
 msgid "{name} reposted your repost"
 msgstr "{name}-k zure berposta berpostatu du"
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:142
+msgid "{name} reposted your Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:233
 msgid "{name} verified you"
@@ -1069,21 +1069,21 @@ msgstr "<0/>-k eta <1/>-k jarraitzen dizute"
 msgid "<0/> and <1/> liked your custom feed"
 msgstr "<0/>-k eta <1/>-k zure neurrira egindako feeda gogoko dute"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:96
-msgid "<0/> and <1/> liked your post"
-msgstr "<0/>-k eta <1/>-k zure posta gogoko dute"
-
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:197
 msgid "<0/> and <1/> liked your repost"
 msgstr "<0/>-k eta <1/>-k zure berposta gogoko dute"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:146
-msgid "<0/> and <1/> reposted your post"
-msgstr "<0/>-k eta <1/>-k zure posta berpostatu dute"
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:96
+msgid "<0/> and <1/> liked your Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:248
 msgid "<0/> and <1/> reposted your repost"
 msgstr "<0/>-k eta <1/>-k zure berposta berpostatu dute"
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:146
+msgid "<0/> and <1/> reposted your Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:157
 msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> followed you"
@@ -1093,21 +1093,21 @@ msgstr "<0/>-k eta <1>{others, plural, one {beste #} other {beste #}}-k</1> jarr
 msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> liked your custom feed"
 msgstr "<0/>-k eta <1>{others, plural, one {beste #} other {beste #}}-k</1> gogoko dute zure feed pertsonalizatua"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:101
-msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> liked your post"
-msgstr "<0/>-k eta <1>{others, plural, one {beste #} other {beste #}}-k</1> gogoko dute zure posta"
-
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:202
 msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> liked your repost"
 msgstr "<0/>-k eta <1>{others, plural, one {beste #} other {beste #}}-k</1> gogoko dute zure berposta"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:151
-msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> reposted your post"
-msgstr "<0/>-k eta <1>{others, plural, one {beste #} other {beste #}}-k</1> zure posta berpostatu dute"
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:101
+msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> liked your Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:253
 msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> reposted your repost"
 msgstr "<0/>-k eta <1>{others, plural, one {beste #} other {beste #}}-k</1> zure berposta berpostatu dute"
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:151
+msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> reposted your Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:79
 msgid "<0/> followed you"
@@ -1318,8 +1318,8 @@ msgstr "Etiketa bat gehitu zaio zure edukiari"
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:70
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:89
-msgid "A label was added to your post"
-msgstr "Etiketa bat gehitu zaio zure postari"
+msgid "A label was added to your Visk"
+msgstr ""
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:112
 msgid "A label was removed from your account"
@@ -1330,8 +1330,8 @@ msgid "A label was removed from your content"
 msgstr ""
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:114
-msgid "A label was removed from your post"
-msgstr "Etiketa bat kendu zaio zure postari"
+msgid "A label was removed from your Visk"
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:422
 msgid "A little more content than the first card."
@@ -1347,8 +1347,8 @@ msgid "A moderator reviewed your appeal and reversed the original decision."
 msgstr "Moderatzaile batek zure helegitea berrikusi du eta hasierako erabakia atzera bota du."
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:45
-msgid "A moderator reviewed your appeal and reversed the original decision. Your post has been restored and is visible again."
-msgstr "Moderatzaile batek zure helegitea berrikusi du eta jatorrizko erabakia atzera bota du. Zure posta berrezarri da eta berriro ikusgai dago."
+msgid "A moderator reviewed your appeal and reversed the original decision. Your Visk has been restored and is visible again."
+msgstr ""
 
 #: src/components/contacts/screens/PhoneInput.tsx:103
 msgid "A network error occurred. Please check your internet connection"
@@ -1679,17 +1679,17 @@ msgstr "Gehitu aukerazko testua (hautazkoa)"
 msgid "Add another account"
 msgstr "Gehitu beste kontu bat"
 
-#: src/view/com/composer/Composer.tsx:1681
-msgid "Add another post"
-msgstr "Gehitu beste post bat"
-
-#: src/view/com/composer/Composer.tsx:2354
-msgid "Add another post to thread"
-msgstr "Gehitu beste post bat harira"
-
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:439
 msgid "Add another search filter"
 msgstr "Gehitu beste bilaketa-iragazki bat"
+
+#: src/view/com/composer/Composer.tsx:1681
+msgid "Add another Visk"
+msgstr ""
+
+#: src/view/com/composer/Composer.tsx:2354
+msgid "Add another Visk to thread"
+msgstr ""
 
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:102
 msgid "Add app password"
@@ -1814,8 +1814,8 @@ msgstr "Gehitu zerrendetara"
 #: src/components/PostControls/BookmarkButton.tsx:48
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:162
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:89
-msgid "Add to saved posts"
-msgstr "Gehitu gordetako postetara"
+msgid "Add to saved Visks"
+msgstr ""
 
 #: src/components/dialogs/StarterPackDialog.tsx:178
 #: src/view/com/profile/ProfileMenu.tsx:383
@@ -1846,8 +1846,8 @@ msgid "Added to list"
 msgstr "Zerrendara gehitua"
 
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:151
-msgid "Added to saved posts"
-msgstr "Gordetako postetara gehituta"
+msgid "Added to saved Visks"
+msgstr ""
 
 #: src/components/dialogs/StarterPackDialog.tsx:268
 msgid "Added to Starter Pack"
@@ -2007,8 +2007,8 @@ msgstr "Kokapenerako sarbidea baimendu"
 
 #: src/screens/Settings/ActivityPrivacySettings.tsx:53
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:94
-msgid "Allow others to be notified of your posts"
-msgstr "Utzi besteei zure posten berri izaten"
+msgid "Allow others to be notified of your Visks"
+msgstr ""
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:506
 msgid "Allow people you follow to reply"
@@ -2019,8 +2019,8 @@ msgid "Allow people you mention to reply"
 msgstr "Utzi aipatzen dituzun pertsonei erantzuten"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:638
-msgid "Allow quote posts"
-msgstr "Baimendu post aipamenak"
+msgid "Allow quote Visks"
+msgstr ""
 
 #. placeholder {0}: list.name
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:600
@@ -2028,8 +2028,8 @@ msgid "Allow users in {0} to reply"
 msgstr "Utzi {0}-ko erabiltzaileei erantzuten"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:492
-msgid "Allow your followers to reply"
-msgstr "Utzi zure jarraitzaileei erantzuten"
+msgid "Allow your Viskers to reply"
+msgstr ""
 
 #: src/screens/Settings/AppPasswords.tsx:202
 msgid "Allows access to direct messages"
@@ -2175,7 +2175,7 @@ msgid "An illustration depicting user avatars flowing from a contact book into t
 msgstr ""
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:45
-msgid "An illustration of several Viskoe posts alongside repost, like, and comment icons"
+msgid "An illustration of several Viskoe Visks alongside repost, like, and comment icons"
 msgstr ""
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:111
@@ -2446,8 +2446,8 @@ msgstr "{0}-tik artxibatuta"
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:626
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:664
-msgid "Archived post"
-msgstr "Gordetako posta"
+msgid "Archived Visk"
+msgstr ""
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:329
 msgid "Are you really, really sure?"
@@ -2459,17 +2459,17 @@ msgstr "Benetan, benetan ziur al zaude?"
 msgid "Are you searching for posts in {0} or {1}?"
 msgstr "{0} edo {1} postak bilatzen ari zara?"
 
-#. placeholder {0}: link(languages[0])
-#: src/screens/Search/components/DetectedLanguagesAdmonition.tsx:95
-msgid "Are you searching for posts in {0}?"
-msgstr "{0} postak bilatzen ari zara?"
-
 #. List formatting: {0}, {1}, or {2}
 #. placeholder {0}: head.map(lang => ( <Trans key={lang.code} comment="List formatting: {0}, {1}, {2}"> {link(lang)},{' '} </Trans> ))
 #. placeholder {1}: link(last)
 #: src/screens/Search/components/DetectedLanguagesAdmonition.tsx:110
 msgid "Are you searching for posts in {0}or {1}?"
 msgstr "{0}edo {1} postak bilatzen ari zara?"
+
+#. placeholder {0}: link(languages[0])
+#: src/screens/Search/components/DetectedLanguagesAdmonition.tsx:95
+msgid "Are you searching for Visks in {0}?"
+msgstr ""
 
 #. placeholder {0}: appPassword.name
 #: src/screens/Settings/AppPasswords.tsx:211
@@ -2512,8 +2512,8 @@ msgid "Are you sure you want to rescind your request to join {0}?"
 msgstr "Ziur zaude {0}-n sartzeko eskaera bertan behera utzi nahi duzula?"
 
 #: src/view/com/composer/Composer.tsx:1819
-msgid "Are you sure you'd like to discard this post?"
-msgstr "Ziur zaude post hau baztertu nahi duzula?"
+msgid "Are you sure you'd like to discard this Visk?"
+msgstr ""
 
 #: src/components/dialogs/MutedWords.tsx:454
 msgid "Are you sure?"
@@ -2554,8 +2554,8 @@ msgstr "Eskatu aplikazioei eta guneei nire kontua ez erakusteko saioa hasi ez du
 
 #: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:32
 #: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:35
-msgid "Ask apps to hide my posts from algorithmic recommendations"
-msgstr "Eskatu aplikazioei nire postak gomendio algoritmikoetatik ezkutatzeko"
+msgid "Ask apps to hide my Visks from algorithmic recommendations"
+msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:621
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:623
@@ -2695,16 +2695,16 @@ msgstr "Zure sarearen arabera, <0>{region}</0>n zaudela uste dugu. Baliteke esti
 msgid "Before creating a list, you must first verify your email."
 msgstr "Zerrenda bat sortu aurretik, zure posta elektronikoa egiaztatu behar duzu."
 
-#: src/lib/hooks/useOpenComposer.tsx:14
-msgid "Before creating a post or replying, you must first verify your email."
-msgstr "Post bat sortu edo erantzun aurretik, zure posta elektronikoa egiaztatu behar duzu."
-
 #: src/components/dialogs/StarterPackDialog.tsx:67
 #: src/components/StarterPack/ProfileStarterPacks.tsx:263
 #: src/components/StarterPack/ProfileStarterPacks.tsx:273
 #: src/view/screens/Profile.tsx:403
 msgid "Before creating a Starter Pack, you must first verify your email."
 msgstr "Abio Multzo bat sortu aurretik, zure posta elektronikoa egiaztatu behar duzu."
+
+#: src/lib/hooks/useOpenComposer.tsx:14
+msgid "Before creating a Visk or replying, you must first verify your email."
+msgstr ""
 
 #: src/screens/Messages/components/RequestButtons.tsx:260
 msgid "Before you can accept this chat request, you must first verify your email."
@@ -2989,14 +2989,6 @@ msgstr "Nabigatu proposamen gehiagotatik Arakatu orrian"
 msgid "Browse other feeds"
 msgstr "Nabigatu beste feedetatik"
 
-#: src/components/TrendingTopics.tsx:152
-msgid "Browse posts about {displayName}"
-msgstr "Nabigatu {displayName}-ri buruzko postak"
-
-#: src/components/TrendingTopics.tsx:160
-msgid "Browse posts tagged with {displayName}"
-msgstr "Nabigatu {displayName}-rekin etiketatutako postak"
-
 #: src/components/TrendingTopics.tsx:169
 msgid "Browse Starter Pack {displayName}"
 msgstr "Nabigatu {displayName} Abio Multzotik"
@@ -3010,6 +3002,14 @@ msgstr "Nabigatu {0} gaia"
 #: src/components/TrendingTopics.tsx:206
 msgid "Browse topic {displayName}"
 msgstr "Nabigatu {displayName} gaia"
+
+#: src/components/TrendingTopics.tsx:152
+msgid "Browse Visks about {displayName}"
+msgstr ""
+
+#: src/components/TrendingTopics.tsx:160
+msgid "Browse Visks tagged with {displayName}"
+msgstr ""
 
 #: src/view/com/auth/SplashScreen.web.tsx:160
 msgid "Business"
@@ -3160,8 +3160,8 @@ msgid "Cancel appeal"
 msgstr "Utzi helegitea"
 
 #: src/components/PostControls/RepostButton.tsx:206
-msgid "Cancel quote post"
-msgstr "Utzi postaren aipamena"
+msgid "Cancel quote Visk"
+msgstr ""
 
 #: src/screens/Deactivated.tsx:148
 msgid "Cancel reactivation and sign out"
@@ -3512,14 +3512,14 @@ msgstr "Aukeratu hizkuntzak"
 msgid "Choose People"
 msgstr "Aukeratu Jendea"
 
-#: src/view/com/composer/select-language/PostLanguageSelect.tsx:75
-#: src/view/com/composer/select-language/PostLanguageSelect.tsx:135
-msgid "Choose post languages"
-msgstr "Aukeratu posten hizkuntzak"
-
 #: src/screens/Onboarding/StepProfile/AvatarCreatorItems.tsx:106
 msgid "Choose this color as your avatar"
 msgstr "Aukeratu kolore hau zure abatar gisa"
+
+#: src/view/com/composer/select-language/PostLanguageSelect.tsx:75
+#: src/view/com/composer/select-language/PostLanguageSelect.tsx:135
+msgid "Choose Visk languages"
+msgstr ""
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:241
 msgid "Choose who can join this group chat and how."
@@ -3783,8 +3783,8 @@ msgid "Closes password update alert"
 msgstr "Pasahitzak eguneratzeko alerta ixten du"
 
 #: src/view/com/composer/Composer.tsx:1906
-msgid "Closes post composer and discards post draft"
-msgstr "Post-konpositorea ixten du eta post-zirriborroa baztertzen du"
+msgid "Closes Visk composer and discards Visk draft"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:286
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:493
@@ -3826,7 +3826,7 @@ msgstr "Komunikazioa bidali da"
 msgid "Community Guidelines"
 msgstr "Komunitate-gidalerroak"
 
-#: src/screens/Onboarding/StepFinished/index.tsx:335
+#: src/screens/Onboarding/StepFinished/index.tsx:336
 msgid "Complete onboarding and start using your account"
 msgstr "Osatu sartzea eta hasi zure kontua erabiltzen"
 
@@ -3837,17 +3837,17 @@ msgstr "Osatu erronka"
 #: src/lib/hotkeys/index.tsx:66
 #: src/view/com/feeds/ComposerPrompt.tsx:161
 #: src/view/shell/desktop/LeftNav.tsx:653
-msgid "Compose new post"
-msgstr "Idatzi post berria"
-
-#. placeholder {0}: MAX_GRAPHEME_LENGTH || 0
-#: src/view/com/composer/Composer.tsx:1781
-msgid "Compose posts up to {0, plural, other {# characters}} in length"
-msgstr "Idatzi {0, plural, other {# karaktere}} gehienezko postak"
+msgid "Compose new Visk"
+msgstr ""
 
 #: src/screens/PostThread/components/ThreadComposePrompt.tsx:66
 msgid "Compose reply"
 msgstr "Idatzi erantzuna"
+
+#. placeholder {0}: MAX_GRAPHEME_LENGTH || 0
+#: src/view/com/composer/Composer.tsx:1781
+msgid "Compose Visks up to {0, plural, other {# characters}} in length"
+msgstr ""
 
 #: src/view/com/composer/Composer.tsx:2743
 msgid "Compressing GIF..."
@@ -4184,14 +4184,6 @@ msgstr "Kopiatu Esteka"
 msgid "Copy link to list"
 msgstr "Kopiatu esteka zerrendara"
 
-#: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:159
-#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:188
-#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:191
-#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:134
-#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:137
-msgid "Copy link to post"
-msgstr "Kopiatu esteka postera"
-
 #: src/view/com/profile/ProfileMenu.tsx:317
 #: src/view/com/profile/ProfileMenu.tsx:330
 msgid "Copy link to profile"
@@ -4201,6 +4193,14 @@ msgstr "Kopiatu esteka profilera"
 msgid "Copy link to Starter Pack"
 msgstr "Kopiatu Abio Multzoaren esteka"
 
+#: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:159
+#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:188
+#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:191
+#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:134
+#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:137
+msgid "Copy link to Visk"
+msgstr ""
+
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:179
 msgid "Copy livestream AT URI"
 msgstr ""
@@ -4209,16 +4209,6 @@ msgstr ""
 #: src/components/dms/MessageContextMenu.tsx:201
 msgid "Copy message text"
 msgstr "Kopiatu mezuaren testua"
-
-#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:206
-#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:209
-msgid "Copy post at:// URI"
-msgstr "Kopiatu posta at:// URI"
-
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:576
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:578
-msgid "Copy post text"
-msgstr "Kopiatu postaren testua"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:175
 msgid "Copy publication AT URI"
@@ -4231,6 +4221,16 @@ msgstr "Kopiatu QR kodea"
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:457
 msgid "Copy TXT record value"
 msgstr "Kopiatu TXT erregistroaren balioa"
+
+#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:206
+#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:209
+msgid "Copy Visk at:// URI"
+msgstr ""
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:576
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:578
+msgid "Copy Visk text"
+msgstr ""
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:41
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:108
@@ -4260,8 +4260,8 @@ msgid "Could not download – please try again"
 msgstr "Ezin izan da deskargatu – mesedez, saiatu berriro"
 
 #: src/screens/Messages/components/MessageInputEmbed.tsx:212
-msgid "Could not fetch post"
-msgstr "Ezin izan da posta eskuratu"
+msgid "Could not fetch Visk"
+msgstr ""
 
 #: src/view/com/feeds/MissingFeed.tsx:183
 msgid "Could not find profile"
@@ -4367,11 +4367,11 @@ msgstr "Ezin izan dira kontu gehiago kargatu, mesedez, saiatu berriro"
 
 #: src/features/followingV2/home/GapRow.tsx:58
 #: src/features/followingV2/home/GapRow.tsx:83
-msgid "Couldn’t load more posts. Try again"
-msgstr "Ezin izan dira post gehiago kargatu. Saiatu berriro"
+msgid "Couldn’t load more Visks. Try again"
+msgstr ""
 
 #: src/view/com/composer/Composer.tsx:400
-msgid "Couldn’t load the post to quote"
+msgid "Couldn’t load the Visk to quote"
 msgstr ""
 
 #: src/components/ShareDialog/ShareRow.tsx:127
@@ -4496,10 +4496,6 @@ msgstr "Sortu kontu berria"
 msgid "Create or modify an invite link for this group chat"
 msgstr "Sortu edo aldatu gonbidapen-esteka bat txat talde honetarako"
 
-#: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:251
-msgid "Create post"
-msgstr ""
-
 #. Accessibility label for button to create a moderation report for the selected option
 #. placeholder {0}: option.title
 #: src/components/moderation/ReportDialog/index.tsx:846
@@ -4515,6 +4511,10 @@ msgstr "Sortu Abio Multzoa"
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:376
 msgid "Create user list"
 msgstr "Sortu erabiltzaile-zerrenda"
+
+#: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:251
+msgid "Create Visk"
+msgstr ""
 
 #. placeholder {0}: formatDateTime(i18n, appPassword.createdAt, { year: 'numeric', month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', })
 #. placeholder {0}: formatDateTime(i18n, createdAt, { dateStyle: 'long', timeStyle: 'short', })
@@ -4560,7 +4560,7 @@ msgid "Current status:"
 msgstr ""
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:152
-msgid "Current version of post"
+msgid "Current version of Visk"
 msgstr ""
 
 #: src/components/dialogs/ServerInput.tsx:152
@@ -4709,12 +4709,6 @@ msgstr "Ezabatu mezua niretzat"
 msgid "Delete my account"
 msgstr "Ezabatu nire kontua"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:810
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:812
-#: src/view/com/composer/Composer.tsx:1793
-msgid "Delete post"
-msgstr "Ezabatu posta"
-
 #: src/screens/StarterPack/StarterPackScreen.tsx:626
 #: src/screens/StarterPack/StarterPackScreen.tsx:868
 msgid "Delete Starter Pack"
@@ -4729,8 +4723,14 @@ msgid "Delete this list?"
 msgstr "Zerrenda hau ezabatu nahi duzu?"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:823
-msgid "Delete this post?"
-msgstr "Post hau ezabatu nahi duzu?"
+msgid "Delete this Visk?"
+msgstr ""
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:810
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:812
+#: src/view/com/composer/Composer.tsx:1793
+msgid "Delete Visk"
+msgstr ""
 
 #: src/components/Post/Embed/index.tsx:259
 msgid "Deleted"
@@ -4785,8 +4785,8 @@ msgid "Detach quote"
 msgstr "Kendu aipamena"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:860
-msgid "Detach quote post?"
-msgstr "Postaren aipamena kendu?"
+msgid "Detach quote Visk?"
+msgstr ""
 
 #: src/screens/Atmosphere/components/appCategories.ts:15
 msgid "Dev"
@@ -4812,8 +4812,8 @@ msgid "Device failed to translate :("
 msgstr "Gailuak huts egin du itzulpenean :("
 
 #: src/components/WhoCanReply.tsx:244
-msgid "Dialog: adjust who can interact with this post"
-msgstr "Elkarrizketa: egokitu mezu honekin nork elkarreragin dezakeen"
+msgid "Dialog: adjust who can interact with this Visk"
+msgstr ""
 
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:233
 msgid "Dialog: Set search filters"
@@ -4864,8 +4864,8 @@ msgid "Disable link"
 msgstr "Desgaitu esteka"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:630
-msgid "Disable quote posts of this post"
-msgstr "Desgaitu post honen aipamen postak"
+msgid "Disable quote Visks of this Visk"
+msgstr ""
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:467
 msgid "Disable replies entirely"
@@ -4905,8 +4905,8 @@ msgstr "Zirriborroa baztertu?"
 
 #: src/view/com/composer/Composer.tsx:1586
 #: src/view/com/composer/Composer.tsx:1818
-msgid "Discard post?"
-msgstr "Posta baztertu?"
+msgid "Discard Visk?"
+msgstr ""
 
 #: src/screens/Profile/components/GermButton.tsx:302
 #: src/screens/Profile/components/GermButton.tsx:309
@@ -5289,11 +5289,6 @@ msgstr "Editatu {0}-ren jakinarazpenak"
 msgid "Edit People"
 msgstr "Editatu Jendea"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:113
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:262
-msgid "Edit post interaction settings"
-msgstr "Editatu posten interakzio-ezarpenak"
-
 #: src/screens/Profile/Header/EditProfileDialog.tsx:372
 #: src/screens/Profile/Header/EditProfileDialog.tsx:379
 #: src/screens/Profile/Header/ProfileHeaderLabeler.tsx:323
@@ -5327,6 +5322,11 @@ msgstr "Editatu txat taldearen izena"
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:373
 msgid "Edit user list"
 msgstr "Editatu erabiltzaile zerrenda"
+
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:113
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:262
+msgid "Edit Visk interaction settings"
+msgstr ""
 
 #: src/components/WhoCanReply.tsx:119
 msgid "Edit who can reply"
@@ -5388,16 +5388,16 @@ msgstr "Posta elektronikoa Egiaztatuta"
 msgid "Embed HTML code"
 msgstr "Txertatu HTML kodea"
 
+#: src/components/dialogs/Embed.tsx:114
+msgid "Embed this Visk in your website. Simply copy the following snippet and paste it into the HTML code of your website."
+msgstr ""
+
 #: src/components/dialogs/Embed.tsx:106
 #: src/components/dialogs/Embed.tsx:110
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:169
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:174
-msgid "Embed post"
-msgstr "Txertatu posta"
-
-#: src/components/dialogs/Embed.tsx:114
-msgid "Embed this post in your website. Simply copy the following snippet and paste it into the HTML code of your website."
-msgstr "Txertatu post hau zure webgunean. Kopiatu hurrengo kode zatia eta itsatsi zure webguneko HTML kodean."
+msgid "Embed Visk"
+msgstr ""
 
 #: src/components/Post/Embed/VideoEmbed/VideoEmbedInner/VideoEmbedInnerWeb.tsx:81
 msgid "Embedded video player"
@@ -5459,8 +5459,8 @@ msgid "Enable push notifications"
 msgstr "Gaitu push jakinarazpenak"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:631
-msgid "Enable quote posts of this post"
-msgstr "Gaitu post honen aipamen postak"
+msgid "Enable quote Visks of this Visk"
+msgstr ""
 
 #: src/components/dialogs/EmbedConsent.tsx:90
 msgid "Enable this source only"
@@ -5587,13 +5587,13 @@ msgstr "Errorea"
 msgid "Error getting the latest data."
 msgstr "Errorea azken datuak lortzean."
 
-#: src/screens/PostThread/components/ThreadError.tsx:27
-msgid "Error loading post"
-msgstr "Errorea posta kargatzean"
-
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:154
 msgid "Error loading preference"
 msgstr "Errorea hobespena kargatzean"
+
+#: src/screens/PostThread/components/ThreadError.tsx:27
+msgid "Error loading Visk"
+msgstr ""
 
 #: src/view/com/feeds/MissingFeed.tsx:201
 msgid "Error message"
@@ -5621,8 +5621,8 @@ msgid "Everybody can reply"
 msgstr "Denek erantzun dezakete"
 
 #: src/components/WhoCanReply.tsx:301
-msgid "Everybody can reply to this post."
-msgstr "Denek erantzun dezakete post honi."
+msgid "Everybody can reply to this Visk."
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/components/PreferenceControls.tsx:170
 #: src/screens/Settings/NotificationSettings/components/PreferenceControls.tsx:173
@@ -5681,20 +5681,20 @@ msgid "Expand list of users"
 msgstr "Zabaldu erabiltzaileen zerrenda"
 
 #: src/view/com/composer/ComposerReplyTo.tsx:101
-msgid "Expand or collapse the full post you are replying to"
-msgstr "Zabaldu edo tolestu erantzuten ari zaren post osoa"
+msgid "Expand or collapse the full Visk you are replying to"
+msgstr ""
 
 #: src/components/Post/ShowMoreTextButton.tsx:40
-msgid "Expand post text"
-msgstr "Zabaldu postaren testua"
+msgid "Expand Visk text"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:304
 msgid "Expands list of users"
 msgstr "Erabiltzaileen zerrenda zabaltzen du"
 
 #: src/screens/VideoFeed/index.tsx:1178
-msgid "Expands or collapses post text"
-msgstr "Postaren testua zabaldu edo tolesten du"
+msgid "Expands or collapses Visk text"
+msgstr ""
 
 #: src/lib/api/index.ts:504
 msgid "Expected uri to resolve to a record"
@@ -5852,13 +5852,13 @@ msgstr "Ezin izan da txata ezabatu"
 msgid "Failed to delete message"
 msgstr "Ezin izan da mezua ezabatu"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:223
-msgid "Failed to delete post, please try again"
-msgstr "Ezin izan da posta ezabatu. Mesedez, saiatu berriro"
-
 #: src/screens/StarterPack/StarterPackScreen.tsx:837
 msgid "Failed to delete Starter Pack"
 msgstr "Ezin izan da Abio Multzoa ezabatu"
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:223
+msgid "Failed to delete Visk, please try again"
+msgstr ""
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:130
 msgid "Failed to disable invite link"
@@ -5983,8 +5983,8 @@ msgid "Failed to mute group chat"
 msgstr "Ezin izan da txat taldea mututu"
 
 #: src/state/queries/pinned-post.ts:107
-msgid "Failed to pin post"
-msgstr "Ezin izan da posta ainguratu"
+msgid "Failed to pin Visk"
+msgstr ""
 
 #. placeholder {0}: e?.message
 #: src/screens/Profile/components/GermButton.tsx:203
@@ -6313,7 +6313,7 @@ msgctxt "search"
 msgid "Filters"
 msgstr "Iragazkiak"
 
-#: src/screens/Onboarding/StepFinished/index.tsx:341
+#: src/screens/Onboarding/StepFinished/index.tsx:342
 msgid "Finalizing"
 msgstr "Amaitzen"
 
@@ -6322,8 +6322,8 @@ msgid "Finally!"
 msgstr "Azkenean!"
 
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:156
-msgid "Finally! Keep track of posts that matter to you. Save them to revisit anytime."
-msgstr "Azkenean! Jarrai itzazu zuretzako garrantzitsuak diren postak. Gorde itzazu edozein unetan berriro ikusteko."
+msgid "Finally! Keep track of Visks that matter to you. Save them to revisit anytime."
+msgstr ""
 
 #: src/lib/interests.ts:60
 msgid "Finance"
@@ -6372,13 +6372,13 @@ msgstr "Aurkitu jarraitzeko jendea"
 msgid "Find people you know"
 msgstr "Aurkitu ezagutzen duzun jendea"
 
-#: src/screens/Search/Shell.tsx:790
-msgid "Find posts, users, and feeds on Viskoe"
-msgstr ""
-
 #: src/screens/Notifications/components/PageList.tsx:588
 msgid "Find some friends to start getting notifications!"
 msgstr "Aurkitu lagun batzuk jakinarazpenak jasotzen hasteko!"
+
+#: src/screens/Search/Shell.tsx:790
+msgid "Find Visks, users, and feeds on Viskoe"
+msgstr ""
 
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:98
 msgid "Find your friends"
@@ -6540,20 +6540,6 @@ msgstr "Jarraitua <0>{0}</0>-gatik, <1>{1}</1>-gatik eta {2, plural, one {#-gati
 msgctxt "Notifications section header"
 msgid "Followed you"
 msgstr "Jarraitu zaitu"
-
-#: src/components/intents/GroupChatJoinDialog.tsx:360
-msgid "Followers can join"
-msgstr "Jarraitzaileak sar daitezke"
-
-#. placeholder {0}: route.params.name
-#: src/Navigation.tsx:298
-msgid "Followers of @{0} that you know"
-msgstr "Ezagutzen dituzun @{0}-ren jarraitzaileak"
-
-#: src/screens/Profile/KnownFollowers.tsx:98
-#: src/screens/Profile/KnownFollowers.tsx:115
-msgid "Followers you know"
-msgstr "Ezagutzen dituzun jarraitzaileak"
 
 #. User is following this account, click to unfollow
 #. User is following this account, click to unfollow
@@ -6782,33 +6768,33 @@ msgstr "Jaso jakinarazpena Abio Multzora sartzean, egiaztatzean eta bestelako ja
 msgid "Get notifications when people follow you."
 msgstr "Jaso jakinarazpenak jendeak jarraitzen zaituenean."
 
-#: src/screens/Settings/NotificationSettings/index.tsx:319
-msgid "Get notifications when people like your posts."
-msgstr "Jaso jakinarazpenak jendeari zure postak gustatzen zaizkionean."
-
 #: src/screens/Settings/NotificationSettings/index.tsx:369
 msgid "Get notifications when people like your reposts."
 msgstr "Jaso jakinarazpenak jendeari zure berpostak gustatzen zaizkionean."
+
+#: src/screens/Settings/NotificationSettings/index.tsx:319
+msgid "Get notifications when people like your Visks."
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/index.tsx:343
 msgid "Get notifications when people mention you."
 msgstr "Jaso jakinarazpenak jendea aipatzen zaituenean."
 
 #: src/screens/Settings/NotificationSettings/index.tsx:351
-msgid "Get notifications when people quote your posts."
-msgstr "Jaso jakinarazpenak jendeak zure postak aipatzen dituenean."
+msgid "Get notifications when people quote your Visks."
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/index.tsx:335
-msgid "Get notifications when people reply to your posts."
-msgstr "Jaso jakinarazpenak jendeak zure postak erantzuten dituenean."
-
-#: src/screens/Settings/NotificationSettings/index.tsx:360
-msgid "Get notifications when people repost your posts."
-msgstr "Jaso jakinarazpenak jendeak zure postak berpostatzen dituenean."
+msgid "Get notifications when people reply to your Visks."
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/index.tsx:378
 msgid "Get notifications when people repost your reposts."
 msgstr "Jaso jakinarazpenak jendeak zure berpostak berpostatzen dituenean."
+
+#: src/screens/Settings/NotificationSettings/index.tsx:360
+msgid "Get notifications when people repost your Visks."
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/components/ChatNotificationDialogs.tsx:33
 msgid "Get notifications when people send you message requests."
@@ -6825,12 +6811,12 @@ msgstr "Jaso jakinarazpenak zure aurka egindako ekintzei buruz."
 
 #: src/components/activity-notifications/SubscribeProfileButton.tsx:89
 #: src/components/activity-notifications/SubscribeProfileButton.tsx:90
-msgid "Get notified about new posts"
-msgstr "Jaso jakinarazpenak post berriei buruz"
+msgid "Get notified about new Visks"
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:106
-msgid "Get notified about posts and replies from accounts you choose."
-msgstr "Jaso jakinarazpenak aukeratzen dituzun kontuetako post eta erantzunen inguruan."
+msgid "Get notified about Visks and replies from accounts you choose."
+msgstr ""
 
 #: src/screens/ModerationInbox/Settings.tsx:63
 msgctxt "moderation-inbox-setting"
@@ -6838,16 +6824,16 @@ msgid "Get notified about your report outcomes."
 msgstr "Jaso jakinarazpenak zure salaketen emaitzei buruz."
 
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:223
-msgid "Get notified of new posts from {name}"
-msgstr "Jaso {name}-ren post berrien jakinarazpenak"
+msgid "Get notified of new Visks from {name}"
+msgstr ""
 
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:230
 msgid "Get notified of this account’s activity"
 msgstr "Jaso kontu honen jardueraren jakinarazpenak"
 
 #: src/components/activity-notifications/SubscribeProfileButton.tsx:84
-msgid "Get notified when {name} posts"
-msgstr "Jaso jakinarazpena {name}-k posteatzen duenean"
+msgid "Get notified when {name} Visks"
+msgstr ""
 
 #: src/screens/ModerationInbox/Settings.tsx:93
 msgctxt "moderation-inbox-setting"
@@ -6855,8 +6841,8 @@ msgid "Get notified when a label is added to your account and posts."
 msgstr "Jaso jakinarazpena zure kontuari eta postei etiketa bat gehitzen zaienean."
 
 #: src/components/dialogs/nuxs/ActivitySubscriptions.tsx:139
-msgid "Get notified when someone posts"
-msgstr "Jaso jakinarazpena norbaitek posteatzen duenean"
+msgid "Get notified when someone Visks"
+msgstr ""
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:71
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:81
@@ -6896,8 +6882,8 @@ msgstr "Indarkeriaren gorazarrea"
 #: src/screens/VideoFeed/index.tsx:1356
 #: src/screens/VideoFeed/index.tsx:1360
 #: src/view/com/auth/LoggedOut.tsx:127
-#: src/view/com/profile/ProfileFollowers.tsx:225
-#: src/view/com/profile/ProfileFollowers.tsx:226
+#: src/view/com/profile/ProfileFollowers.tsx:223
+#: src/view/com/profile/ProfileFollowers.tsx:224
 #: src/view/screens/NotFound.tsx:52
 #: src/view/screens/NotFound.tsx:53
 #: src/view/screens/NotFound.tsx:58
@@ -7266,11 +7252,6 @@ msgstr "Ezkutatu zerrendak"
 msgid "Hide password"
 msgstr "Ezkutatu pasahitza"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:674
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:677
-msgid "Hide post for me"
-msgstr "Ezkutatu posta niretzat"
-
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:688
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:698
 msgid "Hide reply for everyone"
@@ -7291,13 +7272,13 @@ msgid "Hide this card"
 msgstr "Ezkutatu txartel hau"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:831
-msgid "Hide this post?"
-msgstr "Ezkutatu post hau?"
-
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:831
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:867
 msgid "Hide this reply?"
 msgstr "Ezkutatu erantzun hau?"
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:831
+msgid "Hide this Visk?"
+msgstr ""
 
 #: src/components/Post/Translated/index.tsx:213
 #: src/components/Post/Translated/index.tsx:347
@@ -7318,6 +7299,11 @@ msgstr "Joera-bideoak ezkutatu?"
 #: src/screens/Moderation/VerificationSettings.tsx:97
 msgid "Hide verification badges"
 msgstr "Ezkutatu egiaztapen-bereizgarriak"
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:674
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:677
+msgid "Hide Visk for me"
+msgstr ""
 
 #: src/components/moderation/ContentHider.tsx:159
 #: src/components/moderation/PostHider.tsx:91
@@ -7401,8 +7387,8 @@ msgid "Hosting provider: {0}"
 msgstr "Ostatze hornitzailea: {0}"
 
 #: src/screens/Login/LoginForm.tsx:595
-msgid "Hosting provider: Bluesky"
-msgstr "Ostatze hornitzailea: Bluesky"
+msgid "Hosting provider: Viskoe"
+msgstr ""
 
 #: src/components/contacts/components/InviteInfo.tsx:54
 msgid "How it works:"
@@ -7477,8 +7463,8 @@ msgid "If you need to update your email, <0>click here</0>."
 msgstr "Zure posta elektronikoa eguneratu behar baduzu, <0>egin klik hemen</0>."
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:824
-msgid "If you remove this post, you won't be able to recover it."
-msgstr "Post hau kentzen baduzu, ezin izango duzu berreskuratu."
+msgid "If you remove this Visk, you won't be able to recover it."
+msgstr ""
 
 #: src/components/dialogs/EmailDialog/screens/Update.tsx:206
 msgid "If you update your email address, email 2FA will be disabled."
@@ -7612,12 +7598,12 @@ msgid "in reply to <0>{subject}</0>: {previewNode}"
 msgstr "<0>{subject}</0>-i erantzuten: {previewNode}"
 
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:168
-msgid "in reply to a blocked post"
-msgstr "blokeatutako post bati erantzuten"
+msgid "in reply to a blocked Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:173
-msgid "in reply to a deleted post"
-msgstr "ezabatutako post bati erantzuten"
+msgid "in reply to a deleted Visk"
+msgstr ""
 
 #. In a notification about a mention or quote, the post is a reply to the viewer’s own post. Followed by a preview of that post
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:260
@@ -7673,12 +7659,8 @@ msgstr "Sartu"
 
 #. placeholder {0}: filter.mode === 'exclude' ? l({message: 'Exclude', comment: 'Advanced search filter'}) : l({message: 'Include', comment: 'Advanced search filter'})
 #: src/screens/Search/components/AdvancedSearchDialog/FilterBlock.tsx:44
-msgid "Include or exclude matching posts (currently: {0})"
-msgstr "Sartu edo baztertu bat datozen postak (orain: {0})"
-
-#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:32
-msgid "Include posts and/or replies (currently: {currentLabel})"
-msgstr "Sartu postak edota erantzunak (oraingoa: {currentLabel})"
+msgid "Include or exclude matching Visks (currently: {0})"
+msgstr ""
 
 #. Advanced search filter
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:305
@@ -7694,6 +7676,10 @@ msgstr "Sartu data honetara arte egindako postak"
 #: src/components/moderation/ReportDialog/index.tsx:713
 msgid "Include video timestamp ({videoTimestamp})"
 msgstr "Sartu bideoaren denbora-marka ({videoTimestamp})"
+
+#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:32
+msgid "Include Visks and/or replies (currently: {currentLabel})"
+msgstr ""
 
 #: src/screens/Login/LoginForm.tsx:160
 msgid "Incorrect username or password"
@@ -7748,8 +7734,8 @@ msgid "Introducing group chats"
 msgstr "Txat taldeak aurkezten"
 
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:38
-msgid "Introducing saved posts AKA bookmarks"
-msgstr "Gordetako postak, hau da, laster-markak, aurkeztea"
+msgid "Introducing saved Visks AKA bookmarks"
+msgstr ""
 
 #: src/screens/Login/LoginForm.tsx:151
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:80
@@ -7989,8 +7975,8 @@ msgid "Labels added"
 msgstr "Etiketak gehitu dira"
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:78
-msgid "Labels applied to this post"
-msgstr "Post honi aplikatutako etiketak"
+msgid "Labels applied to this Visk"
+msgstr ""
 
 #: src/screens/Profile/Sections/Labels.tsx:195
 msgid "Labels are annotations on users and content. They can be used to hide, warn, and categorize the network."
@@ -8201,7 +8187,7 @@ msgstr "Utzidazu aukeratzen"
 msgid "Let's get your password reset!"
 msgstr "Lor dezagun pasahitza berrezartzea!"
 
-#: src/screens/Onboarding/StepFinished/index.tsx:343
+#: src/screens/Onboarding/StepFinished/index.tsx:344
 msgid "Let's go!"
 msgstr "Goazen!"
 
@@ -8227,13 +8213,13 @@ msgid "Like ({0, plural, one {# like} other {# likes}})"
 msgstr "Gogoko ({0, plural, one {gogoko #} other {# gogoko}})"
 
 #: src/components/ProgressGuide/List.tsx:108
-msgid "Like 10 posts"
-msgstr "10 post gogoko egin"
+msgid "Like 10 Visks"
+msgstr ""
 
 #: src/state/shell/progress-guide.tsx:215
 #: src/state/shell/progress-guide.tsx:220
-msgid "Like 10 posts to train the Discover feed"
-msgstr "Aurkitu feeda trebatzeko 10 post gogoko egin"
+msgid "Like 10 Visks to train the Discover feed"
+msgstr ""
 
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:595
 msgid "Like this feed"
@@ -8300,8 +8286,8 @@ msgid "Likes of your reposts"
 msgstr "Zure berposten gustokoak"
 
 #: src/screens/PostThread/components/LikesStat.tsx:31
-msgid "Likes on this post"
-msgstr "Gogoko post honetan"
+msgid "Likes on this Visk"
+msgstr ""
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:96
 msgid "Limited profile"
@@ -8545,18 +8531,18 @@ msgstr "Kargatu iradokitako feed gehiago"
 msgid "Load new notifications"
 msgstr "Kargatu jakinarazpen berriak"
 
+#: src/view/screens/Storybook/NewPostsPill.tsx:137
+msgid "Load new posts from the people you follow"
+msgstr "Kargatu jarraitzen dituzun pertsonen post berriak"
+
 #: src/components/NewPostsPill/index.tsx:168
 #: src/features/followingV2/home/FeedPage.tsx:181
 #: src/screens/CustomFeed/index.tsx:208
 #: src/screens/Profile/Sections/Feed.tsx:121
 #: src/screens/ProfileList/FeedSection.tsx:113
 #: src/view/com/feeds/FeedPage.tsx:180
-msgid "Load new posts"
-msgstr "Kargatu post berriak"
-
-#: src/view/screens/Storybook/NewPostsPill.tsx:137
-msgid "Load new posts from the people you follow"
-msgstr "Kargatu jarraitzen dituzun pertsonen post berriak"
+msgid "Load new Visks"
+msgstr ""
 
 #: src/screens/ModerationInbox/Notice.tsx:168
 #: src/screens/ModerationInbox/Notice.tsx:177
@@ -8578,19 +8564,19 @@ msgid "Loading lists..."
 msgstr "Zerrendak kargatzen..."
 
 #: src/features/followingV2/home/GapRow.tsx:56
-msgid "Loading more posts"
-msgstr "Post gehiago kargatzen"
+msgid "Loading more Visks"
+msgstr ""
 
 #: src/screens/ModerationInbox/Settings.tsx:164
 msgid "Loading notification settings"
 msgstr "Jakinarazpenen ezarpenak kargatzen"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:275
-msgid "Loading post interaction settings..."
-msgstr "Posten interakzio-ezarpenak kargatzen..."
-
 #: src/screens/Atmosphere/DiscoverTab/index.tsx:113
 msgid "Loading recommendations"
+msgstr ""
+
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:275
+msgid "Loading Visk interaction settings..."
 msgstr ""
 
 #: src/view/com/composer/text-input/mobile/Autocomplete.tsx:60
@@ -8602,8 +8588,8 @@ msgid "Loads more people into this list"
 msgstr "Zerrenda honetara pertsona gehiago kargatzen ditu"
 
 #: src/features/followingV2/home/GapRow.tsx:61
-msgid "Loads the posts missing between here and the posts below"
-msgstr "Hemen eta beheko posten artean falta diren postak kargatzen ditu"
+msgid "Loads the Visks missing between here and the Visks below"
+msgstr ""
 
 #: src/screens/Messages/ConversationSettings/index.tsx:575
 msgid "Lock"
@@ -9130,13 +9116,13 @@ msgstr "Mututu hitz hau 30 egunez"
 msgid "Mute this word for 7 days"
 msgstr "Mututu hitz hau 7 egunez"
 
-#: src/components/dialogs/MutedWords.tsx:269
-msgid "Mute this word in post text and tags"
-msgstr "Mututu hitz hau post testuetan eta etiketetan"
-
 #: src/components/dialogs/MutedWords.tsx:285
 msgid "Mute this word in tags only"
 msgstr "Mututu hitz hau etiketetan soilik"
+
+#: src/components/dialogs/MutedWords.tsx:269
+msgid "Mute this word in Visk text and tags"
+msgstr ""
 
 #: src/components/dialogs/MutedWords.tsx:181
 msgid "Mute this word until you unmute it"
@@ -9170,8 +9156,8 @@ msgid "Muted Accounts"
 msgstr "Mutututako Kontuak"
 
 #: src/view/screens/ModerationMutedAccounts.tsx:191
-msgid "Muted accounts have their posts removed from your feed and from your notifications. Mutes are completely private."
-msgstr "Mutututako kontuei postak kendu zaizkie zure feedetatik eta jakinarazpenetatik. Mutututakoak guztiz pribatuak dira."
+msgid "Muted accounts have their Visks removed from your feed and from your notifications. Mutes are completely private."
+msgstr ""
 
 #. placeholder {0}: cause.source.list.name
 #: src/lib/moderation/useModerationCauseDescription.ts:90
@@ -9183,8 +9169,8 @@ msgid "Muted words & tags"
 msgstr "Mutututako hitzak eta etiketak"
 
 #: src/screens/ProfileList/components/SubscribeMenu.tsx:106
-msgid "Muting is private. Muted accounts can interact with you, but you will not see their posts or receive notifications from them."
-msgstr "Mututzea pribatua da. Mutututako kontuek zurekin elkarreragin dezakete, baina ez dituzu haien postak ikusiko ezta haien jakinarazpenik jasoko."
+msgid "Muting is private. Muted accounts can interact with you, but you will not see their Visks or receive notifications from them."
+msgstr ""
 
 #: src/components/moderation/BlockDialog.tsx:174
 #: src/components/moderation/BlockDialog.tsx:325
@@ -9312,12 +9298,6 @@ msgstr "E-posta helbide berria"
 msgid "New Feature"
 msgstr "Ezaugarri Berria"
 
-#: src/lib/hooks/useNotificationHandler.ts:194
-#: src/screens/Settings/NotificationSettings/index.tsx:173
-#: src/screens/Settings/NotificationSettings/index.tsx:326
-msgid "New followers"
-msgstr "Jarraitzaile berriak"
-
 #: src/components/dms/InitiateChatFlow.tsx:277
 #: src/components/dms/InitiateChatFlow.tsx:291
 msgid "New group chat"
@@ -9364,37 +9344,16 @@ msgstr "Mezu berriak"
 msgid "New password"
 msgstr "Pasahitz berria"
 
-#: src/screens/CustomFeed/index.tsx:218
-#: src/screens/ProfileList/index.tsx:234
-#: src/screens/ProfileList/index.tsx:277
-#: src/view/screens/Feeds.tsx:546
-#: src/view/screens/Profile.tsx:660
-msgid "New post"
-msgstr "Post berria"
-
 #: src/features/followingV2/home/FeedPage.tsx:192
 #: src/screens/Notifications/index.tsx:84
 #: src/view/com/feeds/FeedPage.tsx:191
-#: src/view/shell/desktop/LeftNav.tsx:661
 msgctxt "action"
 msgid "New post"
 msgstr "Post berria"
 
-#: src/components/NewPostsPill/index.tsx:236
-msgid "New posts"
-msgstr "Post berriak"
-
 #: src/view/screens/Storybook/NewPostsPill.tsx:136
 msgid "New posts are ready to load from the people you follow"
 msgstr "Jarraitzen dituzun pertsonen post berriak kargatzeko prest daude"
-
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:559
-msgid "New posts from {name} and {others, plural, one {# other} other {# others}}"
-msgstr "{name}-ren eta {others, plural, one {beste #-en} other {beste #-en}} post berriak"
-
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:557
-msgid "New posts from {name} and {secondName}"
-msgstr "{name}-ren eta {secondName}-ren post berriak"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:577
 msgid "New posts from <0/> and <1/>"
@@ -9417,12 +9376,43 @@ msgid "New Starter Pack"
 msgstr "Abio Multzo berria"
 
 #: src/screens/Login/LoginForm.tsx:546
-msgid "New to Bluesky? <0>Sign up</0>"
-msgstr "Bluesky-n berria? <0>Eman izena</0>"
+msgid "New to Viskoe? <0>Sign up</0>"
+msgstr ""
 
 #: src/components/dialogs/NewskieDialog/index.tsx:100
 msgid "New user info dialog"
 msgstr "Erabiltzaileen berriaren informazio elkarrizketa-koadroa"
+
+#: src/screens/CustomFeed/index.tsx:218
+#: src/screens/ProfileList/index.tsx:234
+#: src/screens/ProfileList/index.tsx:277
+#: src/view/screens/Feeds.tsx:546
+#: src/view/screens/Profile.tsx:660
+msgid "New Visk"
+msgstr ""
+
+#: src/view/shell/desktop/LeftNav.tsx:661
+msgctxt "action"
+msgid "New Visk"
+msgstr ""
+
+#: src/lib/hooks/useNotificationHandler.ts:194
+#: src/screens/Settings/NotificationSettings/index.tsx:173
+#: src/screens/Settings/NotificationSettings/index.tsx:326
+msgid "New Viskers"
+msgstr ""
+
+#: src/components/NewPostsPill/index.tsx:236
+msgid "New Visks"
+msgstr ""
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:559
+msgid "New Visks from {name} and {others, plural, one {# other} other {# others}}"
+msgstr ""
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:557
+msgid "New Visks from {name} and {secondName}"
+msgstr ""
 
 #: src/screens/PostThread/components/HeaderDropdown.tsx:95
 #: src/screens/PostThread/components/HeaderDropdown.tsx:100
@@ -9444,8 +9434,8 @@ msgstr "Berriak"
 #: src/screens/Login/ForgotPasswordForm.tsx:154
 #: src/screens/Login/SetNewPasswordForm.tsx:150
 #: src/screens/Login/SetNewPasswordForm.tsx:156
-#: src/screens/Onboarding/StepFinished/index.tsx:336
-#: src/screens/Onboarding/StepFinished/index.tsx:345
+#: src/screens/Onboarding/StepFinished/index.tsx:337
+#: src/screens/Onboarding/StepFinished/index.tsx:346
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:158
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:166
 #: src/screens/Signup/BackNextButtons.tsx:68
@@ -9535,14 +9525,6 @@ msgstr "Iraungitze-datarik ez"
 #: src/screens/StarterPack/Wizard/StepFeeds.tsx:150
 msgid "No feeds found. Try searching for something else."
 msgstr "Ez da feedik aurkitu. Saiatu beste zerbait bilatzen."
-
-#: src/screens/Notifications/components/PageList.tsx:628
-msgid "No followers to show yet"
-msgstr "Oraindik z dago erakusteko jarraitzailerik"
-
-#: src/view/com/profile/ProfileFollowers.tsx:216
-msgid "No followers yet"
-msgstr "Jarraitzailerik ez oraindik"
 
 #. Empty-state message shown in the GIF picker when a search returns zero results. Placeholder is the user’s search query.
 #: src/features/gifPicker/components/GifPickerPlaceholder.tsx:25
@@ -9638,21 +9620,12 @@ msgid "No one"
 msgstr "Inor ez"
 
 #: src/components/WhoCanReply.tsx:325
-msgid "No one but the author can quote this post."
-msgstr "Egileak beste inork ezin du mezu hau aipatu."
+msgid "No one but the author can quote this Visk."
+msgstr ""
 
 #: src/screens/Messages/components/ChatLocked.tsx:84
 msgid "No one can send messages"
 msgstr "Inork ezin ditu mezuak bidali"
-
-#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:22
-#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:27
-msgid "No post filter"
-msgstr "Post-iragazkirik ez"
-
-#: src/screens/Notifications/ActivityList.tsx:41
-msgid "No posts here"
-msgstr "Ez dago postik hemen"
 
 #: src/screens/Notifications/components/ActivityEmptyMessage.tsx:48
 msgid "No posts here yet. Click the {bell} bell icon on someone’s profile to keep up with their activity."
@@ -9666,11 +9639,6 @@ msgstr "Oraindik ez dago postik hemen. Sakatu norbaiten profileko {bell} kanpai 
 #: src/components/feeds/RepliesFeedLimited.tsx:21
 msgid "No posts or replies found in recent activity. Older posts are unavailable at this time."
 msgstr ""
-
-#: src/screens/Profile/Sections/Feed.tsx:84
-#: src/view/screens/Profile.tsx:496
-msgid "No posts yet"
-msgstr "Oraindik ez dago postik"
 
 #: src/view/com/post-thread/PostQuotes.tsx:140
 msgid "No quotes yet"
@@ -9765,8 +9733,30 @@ msgid "No trending topics are available right now."
 msgstr ""
 
 #: src/view/screens/Profile.tsx:565
-msgid "No video posts yet"
-msgstr "Oraindik ez dago bideo postik"
+msgid "No video Visks yet"
+msgstr ""
+
+#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:22
+#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:27
+msgid "No Visk filter"
+msgstr ""
+
+#: src/screens/Notifications/components/PageList.tsx:628
+msgid "No Viskers to show yet"
+msgstr ""
+
+#: src/view/com/profile/ProfileFollowers.tsx:215
+msgid "No Viskers yet"
+msgstr ""
+
+#: src/screens/Notifications/ActivityList.tsx:41
+msgid "No Visks here"
+msgstr ""
+
+#: src/screens/Profile/Sections/Feed.tsx:84
+#: src/view/screens/Profile.tsx:496
+msgid "No Visks yet"
+msgstr ""
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:473
 msgid "Nobody"
@@ -9829,16 +9819,16 @@ msgid "Not Found"
 msgstr "Ez da aurkitu"
 
 #: src/components/dialogs/nuxs/DraftsAnnouncement.tsx:131
-msgid "Not ready to hit post? Keep your best ideas in Drafts until the timing is just right."
-msgstr "Ez zaude posta argitaratzeko prest? Gorde zure ideiarik onenak Zirriborroetan, une egokia iritsi arte."
+msgid "Not ready to hit Visk? Keep your best ideas in Drafts until the timing is just right."
+msgstr ""
 
 #: src/view/com/profile/ProfileMenu.tsx:630
 msgid "Note about sharing"
 msgstr "Partekatzeari buruzko oharra"
 
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:196
-msgid "Note: This post is only visible to logged-in users."
-msgstr "Oharra: Post hau saioa hasi duten erabiltzaileentzat bakarrik ikus daiteke."
+msgid "Note: This Visk is only visible to logged-in users."
+msgstr ""
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:120
 msgid "Note: Viskoe is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
@@ -9943,7 +9933,7 @@ msgid "On this screen, you can discover apps, explore what people are making, an
 msgstr ""
 
 #: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:43
-msgid "On Viskoe, this means your posts will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
+msgid "On Viskoe, this means your Visks will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
 msgstr ""
 
 #: src/components/StarterPack/QrCode.tsx:78
@@ -9984,13 +9974,13 @@ msgstr "Hautatutako fitxategi bat edo gehiago ez dira onartzen."
 msgid "One or more of your selected files are too large. Maximum size is {VIDEO_MAX_SIZE_MB} MB."
 msgstr "Hautatutako fitxategi bat edo gehiago handiegiak dira. Gehienezko tamaina {VIDEO_MAX_SIZE_MB} MB da."
 
-#: src/view/com/composer/Composer.tsx:802
-msgid "One or more posts are too long to save as a draft. {MAX_DRAFT_GRAPHEME_LENGTH, plural, one {The maximum number of characters is # character.} other {The maximum number of characters is # characters.}}"
-msgstr "Post bat edo gehiago luzeegiak dira zirriborro gisa gordetzeko. {MAX_DRAFT_GRAPHEME_LENGTH, plural, one {Gehienezko karaktere kopurua karaktere # da.} other {Gehienezko karaktere kopurua # karaktere dira.}}"
-
 #: src/view/com/composer/Composer.tsx:1010
 msgid "One or more videos is missing alt text."
 msgstr "Bideo bati edo gehiagori aukerazko testua falta zaio."
+
+#: src/view/com/composer/Composer.tsx:802
+msgid "One or more Visks are too long to save as a draft. {MAX_DRAFT_GRAPHEME_LENGTH, plural, one {The maximum number of characters is # character.} other {The maximum number of characters is # characters.}}"
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:822
 msgid "Only"
@@ -10021,16 +10011,6 @@ msgstr "Administratzaileek soilik ezetsi ditzakete sartzeko eskaerak."
 msgid "Only card"
 msgstr "Txartela soilik"
 
-#: src/components/intents/GroupChatJoinDialog.tsx:154
-msgid "Only followers can join this group chat."
-msgstr "Jarraitzaileak soilik sartu daitezke txat talde honetan."
-
-#: src/screens/Settings/ActivityPrivacySettings.tsx:121
-#: src/screens/Settings/ActivityPrivacySettings.tsx:126
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:158
-msgid "Only followers who I follow"
-msgstr "Jarraitzen ditudan jarraitzaileak bakarrik"
-
 #: src/lib/media/picker.shared.ts:35
 msgid "Only image files are supported"
 msgstr "Irudi-fitxategiak soilik onartzen dira"
@@ -10045,18 +10025,6 @@ msgstr "{0}-k jarraitzen duen jendea bakarrik sar daiteke."
 msgid "Only people the chat owner follows can join"
 msgstr "Txataren jabeak jarraitzen duen jendea bakarrik sar daiteke"
 
-#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:23
-msgid "Only posts"
-msgstr "Postak soilik"
-
-#: src/screens/Search/components/AdvancedSearchDialog/MediaDropdown.tsx:23
-msgid "Only posts with media"
-msgstr "Multimedia duten postak bakarrik"
-
-#: src/screens/Search/components/AdvancedSearchDialog/MediaDropdown.tsx:24
-msgid "Only posts with videos"
-msgstr "Bideoak dituzten postak bakarrik"
-
 #: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:24
 msgid "Only replies"
 msgstr "Erantzunak bakarrik"
@@ -10064,6 +10032,28 @@ msgstr "Erantzunak bakarrik"
 #: src/features/profileLinks/components/LinkFormDialog.tsx:253
 msgid "Only secure links can be added. Use a link that starts with https://."
 msgstr "Esteka seguruak soilik gehi daitezke. Erabili https:// hasten den esteka bat."
+
+#: src/components/intents/GroupChatJoinDialog.tsx:154
+msgid "Only Viskers can join this group chat."
+msgstr ""
+
+#: src/screens/Settings/ActivityPrivacySettings.tsx:121
+#: src/screens/Settings/ActivityPrivacySettings.tsx:126
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:158
+msgid "Only Viskers who I follow"
+msgstr ""
+
+#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:23
+msgid "Only Visks"
+msgstr ""
+
+#: src/screens/Search/components/AdvancedSearchDialog/MediaDropdown.tsx:23
+msgid "Only Visks with media"
+msgstr ""
+
+#: src/screens/Search/components/AdvancedSearchDialog/MediaDropdown.tsx:24
+msgid "Only Visks with videos"
+msgstr ""
 
 #: src/view/com/composer/videos/SubtitleFilePicker.tsx:39
 msgid "Only WebVTT (.vtt) files are supported"
@@ -10221,16 +10211,6 @@ msgstr "Ireki mutututako hitzen eta etiketen ezarpenak"
 msgid "Open pack"
 msgstr "Ireki multzoa"
 
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:169
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:173
-#: src/screens/ModerationInbox/components/SubjectPreview.tsx:51
-msgid "Open post"
-msgstr "Ireki posta"
-
-#: src/components/PostControls/PostMenu/index.tsx:65
-msgid "Open post options menu"
-msgstr "Ireki post aukeren menua"
-
 #: src/features/liveNow/components/LiveStatusDialog.tsx:216
 #: src/features/liveNow/components/LiveStatusDialog.tsx:226
 msgid "Open profile"
@@ -10269,6 +10249,16 @@ msgstr "Ireki sistemaren erregistroa"
 msgid "Open this group chat"
 msgstr "Ireki txat talde hau"
 
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:169
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:173
+#: src/screens/ModerationInbox/components/SubjectPreview.tsx:51
+msgid "Open Visk"
+msgstr ""
+
+#: src/components/PostControls/PostMenu/index.tsx:65
+msgid "Open Visk options menu"
+msgstr ""
+
 #. placeholder {0}: getLinkHost(link.url)
 #. placeholder {0}: link.url
 #: src/features/profileLinks/components/LinkPreviewSheet.tsx:85
@@ -10281,16 +10271,16 @@ msgid "Opens {displayName} feed"
 msgstr "{displayName} feeda irekitzen du"
 
 #: src/view/com/composer/labels/LabelsBtn.tsx:59
-msgid "Opens a dialog to add a content warning to your post"
-msgstr "Zure postari eduki-abisua gehitzeko elkarrizketa-koadro bat irekitzen du"
+msgid "Opens a dialog to add a content warning to your Visk"
+msgstr ""
 
 #: src/screens/Login/LoginForm.tsx:583
 msgid "Opens a dialog to change the hosting provider you sign in to"
 msgstr "Elkarrizketa-koadro bat irekitzen du saioa hasteko darabilzun ostatatze-hornitzailea aldatzeko"
 
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:152
-msgid "Opens a dialog to choose who can interact with this post"
-msgstr "Post honekin nork elkarreragin dezakeen aukeratzeko elkarrizketa-koadro bat irekitzen du"
+msgid "Opens a dialog to choose who can interact with this Visk"
+msgstr ""
 
 #: src/screens/Atmosphere/components/AtmosphereNux.tsx:113
 msgid "Opens a dialog with more information about the Atmosphere"
@@ -10370,10 +10360,6 @@ msgstr "{0} esteka irekitzen du"
 msgid "Opens live status dialog"
 msgstr "Zuzeneko egoeraren elkarrizketa-koadroa irekitzen du"
 
-#: src/view/com/composer/select-language/PostLanguageSelect.tsx:198
-msgid "Opens post language settings"
-msgstr "Postaren hizkuntza ezarpenak irekitzen ditu"
-
 #: src/components/dms/SystemMessageItem.tsx:61
 msgid "Opens profile"
 msgstr "Profila irekitzen du"
@@ -10398,8 +10384,8 @@ msgid "Opens the photos in a dialog"
 msgstr ""
 
 #: src/view/com/feeds/ComposerPrompt.tsx:162
-msgid "Opens the post composer"
-msgstr "Post-konpositorea irekitzen du"
+msgid "Opens the Visk composer"
+msgstr ""
 
 #: src/view/com/composer/drafts/DraftItem.tsx:71
 msgid "Opens this draft in the composer"
@@ -10408,6 +10394,10 @@ msgstr "Zirriborro hau konpositorean irekitzen du"
 #: src/view/com/util/UserAvatar.tsx:625
 msgid "Opens this profile"
 msgstr "Profil hau irekitzen du"
+
+#: src/view/com/composer/select-language/PostLanguageSelect.tsx:198
+msgid "Opens Visk language settings"
+msgstr ""
 
 #: src/screens/StarterPack/StarterPackScreen.tsx:795
 msgid "Opt out"
@@ -10979,68 +10969,17 @@ msgstr "Erretratu markoa"
 msgid "Portrait, square, and landscape frames as plain children. The frames, not the gallery, decide the sizes."
 msgstr "Erretratu, karratu eta paisaia markoak seme-alaba soil gisa. Markoek, ez galeriak, erabakitzen dituzte tamainak."
 
-#: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:36
-msgid "Post"
-msgstr "Posteatu"
-
-#: src/view/com/composer/Composer.tsx:1973
-msgctxt "action"
-msgid "Post"
-msgstr "Posteatu"
-
-#: src/screens/PostThread/index.tsx:578
-msgctxt "description"
-msgid "Post"
-msgstr "Posteatu"
-
 #. Screen reader label indicating post count in a thread, e.g., the 3rd post of 5 total is 'Post 3 of 5'
 #: src/screens/PostThread/components/ThreadItemPostNumber.tsx:130
 msgctxt "post-number-in-thread"
 msgid "Post {index} of {count}"
 msgstr "{count}-tik {index}. posta"
 
-#: src/view/screens/Profile.tsx:542
-#: src/view/screens/Profile.tsx:543
-msgid "Post a photo"
-msgstr "Argazki bat posteatu"
-
-#: src/view/screens/Profile.tsx:569
-#: src/view/screens/Profile.tsx:570
-msgid "Post a video"
-msgstr "Bideo bat posteatu"
-
 #. Tab label in Notifications that shows new posts from accounts you get activity notifications for. Space is tight, so keep it as short as possible.
 #: src/screens/Notifications/index.tsx:142
 msgctxt "notifications tab"
 msgid "Post alerts"
 msgstr ""
-
-#: src/view/com/composer/Composer.tsx:1971
-msgctxt "action"
-msgid "Post All"
-msgstr "Posteatu Dena"
-
-#: src/view/com/composer/Composer.tsx:1628
-msgid "Post anyway"
-msgstr "Posteatu hala ere"
-
-#: src/screens/PostThread/components/ThreadItemPostTombstone.tsx:22
-msgid "Post blocked"
-msgstr "Post blokeatuta"
-
-#: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:36
-msgid "Post by {authorName}"
-msgstr "{authorName}-ren posta"
-
-#. placeholder {0}: author.handle
-#. placeholder {0}: route.params.name
-#: src/lib/hooks/useSetPostTitle.ts:15
-#: src/Navigation.tsx:317
-#: src/Navigation.tsx:324
-#: src/Navigation.tsx:331
-#: src/Navigation.tsx:338
-msgid "Post by @{0}"
-msgstr "@{0}-ren posta"
 
 #. Prefilled subject line when sharing a post to email or Reddit
 #. placeholder {0}: postAuthor.handle
@@ -11057,68 +10996,15 @@ msgstr "Posta ezabatuta"
 msgid "Post failed to upload. Please check your Internet connection and try again."
 msgstr "Ezin izan da posta kargatu. Egiaztatu Interneteko konexioa eta saiatu berriro."
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:135
-#: src/screens/PostThread/components/ThreadItemPost.tsx:121
-#: src/screens/PostThread/components/ThreadItemTreePost.tsx:112
-#: src/screens/VideoFeed/index.tsx:593
-msgid "Post has been deleted"
-msgstr "Posta ezabatu da"
-
-#: src/components/moderation/ModerationDetailsDialog.tsx:127
-#: src/lib/moderation/useModerationCauseDescription.ts:104
-msgid "Post Hidden by Muted Word"
-msgstr "Post Ezkutua Mutututako Hitz batengatik"
-
-#: src/components/moderation/ModerationDetailsDialog.tsx:130
-#: src/lib/moderation/useModerationCauseDescription.ts:113
-msgid "Post Hidden by You"
-msgstr "Zuk Ezkututako Posta"
-
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:687
-msgid "Post interaction settings"
-msgstr "Postaren elkarrekintza-ezarpenak"
-
-#: src/Navigation.tsx:251
-#: src/screens/ModerationInteractionSettings/index.tsx:36
-msgid "Post Interaction Settings"
-msgstr "Postaren Interakzio-Ezarpenak"
-
-#: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:187
-msgid "Post it to Viskoe or share anywhere."
-msgstr ""
-
 #. Accessibility label for button that opens dialog to choose post language settings
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:193
 msgid "Post language selection"
 msgstr "Postaren hizkuntza hautatzea"
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:393
-#: src/screens/Messages/components/InviteLinkDialog.tsx:409
-msgid "Post link"
-msgstr "Post esteka"
-
-#: src/screens/PostThread/components/ThreadError.tsx:33
-#: src/screens/PostThread/components/ThreadItemPostTombstone.tsx:25
-msgid "Post not found"
-msgstr "Posta ez da aurkitu"
-
 #: src/state/queries/pinned-post.ts:91
 msgctxt "toast"
 msgid "Post pinned"
 msgstr "Posta ainguratuta"
-
-#: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:258
-msgid "Post to Viskoe"
-msgstr ""
-
-#. Include search results with or without replies
-#: src/screens/Search/components/AdvancedSearchDialog/index.tsx:392
-msgid "Post type"
-msgstr "Post mota"
-
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:182
-msgid "Post unavailable"
-msgstr "Posta ez dago erabilgarri"
 
 #: src/state/queries/pinned-post.ts:93
 msgctxt "toast"
@@ -11147,26 +11033,9 @@ msgstr "{0} posteatuta"
 msgid "Posted {date}"
 msgstr ""
 
-#: src/components/activity-notifications/SubscribeProfileDialog.tsx:254
-#: src/components/activity-notifications/SubscribeProfileDialog.tsx:266
-#: src/screens/ProfileList/index.tsx:164
-#: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:216
-#: src/screens/StarterPack/StarterPackScreen.tsx:195
-#: src/view/screens/Profile.tsx:269
-msgid "Posts"
-msgstr "Postak"
-
-#: src/components/dialogs/MutedWords.tsx:125
-msgid "Posts can be muted based on their text, their tags, or both. We recommend avoiding common words that appear in many posts, since it can result in no posts being shown."
-msgstr "Postak mututu daitezke testuaren, etiketen edo bietan oinarrituta. Post askotan agertzen diren hitz arruntak saihestea gomendatzen dugu, postik ez erakustea eragin baitezake."
-
 #: src/view/com/posts/PostFeedErrorMessage.tsx:74
 msgid "Posts hidden"
 msgstr "Post ezkutuak"
-
-#: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:214
-msgid "Posts, Replies"
-msgstr "Postak, Erantzunak"
 
 #: src/components/dialogs/LinkWarning.tsx:89
 msgid "Potentially misleading link"
@@ -11203,8 +11072,8 @@ msgid "Press to retry"
 msgstr "Sakatu berriro saiatzeko"
 
 #: src/components/KnownFollowers.tsx:124
-msgid "Press to view followers of this account that you also follow"
-msgstr "Sakatu zuk ere jarraitzen duzun kontu honen jarraitzaileak ikusteko"
+msgid "Press to view Viskers of this account that you also follow"
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:533
 msgid "Pressed {pressCount} times"
@@ -11329,8 +11198,8 @@ msgstr ""
 
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:161
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:162
-msgid "Psst! You can edit who can interact with this post."
-msgstr "Psst! Post honekin nork elkarreragin dezakeen edita dezakezu."
+msgid "Psst! You can edit who can interact with this Visk."
+msgstr ""
 
 #: src/view/com/lists/MyLists.tsx:80
 msgid "Public, sharable lists of users to mute or block in bulk."
@@ -11403,24 +11272,24 @@ msgstr "QR kodea gorde da zure kameran!"
 #: src/components/PostControls/RepostButtonMenu.tsx:94
 #: src/components/PostControls/RepostButtonMenu.tsx:99
 #: src/view/com/composer/drafts/DraftItem.tsx:138
-msgid "Quote post"
-msgstr "Posta aipatu"
+msgid "Quote Visk"
+msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:345
-msgid "Quote post was re-attached"
-msgstr "Aipatutako posta berriro erantsi da"
+msgid "Quote Visk was re-attached"
+msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:344
-msgid "Quote post was successfully detached"
-msgstr "Aipatutako posta behar bezala kendu da"
+msgid "Quote Visk was successfully detached"
+msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:158
 #: src/components/PostControls/RepostButton.tsx:176
 #: src/components/PostControls/RepostButton.tsx:198
 #: src/components/PostControls/RepostButtonMenu.tsx:94
 #: src/components/PostControls/RepostButtonMenu.tsx:99
-msgid "Quote posts disabled"
-msgstr "Post aipamenak desgaituta daude"
+msgid "Quote Visks disabled"
+msgstr ""
 
 #: src/lib/hooks/useNotificationHandler.ts:187
 #: src/screens/Post/PostQuotes.tsx:33
@@ -11430,8 +11299,8 @@ msgid "Quotes"
 msgstr "Aipamenak"
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:446
-msgid "Quotes of this post"
-msgstr "Post honen aipamenak"
+msgid "Quotes of this Visk"
+msgstr ""
 
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:618
 msgid "Rate limit exceeded – you've tried to change your handle too many times in a short period. Please wait a minute before trying again."
@@ -11728,8 +11597,8 @@ msgstr "Kendu feed gordetatik"
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:161
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:88
 #: src/screens/Bookmarks.tsx:254
-msgid "Remove from saved posts"
-msgstr "Kendu gordetako postetatik"
+msgid "Remove from saved Visks"
+msgstr ""
 
 #: src/components/FeedCard.tsx:401
 msgid "Remove from your feeds?"
@@ -11831,8 +11700,8 @@ msgstr "Gordetako feedetatik kenduta"
 
 #: src/components/PostControls/BookmarkButton.tsx:129
 #: src/screens/Bookmarks.tsx:213
-msgid "Removed from saved posts"
-msgstr "Gordetako postetatik kendua"
+msgid "Removed from saved Visks"
+msgstr ""
 
 #: src/components/dialogs/StarterPackDialog.tsx:281
 #: src/components/StarterPack/Main/ProfilesList.tsx:170
@@ -11845,10 +11714,6 @@ msgstr "Abio Multzotik kenduta"
 msgid "Removed from your feeds"
 msgstr "Zure feedetatik kenduta"
 
-#: src/screens/ModerationInbox/components/util/noticeLabels.ts:100
-msgid "Removed post"
-msgstr "Kendutako posta"
-
 #: src/screens/Moderation/index.tsx:224
 msgid "Removed unavailable services"
 msgstr "Kendu erabilgarri ez dauden zerbitzuak"
@@ -11856,6 +11721,10 @@ msgstr "Kendu erabilgarri ez dauden zerbitzuak"
 #: src/components/verification/VerificationRemovePrompt.tsx:32
 msgid "Removed verification"
 msgstr "Egiaztapena kenduta"
+
+#: src/screens/ModerationInbox/components/util/noticeLabels.ts:100
+msgid "Removed Visk"
+msgstr ""
 
 #: src/components/dialogs/MutedWords.tsx:543
 msgid "Renew"
@@ -11890,22 +11759,22 @@ msgid "Replied to <0><1/></0>"
 msgstr "<0><1/></0>-ri erantzunda"
 
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:166
-msgid "replied to a blocked post"
-msgstr "blokeatutako post bati erantzunda"
+msgid "replied to a blocked Visk"
+msgstr ""
 
 #: src/components/Post/PostRepliedTo.tsx:28
 msgctxt "description"
-msgid "Replied to a blocked post"
-msgstr "Blokeatutako post bati erantzunda"
+msgid "Replied to a blocked Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:171
-msgid "replied to a deleted post"
-msgstr "ezabatutako post bati erantzunda"
+msgid "replied to a deleted Visk"
+msgstr ""
 
 #: src/components/Post/PostRepliedTo.tsx:30
 msgctxt "description"
-msgid "Replied to a post"
-msgstr "Post bati erantzunda"
+msgid "Replied to a Visk"
+msgstr ""
 
 #: src/components/Post/PostRepliedTo.tsx:36
 msgctxt "description"
@@ -11950,8 +11819,8 @@ msgid "Replies disabled"
 msgstr "Erantzunak desgaituta daude"
 
 #: src/components/WhoCanReply.tsx:303
-msgid "Replies to this post are disabled."
-msgstr "Mezu honen erantzunak desgaituta daude."
+msgid "Replies to this Visk are disabled."
+msgstr ""
 
 #: src/components/dms/MessageContextMenu.tsx:181
 #: src/components/dms/MessageContextMenu.tsx:184
@@ -12070,11 +11939,6 @@ msgstr "Salatu mezua"
 msgid "Report photo"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:779
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:781
-msgid "Report post"
-msgstr "Salatu posta"
-
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:158
 msgid "Report publication"
 msgstr ""
@@ -12141,10 +12005,6 @@ msgstr "Salatu mezu hau"
 msgid "Report this photo"
 msgstr ""
 
-#: src/components/moderation/ReportDialog/copy.ts:32
-msgid "Report this post"
-msgstr "Salatu post hau"
-
 #: src/components/moderation/ReportDialog/copy.ts:68
 msgid "Report this publication"
 msgstr ""
@@ -12160,6 +12020,15 @@ msgstr "Salatu Abio Multzo hau"
 #: src/components/moderation/ReportDialog/copy.ts:19
 msgid "Report this user"
 msgstr "Salatu erabiltzaile hau"
+
+#: src/components/moderation/ReportDialog/copy.ts:32
+msgid "Report this Visk"
+msgstr ""
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:779
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:781
+msgid "Report Visk"
+msgstr ""
 
 #: src/screens/ModerationInbox/components/util/reportActionLabel.ts:42
 msgid "Reporting restricted"
@@ -12184,8 +12053,8 @@ msgstr "Berposta ({0, plural, one {berpost #} other {# berpost}})"
 #: src/components/PostControls/RepostButtonMenu.tsx:44
 #: src/components/PostControls/RepostButtonMenu.tsx:112
 #: src/screens/StarterPack/StarterPackScreen.tsx:594
-msgid "Repost or quote post"
-msgstr "Berpostatu edo aipatu posta"
+msgid "Repost or quote Visk"
+msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:85
 msgctxt "Toast after undoing a repost"
@@ -12222,8 +12091,8 @@ msgid "Reposts Hidden"
 msgstr "Berpost Ezkutuak"
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:425
-msgid "Reposts of this post"
-msgstr "Berpostatu post hau"
+msgid "Reposts of this Visk"
+msgstr ""
 
 #: src/lib/hooks/useNotificationHandler.ts:208
 #: src/screens/Settings/NotificationSettings/index.tsx:254
@@ -12368,8 +12237,8 @@ msgid "Restore the {defaultChannel} deployment"
 msgstr "Berrezarri {defaultChannel} inplementazioa"
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:102
-msgid "Restored post"
-msgstr "Berrezarritako posta"
+msgid "Restored Visk"
+msgstr ""
 
 #: src/screens/Settings/FindContactsSettings.tsx:556
 #: src/screens/Settings/FindContactsSettings.tsx:572
@@ -12588,16 +12457,16 @@ msgstr "Gordeta"
 msgid "Saved Feeds"
 msgstr "Gordetako Feedak"
 
-#: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:145
-#: src/Navigation.tsx:630
-#: src/screens/Bookmarks.tsx:61
-msgid "Saved Posts"
-msgstr "Gordetako Postak"
-
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:144
 #: src/screens/ProfileList/components/Header.tsx:93
 msgid "Saved to your feeds"
 msgstr "Zure feedetan gordeta"
+
+#: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:145
+#: src/Navigation.tsx:630
+#: src/screens/Bookmarks.tsx:61
+msgid "Saved Visks"
+msgstr ""
 
 #: src/view/com/composer/drafts/DraftsButton.tsx:68
 #: src/view/com/composer/drafts/DraftsButton.tsx:77
@@ -12676,8 +12545,8 @@ msgstr "Bilatu"
 #. placeholder {0}: route.params.name
 #: src/Navigation.tsx:310
 #: src/screens/Profile/ProfileSearch.tsx:37
-msgid "Search @{0}'s posts"
-msgstr "Bilatu @{0}-ren postak"
+msgid "Search @{0}'s Visks"
+msgstr ""
 
 #: src/components/ProgressGuide/FollowDialog.tsx:693
 msgid "Search by name or interest"
@@ -12751,13 +12620,8 @@ msgid "Search languages"
 msgstr "Bilatu hizkuntzak"
 
 #: src/screens/Profile/ProfileSearch.tsx:36
-msgid "Search my posts"
-msgstr "Bilatu nire postak"
-
-#: src/view/com/profile/ProfileMenu.tsx:341
-#: src/view/com/profile/ProfileMenu.tsx:344
-msgid "Search posts"
-msgstr "Bilatu postak"
+msgid "Search my Visks"
+msgstr ""
 
 #: src/components/dialogs/SearchablePeopleList.tsx:683
 #: src/components/dms/components/UserSearchInput.tsx:62
@@ -12768,6 +12632,11 @@ msgstr "Bilatu profilak"
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:248
 msgid "Search query"
 msgstr "Bilaketa kontsulta"
+
+#: src/view/com/profile/ProfileMenu.tsx:341
+#: src/view/com/profile/ProfileMenu.tsx:344
+msgid "Search Visks"
+msgstr ""
 
 #: src/screens/Profile/ProfileSearch.tsx:38
 msgid "Search..."
@@ -12785,29 +12654,29 @@ msgstr "Segurtasun urratsa behar da"
 
 #. placeholder {0}: isCashtag ? tag : `#${tag}`
 #: src/components/RichTextTag.tsx:114
-msgid "See {0} posts"
-msgstr "Ikusi {0} postak"
+msgid "See {0} Visks"
+msgstr ""
 
 #. placeholder {0}: isCashtag ? tag : `#${tag}`
 #: src/components/RichTextTag.tsx:131
-msgid "See {0} posts by user"
-msgstr "Ikusi erabiltzailearen {0} postak"
+msgid "See {0} Visks by user"
+msgstr ""
 
 #: src/components/RichTextTag.tsx:122
-msgid "See {tag} posts"
-msgstr "Ikusi {tag} postak"
+msgid "See {tag} Visks"
+msgstr ""
 
 #: src/components/RichTextTag.tsx:140
-msgid "See {tag} posts by user"
-msgstr "Ikusi erabiltzailearen {tag} postak"
+msgid "See {tag} Visks by user"
+msgstr ""
 
 #: src/components/RichTextTag.tsx:124
-msgid "See #{tag} posts"
-msgstr "Ikusi #{tag} postak"
+msgid "See #{tag} Visks"
+msgstr ""
 
 #: src/components/RichTextTag.tsx:142
-msgid "See #{tag} posts by user"
-msgstr "Ikusi erabiltzailearen #{tag} postak"
+msgid "See #{tag} Visks by user"
+msgstr ""
 
 #. Description of a feature flag (Post view counts)
 #: src/analytics/features/index.ts:138
@@ -12988,10 +12857,6 @@ msgstr "Aukeratu hizkuntzak"
 msgid "Select moderation service"
 msgstr "Aukeratu moderazio zerbitzua"
 
-#: src/view/com/composer/select-language/PostLanguageSelect.tsx:91
-msgid "Select post language"
-msgstr "Aukeratu postaren hizkuntza"
-
 #: src/screens/Settings/LanguageSettings.tsx:152
 msgid "Select primary language"
 msgstr "Aukeratu hizkuntza nagusia"
@@ -13010,8 +12875,12 @@ msgstr "Hautatu iturburu-hizkuntza"
 
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:77
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:136
-msgid "Select up to 3 languages used in this post"
-msgstr "Hautatu post honetan erabilitako gehienez 3 hizkuntza"
+msgid "Select up to 3 languages used in this Visk"
+msgstr ""
+
+#: src/view/com/composer/select-language/PostLanguageSelect.tsx:91
+msgid "Select Visk language"
+msgstr ""
 
 #: src/components/dialogs/MutedWords.tsx:253
 msgid "Select what content this mute word should apply to."
@@ -13078,15 +12947,6 @@ msgstr "Bidali iritzia"
 msgid "Send message"
 msgstr "Bidali mezua"
 
-#: src/components/ShareDialog/RecentChats.tsx:221
-msgid "Send post to {name}"
-msgstr "Bidali posta {name}-ri"
-
-#: src/components/dms/dialogs/ShareViaChatDialog.tsx:160
-#: src/components/dms/dialogs/ShareViaChatDialog.tsx:169
-msgid "Send post to..."
-msgstr "Bidali posta hona..."
-
 #: src/components/moderation/ReportDialog/index.tsx:1075
 msgid "Send report to {title}"
 msgstr "Bidali salaketa {title}-ra"
@@ -13109,6 +12969,15 @@ msgstr "Bidali egiaztapen-mezu elektronikoa"
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:269
 msgid "Send via chat"
 msgstr "Bidali txataren bidez"
+
+#: src/components/ShareDialog/RecentChats.tsx:221
+msgid "Send Visk to {name}"
+msgstr ""
+
+#: src/components/dms/dialogs/ShareViaChatDialog.tsx:160
+#: src/components/dms/dialogs/ShareViaChatDialog.tsx:169
+msgid "Send Visk to..."
+msgstr ""
 
 #. placeholder {0}: formatDateTime(i18n, new Date(message.sentAt), { timeStyle: 'short', })
 #: src/components/dms/MessageContextMenu.tsx:174
@@ -13142,16 +13011,16 @@ msgid "Set new password"
 msgstr "Ezarri pasahitz berria"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:483
-msgid "Set precisely which groups of people can reply to your post"
-msgstr "Zehazki ezarri zein pertsona taldek erantzun diezaioketen zure postari"
+msgid "Set precisely which groups of people can reply to your Visk"
+msgstr ""
 
 #: src/screens/Onboarding/Layout.tsx:95
 msgid "Set up your account"
 msgstr "Konfiguratu zure kontua"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:433
-msgid "Set who can reply to your post"
-msgstr "Ezarri nork erantzun diezaiokeen zure postari"
+msgid "Set who can reply to your Visk"
+msgstr ""
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:290
 msgid "Set your birthdate below and we'll get you back to posting and exploring in no time!"
@@ -13181,8 +13050,8 @@ msgid "Settings for activity from others"
 msgstr "Besteen jardueraren ezarpenak"
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:87
-msgid "Settings for allowing others to be notified of your posts"
-msgstr "Zure posten berri beste batzuei emateko ezarpenak"
+msgid "Settings for allowing others to be notified of your Visks"
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/index.tsx:157
 msgid "Settings for like notifications"
@@ -13193,8 +13062,8 @@ msgid "Settings for mention notifications"
 msgstr "Aipamen jakinarazpenen ezarpenak"
 
 #: src/screens/Settings/NotificationSettings/index.tsx:168
-msgid "Settings for new follower notifications"
-msgstr "Jarraitzile berrien jakinarazpenen ezarpenak"
+msgid "Settings for new Visker notifications"
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/index.tsx:296
 msgid "Settings for notifications for everything else"
@@ -13306,13 +13175,6 @@ msgstr "Partekatu estekaren elkarrizketa-koadroa"
 msgid "Share my profile"
 msgstr "Partekatu nire profila"
 
-#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:213
-#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:216
-#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:116
-#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:119
-msgid "Share post at:// URI"
-msgstr "Partekatu posta hemen:// URI"
-
 #: src/features/inviteFriends/InviteFriendsDialogInner.tsx:137
 #: src/features/inviteFriends/InviteFriendsDialogInner.tsx:152
 msgid "Share Profile"
@@ -13358,6 +13220,13 @@ msgstr "Partekatu hemen..."
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:182
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:185
 msgid "Share via…"
+msgstr ""
+
+#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:213
+#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:216
+#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:116
+#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:119
+msgid "Share Visk at:// URI"
 msgstr ""
 
 #: src/components/contacts/screens/GetContacts.tsx:234
@@ -13476,27 +13345,23 @@ msgstr "Erakutsi gehiago"
 msgid "Show more like this"
 msgstr "Erakutsi horrelako gehiago"
 
-#: src/features/followingV2/home/GapRow.tsx:59
-#: src/features/followingV2/home/GapRow.tsx:85
-msgid "Show more posts"
-msgstr "Erakutsi post gehiago"
-
 #: src/screens/PostThread/components/ThreadItemShowOtherReplies.tsx:15
 msgid "Show more replies"
 msgstr "Erakutsi erantzun gehiago"
+
+#: src/features/followingV2/home/GapRow.tsx:59
+#: src/features/followingV2/home/GapRow.tsx:85
+msgid "Show more Visks"
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:651
 msgid "Show or hide the intro card"
 msgstr "Erakutsi edo ezkutatu sarrerako txartela"
 
-#: src/screens/Settings/ThreadPreferences.tsx:99
-msgid "Show post replies in a threaded tree view"
-msgstr "Erakutsi postaren erantzunak hari-zuhaitz ikuspegi batean"
-
 #: src/screens/Settings/FollowingFeedPreferences.tsx:108
 #: src/screens/Settings/FollowingFeedPreferences.tsx:118
-msgid "Show quote posts"
-msgstr "Erakutsi post aipatuak"
+msgid "Show quote Visks"
+msgstr ""
 
 #: src/screens/Settings/FollowingFeedPreferences.tsx:72
 #: src/screens/Settings/FollowingFeedPreferences.tsx:82
@@ -13527,6 +13392,10 @@ msgstr "Erakutsi berpostak feedetan"
 msgid "Show samples of your saved feeds in your Following feed"
 msgstr "Erakutsi gordetako feeden laginak zure Jarraitzen feedean"
 
+#: src/screens/Settings/ThreadPreferences.tsx:99
+msgid "Show Visk replies in a threaded tree view"
+msgstr ""
+
 #: src/lib/moderation/useLabelBehaviorDescription.ts:61
 msgid "Show warning"
 msgstr "Erakutsi abisua"
@@ -13555,8 +13424,8 @@ msgid "Shows how view counts work"
 msgstr ""
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:627
-msgid "Shows information about when this post was created"
-msgstr "Post hau noiz sortu zenari buruzko informazioa erakusten du"
+msgid "Shows information about when this Visk was created"
+msgstr ""
 
 #: src/screens/Settings/Settings.tsx:136
 msgid "Shows other accounts you can switch to"
@@ -13626,8 +13495,8 @@ msgstr "Hasi saioa txat talde honetarako sarbidea eskatzeko."
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:585
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:587
-msgid "Sign in to view post"
-msgstr "Hasi saioa posta ikusteko"
+msgid "Sign in to view Visk"
+msgstr ""
 
 #: src/components/dialogs/Signin.tsx:46
 msgid "Sign in to Viskoe or create a new account"
@@ -13683,8 +13552,8 @@ msgstr "Tamainak: 100×80, 220×160, 140×240, 180×120, eta {wideCardSize}×100
 #: src/components/contacts/screens/VerifyNumber.tsx:208
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:86
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:90
-#: src/screens/Onboarding/StepFinished/index.tsx:301
-#: src/screens/Onboarding/StepFinished/index.tsx:323
+#: src/screens/Onboarding/StepFinished/index.tsx:302
+#: src/screens/Onboarding/StepFinished/index.tsx:324
 #: src/screens/Onboarding/StepSuggestedAccounts/index.tsx:285
 #: src/screens/Onboarding/StepSuggestedStarterpacks/index.tsx:111
 #: src/screens/StarterPack/Wizard/index.tsx:205
@@ -13697,11 +13566,11 @@ msgid "Skip contact sharing and continue to the app"
 msgstr "Saltatu kontaktuak partekatzea eta jarraitu aplikaziora"
 
 #: src/view/com/composer/Composer.tsx:1626
-msgid "Skip empty posts?"
-msgstr "Post hutsak saltatu?"
+msgid "Skip empty Visks?"
+msgstr ""
 
-#: src/screens/Onboarding/StepFinished/index.tsx:294
-#: src/screens/Onboarding/StepFinished/index.tsx:320
+#: src/screens/Onboarding/StepFinished/index.tsx:295
+#: src/screens/Onboarding/StepFinished/index.tsx:321
 msgid "Skip introduction and start using your account"
 msgstr "Saltatu sarrera eta hasi zure kontua erabiltzen"
 
@@ -13736,8 +13605,8 @@ msgid "Snoozes the reminder"
 msgstr "Gogorarazpena atzeratzen du"
 
 #: src/view/com/composer/drafts/DraftsListDialog.tsx:218
-msgid "So many thoughts, you should post one"
-msgstr "Hainbeste ideia, bat argitaratu beharko zenuke"
+msgid "So many thoughts, you should Visk one"
+msgstr ""
 
 #: src/screens/Atmosphere/components/appCategories.ts:14
 msgid "Social"
@@ -13885,8 +13754,8 @@ msgid "Sort replies by"
 msgstr "Ordenatu erantzunak honen arabera"
 
 #: src/screens/Settings/ThreadPreferences.tsx:49
-msgid "Sort replies to the same post by:"
-msgstr "Ordenatu post bereko erantzunak honela:"
+msgid "Sort replies to the same Visk by:"
+msgstr ""
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:197
 #: src/components/moderation/ModerationDetailsDialog.tsx:272
@@ -14540,8 +14409,8 @@ msgid "The birthdate you've entered means you are under 18 years old. Certain co
 msgstr "Sartu duzun jaiotze-datak 18 urtetik beherakoa zarela esan nahi du. Baliteke eduki eta funtzio batzuk ez izatea erabilgarri zuretzat."
 
 #: src/components/Gallery/Storybook.tsx:290
-msgid "The carousel used for post images. Tap an image to open the lightbox, change images, and close it: it should land on the right thumbnail. The first and last images are cropped, and the third learns its size when it loads."
-msgstr "Argitalpenen irudietarako erabiltzen den karrusela. Sakatu irudi bat argi-kutxa irekitzeko, irudiak aldatzeko eta ixteko: koadro txiki egokian kokatu beharko luke. Lehen eta azken irudiak moztuta daude, eta hirugarrenak kargatzean ikasten du bere tamaina."
+msgid "The carousel used for Visk images. Tap an image to open the lightbox, change images, and close it: it should land on the right thumbnail. The first and last images are cropped, and the third learns its size when it loads."
+msgstr ""
 
 #: src/view/screens/CommunityGuidelines.tsx:32
 msgid "The Community Guidelines have been moved to <0/>"
@@ -14572,8 +14441,8 @@ msgid "The feed has been replaced with Discover."
 msgstr "Feeda Ezagutu-gatik ordezkatu da."
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:64
-msgid "The following labels were applied to this post."
-msgstr "Etiketa hauek aplikatu zaizkio post honi."
+msgid "The following labels were applied to this Visk."
+msgstr ""
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:63
 msgid "The following labels were applied to your account."
@@ -14584,8 +14453,8 @@ msgid "The following services are enabled for your account: {allowedServices}"
 msgstr "Zerbitzu hauek gaituta daude zure kontuan: {allowedServices}"
 
 #: src/screens/ModerationInteractionSettings/index.tsx:44
-msgid "The following settings will be used as your defaults when creating new posts. You can edit these for a specific post from the composer."
-msgstr "Hurrengo ezarpenak zure lehenetsitakoak bezala erabiliko dira post berriak sortzean. Hauek editatu ditzakezu post zehatz batentzat editorea erabiliz."
+msgid "The following settings will be used as your defaults when creating new Visks. You can edit these for a specific Visk from the composer."
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:744
 msgid "The gallery fills whatever width it has. Inside a bleed ancestor, the first and last items line up with the padded content while the rest run to the outer edge."
@@ -14729,15 +14598,15 @@ msgstr "Arazo bat izan da zerbitzariarekin harremanetan jartzeko. Mesedez, egiaz
 msgid "There was an issue fetching notifications. Tap here to try again."
 msgstr "Arazo bat izan da jakinarazpenak eskuratzean. Sakatu hemen berriro saiatzeko."
 
-#: src/features/followingV2/home/PostFeed.tsx:1104
-#: src/screens/Search/Explore.tsx:1052
-#: src/view/com/posts/PostFeed.tsx:828
-msgid "There was an issue fetching posts. Tap here to try again."
-msgstr "Arazo bat izan da postak eskuratzean. Sakatu hemen berriro saiatzeko."
-
 #: src/view/com/lists/ListMembers.tsx:180
 msgid "There was an issue fetching the list. Tap here to try again."
 msgstr "Arazo bat izan da zerrenda eskuratzean. Sakatu hemen berriro saiatzeko."
+
+#: src/features/followingV2/home/PostFeed.tsx:1104
+#: src/screens/Search/Explore.tsx:1052
+#: src/view/com/posts/PostFeed.tsx:828
+msgid "There was an issue fetching Visks. Tap here to try again."
+msgstr ""
 
 #: src/screens/Settings/AppPasswords.tsx:61
 msgid "There was an issue fetching your app passwords"
@@ -14907,8 +14776,8 @@ msgstr "Apelazio hau Bluesky-ren moderazio zerbitzura bidaliko da."
 
 #: src/screens/PostThread/components/ThreadItemAnchorNoUnauthenticated.tsx:27
 #: src/screens/PostThread/components/ThreadItemPostNoUnauthenticated.tsx:47
-msgid "This author has chosen to make their posts visible only to people who are signed in."
-msgstr "Egile honek bere postak saioa hasita duten pertsonentzat bakarrik ikusgai jartzea aukeratu du."
+msgid "This author has chosen to make their Visks visible only to people who are signed in."
+msgstr ""
 
 #: src/screens/Profile/components/GermButton.tsx:284
 msgid "This button lets others open the Germ DM app to send you a message. You can manage its visibility from the Germ DM app, or you can disconnect your Viskoe account from Germ DM altogether by clicking the button below."
@@ -15001,8 +14870,8 @@ msgid "This exact phrase"
 msgstr "Esaldi zehatz hau"
 
 #: src/screens/Settings/ActivityPrivacySettings.tsx:56
-msgid "This feature allows users to receive notifications for your new posts and replies. Who do you want to enable this for?"
-msgstr "Ezaugarri honek erabiltzaileei zure post eta erantzun berrien jakinarazpenak jasotzeko aukera ematen die. Norentzat gaitu nahi duzu hau?"
+msgid "This feature allows users to receive notifications for your new Visks and replies. Who do you want to enable this for?"
+msgstr ""
 
 #: src/screens/Settings/components/ExportCarDialog.tsx:170
 msgid "This feature is in beta. You can read more about repository exports in <0>this blogpost</0>."
@@ -15068,8 +14937,8 @@ msgid "This is not a valid link"
 msgstr "Esteka hau ez da baliozkoa"
 
 #: src/screens/Settings/AutomationLabelSettings.tsx:174
-msgid "This label lets the world know that this account is automated. If turned on, this label appears next to the account's name on their profile and posts. It can be turned on or off at any time."
-msgstr "Etiketa honek munduari jakinarazten dio kontu hau automatizatua dela. Aktibatuta badago, etiketa hau kontuaren izenaren ondoan agertuko da haien profilean eta postetan. Edozein unetan aktibatu edo desaktibatu daiteke."
+msgid "This label lets the world know that this account is automated. If turned on, this label appears next to the account's name on their profile and Visks. It can be turned on or off at any time."
+msgstr ""
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:254
 msgid "This label was applied by the author."
@@ -15081,8 +14950,8 @@ msgstr "Etiketa hau zuk aplikatu duzu."
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:156
 #: src/components/moderation/ModerationDetailsDialog.tsx:231
-msgid "This label was applied to the entire user account and will appear on all posts."
-msgstr "Etiketa hau erabiltzaile-kontu osoan aplikatu da eta post guztietan agertuko da."
+msgid "This label was applied to the entire user account and will appear on all Visks."
+msgstr ""
 
 #: src/screens/Profile/Sections/Labels.tsx:219
 msgid "This labeler hasn't declared what labels it publishes, and may not be active."
@@ -15141,27 +15010,10 @@ msgstr "Pertsona honek blokeatzen zaitu"
 msgid "This post claims to have been created on <0>{0}</0>, but was first seen by Viskoe on <1>{1}</1>."
 msgstr ""
 
-#: src/components/WhoCanReply.tsx:296
-msgid "This post has an unknown type of threadgate on it. Your app may be out of date."
-msgstr "Post honek hari mota ezezagun bat du. Baliteke zure aplikazioa zaharkituta egotea."
-
-#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:203
-#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:68
-msgid "This post is only visible to logged-in users."
-msgstr "Post hau saioa hasi duten erabiltzaileentzat bakarrik ikus daiteke."
-
-#: src/screens/Bookmarks.tsx:250
-msgid "This post was deleted by its author"
-msgstr "Post hau egileak ezabatu du"
-
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:832
-msgid "This post will be hidden from feeds and threads. This cannot be undone."
-msgstr "Post hau feed eta harietatik ezkutatuta egongo da. Hau ezin da desegin."
-
 #: src/view/com/composer/Composer.tsx:397
 #: src/view/com/composer/Composer.tsx:1197
-msgid "This post's author has disabled quote posts."
-msgstr "Post honen egileak aipamenak desgaitu ditu."
+msgid "This post's author has disabled quote Visks."
+msgstr ""
 
 #: src/view/com/profile/ProfileMenu.tsx:623
 msgid "This profile is only visible to logged-in users."
@@ -15208,9 +15060,9 @@ msgstr "Gai honen aurkako helegitea jada aurkeztu da."
 msgid "This user does not have a display name, and therefore cannot be verified."
 msgstr "Erabiltzaile honek ez du bistaratzeko izenik, beraz, ezin da egiaztatu."
 
-#: src/view/com/profile/ProfileFollowers.tsx:217
-msgid "This user doesn't have any followers."
-msgstr "Erabiltzaile honek ez du jarraitzailerik."
+#: src/view/com/profile/ProfileFollowers.tsx:215
+msgid "This user doesn't have any Viskers."
+msgstr ""
 
 #: src/components/dms/dialogs/NewChatDialog.tsx:61
 #: src/components/dms/dialogs/ShareViaChatDialog.tsx:76
@@ -15258,7 +15110,24 @@ msgid "This video can’t be previewed in your browser. It will still be uploade
 msgstr "Bideo hau ezin da nabigatzailean aurreikusi. Hala ere, kargatu egingo da."
 
 #: src/screens/PostThread/components/PostViewCount.tsx:22
-msgid "This view count estimates how often your post was seen in Viskoe’s apps. Only you can see this number."
+msgid "This view count estimates how often your Visk was seen in Viskoe’s apps. Only you can see this number."
+msgstr ""
+
+#: src/components/WhoCanReply.tsx:296
+msgid "This Visk has an unknown type of threadgate on it. Your app may be out of date."
+msgstr ""
+
+#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:203
+#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:68
+msgid "This Visk is only visible to logged-in users."
+msgstr ""
+
+#: src/screens/Bookmarks.tsx:250
+msgid "This Visk was deleted by its author"
+msgstr ""
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:832
+msgid "This Visk will be hidden from feeds and threads. This cannot be undone."
 msgstr ""
 
 #: src/components/dialogs/lists/CreateListFromStarterPackDialog.tsx:155
@@ -15280,8 +15149,8 @@ msgid "This will remove @{0} from the quick access list."
 msgstr "Honek @{0} sarbide azkarreko zerrendatik kenduko du."
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:861
-msgid "This will remove your post from this quote post for all users, and replace it with a placeholder."
-msgstr "Honek zure posta aipatutako post honetatik kenduko du erabiltzaile guztientzat, eta leku-marka batekin ordezkatuko du."
+msgid "This will remove your Visk from this quote Visk for all users, and replace it with a placeholder."
+msgstr ""
 
 #: src/screens/PostThread/components/HeaderDropdown.tsx:25
 #: src/screens/PostThread/components/HeaderDropdown.tsx:28
@@ -16301,9 +16170,9 @@ msgid "Videos must be 10 minutes or less."
 msgstr "Bideoek 10 minutu edo gutxiago iraun behar dute."
 
 #: src/view/com/composer/Composer.tsx:1304
-msgctxt "Action to view the post the user just created"
+msgctxt "Action to view the Visk the user just created"
 msgid "View"
-msgstr "Ikusi"
+msgstr ""
 
 #. placeholder {0}: view.source.title
 #. placeholder {0}: view.title
@@ -16354,25 +16223,13 @@ msgstr "Ikusi guztiak"
 msgid "View all activity"
 msgstr ""
 
-#: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:135
-msgid "View all followers"
-msgstr "Ikusi jarraitzaile guztiak"
-
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:607
-msgid "View all new posts"
+msgid "View all new Visks"
 msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:608
-msgid "View all new posts from {name}"
+msgid "View all new Visks from {name}"
 msgstr ""
-
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:356
-msgid "View all posts {name} liked"
-msgstr "Ikusi {name}-k gogoko dituen post guztiak"
-
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:387
-msgid "View all posts {name} reposted"
-msgstr "Ikusi {name}-k berpostatu dituen post guztiak"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:419
 msgid "View all reposts {name} liked"
@@ -16385,6 +16242,18 @@ msgstr "Ikusi {name}-k berpostatu dituen berpost guztiak"
 #: src/features/profileLinks/components/LinkFormDialog.tsx:298
 msgid "View all support sites"
 msgstr "Ikusi laguntza-gune guztiak"
+
+#: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:135
+msgid "View all Viskers"
+msgstr ""
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:356
+msgid "View all Visks {name} liked"
+msgstr ""
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:387
+msgid "View all Visks {name} reposted"
+msgstr ""
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:143
 msgid "View article"
@@ -16479,10 +16348,6 @@ msgstr ""
 msgid "View photos in {title}"
 msgstr ""
 
-#: src/view/com/composer/Composer.tsx:1299
-msgid "View post"
-msgstr "Ikusi posta"
-
 #: src/components/ProfileHoverCard/index.web.tsx:499
 #: src/components/ProfileHoverCard/index.web.tsx:519
 #: src/components/ProfileHoverCard/index.web.tsx:546
@@ -16537,13 +16402,17 @@ msgstr "Ikusi feed hau gogoko duten erabiltzaileak"
 msgid "View video"
 msgstr "Bideoa ikusi"
 
+#: src/view/com/composer/Composer.tsx:1299
+msgid "View Visk"
+msgstr ""
+
 #: src/screens/Moderation/index.tsx:378
 msgid "View your blocked accounts"
 msgstr "Ikusi zuk blokeatutako kontuak"
 
 #: src/screens/Moderation/index.tsx:318
-msgid "View your default post interaction settings"
-msgstr "Ikusi post interakzio-ezarpen lehenetsiak"
+msgid "View your default Visk interaction settings"
+msgstr ""
 
 #: src/view/com/home/HomeHeaderLayout.web.tsx:58
 #: src/view/com/home/HomeHeaderLayoutMobile.tsx:104
@@ -16613,6 +16482,124 @@ msgstr ""
 msgid "Visit the {title} website"
 msgstr ""
 
+#: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:36
+msgid "Visk"
+msgstr ""
+
+#: src/view/com/composer/Composer.tsx:1973
+msgctxt "action"
+msgid "Visk"
+msgstr ""
+
+#: src/screens/PostThread/index.tsx:578
+msgctxt "description"
+msgid "Visk"
+msgstr ""
+
+#: src/view/screens/Profile.tsx:542
+#: src/view/screens/Profile.tsx:543
+msgid "Visk a photo"
+msgstr ""
+
+#: src/view/screens/Profile.tsx:569
+#: src/view/screens/Profile.tsx:570
+msgid "Visk a video"
+msgstr ""
+
+#: src/view/com/composer/Composer.tsx:1971
+msgctxt "action"
+msgid "Visk All"
+msgstr ""
+
+#: src/view/com/composer/Composer.tsx:1628
+msgid "Visk anyway"
+msgstr ""
+
+#: src/screens/PostThread/components/ThreadItemPostTombstone.tsx:22
+msgid "Visk blocked"
+msgstr ""
+
+#: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:36
+msgid "Visk by {authorName}"
+msgstr ""
+
+#. placeholder {0}: author.handle
+#. placeholder {0}: route.params.name
+#: src/lib/hooks/useSetPostTitle.ts:15
+#: src/Navigation.tsx:317
+#: src/Navigation.tsx:324
+#: src/Navigation.tsx:331
+#: src/Navigation.tsx:338
+msgid "Visk by @{0}"
+msgstr ""
+
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:135
+#: src/screens/PostThread/components/ThreadItemPost.tsx:121
+#: src/screens/PostThread/components/ThreadItemTreePost.tsx:112
+#: src/screens/VideoFeed/index.tsx:593
+msgid "Visk has been deleted"
+msgstr ""
+
+#: src/components/moderation/ModerationDetailsDialog.tsx:127
+#: src/lib/moderation/useModerationCauseDescription.ts:104
+msgid "Visk Hidden by Muted Word"
+msgstr ""
+
+#: src/components/moderation/ModerationDetailsDialog.tsx:130
+#: src/lib/moderation/useModerationCauseDescription.ts:113
+msgid "Visk Hidden by You"
+msgstr ""
+
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:687
+msgid "Visk interaction settings"
+msgstr ""
+
+#: src/Navigation.tsx:251
+#: src/screens/ModerationInteractionSettings/index.tsx:36
+msgid "Visk Interaction Settings"
+msgstr ""
+
+#: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:187
+msgid "Visk it to Viskoe or share anywhere."
+msgstr ""
+
+#: src/screens/Messages/components/InviteLinkDialog.tsx:393
+#: src/screens/Messages/components/InviteLinkDialog.tsx:409
+msgid "Visk link"
+msgstr ""
+
+#: src/screens/PostThread/components/ThreadError.tsx:33
+#: src/screens/PostThread/components/ThreadItemPostTombstone.tsx:25
+msgid "Visk not found"
+msgstr ""
+
+#: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:258
+msgid "Visk to Viskoe"
+msgstr ""
+
+#. Include search results with or without replies
+#: src/screens/Search/components/AdvancedSearchDialog/index.tsx:392
+msgid "Visk type"
+msgstr ""
+
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:182
+msgid "Visk unavailable"
+msgstr ""
+
+#: src/components/intents/GroupChatJoinDialog.tsx:360
+msgid "Viskers can join"
+msgstr ""
+
+#. placeholder {0}: route.params.name
+#: src/Navigation.tsx:298
+msgid "Viskers of @{0} that you know"
+msgstr ""
+
+#: src/screens/Profile/KnownFollowers.tsx:98
+#: src/screens/Profile/KnownFollowers.tsx:115
+msgid "Viskers you know"
+msgstr ""
+
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:680
 msgid "Viskoe cannot confirm the authenticity of the claimed date."
 msgstr ""
@@ -16663,6 +16650,23 @@ msgstr ""
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:137
 msgid "Viskoe will proactively verify notable and authentic accounts."
+msgstr ""
+
+#: src/components/activity-notifications/SubscribeProfileDialog.tsx:254
+#: src/components/activity-notifications/SubscribeProfileDialog.tsx:266
+#: src/screens/ProfileList/index.tsx:164
+#: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:216
+#: src/screens/StarterPack/StarterPackScreen.tsx:195
+#: src/view/screens/Profile.tsx:269
+msgid "Visks"
+msgstr ""
+
+#: src/components/dialogs/MutedWords.tsx:125
+msgid "Visks can be muted based on their text, their tags, or both. We recommend avoiding common words that appear in many Visks, since it can result in no Visks being shown."
+msgstr ""
+
+#: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:214
+msgid "Visks, Replies"
 msgstr ""
 
 #: src/components/Post/Embed/VideoEmbed/VideoEmbedInner/web-controls/VolumeControl.tsx:80
@@ -16770,8 +16774,8 @@ msgid "We only suggest follows if both people consent"
 msgstr "Bi pertsonek adosten badute bakarrik iradokitzen ditugu jarraipenak"
 
 #: src/view/com/posts/DiscoverFallbackHeader.tsx:29
-msgid "We ran out of posts from your follows. Here's the latest from <0/>."
-msgstr "Zure jarraitzaileen postik gabe geratu gara. Hona hemen <0/>-ren azkena."
+msgid "We ran out of Visks from people you follow. Here's the latest from <0/>."
+msgstr ""
 
 #: src/screens/Settings/InterestsSettings.tsx:184
 msgid "We recommend selecting at least two interests."
@@ -16909,8 +16913,8 @@ msgid "We're sorry, you cannot access this screen at this time."
 msgstr "Sentitzen dugu, momentu honetan ezin zara pantaila honetara sartu."
 
 #: src/view/com/composer/Composer.tsx:1195
-msgid "We're sorry! The post you are replying to has been deleted."
-msgstr "Sentitzen dugu! Erantzuten ari zaren posta ezabatu da."
+msgid "We're sorry! The Visk you are replying to has been deleted."
+msgstr ""
 
 #: src/components/Lists.tsx:223
 #: src/view/screens/NotFound.tsx:45
@@ -16994,10 +16998,13 @@ msgid "what’s up"
 msgstr "zer berri"
 
 #: src/view/com/auth/SplashScreen.web.tsx:89
-#: src/view/com/composer/Composer.tsx:1682
-#: src/view/com/feeds/ComposerPrompt.tsx:206
 msgid "What's up?"
 msgstr "Zer da?"
+
+#: src/view/com/composer/Composer.tsx:1682
+#: src/view/com/feeds/ComposerPrompt.tsx:206
+msgid "What's your Visk?"
+msgstr ""
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:150
 msgid "When you tap on a check, you’ll see which organizations have granted verification."
@@ -17008,8 +17015,8 @@ msgid "Which link do you want to report?"
 msgstr "Zein esteka salatu nahi duzu?"
 
 #: src/components/WhoCanReply.tsx:248
-msgid "Who can interact with this post?"
-msgstr "Nork elkarreragin dezake post honekin?"
+msgid "Who can interact with this Visk?"
+msgstr ""
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:245
 msgid "Who can join this group chat and how"
@@ -17076,10 +17083,6 @@ msgstr "Zergatik berrikusi behar da mezu hau?"
 msgid "Why should this photo be reviewed?"
 msgstr ""
 
-#: src/components/moderation/ReportDialog/copy.ts:33
-msgid "Why should this post be reviewed?"
-msgstr "Zergatik berrikusi behar da post hau?"
-
 #: src/components/moderation/ReportDialog/copy.ts:69
 msgid "Why should this publication be reviewed?"
 msgstr ""
@@ -17095,6 +17098,10 @@ msgstr "Zergatik berrikusi behar da Abio Multzo hau?"
 #: src/components/moderation/ReportDialog/copy.ts:20
 msgid "Why should this user be reviewed?"
 msgstr "Zergatik berrikusi behar da erabiltzaile hau?"
+
+#: src/components/moderation/ReportDialog/copy.ts:33
+msgid "Why should this Visk be reviewed?"
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:345
 msgid "Wide"
@@ -17126,12 +17133,12 @@ msgstr "Zirriborro gisa gorde nahi duzu geroago editatzeko?"
 
 #: src/view/screens/Profile.tsx:500
 #: src/view/screens/Profile.tsx:501
-msgid "Write a post"
-msgstr "Idatzi post bat"
+msgid "Write a Visk"
+msgstr ""
 
 #: src/view/com/composer/Composer.tsx:1780
-msgid "Write post"
-msgstr "Idatzi posta"
+msgid "Write Visk"
+msgstr ""
 
 #: src/screens/PostThread/components/ThreadComposePrompt.tsx:98
 #: src/view/com/composer/Composer.tsx:1680
@@ -17273,7 +17280,7 @@ msgid "You can adjust your interests at any time from \"Content and media\" sett
 msgstr "Zure interesak edonoiz doi ditzakezu \"Edukia eta multimedia\" ezarpenetatik."
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:219
-msgid "You can also <0>temporarily deactivate</0> your account instead. Your profile, posts, feeds, and lists will no longer be visible to other Viskoe users. You can reactivate your account at any time by logging in."
+msgid "You can also <0>temporarily deactivate</0> your account instead. Your profile, Visks, feeds, and lists will no longer be visible to other Viskoe users. You can reactivate your account at any time by logging in."
 msgstr ""
 
 #: src/view/com/posts/FollowingEmptyState.tsx:61
@@ -17303,8 +17310,8 @@ msgid "You can continue ongoing conversations regardless of which setting you ch
 msgstr "Etengabeko elkarrizketekin jarrai dezakezu aukeratzen duzun ezarpena edozein dela ere."
 
 #: src/components/dialogs/nuxs/ActivitySubscriptions.tsx:150
-msgid "You can now choose to be notified when specific people post. If there’s someone you want timely updates from, go to their profile and find the new bell icon near the follow button."
-msgstr "Orain pertsona zehatzek posteatzen dutenean jakinarazpenak jasotzea aukera dezakezu. Norbaitengandik puntualki eguneratzeak jaso nahi badituzu, joan haren profilera eta bilatu kanpai ikono berria jarraitu botoiaren ondoan."
+msgid "You can now choose to be notified when specific people Visk. If there’s someone you want timely updates from, go to their profile and find the new bell icon near the follow button."
+msgstr ""
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:154
 msgid "You can now invite friends with a link or QR code. Share the link anywhere, or let them scan the code to join you on Viskoe."
@@ -17325,8 +17332,8 @@ msgid "You can only save drafts up to 1000 characters."
 msgstr "1000 karaktere arteko zirriborroak soilik gorde ditzakezu."
 
 #: src/view/com/composer/drafts/DraftsButton.tsx:112
-msgid "You can only save drafts up to 1000 characters. Would you like to discard this post before viewing your drafts?"
-msgstr "1000 karaktere arteko zirriborroak soilik gorde ditzakezu. Post hau baztertu nahi duzu zirriborroak ikusi aurretik?"
+msgid "You can only save drafts up to 1000 characters. Would you like to discard this Visk before viewing your drafts?"
+msgstr ""
 
 #: src/view/com/composer/SelectMediaButton.tsx:449
 msgid "You can only select one GIF at a time."
@@ -17337,8 +17344,8 @@ msgid "You can only select one video at a time."
 msgstr "Bideo bakarra hauta dezakezu aldi berean."
 
 #: src/screens/Deactivated.tsx:129
-msgid "You can reactivate your account to continue logging in. Your profile and posts will be visible to other users."
-msgstr "Zure kontua berriro aktiba dezakezu saioa hasten jarraitzeko. Zure profila eta postak beste erabiltzaileek ikusgai izango dituzte."
+msgid "You can reactivate your account to continue logging in. Your profile and Visks will be visible to other users."
+msgstr ""
 
 #: src/components/dms/MessagesListBlockedFooter.tsx:93
 msgid "You can read chat history but can’t send new messages."
@@ -17424,12 +17431,12 @@ msgid "You have entered an invalid code. It should look like XXXXX-XXXXX."
 msgstr "Kode baliogabe bat sartu duzu. XXXX-XXXX itxura izan beharko luke."
 
 #: src/lib/moderation/useModerationCauseDescription.ts:114
-msgid "You have hidden this post"
-msgstr "Post hau ezkutatu duzu"
+msgid "You have hidden this Visk"
+msgstr ""
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:131
-msgid "You have hidden this post."
-msgstr "Post hau ezkutatu duzu."
+msgid "You have hidden this Visk."
+msgstr ""
 
 #: src/components/BotAccountAlert.tsx:26
 msgid "You have marked this account as automated. You can remove it at any time from your account settings."
@@ -17718,8 +17725,8 @@ msgstr "Etiketa honen aurkako helegitea aurkeztu duzu dagoeneko eta gure moderaz
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:128
 #: src/lib/moderation/useModerationCauseDescription.ts:106
-msgid "You've chosen to hide a word or tag within this post."
-msgstr "Post honetan hitz edo etiketa bat ezkutatzea aukeratu duzu."
+msgid "You've chosen to hide a word or tag within this Visk."
+msgstr ""
 
 #: src/components/contacts/screens/GetContacts.tsx:315
 msgid "You've denied access to your contacts"
@@ -17941,10 +17948,6 @@ msgstr ""
 msgid "Your first like!"
 msgstr "Zure lehenengo gogokoa!"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:498
-msgid "Your followers"
-msgstr "Zure jarraitzaileak"
-
 #: src/view/com/posts/FollowingEmptyState.tsx:42
 msgid "Your following feed is empty! Follow more users to see what's happening."
 msgstr "Zure jarraitzen feeda hutsik dago! Jarraitu erabiltzaile gehiago zer gertatzen ari den ikusteko."
@@ -18003,27 +18006,6 @@ msgstr "Zure oharra:"
 msgid "Your password must be at least 8 characters long."
 msgstr "Pasahitzak 8 karaktereko luzera izan behar du gutxienez."
 
-#: src/screens/ModerationInbox/components/util/noticeLabels.ts:103
-msgid "Your post"
-msgstr "Zure posta"
-
-#: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:49
-#: src/screens/ModerationInbox/components/util/noticeLabels.ts:84
-msgid "Your post was removed"
-msgstr "Zure posta kendu da"
-
-#: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:56
-msgid "Your post was restored"
-msgstr ""
-
-#: src/view/com/composer/Composer.tsx:1295
-msgid "Your post was sent"
-msgstr "Zure posta bidali da"
-
-#: src/view/com/composer/Composer.tsx:1292
-msgid "Your posts were sent"
-msgstr "Zure postak bidali dira"
-
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:298
 msgid "Your preferred language"
 msgstr "Zure hizkuntza hobetsia"
@@ -18038,7 +18020,7 @@ msgid "Your profile picture surrounded by concentric circles of other users' pro
 msgstr "Zure profileko argazkia beste erabiltzaileen profileko argazkien zirkulu zentrokidez inguratuta"
 
 #: src/screens/Settings/components/DeactivateAccountDialog.tsx:75
-msgid "Your profile, posts, feeds, and lists will no longer be visible to other Viskoe users. You can reactivate your account at any time by logging in."
+msgid "Your profile, Visks, feeds, and lists will no longer be visible to other Viskoe users. You can reactivate your account at any time by logging in."
 msgstr ""
 
 #: src/screens/Profile/Header/PronounsDialog.tsx:129
@@ -18077,8 +18059,8 @@ msgid "Your selected interests help us serve you content you care about."
 msgstr "Aukeratutako interesek gogoko duzun edukia zerbitzatzen laguntzen digute."
 
 #: src/view/com/composer/Composer.tsx:1627
-msgid "Your thread has empty posts that will be skipped. The remaining posts will be published as a thread."
-msgstr "Zure hariak saltatuko diren post hutsak ditu. Gainerako postak hari gisa argitaratuko dira."
+msgid "Your thread has empty Visks that will be skipped. The remaining Visks will be published as a thread."
+msgstr ""
 
 #: src/screens/Login/components/ConfirmHostingProviderDialog.tsx:80
 msgid "Your username and password will be shared with <0>{host}</0>. If you don’t recognize this provider, double-check your username."
@@ -18087,3 +18069,28 @@ msgstr "Zure erabiltzaile-izena eta pasahitza <0>{host}</0>-ekin partekatuko dir
 #: src/components/verification/VerificationsDialog.tsx:67
 msgid "Your verifications"
 msgstr "Zure egiaztapenak"
+
+#: src/screens/ModerationInbox/components/util/noticeLabels.ts:103
+msgid "Your Visk"
+msgstr ""
+
+#: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:49
+#: src/screens/ModerationInbox/components/util/noticeLabels.ts:84
+msgid "Your Visk was removed"
+msgstr ""
+
+#: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:56
+msgid "Your Visk was restored"
+msgstr ""
+
+#: src/view/com/composer/Composer.tsx:1295
+msgid "Your Visk was sent"
+msgstr ""
+
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:498
+msgid "Your Viskers"
+msgstr ""
+
+#: src/view/com/composer/Composer.tsx:1292
+msgid "Your Visks were sent"
+msgstr ""

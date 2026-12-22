@@ -125,11 +125,6 @@ msgstr "{0, plural, one {# kontoetikett} other {# kontoetiketter}}"
 msgid "{0, plural, one {# day} other {# days}}"
 msgstr "{0, plural, one {# dag} other {# dagar}}"
 
-#. placeholder {0}: knownFollowers.count
-#: src/screens/Atmosphere/components/AppKnownFollowers.tsx:48
-msgid "{0, plural, one {# follower you know} other {# followers you know}}"
-msgstr ""
-
 #. placeholder {0}: profile.followersCount ?? 0
 #: src/screens/Profile/ProfileFollowers.tsx:33
 msgid "{0, plural, one {# follower} other {# followers}}"
@@ -214,6 +209,11 @@ msgstr "{0, plural, one {# sekund} other {# sekunder}}"
 #: src/view/shell/Drawer.tsx:624
 msgid "{0, plural, one {# unread item} other {# unread items}}"
 msgstr "{0, plural, one {# oläst notis} other {# olästa notiser}}"
+
+#. placeholder {0}: knownFollowers.count
+#: src/screens/Atmosphere/components/AppKnownFollowers.tsx:48
+msgid "{0, plural, one {# Visker you know} other {# Viskers you know}}"
+msgstr ""
 
 #. How long it takes to read an article, in minutes. Displayed in a short form, e.g. "5m" for 5 minutes.
 #. How long it takes to read an article, in minutes. Displayed in a short form, e.g. "5m" for 5 minutes.
@@ -845,21 +845,21 @@ msgstr "{name} och {secondName} följde dig"
 msgid "{name} and {secondName} liked your custom feed"
 msgstr "{name} och {secondName} gillade ditt anpassade flöde"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:86
-msgid "{name} and {secondName} liked your post"
-msgstr "{name} och {secondName} gillade ditt inlägg"
-
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:187
 msgid "{name} and {secondName} liked your repost"
 msgstr "{name} och {secondName} gillade din återpublicering"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:136
-msgid "{name} and {secondName} reposted your post"
-msgstr "{name} och {secondName} återpublicerade ditt inlägg"
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:86
+msgid "{name} and {secondName} liked your Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:238
 msgid "{name} and {secondName} reposted your repost"
 msgstr "{name} och {secondName} återpublicerade din återpublicering"
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:136
+msgid "{name} and {secondName} reposted your Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:196
 msgid "{name} followed you back"
@@ -881,13 +881,13 @@ msgstr "{name} gillade {count} av dina återpubliceringar"
 msgid "{name} liked your custom feed"
 msgstr "{name} gillade ditt anpassade flöde"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:92
-msgid "{name} liked your post"
-msgstr "{name} gillade ditt inlägg"
-
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:193
 msgid "{name} liked your repost"
 msgstr "{name} gillade din återpublicering"
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:92
+msgid "{name} liked your Visk"
+msgstr ""
 
 #. placeholder {0}: reaction.value
 #: src/components/dms/getReactionInfo.ts:70
@@ -906,13 +906,13 @@ msgstr "{name} återpublicerade {count} av dina inlägg"
 msgid "{name} reposted {count} of your {count, plural, one {repost} other {reposts}}"
 msgstr "{name} återpublicerade {count} av dina återpubliceringar"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:142
-msgid "{name} reposted your post"
-msgstr "{name} återpublicerade ditt inlägg"
-
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:244
 msgid "{name} reposted your repost"
 msgstr "{name} återpublicerade din återpublicering"
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:142
+msgid "{name} reposted your Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:233
 msgid "{name} verified you"
@@ -1069,21 +1069,21 @@ msgstr "<0/> och <1/> följde dig"
 msgid "<0/> and <1/> liked your custom feed"
 msgstr "<0/> och <1/> gillade ditt anpassade flöde"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:96
-msgid "<0/> and <1/> liked your post"
-msgstr "<0/> och <1/> gillade ditt inlägg"
-
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:197
 msgid "<0/> and <1/> liked your repost"
 msgstr "<0/> och <1/> gillade din återpublicering"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:146
-msgid "<0/> and <1/> reposted your post"
-msgstr "<0/> och <1/> återpublicerade ditt inlägg"
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:96
+msgid "<0/> and <1/> liked your Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:248
 msgid "<0/> and <1/> reposted your repost"
 msgstr "<0/> och <1/> återpublicerade din återpublicering"
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:146
+msgid "<0/> and <1/> reposted your Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:157
 msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> followed you"
@@ -1093,21 +1093,21 @@ msgstr "<0/> och <1>{others, plural, one {# annan} other {# andra}}</1> följde 
 msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> liked your custom feed"
 msgstr "<0/> och <1>{others, plural, one {# annan} other {# andra}}</1> gillade ditt anpassade flöde"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:101
-msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> liked your post"
-msgstr "<0/> och <1>{others, plural, one {# annan} other {# andra}}</1> gillade ditt inlägg"
-
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:202
 msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> liked your repost"
 msgstr "<0/> och <1>{others, plural, one {# annan} other {# andra}}</1> gillade din återpublicering"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:151
-msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> reposted your post"
-msgstr "<0/> och <1>{others, plural, one {# annan} other {# andra}}</1> återpublicerade ditt inlägg"
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:101
+msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> liked your Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:253
 msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> reposted your repost"
 msgstr "<0/> och <1>{others, plural, one {# annan} other {# andra}}</1> återpublicerade din återpublicering"
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:151
+msgid "<0/> and <1>{others, plural, one {# other} other {# others}}</1> reposted your Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:79
 msgid "<0/> followed you"
@@ -1318,8 +1318,8 @@ msgstr "En etikett har satts på ditt innehåll"
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:70
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:89
-msgid "A label was added to your post"
-msgstr "En etikett har satts på ditt inlägg"
+msgid "A label was added to your Visk"
+msgstr ""
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:112
 msgid "A label was removed from your account"
@@ -1330,8 +1330,8 @@ msgid "A label was removed from your content"
 msgstr ""
 
 #: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:114
-msgid "A label was removed from your post"
-msgstr "En etikett har tagits bort från ditt inlägg"
+msgid "A label was removed from your Visk"
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:422
 msgid "A little more content than the first card."
@@ -1347,8 +1347,8 @@ msgid "A moderator reviewed your appeal and reversed the original decision."
 msgstr "En moderator har granskat din omprövningsbegäran och dragit tillbaka det ursprungliga beslutet."
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:45
-msgid "A moderator reviewed your appeal and reversed the original decision. Your post has been restored and is visible again."
-msgstr "En moderator har granskat din omprövningsbegäran och dragit tillbaka det ursprungliga beslutet. Ditt inlägg har återställts och är synligt igen."
+msgid "A moderator reviewed your appeal and reversed the original decision. Your Visk has been restored and is visible again."
+msgstr ""
 
 #: src/components/contacts/screens/PhoneInput.tsx:103
 msgid "A network error occurred. Please check your internet connection"
@@ -1679,17 +1679,17 @@ msgstr "Lägg till alternativtext (valfritt)"
 msgid "Add another account"
 msgstr "Lägg till ett annat konto"
 
-#: src/view/com/composer/Composer.tsx:1681
-msgid "Add another post"
-msgstr "Lägg till ett ytterligare inlägg"
-
-#: src/view/com/composer/Composer.tsx:2354
-msgid "Add another post to thread"
-msgstr "Lägg till ytterligare ett inlägg i tråden"
-
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:439
 msgid "Add another search filter"
 msgstr "Lägg till ytterligare ett sökfilter"
+
+#: src/view/com/composer/Composer.tsx:1681
+msgid "Add another Visk"
+msgstr ""
+
+#: src/view/com/composer/Composer.tsx:2354
+msgid "Add another Visk to thread"
+msgstr ""
 
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:102
 msgid "Add app password"
@@ -1814,8 +1814,8 @@ msgstr "Lägg till i listor"
 #: src/components/PostControls/BookmarkButton.tsx:48
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:162
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:89
-msgid "Add to saved posts"
-msgstr "Lägg till i sparade inlägg"
+msgid "Add to saved Visks"
+msgstr ""
 
 #: src/components/dialogs/StarterPackDialog.tsx:178
 #: src/view/com/profile/ProfileMenu.tsx:383
@@ -1846,8 +1846,8 @@ msgid "Added to list"
 msgstr "Tillagd i lista"
 
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:151
-msgid "Added to saved posts"
-msgstr "Lades till i sparade inlägg"
+msgid "Added to saved Visks"
+msgstr ""
 
 #: src/components/dialogs/StarterPackDialog.tsx:268
 msgid "Added to Starter Pack"
@@ -2007,8 +2007,8 @@ msgstr "Tillåt platsåtkomst"
 
 #: src/screens/Settings/ActivityPrivacySettings.tsx:53
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:94
-msgid "Allow others to be notified of your posts"
-msgstr "Tillåt andra att bli notifierade om dina inlägg"
+msgid "Allow others to be notified of your Visks"
+msgstr ""
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:506
 msgid "Allow people you follow to reply"
@@ -2019,8 +2019,8 @@ msgid "Allow people you mention to reply"
 msgstr "Tillåt svar från omnämnda"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:638
-msgid "Allow quote posts"
-msgstr "Tillåt citatinlägg"
+msgid "Allow quote Visks"
+msgstr ""
 
 #. placeholder {0}: list.name
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:600
@@ -2028,8 +2028,8 @@ msgid "Allow users in {0} to reply"
 msgstr "Tillåt svar från användare i {0}"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:492
-msgid "Allow your followers to reply"
-msgstr "Tillåt svar från dina följare"
+msgid "Allow your Viskers to reply"
+msgstr ""
 
 #: src/screens/Settings/AppPasswords.tsx:202
 msgid "Allows access to direct messages"
@@ -2175,7 +2175,7 @@ msgid "An illustration depicting user avatars flowing from a contact book into t
 msgstr ""
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:45
-msgid "An illustration of several Viskoe posts alongside repost, like, and comment icons"
+msgid "An illustration of several Viskoe Visks alongside repost, like, and comment icons"
 msgstr ""
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:111
@@ -2446,8 +2446,8 @@ msgstr "Arkiverat från {0}"
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:626
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:664
-msgid "Archived post"
-msgstr "Arkiverat inlägg"
+msgid "Archived Visk"
+msgstr ""
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:329
 msgid "Are you really, really sure?"
@@ -2459,17 +2459,17 @@ msgstr "Är du helt, helt säker?"
 msgid "Are you searching for posts in {0} or {1}?"
 msgstr "Söker du efter inlägg på {0} eller {1}?"
 
-#. placeholder {0}: link(languages[0])
-#: src/screens/Search/components/DetectedLanguagesAdmonition.tsx:95
-msgid "Are you searching for posts in {0}?"
-msgstr "Söker du efter inlägg på {0}?"
-
 #. List formatting: {0}, {1}, or {2}
 #. placeholder {0}: head.map(lang => ( <Trans key={lang.code} comment="List formatting: {0}, {1}, {2}"> {link(lang)},{' '} </Trans> ))
 #. placeholder {1}: link(last)
 #: src/screens/Search/components/DetectedLanguagesAdmonition.tsx:110
 msgid "Are you searching for posts in {0}or {1}?"
 msgstr "Söker du efter inlägg på {0}eller {1}?"
+
+#. placeholder {0}: link(languages[0])
+#: src/screens/Search/components/DetectedLanguagesAdmonition.tsx:95
+msgid "Are you searching for Visks in {0}?"
+msgstr ""
 
 #. placeholder {0}: appPassword.name
 #: src/screens/Settings/AppPasswords.tsx:211
@@ -2512,8 +2512,8 @@ msgid "Are you sure you want to rescind your request to join {0}?"
 msgstr "Är du säker på att du vill återkalla din förfrågan om att gå med i {0}?"
 
 #: src/view/com/composer/Composer.tsx:1819
-msgid "Are you sure you'd like to discard this post?"
-msgstr "Är du säker på att du vill slänga det här inlägget?"
+msgid "Are you sure you'd like to discard this Visk?"
+msgstr ""
 
 #: src/components/dialogs/MutedWords.tsx:454
 msgid "Are you sure?"
@@ -2554,8 +2554,8 @@ msgstr "Be appar och webbplatser att inte visa mitt konto för utloggade använd
 
 #: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:32
 #: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:35
-msgid "Ask apps to hide my posts from algorithmic recommendations"
-msgstr "Be appar att inte rekommendera mina inlägg genom deras algoritmer"
+msgid "Ask apps to hide my Visks from algorithmic recommendations"
+msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:621
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:623
@@ -2695,16 +2695,16 @@ msgstr "Baserat på ditt nätverk tror vi att du är i <0>{region}</0>. Uppskatt
 msgid "Before creating a list, you must first verify your email."
 msgstr "Du måste verifiera din e‑postadress innan du kan skapa en lista."
 
-#: src/lib/hooks/useOpenComposer.tsx:14
-msgid "Before creating a post or replying, you must first verify your email."
-msgstr "Du måste verifiera din e-post innan du kan skapa eller svara på ett inlägg."
-
 #: src/components/dialogs/StarterPackDialog.tsx:67
 #: src/components/StarterPack/ProfileStarterPacks.tsx:263
 #: src/components/StarterPack/ProfileStarterPacks.tsx:273
 #: src/view/screens/Profile.tsx:403
 msgid "Before creating a Starter Pack, you must first verify your email."
 msgstr "Du måste verifiera din e‑postadress innan du kan skapa ett startpaket."
+
+#: src/lib/hooks/useOpenComposer.tsx:14
+msgid "Before creating a Visk or replying, you must first verify your email."
+msgstr ""
 
 #: src/screens/Messages/components/RequestButtons.tsx:260
 msgid "Before you can accept this chat request, you must first verify your email."
@@ -2989,14 +2989,6 @@ msgstr "Bläddra bland fler förslag på Utforska-sidan"
 msgid "Browse other feeds"
 msgstr "Bläddra bland andra flöden"
 
-#: src/components/TrendingTopics.tsx:152
-msgid "Browse posts about {displayName}"
-msgstr "Bläddra bland inlägg om {displayName}"
-
-#: src/components/TrendingTopics.tsx:160
-msgid "Browse posts tagged with {displayName}"
-msgstr "Bläddra bland inlägg med taggen {displayName}"
-
 #: src/components/TrendingTopics.tsx:169
 msgid "Browse Starter Pack {displayName}"
 msgstr "Bläddra i startpaketet {displayName}"
@@ -3010,6 +3002,14 @@ msgstr "Bläddra i ämnet {0}"
 #: src/components/TrendingTopics.tsx:206
 msgid "Browse topic {displayName}"
 msgstr "Bläddra inom ämnet {displayName}"
+
+#: src/components/TrendingTopics.tsx:152
+msgid "Browse Visks about {displayName}"
+msgstr ""
+
+#: src/components/TrendingTopics.tsx:160
+msgid "Browse Visks tagged with {displayName}"
+msgstr ""
 
 #: src/view/com/auth/SplashScreen.web.tsx:160
 msgid "Business"
@@ -3160,8 +3160,8 @@ msgid "Cancel appeal"
 msgstr "Avbryt omprövningsbegäran"
 
 #: src/components/PostControls/RepostButton.tsx:206
-msgid "Cancel quote post"
-msgstr "Avbryt och släng citatinlägg"
+msgid "Cancel quote Visk"
+msgstr ""
 
 #: src/screens/Deactivated.tsx:148
 msgid "Cancel reactivation and sign out"
@@ -3512,14 +3512,14 @@ msgstr "Välj språk"
 msgid "Choose People"
 msgstr "Välj personer"
 
-#: src/view/com/composer/select-language/PostLanguageSelect.tsx:75
-#: src/view/com/composer/select-language/PostLanguageSelect.tsx:135
-msgid "Choose post languages"
-msgstr "Välj inläggsspråk"
-
 #: src/screens/Onboarding/StepProfile/AvatarCreatorItems.tsx:106
 msgid "Choose this color as your avatar"
 msgstr "Välj den här färgen som din avatar"
+
+#: src/view/com/composer/select-language/PostLanguageSelect.tsx:75
+#: src/view/com/composer/select-language/PostLanguageSelect.tsx:135
+msgid "Choose Visk languages"
+msgstr ""
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:241
 msgid "Choose who can join this group chat and how."
@@ -3783,8 +3783,8 @@ msgid "Closes password update alert"
 msgstr "Stänger avisering om uppdatering av lösenord"
 
 #: src/view/com/composer/Composer.tsx:1906
-msgid "Closes post composer and discards post draft"
-msgstr "Stänger inläggsverktyget och slänger utkastet"
+msgid "Closes Visk composer and discards Visk draft"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:286
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:493
@@ -3826,7 +3826,7 @@ msgstr "Ett meddelande har skickats"
 msgid "Community Guidelines"
 msgstr "Gemenskapens riktlinjer"
 
-#: src/screens/Onboarding/StepFinished/index.tsx:335
+#: src/screens/Onboarding/StepFinished/index.tsx:336
 msgid "Complete onboarding and start using your account"
 msgstr "Slutför introduktionen och börja använda ditt konto"
 
@@ -3837,17 +3837,17 @@ msgstr "Slutför kontrollen"
 #: src/lib/hotkeys/index.tsx:66
 #: src/view/com/feeds/ComposerPrompt.tsx:161
 #: src/view/shell/desktop/LeftNav.tsx:653
-msgid "Compose new post"
-msgstr "Skriv ett nytt inlägg"
-
-#. placeholder {0}: MAX_GRAPHEME_LENGTH || 0
-#: src/view/com/composer/Composer.tsx:1781
-msgid "Compose posts up to {0, plural, other {# characters}} in length"
-msgstr "Skriv inlägg som är upp till {0, plural, other {# tecken}} långa"
+msgid "Compose new Visk"
+msgstr ""
 
 #: src/screens/PostThread/components/ThreadComposePrompt.tsx:66
 msgid "Compose reply"
 msgstr "Skriv svar"
+
+#. placeholder {0}: MAX_GRAPHEME_LENGTH || 0
+#: src/view/com/composer/Composer.tsx:1781
+msgid "Compose Visks up to {0, plural, other {# characters}} in length"
+msgstr ""
 
 #: src/view/com/composer/Composer.tsx:2743
 msgid "Compressing GIF..."
@@ -4184,14 +4184,6 @@ msgstr "Kopiera länk"
 msgid "Copy link to list"
 msgstr "Kopiera länk till lista"
 
-#: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:159
-#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:188
-#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:191
-#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:134
-#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:137
-msgid "Copy link to post"
-msgstr "Kopiera länk till inlägg"
-
 #: src/view/com/profile/ProfileMenu.tsx:317
 #: src/view/com/profile/ProfileMenu.tsx:330
 msgid "Copy link to profile"
@@ -4201,6 +4193,14 @@ msgstr "Kopiera länk till profil"
 msgid "Copy link to Starter Pack"
 msgstr "Kopiera länk till startpaket"
 
+#: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:159
+#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:188
+#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:191
+#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:134
+#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:137
+msgid "Copy link to Visk"
+msgstr ""
+
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:179
 msgid "Copy livestream AT URI"
 msgstr ""
@@ -4209,16 +4209,6 @@ msgstr ""
 #: src/components/dms/MessageContextMenu.tsx:201
 msgid "Copy message text"
 msgstr "Kopiera meddelandetext"
-
-#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:206
-#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:209
-msgid "Copy post at:// URI"
-msgstr "Kopiera inläggets at://-URI"
-
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:576
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:578
-msgid "Copy post text"
-msgstr "Kopiera inläggstext"
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:175
 msgid "Copy publication AT URI"
@@ -4231,6 +4221,16 @@ msgstr "Kopiera QR-kod"
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:457
 msgid "Copy TXT record value"
 msgstr "Kopiera värde för TXT-post"
+
+#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:206
+#: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:209
+msgid "Copy Visk at:// URI"
+msgstr ""
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:576
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:578
+msgid "Copy Visk text"
+msgstr ""
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:41
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:108
@@ -4260,8 +4260,8 @@ msgid "Could not download – please try again"
 msgstr "Kunde inte ladda ner – försök igen"
 
 #: src/screens/Messages/components/MessageInputEmbed.tsx:212
-msgid "Could not fetch post"
-msgstr "Kunde inte hämta inlägg"
+msgid "Could not fetch Visk"
+msgstr ""
 
 #: src/view/com/feeds/MissingFeed.tsx:183
 msgid "Could not find profile"
@@ -4367,11 +4367,11 @@ msgstr "Kunde inte läsa in fler konton. Försök igen."
 
 #: src/features/followingV2/home/GapRow.tsx:58
 #: src/features/followingV2/home/GapRow.tsx:83
-msgid "Couldn’t load more posts. Try again"
-msgstr "Kunde inte läsa in fler inlägg. Försök igen"
+msgid "Couldn’t load more Visks. Try again"
+msgstr ""
 
 #: src/view/com/composer/Composer.tsx:400
-msgid "Couldn’t load the post to quote"
+msgid "Couldn’t load the Visk to quote"
 msgstr ""
 
 #: src/components/ShareDialog/ShareRow.tsx:127
@@ -4496,10 +4496,6 @@ msgstr "Skapa nytt konto"
 msgid "Create or modify an invite link for this group chat"
 msgstr "Skapa eller modifiera en inbjudningslänk för den här gruppchatten"
 
-#: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:251
-msgid "Create post"
-msgstr ""
-
 #. Accessibility label for button to create a moderation report for the selected option
 #. placeholder {0}: option.title
 #: src/components/moderation/ReportDialog/index.tsx:846
@@ -4515,6 +4511,10 @@ msgstr "Skapa startpaket"
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:376
 msgid "Create user list"
 msgstr "Skapa användarlista"
+
+#: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:251
+msgid "Create Visk"
+msgstr ""
 
 #. placeholder {0}: formatDateTime(i18n, appPassword.createdAt, { year: 'numeric', month: 'numeric', day: 'numeric', hour: '2-digit', minute: '2-digit', })
 #. placeholder {0}: formatDateTime(i18n, createdAt, { dateStyle: 'long', timeStyle: 'short', })
@@ -4560,7 +4560,7 @@ msgid "Current status:"
 msgstr ""
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:152
-msgid "Current version of post"
+msgid "Current version of Visk"
 msgstr ""
 
 #: src/components/dialogs/ServerInput.tsx:152
@@ -4709,12 +4709,6 @@ msgstr "Radera meddelandet för mig"
 msgid "Delete my account"
 msgstr "Radera mitt konto"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:810
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:812
-#: src/view/com/composer/Composer.tsx:1793
-msgid "Delete post"
-msgstr "Radera inlägg"
-
 #: src/screens/StarterPack/StarterPackScreen.tsx:626
 #: src/screens/StarterPack/StarterPackScreen.tsx:868
 msgid "Delete Starter Pack"
@@ -4729,8 +4723,14 @@ msgid "Delete this list?"
 msgstr "Radera den här listan?"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:823
-msgid "Delete this post?"
-msgstr "Radera det här inlägget?"
+msgid "Delete this Visk?"
+msgstr ""
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:810
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:812
+#: src/view/com/composer/Composer.tsx:1793
+msgid "Delete Visk"
+msgstr ""
 
 #: src/components/Post/Embed/index.tsx:259
 msgid "Deleted"
@@ -4785,8 +4785,8 @@ msgid "Detach quote"
 msgstr "Avskilj citat"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:860
-msgid "Detach quote post?"
-msgstr "Avskilj citatinlägg?"
+msgid "Detach quote Visk?"
+msgstr ""
 
 #: src/screens/Atmosphere/components/appCategories.ts:15
 msgid "Dev"
@@ -4812,8 +4812,8 @@ msgid "Device failed to translate :("
 msgstr "Enheten kunde inte översätta :("
 
 #: src/components/WhoCanReply.tsx:244
-msgid "Dialog: adjust who can interact with this post"
-msgstr "Dialogruta: ställ in vem som får interagera med det här inlägget"
+msgid "Dialog: adjust who can interact with this Visk"
+msgstr ""
 
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:233
 msgid "Dialog: Set search filters"
@@ -4864,8 +4864,8 @@ msgid "Disable link"
 msgstr "Inaktivera länk"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:630
-msgid "Disable quote posts of this post"
-msgstr "Inaktivera citatinlägg för det här inlägget"
+msgid "Disable quote Visks of this Visk"
+msgstr ""
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:467
 msgid "Disable replies entirely"
@@ -4905,8 +4905,8 @@ msgstr "Vill du slänga utkastet?"
 
 #: src/view/com/composer/Composer.tsx:1586
 #: src/view/com/composer/Composer.tsx:1818
-msgid "Discard post?"
-msgstr "Vill du slänga inlägget?"
+msgid "Discard Visk?"
+msgstr ""
 
 #: src/screens/Profile/components/GermButton.tsx:302
 #: src/screens/Profile/components/GermButton.tsx:309
@@ -5289,11 +5289,6 @@ msgstr "Redigera notisinställningar för {0}"
 msgid "Edit People"
 msgstr "Redigera personer"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:113
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:262
-msgid "Edit post interaction settings"
-msgstr "Redigera interaktionsinställningar för inlägg"
-
 #: src/screens/Profile/Header/EditProfileDialog.tsx:372
 #: src/screens/Profile/Header/EditProfileDialog.tsx:379
 #: src/screens/Profile/Header/ProfileHeaderLabeler.tsx:323
@@ -5327,6 +5322,11 @@ msgstr "Redigera gruppchattens namn"
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:373
 msgid "Edit user list"
 msgstr "Redigera användarlista"
+
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:113
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:262
+msgid "Edit Visk interaction settings"
+msgstr ""
 
 #: src/components/WhoCanReply.tsx:119
 msgid "Edit who can reply"
@@ -5388,16 +5388,16 @@ msgstr "E-postadress verifierad"
 msgid "Embed HTML code"
 msgstr "Bädda in HTML-kod"
 
+#: src/components/dialogs/Embed.tsx:114
+msgid "Embed this Visk in your website. Simply copy the following snippet and paste it into the HTML code of your website."
+msgstr ""
+
 #: src/components/dialogs/Embed.tsx:106
 #: src/components/dialogs/Embed.tsx:110
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:169
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:174
-msgid "Embed post"
-msgstr "Bädda in inlägg"
-
-#: src/components/dialogs/Embed.tsx:114
-msgid "Embed this post in your website. Simply copy the following snippet and paste it into the HTML code of your website."
-msgstr "Bädda in det här inlägget på din hemsida. Det är bara att kopiera följande text och klistra in den i HTML-koden på din hemsida."
+msgid "Embed Visk"
+msgstr ""
 
 #: src/components/Post/Embed/VideoEmbed/VideoEmbedInner/VideoEmbedInnerWeb.tsx:81
 msgid "Embedded video player"
@@ -5459,8 +5459,8 @@ msgid "Enable push notifications"
 msgstr "Aktivera pushnotiser"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:631
-msgid "Enable quote posts of this post"
-msgstr "Aktivera citatinlägg för det här inlägget"
+msgid "Enable quote Visks of this Visk"
+msgstr ""
 
 #: src/components/dialogs/EmbedConsent.tsx:90
 msgid "Enable this source only"
@@ -5587,13 +5587,13 @@ msgstr "Fel"
 msgid "Error getting the latest data."
 msgstr "Fel vid hämtning av senaste data."
 
-#: src/screens/PostThread/components/ThreadError.tsx:27
-msgid "Error loading post"
-msgstr "Fel vid inläsning av inlägg"
-
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:154
 msgid "Error loading preference"
 msgstr "Fel vid inläsning av inställning"
+
+#: src/screens/PostThread/components/ThreadError.tsx:27
+msgid "Error loading Visk"
+msgstr ""
 
 #: src/view/com/feeds/MissingFeed.tsx:201
 msgid "Error message"
@@ -5621,8 +5621,8 @@ msgid "Everybody can reply"
 msgstr "Alla får svara"
 
 #: src/components/WhoCanReply.tsx:301
-msgid "Everybody can reply to this post."
-msgstr "Alla får svara på det här inlägget."
+msgid "Everybody can reply to this Visk."
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/components/PreferenceControls.tsx:170
 #: src/screens/Settings/NotificationSettings/components/PreferenceControls.tsx:173
@@ -5681,20 +5681,20 @@ msgid "Expand list of users"
 msgstr "Utöka lista över användare"
 
 #: src/view/com/composer/ComposerReplyTo.tsx:101
-msgid "Expand or collapse the full post you are replying to"
-msgstr "Utöka eller fäll ihop det inlägg som du svarar på"
+msgid "Expand or collapse the full Visk you are replying to"
+msgstr ""
 
 #: src/components/Post/ShowMoreTextButton.tsx:40
-msgid "Expand post text"
-msgstr "Utöka inläggstext"
+msgid "Expand Visk text"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/Item/group.tsx:304
 msgid "Expands list of users"
 msgstr "Utökar lista över användare"
 
 #: src/screens/VideoFeed/index.tsx:1178
-msgid "Expands or collapses post text"
-msgstr "Utökar eller fäller ihop inläggstext"
+msgid "Expands or collapses Visk text"
+msgstr ""
 
 #: src/lib/api/index.ts:504
 msgid "Expected uri to resolve to a record"
@@ -5852,13 +5852,13 @@ msgstr "Det gick inte att radera chatten"
 msgid "Failed to delete message"
 msgstr "Det gick inte att radera inlägget"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:223
-msgid "Failed to delete post, please try again"
-msgstr "Det gick inte att radera inlägget. Försök igen"
-
 #: src/screens/StarterPack/StarterPackScreen.tsx:837
 msgid "Failed to delete Starter Pack"
 msgstr "Det gick inte att radera startpaketet"
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:223
+msgid "Failed to delete Visk, please try again"
+msgstr ""
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:130
 msgid "Failed to disable invite link"
@@ -5983,8 +5983,8 @@ msgid "Failed to mute group chat"
 msgstr "Det gick inte att ignorera gruppchatt"
 
 #: src/state/queries/pinned-post.ts:107
-msgid "Failed to pin post"
-msgstr "Det gick inte att fästa inlägget"
+msgid "Failed to pin Visk"
+msgstr ""
 
 #. placeholder {0}: e?.message
 #: src/screens/Profile/components/GermButton.tsx:203
@@ -6313,7 +6313,7 @@ msgctxt "search"
 msgid "Filters"
 msgstr "Filter"
 
-#: src/screens/Onboarding/StepFinished/index.tsx:341
+#: src/screens/Onboarding/StepFinished/index.tsx:342
 msgid "Finalizing"
 msgstr "Slutför"
 
@@ -6322,8 +6322,8 @@ msgid "Finally!"
 msgstr "Äntligen!"
 
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:156
-msgid "Finally! Keep track of posts that matter to you. Save them to revisit anytime."
-msgstr "Äntligen! Håll reda på inlägg som är viktiga för dig. Spara ett för att enkelt ta fram det senare."
+msgid "Finally! Keep track of Visks that matter to you. Save them to revisit anytime."
+msgstr ""
 
 #: src/lib/interests.ts:60
 msgid "Finance"
@@ -6372,13 +6372,13 @@ msgstr "Hitta personer att följa"
 msgid "Find people you know"
 msgstr "Hitta personer du känner"
 
-#: src/screens/Search/Shell.tsx:790
-msgid "Find posts, users, and feeds on Viskoe"
-msgstr ""
-
 #: src/screens/Notifications/components/PageList.tsx:588
 msgid "Find some friends to start getting notifications!"
 msgstr "Hitta några vänner för att börja få notiser!"
+
+#: src/screens/Search/Shell.tsx:790
+msgid "Find Visks, users, and feeds on Viskoe"
+msgstr ""
 
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:98
 msgid "Find your friends"
@@ -6540,20 +6540,6 @@ msgstr "Följs av <0>{0}</0>, <1>{1}</1>, och {2, plural, one {# annan} other {#
 msgctxt "Notifications section header"
 msgid "Followed you"
 msgstr "Följde dig"
-
-#: src/components/intents/GroupChatJoinDialog.tsx:360
-msgid "Followers can join"
-msgstr "Följare kan gå med"
-
-#. placeholder {0}: route.params.name
-#: src/Navigation.tsx:298
-msgid "Followers of @{0} that you know"
-msgstr "Följare av @{0} som du känner"
-
-#: src/screens/Profile/KnownFollowers.tsx:98
-#: src/screens/Profile/KnownFollowers.tsx:115
-msgid "Followers you know"
-msgstr "Följare som du känner"
 
 #. User is following this account, click to unfollow
 #. User is following this account, click to unfollow
@@ -6782,33 +6768,33 @@ msgstr "Få notiser när andra använder dina startpaket vid registrering, samt 
 msgid "Get notifications when people follow you."
 msgstr "Få notiser när andra följer dig."
 
-#: src/screens/Settings/NotificationSettings/index.tsx:319
-msgid "Get notifications when people like your posts."
-msgstr "Få notiser när andra gillar dina inlägg."
-
 #: src/screens/Settings/NotificationSettings/index.tsx:369
 msgid "Get notifications when people like your reposts."
 msgstr "Få notiser när andra gillar dina återpubliceringar."
+
+#: src/screens/Settings/NotificationSettings/index.tsx:319
+msgid "Get notifications when people like your Visks."
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/index.tsx:343
 msgid "Get notifications when people mention you."
 msgstr "Få notiser när du omnämns av andra."
 
 #: src/screens/Settings/NotificationSettings/index.tsx:351
-msgid "Get notifications when people quote your posts."
-msgstr "Få notiser när andra citerar dina inlägg."
+msgid "Get notifications when people quote your Visks."
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/index.tsx:335
-msgid "Get notifications when people reply to your posts."
-msgstr "Få notiser när andra svarar på dina inlägg."
-
-#: src/screens/Settings/NotificationSettings/index.tsx:360
-msgid "Get notifications when people repost your posts."
-msgstr "Få notiser när andra återpublicerar dina inlägg."
+msgid "Get notifications when people reply to your Visks."
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/index.tsx:378
 msgid "Get notifications when people repost your reposts."
 msgstr "Få notiser när andra återpublicerar dina återpubliceringar."
+
+#: src/screens/Settings/NotificationSettings/index.tsx:360
+msgid "Get notifications when people repost your Visks."
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/components/ChatNotificationDialogs.tsx:33
 msgid "Get notifications when people send you message requests."
@@ -6825,12 +6811,12 @@ msgstr "Få notiser om åtgärder som vidtagits mot dig."
 
 #: src/components/activity-notifications/SubscribeProfileButton.tsx:89
 #: src/components/activity-notifications/SubscribeProfileButton.tsx:90
-msgid "Get notified about new posts"
-msgstr "Bli notifierad om nya inlägg"
+msgid "Get notified about new Visks"
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:106
-msgid "Get notified about posts and replies from accounts you choose."
-msgstr "Få notiser om inlägg och svar från personer du väljer."
+msgid "Get notified about Visks and replies from accounts you choose."
+msgstr ""
 
 #: src/screens/ModerationInbox/Settings.tsx:63
 msgctxt "moderation-inbox-setting"
@@ -6838,16 +6824,16 @@ msgid "Get notified about your report outcomes."
 msgstr "Få notiser om utfallen av dina anmälningar."
 
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:223
-msgid "Get notified of new posts from {name}"
-msgstr "Bli notifierad om nya inlägg från {name}"
+msgid "Get notified of new Visks from {name}"
+msgstr ""
 
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:230
 msgid "Get notified of this account’s activity"
 msgstr "Bli notifierad om det här kontots aktivitet"
 
 #: src/components/activity-notifications/SubscribeProfileButton.tsx:84
-msgid "Get notified when {name} posts"
-msgstr "Bli notifierad när {name} publicerar inlägg"
+msgid "Get notified when {name} Visks"
+msgstr ""
 
 #: src/screens/ModerationInbox/Settings.tsx:93
 msgctxt "moderation-inbox-setting"
@@ -6855,8 +6841,8 @@ msgid "Get notified when a label is added to your account and posts."
 msgstr "Få notiser när etiketter sätts på ditt konto eller dina inlägg."
 
 #: src/components/dialogs/nuxs/ActivitySubscriptions.tsx:139
-msgid "Get notified when someone posts"
-msgstr "Bli notifierad när någon publicerar inlägg"
+msgid "Get notified when someone Visks"
+msgstr ""
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:71
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:81
@@ -6896,8 +6882,8 @@ msgstr "Förhärligande av våld"
 #: src/screens/VideoFeed/index.tsx:1356
 #: src/screens/VideoFeed/index.tsx:1360
 #: src/view/com/auth/LoggedOut.tsx:127
-#: src/view/com/profile/ProfileFollowers.tsx:225
-#: src/view/com/profile/ProfileFollowers.tsx:226
+#: src/view/com/profile/ProfileFollowers.tsx:223
+#: src/view/com/profile/ProfileFollowers.tsx:224
 #: src/view/screens/NotFound.tsx:52
 #: src/view/screens/NotFound.tsx:53
 #: src/view/screens/NotFound.tsx:58
@@ -7266,11 +7252,6 @@ msgstr "Dölj listor"
 msgid "Hide password"
 msgstr "Dölj lösenord"
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:674
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:677
-msgid "Hide post for me"
-msgstr "Dölj inlägg för mig"
-
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:688
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:698
 msgid "Hide reply for everyone"
@@ -7291,13 +7272,13 @@ msgid "Hide this card"
 msgstr "Dölj det här kortet"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:831
-msgid "Hide this post?"
-msgstr "Dölj det här inlägget?"
-
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:831
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:867
 msgid "Hide this reply?"
 msgstr "Dölj det här svaret?"
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:831
+msgid "Hide this Visk?"
+msgstr ""
 
 #: src/components/Post/Translated/index.tsx:213
 #: src/components/Post/Translated/index.tsx:347
@@ -7318,6 +7299,11 @@ msgstr "Dölj trendande videoklipp?"
 #: src/screens/Moderation/VerificationSettings.tsx:97
 msgid "Hide verification badges"
 msgstr "Dölj verifieringsmärken"
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:674
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:677
+msgid "Hide Visk for me"
+msgstr ""
 
 #: src/components/moderation/ContentHider.tsx:159
 #: src/components/moderation/PostHider.tsx:91
@@ -7401,8 +7387,8 @@ msgid "Hosting provider: {0}"
 msgstr "Kontoleverantör: {0}"
 
 #: src/screens/Login/LoginForm.tsx:595
-msgid "Hosting provider: Bluesky"
-msgstr "Kontoleverantör: Bluesky"
+msgid "Hosting provider: Viskoe"
+msgstr ""
 
 #: src/components/contacts/components/InviteInfo.tsx:54
 msgid "How it works:"
@@ -7477,8 +7463,8 @@ msgid "If you need to update your email, <0>click here</0>."
 msgstr "Om du behöver uppdatera din e-post, <0>klicka här</0>."
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:824
-msgid "If you remove this post, you won't be able to recover it."
-msgstr "Om du tar bort det här inlägget kommer du inte att kunna återställa det."
+msgid "If you remove this Visk, you won't be able to recover it."
+msgstr ""
 
 #: src/components/dialogs/EmailDialog/screens/Update.tsx:206
 msgid "If you update your email address, email 2FA will be disabled."
@@ -7612,12 +7598,12 @@ msgid "in reply to <0>{subject}</0>: {previewNode}"
 msgstr "i ett svar till <0>{subject}</0>: {previewNode}"
 
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:168
-msgid "in reply to a blocked post"
-msgstr "i ett svar på ett blockerat inlägg"
+msgid "in reply to a blocked Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:173
-msgid "in reply to a deleted post"
-msgstr "i ett svar på ett raderat inlägg"
+msgid "in reply to a deleted Visk"
+msgstr ""
 
 #. In a notification about a mention or quote, the post is a reply to the viewer’s own post. Followed by a preview of that post
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:260
@@ -7673,12 +7659,8 @@ msgstr "Inkludera"
 
 #. placeholder {0}: filter.mode === 'exclude' ? l({message: 'Exclude', comment: 'Advanced search filter'}) : l({message: 'Include', comment: 'Advanced search filter'})
 #: src/screens/Search/components/AdvancedSearchDialog/FilterBlock.tsx:44
-msgid "Include or exclude matching posts (currently: {0})"
-msgstr "Inkludera eller exkludera matchande inlägg (nuvarande: {0})"
-
-#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:32
-msgid "Include posts and/or replies (currently: {currentLabel})"
-msgstr "Inkludera inlägg och/eller svar (nuvarande: {currentLabel})"
+msgid "Include or exclude matching Visks (currently: {0})"
+msgstr ""
 
 #. Advanced search filter
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:305
@@ -7694,6 +7676,10 @@ msgstr "Inkludera inlägg gjorda till och med detta datum"
 #: src/components/moderation/ReportDialog/index.tsx:713
 msgid "Include video timestamp ({videoTimestamp})"
 msgstr "Inkludera tidsstämpel ({videoTimestamp})"
+
+#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:32
+msgid "Include Visks and/or replies (currently: {currentLabel})"
+msgstr ""
 
 #: src/screens/Login/LoginForm.tsx:160
 msgid "Incorrect username or password"
@@ -7748,8 +7734,8 @@ msgid "Introducing group chats"
 msgstr "Nu införs gruppchattar"
 
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:38
-msgid "Introducing saved posts AKA bookmarks"
-msgstr "Nu införs sparade inlägg, även kallat bokmärken"
+msgid "Introducing saved Visks AKA bookmarks"
+msgstr ""
 
 #: src/screens/Login/LoginForm.tsx:151
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:80
@@ -7989,8 +7975,8 @@ msgid "Labels added"
 msgstr "Etiketter tillagda"
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:78
-msgid "Labels applied to this post"
-msgstr "Etiketter satta på det här inlägget"
+msgid "Labels applied to this Visk"
+msgstr ""
 
 #: src/screens/Profile/Sections/Labels.tsx:195
 msgid "Labels are annotations on users and content. They can be used to hide, warn, and categorize the network."
@@ -8201,7 +8187,7 @@ msgstr "Låt mig välja"
 msgid "Let's get your password reset!"
 msgstr "Låt oss få ditt lösenord återställt!"
 
-#: src/screens/Onboarding/StepFinished/index.tsx:343
+#: src/screens/Onboarding/StepFinished/index.tsx:344
 msgid "Let's go!"
 msgstr "Sätt igång!"
 
@@ -8227,13 +8213,13 @@ msgid "Like ({0, plural, one {# like} other {# likes}})"
 msgstr "Gilla ({0, plural, one {# gillamarkering} other {# gillamarkeringar}})"
 
 #: src/components/ProgressGuide/List.tsx:108
-msgid "Like 10 posts"
-msgstr "Gilla 10 inlägg"
+msgid "Like 10 Visks"
+msgstr ""
 
 #: src/state/shell/progress-guide.tsx:215
 #: src/state/shell/progress-guide.tsx:220
-msgid "Like 10 posts to train the Discover feed"
-msgstr "Gilla 10 inlägg för att träna Upptäck-flödet"
+msgid "Like 10 Visks to train the Discover feed"
+msgstr ""
 
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:595
 msgid "Like this feed"
@@ -8300,8 +8286,8 @@ msgid "Likes of your reposts"
 msgstr "Gillamarkeringar på dina återpubliceringar"
 
 #: src/screens/PostThread/components/LikesStat.tsx:31
-msgid "Likes on this post"
-msgstr "Gillamarkeringar på det här inlägget"
+msgid "Likes on this Visk"
+msgstr ""
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:96
 msgid "Limited profile"
@@ -8545,18 +8531,18 @@ msgstr "Läs in fler föreslagna flöden"
 msgid "Load new notifications"
 msgstr "Läs in nya notiser"
 
+#: src/view/screens/Storybook/NewPostsPill.tsx:137
+msgid "Load new posts from the people you follow"
+msgstr "Läs in nya inlägg från personer du följer"
+
 #: src/components/NewPostsPill/index.tsx:168
 #: src/features/followingV2/home/FeedPage.tsx:181
 #: src/screens/CustomFeed/index.tsx:208
 #: src/screens/Profile/Sections/Feed.tsx:121
 #: src/screens/ProfileList/FeedSection.tsx:113
 #: src/view/com/feeds/FeedPage.tsx:180
-msgid "Load new posts"
-msgstr "Läs in nya inlägg"
-
-#: src/view/screens/Storybook/NewPostsPill.tsx:137
-msgid "Load new posts from the people you follow"
-msgstr "Läs in nya inlägg från personer du följer"
+msgid "Load new Visks"
+msgstr ""
 
 #: src/screens/ModerationInbox/Notice.tsx:168
 #: src/screens/ModerationInbox/Notice.tsx:177
@@ -8578,19 +8564,19 @@ msgid "Loading lists..."
 msgstr "Läser in listor…"
 
 #: src/features/followingV2/home/GapRow.tsx:56
-msgid "Loading more posts"
-msgstr "Läser in fler inlägg"
+msgid "Loading more Visks"
+msgstr ""
 
 #: src/screens/ModerationInbox/Settings.tsx:164
 msgid "Loading notification settings"
 msgstr "Läser in notisinställningar"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:275
-msgid "Loading post interaction settings..."
-msgstr "Läser in inläggets interaktionsinställningar…"
-
 #: src/screens/Atmosphere/DiscoverTab/index.tsx:113
 msgid "Loading recommendations"
+msgstr ""
+
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:275
+msgid "Loading Visk interaction settings..."
 msgstr ""
 
 #: src/view/com/composer/text-input/mobile/Autocomplete.tsx:60
@@ -8602,8 +8588,8 @@ msgid "Loads more people into this list"
 msgstr "Läser in fler personer i den här listan"
 
 #: src/features/followingV2/home/GapRow.tsx:61
-msgid "Loads the posts missing between here and the posts below"
-msgstr "Läser in de inlägg som saknas härifrån ner till inläggen nedan"
+msgid "Loads the Visks missing between here and the Visks below"
+msgstr ""
 
 #: src/screens/Messages/ConversationSettings/index.tsx:575
 msgid "Lock"
@@ -9130,13 +9116,13 @@ msgstr "Ignorera det här ordet i 30 dagar"
 msgid "Mute this word for 7 days"
 msgstr "Ignorera det här ordet i 7 dagar"
 
-#: src/components/dialogs/MutedWords.tsx:269
-msgid "Mute this word in post text and tags"
-msgstr "Ignorera det här ordet i textinnehåll och taggar"
-
 #: src/components/dialogs/MutedWords.tsx:285
 msgid "Mute this word in tags only"
 msgstr "Ignorera det här ordet endast i taggar"
+
+#: src/components/dialogs/MutedWords.tsx:269
+msgid "Mute this word in Visk text and tags"
+msgstr ""
 
 #: src/components/dialogs/MutedWords.tsx:181
 msgid "Mute this word until you unmute it"
@@ -9170,8 +9156,8 @@ msgid "Muted Accounts"
 msgstr "Ignorerade konton"
 
 #: src/view/screens/ModerationMutedAccounts.tsx:191
-msgid "Muted accounts have their posts removed from your feed and from your notifications. Mutes are completely private."
-msgstr "Inlägg och meddelanden från ignorerade konton tas bort från ditt flöde och dina notiser. Vad du ignorerar hålls helt privat."
+msgid "Muted accounts have their Visks removed from your feed and from your notifications. Mutes are completely private."
+msgstr ""
 
 #. placeholder {0}: cause.source.list.name
 #: src/lib/moderation/useModerationCauseDescription.ts:90
@@ -9183,8 +9169,8 @@ msgid "Muted words & tags"
 msgstr "Ignorerade ord och taggar"
 
 #: src/screens/ProfileList/components/SubscribeMenu.tsx:106
-msgid "Muting is private. Muted accounts can interact with you, but you will not see their posts or receive notifications from them."
-msgstr "Vad du ignorerar hålls privat. Ignorerade konton kan interagera med dig, men du kommer inte att se deras inlägg eller få notiser från dem."
+msgid "Muting is private. Muted accounts can interact with you, but you will not see their Visks or receive notifications from them."
+msgstr ""
 
 #: src/components/moderation/BlockDialog.tsx:174
 #: src/components/moderation/BlockDialog.tsx:325
@@ -9312,12 +9298,6 @@ msgstr "Ny e-postadress"
 msgid "New Feature"
 msgstr "Ny funktion"
 
-#: src/lib/hooks/useNotificationHandler.ts:194
-#: src/screens/Settings/NotificationSettings/index.tsx:173
-#: src/screens/Settings/NotificationSettings/index.tsx:326
-msgid "New followers"
-msgstr "Nya följare"
-
 #: src/components/dms/InitiateChatFlow.tsx:277
 #: src/components/dms/InitiateChatFlow.tsx:291
 msgid "New group chat"
@@ -9364,37 +9344,16 @@ msgstr "Nya meddelanden"
 msgid "New password"
 msgstr "Nytt lösenord"
 
-#: src/screens/CustomFeed/index.tsx:218
-#: src/screens/ProfileList/index.tsx:234
-#: src/screens/ProfileList/index.tsx:277
-#: src/view/screens/Feeds.tsx:546
-#: src/view/screens/Profile.tsx:660
-msgid "New post"
-msgstr "Nytt inlägg"
-
 #: src/features/followingV2/home/FeedPage.tsx:192
 #: src/screens/Notifications/index.tsx:84
 #: src/view/com/feeds/FeedPage.tsx:191
-#: src/view/shell/desktop/LeftNav.tsx:661
 msgctxt "action"
 msgid "New post"
 msgstr "Nytt inlägg"
 
-#: src/components/NewPostsPill/index.tsx:236
-msgid "New posts"
-msgstr "Nya inlägg"
-
 #: src/view/screens/Storybook/NewPostsPill.tsx:136
 msgid "New posts are ready to load from the people you follow"
 msgstr "Nya inlägg från personer du följer är redo att läsas in"
-
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:559
-msgid "New posts from {name} and {others, plural, one {# other} other {# others}}"
-msgstr "Nya inlägg från {name} och {others, plural, one {# annan} other {# andra}}"
-
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:557
-msgid "New posts from {name} and {secondName}"
-msgstr "Nya inlägg från {name} och {secondName}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:577
 msgid "New posts from <0/> and <1/>"
@@ -9417,12 +9376,43 @@ msgid "New Starter Pack"
 msgstr "Nytt startpaket"
 
 #: src/screens/Login/LoginForm.tsx:546
-msgid "New to Bluesky? <0>Sign up</0>"
-msgstr "Ny på Bluesky? <0>Registrera dig</0>"
+msgid "New to Viskoe? <0>Sign up</0>"
+msgstr ""
 
 #: src/components/dialogs/NewskieDialog/index.tsx:100
 msgid "New user info dialog"
 msgstr "Dialogruta för ny användarinformation"
+
+#: src/screens/CustomFeed/index.tsx:218
+#: src/screens/ProfileList/index.tsx:234
+#: src/screens/ProfileList/index.tsx:277
+#: src/view/screens/Feeds.tsx:546
+#: src/view/screens/Profile.tsx:660
+msgid "New Visk"
+msgstr ""
+
+#: src/view/shell/desktop/LeftNav.tsx:661
+msgctxt "action"
+msgid "New Visk"
+msgstr ""
+
+#: src/lib/hooks/useNotificationHandler.ts:194
+#: src/screens/Settings/NotificationSettings/index.tsx:173
+#: src/screens/Settings/NotificationSettings/index.tsx:326
+msgid "New Viskers"
+msgstr ""
+
+#: src/components/NewPostsPill/index.tsx:236
+msgid "New Visks"
+msgstr ""
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:559
+msgid "New Visks from {name} and {others, plural, one {# other} other {# others}}"
+msgstr ""
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:557
+msgid "New Visks from {name} and {secondName}"
+msgstr ""
 
 #: src/screens/PostThread/components/HeaderDropdown.tsx:95
 #: src/screens/PostThread/components/HeaderDropdown.tsx:100
@@ -9444,8 +9434,8 @@ msgstr "Nyheter"
 #: src/screens/Login/ForgotPasswordForm.tsx:154
 #: src/screens/Login/SetNewPasswordForm.tsx:150
 #: src/screens/Login/SetNewPasswordForm.tsx:156
-#: src/screens/Onboarding/StepFinished/index.tsx:336
-#: src/screens/Onboarding/StepFinished/index.tsx:345
+#: src/screens/Onboarding/StepFinished/index.tsx:337
+#: src/screens/Onboarding/StepFinished/index.tsx:346
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:158
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:166
 #: src/screens/Signup/BackNextButtons.tsx:68
@@ -9535,14 +9525,6 @@ msgstr "Ingen sluttid inställd"
 #: src/screens/StarterPack/Wizard/StepFeeds.tsx:150
 msgid "No feeds found. Try searching for something else."
 msgstr "Inga flöden kunde hittas."
-
-#: src/screens/Notifications/components/PageList.tsx:628
-msgid "No followers to show yet"
-msgstr "Inga följare att visa ännu"
-
-#: src/view/com/profile/ProfileFollowers.tsx:216
-msgid "No followers yet"
-msgstr "Inga följare ännu"
 
 #. Empty-state message shown in the GIF picker when a search returns zero results. Placeholder is the user’s search query.
 #: src/features/gifPicker/components/GifPickerPlaceholder.tsx:25
@@ -9638,21 +9620,12 @@ msgid "No one"
 msgstr "Ingen"
 
 #: src/components/WhoCanReply.tsx:325
-msgid "No one but the author can quote this post."
-msgstr "Ingen annan än författaren kan citera det här inlägget."
+msgid "No one but the author can quote this Visk."
+msgstr ""
 
 #: src/screens/Messages/components/ChatLocked.tsx:84
 msgid "No one can send messages"
 msgstr "Ingen kan skicka meddelanden"
-
-#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:22
-#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:27
-msgid "No post filter"
-msgstr "Inget inläggsfilter"
-
-#: src/screens/Notifications/ActivityList.tsx:41
-msgid "No posts here"
-msgstr "Här finns inga inlägg"
 
 #: src/screens/Notifications/components/ActivityEmptyMessage.tsx:48
 msgid "No posts here yet. Click the {bell} bell icon on someone’s profile to keep up with their activity."
@@ -9666,11 +9639,6 @@ msgstr "Det finns inga inlägg att visa här ännu. Tryck på {bell} klockikonen
 #: src/components/feeds/RepliesFeedLimited.tsx:21
 msgid "No posts or replies found in recent activity. Older posts are unavailable at this time."
 msgstr ""
-
-#: src/screens/Profile/Sections/Feed.tsx:84
-#: src/view/screens/Profile.tsx:496
-msgid "No posts yet"
-msgstr "Inga inlägg ännu"
 
 #: src/view/com/post-thread/PostQuotes.tsx:140
 msgid "No quotes yet"
@@ -9765,8 +9733,30 @@ msgid "No trending topics are available right now."
 msgstr ""
 
 #: src/view/screens/Profile.tsx:565
-msgid "No video posts yet"
-msgstr "Inga videoinlägg ännu"
+msgid "No video Visks yet"
+msgstr ""
+
+#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:22
+#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:27
+msgid "No Visk filter"
+msgstr ""
+
+#: src/screens/Notifications/components/PageList.tsx:628
+msgid "No Viskers to show yet"
+msgstr ""
+
+#: src/view/com/profile/ProfileFollowers.tsx:215
+msgid "No Viskers yet"
+msgstr ""
+
+#: src/screens/Notifications/ActivityList.tsx:41
+msgid "No Visks here"
+msgstr ""
+
+#: src/screens/Profile/Sections/Feed.tsx:84
+#: src/view/screens/Profile.tsx:496
+msgid "No Visks yet"
+msgstr ""
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:473
 msgid "Nobody"
@@ -9829,16 +9819,16 @@ msgid "Not Found"
 msgstr "Hittades inte"
 
 #: src/components/dialogs/nuxs/DraftsAnnouncement.tsx:131
-msgid "Not ready to hit post? Keep your best ideas in Drafts until the timing is just right."
-msgstr "Inte redo att publicera? Spara dina idéer som utkast tills tiden är inne."
+msgid "Not ready to hit Visk? Keep your best ideas in Drafts until the timing is just right."
+msgstr ""
 
 #: src/view/com/profile/ProfileMenu.tsx:630
 msgid "Note about sharing"
 msgstr "Anmärkning om delning"
 
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:196
-msgid "Note: This post is only visible to logged-in users."
-msgstr "Obs: Det här inlägget visas bara för inloggade användare."
+msgid "Note: This Visk is only visible to logged-in users."
+msgstr ""
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:120
 msgid "Note: Viskoe is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
@@ -9943,7 +9933,7 @@ msgid "On this screen, you can discover apps, explore what people are making, an
 msgstr ""
 
 #: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:43
-msgid "On Viskoe, this means your posts will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
+msgid "On Viskoe, this means your Visks will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
 msgstr ""
 
 #: src/components/StarterPack/QrCode.tsx:78
@@ -9984,13 +9974,13 @@ msgstr "En eller flera av de filer du valt stöds inte."
 msgid "One or more of your selected files are too large. Maximum size is {VIDEO_MAX_SIZE_MB} MB."
 msgstr "En eller flera av de filer du valt är för stora. Maxstorlek är {VIDEO_MAX_SIZE_MB} MB."
 
-#: src/view/com/composer/Composer.tsx:802
-msgid "One or more posts are too long to save as a draft. {MAX_DRAFT_GRAPHEME_LENGTH, plural, one {The maximum number of characters is # character.} other {The maximum number of characters is # characters.}}"
-msgstr "Ett eller flera inlägg är för långa för att sparas som utkast. {MAX_DRAFT_GRAPHEME_LENGTH, plural, other {Maximalt antal tecken är #.}}"
-
 #: src/view/com/composer/Composer.tsx:1010
 msgid "One or more videos is missing alt text."
 msgstr "Ett eller flera videoklipp saknar alternativtext."
+
+#: src/view/com/composer/Composer.tsx:802
+msgid "One or more Visks are too long to save as a draft. {MAX_DRAFT_GRAPHEME_LENGTH, plural, one {The maximum number of characters is # character.} other {The maximum number of characters is # characters.}}"
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:822
 msgid "Only"
@@ -10021,16 +10011,6 @@ msgstr "Endast administratörer kan avvisa medlemsförfrågningar."
 msgid "Only card"
 msgstr ""
 
-#: src/components/intents/GroupChatJoinDialog.tsx:154
-msgid "Only followers can join this group chat."
-msgstr "Endast följare kan gå med i den här gruppchatten."
-
-#: src/screens/Settings/ActivityPrivacySettings.tsx:121
-#: src/screens/Settings/ActivityPrivacySettings.tsx:126
-#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:158
-msgid "Only followers who I follow"
-msgstr "Bara följare som jag följer"
-
 #: src/lib/media/picker.shared.ts:35
 msgid "Only image files are supported"
 msgstr "Endast bildfiler stöds"
@@ -10045,18 +10025,6 @@ msgstr "Endast personer som {0} följer kan gå med."
 msgid "Only people the chat owner follows can join"
 msgstr "Endast personer som chattägaren följer kan gå med"
 
-#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:23
-msgid "Only posts"
-msgstr "Endast inlägg"
-
-#: src/screens/Search/components/AdvancedSearchDialog/MediaDropdown.tsx:23
-msgid "Only posts with media"
-msgstr "Endast inlägg med media"
-
-#: src/screens/Search/components/AdvancedSearchDialog/MediaDropdown.tsx:24
-msgid "Only posts with videos"
-msgstr "Endast inlägg med videoklipp"
-
 #: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:24
 msgid "Only replies"
 msgstr "Endast svar"
@@ -10064,6 +10032,28 @@ msgstr "Endast svar"
 #: src/features/profileLinks/components/LinkFormDialog.tsx:253
 msgid "Only secure links can be added. Use a link that starts with https://."
 msgstr "Endast säkra länkar kan läggas till. Ange en länk som börjar med https://."
+
+#: src/components/intents/GroupChatJoinDialog.tsx:154
+msgid "Only Viskers can join this group chat."
+msgstr ""
+
+#: src/screens/Settings/ActivityPrivacySettings.tsx:121
+#: src/screens/Settings/ActivityPrivacySettings.tsx:126
+#: src/screens/Settings/PrivacyAndSecuritySettings.tsx:158
+msgid "Only Viskers who I follow"
+msgstr ""
+
+#: src/screens/Search/components/AdvancedSearchDialog/RepliesDropdown.tsx:23
+msgid "Only Visks"
+msgstr ""
+
+#: src/screens/Search/components/AdvancedSearchDialog/MediaDropdown.tsx:23
+msgid "Only Visks with media"
+msgstr ""
+
+#: src/screens/Search/components/AdvancedSearchDialog/MediaDropdown.tsx:24
+msgid "Only Visks with videos"
+msgstr ""
 
 #: src/view/com/composer/videos/SubtitleFilePicker.tsx:39
 msgid "Only WebVTT (.vtt) files are supported"
@@ -10221,16 +10211,6 @@ msgstr "Öppna inställningar för ignorerade ord och taggar"
 msgid "Open pack"
 msgstr "Öppna paket"
 
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:169
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:173
-#: src/screens/ModerationInbox/components/SubjectPreview.tsx:51
-msgid "Open post"
-msgstr "Öppna inlägg"
-
-#: src/components/PostControls/PostMenu/index.tsx:65
-msgid "Open post options menu"
-msgstr "Öppna meny för inläggsalternativ"
-
 #: src/features/liveNow/components/LiveStatusDialog.tsx:216
 #: src/features/liveNow/components/LiveStatusDialog.tsx:226
 msgid "Open profile"
@@ -10269,6 +10249,16 @@ msgstr "Öppna systemlogg"
 msgid "Open this group chat"
 msgstr "Öppna den här gruppchatten"
 
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:169
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:173
+#: src/screens/ModerationInbox/components/SubjectPreview.tsx:51
+msgid "Open Visk"
+msgstr ""
+
+#: src/components/PostControls/PostMenu/index.tsx:65
+msgid "Open Visk options menu"
+msgstr ""
+
 #. placeholder {0}: getLinkHost(link.url)
 #. placeholder {0}: link.url
 #: src/features/profileLinks/components/LinkPreviewSheet.tsx:85
@@ -10281,16 +10271,16 @@ msgid "Opens {displayName} feed"
 msgstr "Öppnar flödet {displayName}"
 
 #: src/view/com/composer/labels/LabelsBtn.tsx:59
-msgid "Opens a dialog to add a content warning to your post"
-msgstr "Öppnar en dialogruta där du kan lägga till en innehållsvarning för ditt inlägg"
+msgid "Opens a dialog to add a content warning to your Visk"
+msgstr ""
 
 #: src/screens/Login/LoginForm.tsx:583
 msgid "Opens a dialog to change the hosting provider you sign in to"
 msgstr "Öppnar en dialogruta för att ändra kontoleverantören du loggar in på"
 
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:152
-msgid "Opens a dialog to choose who can interact with this post"
-msgstr "Öppnar en dialogruta där du kan välja vilka som ska få interagera med det här inlägget"
+msgid "Opens a dialog to choose who can interact with this Visk"
+msgstr ""
 
 #: src/screens/Atmosphere/components/AtmosphereNux.tsx:113
 msgid "Opens a dialog with more information about the Atmosphere"
@@ -10370,10 +10360,6 @@ msgstr "Öppnar länken {0}"
 msgid "Opens live status dialog"
 msgstr "Öppnar dialogruta för livesändningsstatus"
 
-#: src/view/com/composer/select-language/PostLanguageSelect.tsx:198
-msgid "Opens post language settings"
-msgstr "Öppnar inställningar för inläggsspråk"
-
 #: src/components/dms/SystemMessageItem.tsx:61
 msgid "Opens profile"
 msgstr "Öppnar profil"
@@ -10398,8 +10384,8 @@ msgid "Opens the photos in a dialog"
 msgstr ""
 
 #: src/view/com/feeds/ComposerPrompt.tsx:162
-msgid "Opens the post composer"
-msgstr "Öppnar inläggsverktyget"
+msgid "Opens the Visk composer"
+msgstr ""
 
 #: src/view/com/composer/drafts/DraftItem.tsx:71
 msgid "Opens this draft in the composer"
@@ -10408,6 +10394,10 @@ msgstr "Öppnar det här utkastet i inläggsverktyget"
 #: src/view/com/util/UserAvatar.tsx:625
 msgid "Opens this profile"
 msgstr "Öppnar den här profilen"
+
+#: src/view/com/composer/select-language/PostLanguageSelect.tsx:198
+msgid "Opens Visk language settings"
+msgstr ""
 
 #: src/screens/StarterPack/StarterPackScreen.tsx:795
 msgid "Opt out"
@@ -10979,68 +10969,17 @@ msgstr ""
 msgid "Portrait, square, and landscape frames as plain children. The frames, not the gallery, decide the sizes."
 msgstr ""
 
-#: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:36
-msgid "Post"
-msgstr "Inlägg"
-
-#: src/view/com/composer/Composer.tsx:1973
-msgctxt "action"
-msgid "Post"
-msgstr "Publicera"
-
-#: src/screens/PostThread/index.tsx:578
-msgctxt "description"
-msgid "Post"
-msgstr "Inlägg"
-
 #. Screen reader label indicating post count in a thread, e.g., the 3rd post of 5 total is 'Post 3 of 5'
 #: src/screens/PostThread/components/ThreadItemPostNumber.tsx:130
 msgctxt "post-number-in-thread"
 msgid "Post {index} of {count}"
 msgstr "Inlägg {index} av {count}"
 
-#: src/view/screens/Profile.tsx:542
-#: src/view/screens/Profile.tsx:543
-msgid "Post a photo"
-msgstr "Publicera ett foto"
-
-#: src/view/screens/Profile.tsx:569
-#: src/view/screens/Profile.tsx:570
-msgid "Post a video"
-msgstr "Publicera ett videoklipp"
-
 #. Tab label in Notifications that shows new posts from accounts you get activity notifications for. Space is tight, so keep it as short as possible.
 #: src/screens/Notifications/index.tsx:142
 msgctxt "notifications tab"
 msgid "Post alerts"
 msgstr ""
-
-#: src/view/com/composer/Composer.tsx:1971
-msgctxt "action"
-msgid "Post All"
-msgstr "Publicera alla"
-
-#: src/view/com/composer/Composer.tsx:1628
-msgid "Post anyway"
-msgstr "Publicera ändå"
-
-#: src/screens/PostThread/components/ThreadItemPostTombstone.tsx:22
-msgid "Post blocked"
-msgstr "Inlägg blockerat"
-
-#: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:36
-msgid "Post by {authorName}"
-msgstr "Inlägg av {authorName}"
-
-#. placeholder {0}: author.handle
-#. placeholder {0}: route.params.name
-#: src/lib/hooks/useSetPostTitle.ts:15
-#: src/Navigation.tsx:317
-#: src/Navigation.tsx:324
-#: src/Navigation.tsx:331
-#: src/Navigation.tsx:338
-msgid "Post by @{0}"
-msgstr "Inlägg av @{0}"
 
 #. Prefilled subject line when sharing a post to email or Reddit
 #. placeholder {0}: postAuthor.handle
@@ -11057,68 +10996,15 @@ msgstr "Inlägget raderades"
 msgid "Post failed to upload. Please check your Internet connection and try again."
 msgstr "Inlägget kunde inte laddas upp. Kontrollera din internetanslutning och försök igen."
 
-#: src/screens/PostThread/components/ThreadItemAnchor.tsx:135
-#: src/screens/PostThread/components/ThreadItemPost.tsx:121
-#: src/screens/PostThread/components/ThreadItemTreePost.tsx:112
-#: src/screens/VideoFeed/index.tsx:593
-msgid "Post has been deleted"
-msgstr "Inlägget har raderats"
-
-#: src/components/moderation/ModerationDetailsDialog.tsx:127
-#: src/lib/moderation/useModerationCauseDescription.ts:104
-msgid "Post Hidden by Muted Word"
-msgstr "Inlägg dolt genom ignorerat ord"
-
-#: src/components/moderation/ModerationDetailsDialog.tsx:130
-#: src/lib/moderation/useModerationCauseDescription.ts:113
-msgid "Post Hidden by You"
-msgstr "Inlägg dolt av dig"
-
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:687
-msgid "Post interaction settings"
-msgstr "Interaktionsinställningar för inlägg"
-
-#: src/Navigation.tsx:251
-#: src/screens/ModerationInteractionSettings/index.tsx:36
-msgid "Post Interaction Settings"
-msgstr "Interaktionsinställningar för inlägg"
-
-#: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:187
-msgid "Post it to Viskoe or share anywhere."
-msgstr ""
-
 #. Accessibility label for button that opens dialog to choose post language settings
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:193
 msgid "Post language selection"
 msgstr "Val av inläggsspråk"
 
-#: src/screens/Messages/components/InviteLinkDialog.tsx:393
-#: src/screens/Messages/components/InviteLinkDialog.tsx:409
-msgid "Post link"
-msgstr "Publicera länk"
-
-#: src/screens/PostThread/components/ThreadError.tsx:33
-#: src/screens/PostThread/components/ThreadItemPostTombstone.tsx:25
-msgid "Post not found"
-msgstr "Inlägget hittades inte"
-
 #: src/state/queries/pinned-post.ts:91
 msgctxt "toast"
 msgid "Post pinned"
 msgstr "Inlägget fästes"
-
-#: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:258
-msgid "Post to Viskoe"
-msgstr ""
-
-#. Include search results with or without replies
-#: src/screens/Search/components/AdvancedSearchDialog/index.tsx:392
-msgid "Post type"
-msgstr "Inläggstyp"
-
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:182
-msgid "Post unavailable"
-msgstr "Inlägget är inte tillgängligt"
 
 #: src/state/queries/pinned-post.ts:93
 msgctxt "toast"
@@ -11147,26 +11033,9 @@ msgstr "Publicerades {0}"
 msgid "Posted {date}"
 msgstr ""
 
-#: src/components/activity-notifications/SubscribeProfileDialog.tsx:254
-#: src/components/activity-notifications/SubscribeProfileDialog.tsx:266
-#: src/screens/ProfileList/index.tsx:164
-#: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:216
-#: src/screens/StarterPack/StarterPackScreen.tsx:195
-#: src/view/screens/Profile.tsx:269
-msgid "Posts"
-msgstr "Inlägg"
-
-#: src/components/dialogs/MutedWords.tsx:125
-msgid "Posts can be muted based on their text, their tags, or both. We recommend avoiding common words that appear in many posts, since it can result in no posts being shown."
-msgstr "Inlägg kan ignoreras baserat på textinnehåll, taggar eller bådadera. Vi rekommenderar att undvika ord som är vanligt förekommande i inlägg, då det annars kan leda till att inga inlägg visas."
-
 #: src/view/com/posts/PostFeedErrorMessage.tsx:74
 msgid "Posts hidden"
 msgstr "Inlägg dolda"
-
-#: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:214
-msgid "Posts, Replies"
-msgstr "Inlägg, Svar"
 
 #: src/components/dialogs/LinkWarning.tsx:89
 msgid "Potentially misleading link"
@@ -11203,8 +11072,8 @@ msgid "Press to retry"
 msgstr "Tryck för att försöka igen"
 
 #: src/components/KnownFollowers.tsx:124
-msgid "Press to view followers of this account that you also follow"
-msgstr "Tryck för att visa personer både du och det här kontot följer"
+msgid "Press to view Viskers of this account that you also follow"
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:533
 msgid "Pressed {pressCount} times"
@@ -11329,8 +11198,8 @@ msgstr ""
 
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:161
 #: src/view/com/composer/threadgate/ThreadgateBtn.tsx:162
-msgid "Psst! You can edit who can interact with this post."
-msgstr "Psst! Du kan ställa in vilka som ska få interagera med det här inlägget."
+msgid "Psst! You can edit who can interact with this Visk."
+msgstr ""
 
 #: src/view/com/lists/MyLists.tsx:80
 msgid "Public, sharable lists of users to mute or block in bulk."
@@ -11403,24 +11272,24 @@ msgstr "QR-koden har sparats i din kamerarulle!"
 #: src/components/PostControls/RepostButtonMenu.tsx:94
 #: src/components/PostControls/RepostButtonMenu.tsx:99
 #: src/view/com/composer/drafts/DraftItem.tsx:138
-msgid "Quote post"
-msgstr "Citera inlägg"
+msgid "Quote Visk"
+msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:345
-msgid "Quote post was re-attached"
-msgstr "Citatinlägget länkades samman på nytt"
+msgid "Quote Visk was re-attached"
+msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:344
-msgid "Quote post was successfully detached"
-msgstr "Citatinlägget avskiljdes utan problem"
+msgid "Quote Visk was successfully detached"
+msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:158
 #: src/components/PostControls/RepostButton.tsx:176
 #: src/components/PostControls/RepostButton.tsx:198
 #: src/components/PostControls/RepostButtonMenu.tsx:94
 #: src/components/PostControls/RepostButtonMenu.tsx:99
-msgid "Quote posts disabled"
-msgstr "Citatinlägg inaktiverade"
+msgid "Quote Visks disabled"
+msgstr ""
 
 #: src/lib/hooks/useNotificationHandler.ts:187
 #: src/screens/Post/PostQuotes.tsx:33
@@ -11430,8 +11299,8 @@ msgid "Quotes"
 msgstr "Citat"
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:446
-msgid "Quotes of this post"
-msgstr "Citat av det här inlägget"
+msgid "Quotes of this Visk"
+msgstr ""
 
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:618
 msgid "Rate limit exceeded – you've tried to change your handle too many times in a short period. Please wait a minute before trying again."
@@ -11728,8 +11597,8 @@ msgstr "Ta bort från sparade flöden"
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:161
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:88
 #: src/screens/Bookmarks.tsx:254
-msgid "Remove from saved posts"
-msgstr "Ta bort från sparade inlägg"
+msgid "Remove from saved Visks"
+msgstr ""
 
 #: src/components/FeedCard.tsx:401
 msgid "Remove from your feeds?"
@@ -11831,8 +11700,8 @@ msgstr "Togs bort från sparade flöden"
 
 #: src/components/PostControls/BookmarkButton.tsx:129
 #: src/screens/Bookmarks.tsx:213
-msgid "Removed from saved posts"
-msgstr "Togs bort från sparade inlägg"
+msgid "Removed from saved Visks"
+msgstr ""
 
 #: src/components/dialogs/StarterPackDialog.tsx:281
 #: src/components/StarterPack/Main/ProfilesList.tsx:170
@@ -11845,10 +11714,6 @@ msgstr "Togs bort från startpaketet"
 msgid "Removed from your feeds"
 msgstr "Togs bort från dina flöden"
 
-#: src/screens/ModerationInbox/components/util/noticeLabels.ts:100
-msgid "Removed post"
-msgstr "Inlägget har tagits bort"
-
 #: src/screens/Moderation/index.tsx:224
 msgid "Removed unavailable services"
 msgstr "Tog bort otillgängliga tjänster"
@@ -11856,6 +11721,10 @@ msgstr "Tog bort otillgängliga tjänster"
 #: src/components/verification/VerificationRemovePrompt.tsx:32
 msgid "Removed verification"
 msgstr "Tog bort verifiering"
+
+#: src/screens/ModerationInbox/components/util/noticeLabels.ts:100
+msgid "Removed Visk"
+msgstr ""
 
 #: src/components/dialogs/MutedWords.tsx:543
 msgid "Renew"
@@ -11890,22 +11759,22 @@ msgid "Replied to <0><1/></0>"
 msgstr "Svarade <0><1/></0>"
 
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:166
-msgid "replied to a blocked post"
-msgstr "svarade på ett blockerat inlägg"
+msgid "replied to a blocked Visk"
+msgstr ""
 
 #: src/components/Post/PostRepliedTo.tsx:28
 msgctxt "description"
-msgid "Replied to a blocked post"
-msgstr "Svarade på ett blockerat inlägg"
+msgid "Replied to a blocked Visk"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/Item/post.tsx:171
-msgid "replied to a deleted post"
-msgstr "svarade på ett raderat inlägg"
+msgid "replied to a deleted Visk"
+msgstr ""
 
 #: src/components/Post/PostRepliedTo.tsx:30
 msgctxt "description"
-msgid "Replied to a post"
-msgstr "Svarade på ett inlägg"
+msgid "Replied to a Visk"
+msgstr ""
 
 #: src/components/Post/PostRepliedTo.tsx:36
 msgctxt "description"
@@ -11950,8 +11819,8 @@ msgid "Replies disabled"
 msgstr "Svar inaktiverade"
 
 #: src/components/WhoCanReply.tsx:303
-msgid "Replies to this post are disabled."
-msgstr "Svar är inaktiverat för det här inlägget."
+msgid "Replies to this Visk are disabled."
+msgstr ""
 
 #: src/components/dms/MessageContextMenu.tsx:181
 #: src/components/dms/MessageContextMenu.tsx:184
@@ -12070,11 +11939,6 @@ msgstr "Anmäl meddelande"
 msgid "Report photo"
 msgstr ""
 
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:779
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:781
-msgid "Report post"
-msgstr "Anmäl inlägg"
-
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:158
 msgid "Report publication"
 msgstr ""
@@ -12141,10 +12005,6 @@ msgstr "Anmäl det här meddelandet"
 msgid "Report this photo"
 msgstr ""
 
-#: src/components/moderation/ReportDialog/copy.ts:32
-msgid "Report this post"
-msgstr "Anmäl det här inlägget"
-
 #: src/components/moderation/ReportDialog/copy.ts:68
 msgid "Report this publication"
 msgstr ""
@@ -12160,6 +12020,15 @@ msgstr "Anmäl det här startpaketet"
 #: src/components/moderation/ReportDialog/copy.ts:19
 msgid "Report this user"
 msgstr "Anmäl den här användaren"
+
+#: src/components/moderation/ReportDialog/copy.ts:32
+msgid "Report this Visk"
+msgstr ""
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:779
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:781
+msgid "Report Visk"
+msgstr ""
 
 #: src/screens/ModerationInbox/components/util/reportActionLabel.ts:42
 msgid "Reporting restricted"
@@ -12184,8 +12053,8 @@ msgstr "Återpublicera ({0, plural, one {# återpublicering} other {# återpubli
 #: src/components/PostControls/RepostButtonMenu.tsx:44
 #: src/components/PostControls/RepostButtonMenu.tsx:112
 #: src/screens/StarterPack/StarterPackScreen.tsx:594
-msgid "Repost or quote post"
-msgstr "Återpublicera eller citera inlägg"
+msgid "Repost or quote Visk"
+msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:85
 msgctxt "Toast after undoing a repost"
@@ -12222,8 +12091,8 @@ msgid "Reposts Hidden"
 msgstr "Återpubliceringar döljs"
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:425
-msgid "Reposts of this post"
-msgstr "Återpubliceringar av det här inlägget"
+msgid "Reposts of this Visk"
+msgstr ""
 
 #: src/lib/hooks/useNotificationHandler.ts:208
 #: src/screens/Settings/NotificationSettings/index.tsx:254
@@ -12368,8 +12237,8 @@ msgid "Restore the {defaultChannel} deployment"
 msgstr "Återställ till {defaultChannel}"
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:102
-msgid "Restored post"
-msgstr "Inlägget har återställts"
+msgid "Restored Visk"
+msgstr ""
 
 #: src/screens/Settings/FindContactsSettings.tsx:556
 #: src/screens/Settings/FindContactsSettings.tsx:572
@@ -12588,16 +12457,16 @@ msgstr "Sparat"
 msgid "Saved Feeds"
 msgstr "Sparade flöden"
 
-#: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:145
-#: src/Navigation.tsx:630
-#: src/screens/Bookmarks.tsx:61
-msgid "Saved Posts"
-msgstr "Sparade inlägg"
-
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:144
 #: src/screens/ProfileList/components/Header.tsx:93
 msgid "Saved to your feeds"
 msgstr "Sparat i dina flöden"
+
+#: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:145
+#: src/Navigation.tsx:630
+#: src/screens/Bookmarks.tsx:61
+msgid "Saved Visks"
+msgstr ""
 
 #: src/view/com/composer/drafts/DraftsButton.tsx:68
 #: src/view/com/composer/drafts/DraftsButton.tsx:77
@@ -12676,8 +12545,8 @@ msgstr "Sök"
 #. placeholder {0}: route.params.name
 #: src/Navigation.tsx:310
 #: src/screens/Profile/ProfileSearch.tsx:37
-msgid "Search @{0}'s posts"
-msgstr "Sök i @{0}s inlägg"
+msgid "Search @{0}'s Visks"
+msgstr ""
 
 #: src/components/ProgressGuide/FollowDialog.tsx:693
 msgid "Search by name or interest"
@@ -12751,13 +12620,8 @@ msgid "Search languages"
 msgstr "Sök språk"
 
 #: src/screens/Profile/ProfileSearch.tsx:36
-msgid "Search my posts"
-msgstr "Sök i mina inlägg"
-
-#: src/view/com/profile/ProfileMenu.tsx:341
-#: src/view/com/profile/ProfileMenu.tsx:344
-msgid "Search posts"
-msgstr "Sök inlägg"
+msgid "Search my Visks"
+msgstr ""
 
 #: src/components/dialogs/SearchablePeopleList.tsx:683
 #: src/components/dms/components/UserSearchInput.tsx:62
@@ -12768,6 +12632,11 @@ msgstr "Sök profiler"
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:248
 msgid "Search query"
 msgstr "Sökfråga"
+
+#: src/view/com/profile/ProfileMenu.tsx:341
+#: src/view/com/profile/ProfileMenu.tsx:344
+msgid "Search Visks"
+msgstr ""
 
 #: src/screens/Profile/ProfileSearch.tsx:38
 msgid "Search..."
@@ -12785,29 +12654,29 @@ msgstr "Säkerhetssteg krävs"
 
 #. placeholder {0}: isCashtag ? tag : `#${tag}`
 #: src/components/RichTextTag.tsx:114
-msgid "See {0} posts"
-msgstr "Se {0}-inlägg"
+msgid "See {0} Visks"
+msgstr ""
 
 #. placeholder {0}: isCashtag ? tag : `#${tag}`
 #: src/components/RichTextTag.tsx:131
-msgid "See {0} posts by user"
-msgstr "Se {0}-inlägg av användare"
+msgid "See {0} Visks by user"
+msgstr ""
 
 #: src/components/RichTextTag.tsx:122
-msgid "See {tag} posts"
-msgstr "Se {tag}-inlägg"
+msgid "See {tag} Visks"
+msgstr ""
 
 #: src/components/RichTextTag.tsx:140
-msgid "See {tag} posts by user"
-msgstr "Se {tag}-inlägg av användare"
+msgid "See {tag} Visks by user"
+msgstr ""
 
 #: src/components/RichTextTag.tsx:124
-msgid "See #{tag} posts"
-msgstr "Se #{tag}-inlägg"
+msgid "See #{tag} Visks"
+msgstr ""
 
 #: src/components/RichTextTag.tsx:142
-msgid "See #{tag} posts by user"
-msgstr "Se #{tag}-inlägg av användare"
+msgid "See #{tag} Visks by user"
+msgstr ""
 
 #. Description of a feature flag (Post view counts)
 #: src/analytics/features/index.ts:138
@@ -12988,10 +12857,6 @@ msgstr "Välj språk"
 msgid "Select moderation service"
 msgstr "Välj modereringstjänst"
 
-#: src/view/com/composer/select-language/PostLanguageSelect.tsx:91
-msgid "Select post language"
-msgstr "Välj inläggsspråk"
-
 #: src/screens/Settings/LanguageSettings.tsx:152
 msgid "Select primary language"
 msgstr "Välj primärt språk"
@@ -13010,8 +12875,12 @@ msgstr "Välj källspråk"
 
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:77
 #: src/view/com/composer/select-language/PostLanguageSelect.tsx:136
-msgid "Select up to 3 languages used in this post"
-msgstr "Välj upp till 3 språk som används i det här inlägget"
+msgid "Select up to 3 languages used in this Visk"
+msgstr ""
+
+#: src/view/com/composer/select-language/PostLanguageSelect.tsx:91
+msgid "Select Visk language"
+msgstr ""
 
 #: src/components/dialogs/MutedWords.tsx:253
 msgid "Select what content this mute word should apply to."
@@ -13078,15 +12947,6 @@ msgstr "Skicka feedback"
 msgid "Send message"
 msgstr "Skicka meddelande"
 
-#: src/components/ShareDialog/RecentChats.tsx:221
-msgid "Send post to {name}"
-msgstr "Skicka inlägg till {name}"
-
-#: src/components/dms/dialogs/ShareViaChatDialog.tsx:160
-#: src/components/dms/dialogs/ShareViaChatDialog.tsx:169
-msgid "Send post to..."
-msgstr "Skicka inlägg till…"
-
 #: src/components/moderation/ReportDialog/index.tsx:1075
 msgid "Send report to {title}"
 msgstr "Skicka anmälan till {title}"
@@ -13109,6 +12969,15 @@ msgstr "Skicka e-post för verifiering"
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:269
 msgid "Send via chat"
 msgstr "Skicka via chatt"
+
+#: src/components/ShareDialog/RecentChats.tsx:221
+msgid "Send Visk to {name}"
+msgstr ""
+
+#: src/components/dms/dialogs/ShareViaChatDialog.tsx:160
+#: src/components/dms/dialogs/ShareViaChatDialog.tsx:169
+msgid "Send Visk to..."
+msgstr ""
 
 #. placeholder {0}: formatDateTime(i18n, new Date(message.sentAt), { timeStyle: 'short', })
 #: src/components/dms/MessageContextMenu.tsx:174
@@ -13142,16 +13011,16 @@ msgid "Set new password"
 msgstr "Ange nytt lösenord"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:483
-msgid "Set precisely which groups of people can reply to your post"
-msgstr "Ställ in exakt vilka grupper av personer som får svara på ditt inlägg"
+msgid "Set precisely which groups of people can reply to your Visk"
+msgstr ""
 
 #: src/screens/Onboarding/Layout.tsx:95
 msgid "Set up your account"
 msgstr "Konfigurera ditt konto"
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:433
-msgid "Set who can reply to your post"
-msgstr "Ställ in vem som får svara på ditt inlägg"
+msgid "Set who can reply to your Visk"
+msgstr ""
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:290
 msgid "Set your birthdate below and we'll get you back to posting and exploring in no time!"
@@ -13181,8 +13050,8 @@ msgid "Settings for activity from others"
 msgstr "Inställningar för aktivitet från andra"
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:87
-msgid "Settings for allowing others to be notified of your posts"
-msgstr "Inställningar för att tillåta andra att bli notifierade om dina inlägg"
+msgid "Settings for allowing others to be notified of your Visks"
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/index.tsx:157
 msgid "Settings for like notifications"
@@ -13193,8 +13062,8 @@ msgid "Settings for mention notifications"
 msgstr "Notisinställningar för omnämnanden"
 
 #: src/screens/Settings/NotificationSettings/index.tsx:168
-msgid "Settings for new follower notifications"
-msgstr "Notisinställningar för nya följare"
+msgid "Settings for new Visker notifications"
+msgstr ""
 
 #: src/screens/Settings/NotificationSettings/index.tsx:296
 msgid "Settings for notifications for everything else"
@@ -13306,13 +13175,6 @@ msgstr "Dialogruta för länkdelning"
 msgid "Share my profile"
 msgstr "Dela min profil"
 
-#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:213
-#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:216
-#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:116
-#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:119
-msgid "Share post at:// URI"
-msgstr "Dela inläggets at://-URI"
-
 #: src/features/inviteFriends/InviteFriendsDialogInner.tsx:137
 #: src/features/inviteFriends/InviteFriendsDialogInner.tsx:152
 msgid "Share Profile"
@@ -13358,6 +13220,13 @@ msgstr "Dela via…"
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:182
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:185
 msgid "Share via…"
+msgstr ""
+
+#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:213
+#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:216
+#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:116
+#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:119
+msgid "Share Visk at:// URI"
 msgstr ""
 
 #: src/components/contacts/screens/GetContacts.tsx:234
@@ -13476,27 +13345,23 @@ msgstr "Visa mer"
 msgid "Show more like this"
 msgstr "Visa mer av sånt här"
 
-#: src/features/followingV2/home/GapRow.tsx:59
-#: src/features/followingV2/home/GapRow.tsx:85
-msgid "Show more posts"
-msgstr "Visa fler inlägg"
-
 #: src/screens/PostThread/components/ThreadItemShowOtherReplies.tsx:15
 msgid "Show more replies"
 msgstr "Visa fler svar"
+
+#: src/features/followingV2/home/GapRow.tsx:59
+#: src/features/followingV2/home/GapRow.tsx:85
+msgid "Show more Visks"
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:651
 msgid "Show or hide the intro card"
 msgstr ""
 
-#: src/screens/Settings/ThreadPreferences.tsx:99
-msgid "Show post replies in a threaded tree view"
-msgstr "Visa svarsinlägg i trädvy"
-
 #: src/screens/Settings/FollowingFeedPreferences.tsx:108
 #: src/screens/Settings/FollowingFeedPreferences.tsx:118
-msgid "Show quote posts"
-msgstr "Visa citatinlägg"
+msgid "Show quote Visks"
+msgstr ""
 
 #: src/screens/Settings/FollowingFeedPreferences.tsx:72
 #: src/screens/Settings/FollowingFeedPreferences.tsx:82
@@ -13527,6 +13392,10 @@ msgstr "Visa återpubliceringar i flöden"
 msgid "Show samples of your saved feeds in your Following feed"
 msgstr "Visa utdrag från dina sparade flöden i ditt Följer-flöde"
 
+#: src/screens/Settings/ThreadPreferences.tsx:99
+msgid "Show Visk replies in a threaded tree view"
+msgstr ""
+
 #: src/lib/moderation/useLabelBehaviorDescription.ts:61
 msgid "Show warning"
 msgstr "Visa varning"
@@ -13555,8 +13424,8 @@ msgid "Shows how view counts work"
 msgstr ""
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:627
-msgid "Shows information about when this post was created"
-msgstr "Visar information om när det här inlägget skapades"
+msgid "Shows information about when this Visk was created"
+msgstr ""
 
 #: src/screens/Settings/Settings.tsx:136
 msgid "Shows other accounts you can switch to"
@@ -13626,8 +13495,8 @@ msgstr "Logga in för att begära att få åtkomst till den här gruppchatten."
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:585
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:587
-msgid "Sign in to view post"
-msgstr "Logga in för att visa inlägg"
+msgid "Sign in to view Visk"
+msgstr ""
 
 #: src/components/dialogs/Signin.tsx:46
 msgid "Sign in to Viskoe or create a new account"
@@ -13683,8 +13552,8 @@ msgstr ""
 #: src/components/contacts/screens/VerifyNumber.tsx:208
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:86
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:90
-#: src/screens/Onboarding/StepFinished/index.tsx:301
-#: src/screens/Onboarding/StepFinished/index.tsx:323
+#: src/screens/Onboarding/StepFinished/index.tsx:302
+#: src/screens/Onboarding/StepFinished/index.tsx:324
 #: src/screens/Onboarding/StepSuggestedAccounts/index.tsx:285
 #: src/screens/Onboarding/StepSuggestedStarterpacks/index.tsx:111
 #: src/screens/StarterPack/Wizard/index.tsx:205
@@ -13697,11 +13566,11 @@ msgid "Skip contact sharing and continue to the app"
 msgstr "Hoppa över kontaktdelning och fortsätt till appen"
 
 #: src/view/com/composer/Composer.tsx:1626
-msgid "Skip empty posts?"
-msgstr "Hoppa över tomma inlägg?"
+msgid "Skip empty Visks?"
+msgstr ""
 
-#: src/screens/Onboarding/StepFinished/index.tsx:294
-#: src/screens/Onboarding/StepFinished/index.tsx:320
+#: src/screens/Onboarding/StepFinished/index.tsx:295
+#: src/screens/Onboarding/StepFinished/index.tsx:321
 msgid "Skip introduction and start using your account"
 msgstr "Hoppa över introduktionen och börja använda ditt konto"
 
@@ -13736,8 +13605,8 @@ msgid "Snoozes the reminder"
 msgstr "Skjuter upp påminnelsen"
 
 #: src/view/com/composer/drafts/DraftsListDialog.tsx:218
-msgid "So many thoughts, you should post one"
-msgstr "Så många tankar… Varför inte publicera en?"
+msgid "So many thoughts, you should Visk one"
+msgstr ""
 
 #: src/screens/Atmosphere/components/appCategories.ts:14
 msgid "Social"
@@ -13885,8 +13754,8 @@ msgid "Sort replies by"
 msgstr "Ordna svar efter"
 
 #: src/screens/Settings/ThreadPreferences.tsx:49
-msgid "Sort replies to the same post by:"
-msgstr "Ordna svar på samma inlägg efter:"
+msgid "Sort replies to the same Visk by:"
+msgstr ""
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:197
 #: src/components/moderation/ModerationDetailsDialog.tsx:272
@@ -14540,7 +14409,7 @@ msgid "The birthdate you've entered means you are under 18 years old. Certain co
 msgstr "Enligt det födelsedatum du har angett är du under 18 år. Vissa funktioner och innehåll kan vara otillgängliga för dig."
 
 #: src/components/Gallery/Storybook.tsx:290
-msgid "The carousel used for post images. Tap an image to open the lightbox, change images, and close it: it should land on the right thumbnail. The first and last images are cropped, and the third learns its size when it loads."
+msgid "The carousel used for Visk images. Tap an image to open the lightbox, change images, and close it: it should land on the right thumbnail. The first and last images are cropped, and the third learns its size when it loads."
 msgstr ""
 
 #: src/view/screens/CommunityGuidelines.tsx:32
@@ -14572,8 +14441,8 @@ msgid "The feed has been replaced with Discover."
 msgstr "Flödet har ersatts med Upptäck."
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:64
-msgid "The following labels were applied to this post."
-msgstr "Följande etiketter har satts på det här inlägget."
+msgid "The following labels were applied to this Visk."
+msgstr ""
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:63
 msgid "The following labels were applied to your account."
@@ -14584,8 +14453,8 @@ msgid "The following services are enabled for your account: {allowedServices}"
 msgstr "Följande tjänster är aktiverade för ditt konto: {allowedServices}"
 
 #: src/screens/ModerationInteractionSettings/index.tsx:44
-msgid "The following settings will be used as your defaults when creating new posts. You can edit these for a specific post from the composer."
-msgstr "Följande inställningar används som standard när du skapar nya inlägg. Du kan redigera dem för enskilda inlägg från inläggsverktyget."
+msgid "The following settings will be used as your defaults when creating new Visks. You can edit these for a specific Visk from the composer."
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:744
 msgid "The gallery fills whatever width it has. Inside a bleed ancestor, the first and last items line up with the padded content while the rest run to the outer edge."
@@ -14729,15 +14598,15 @@ msgstr "Ett problem uppstod med anslutningen till servern. Kontrollera din inter
 msgid "There was an issue fetching notifications. Tap here to try again."
 msgstr "Ett problem uppstod med att hämta notiser. Tryck här för att försöka igen."
 
-#: src/features/followingV2/home/PostFeed.tsx:1104
-#: src/screens/Search/Explore.tsx:1052
-#: src/view/com/posts/PostFeed.tsx:828
-msgid "There was an issue fetching posts. Tap here to try again."
-msgstr "Ett problem uppstod med att hämta inlägg. Tryck här för att försöka igen."
-
 #: src/view/com/lists/ListMembers.tsx:180
 msgid "There was an issue fetching the list. Tap here to try again."
 msgstr "Ett problem uppstod med att hämta listan. Tryck här för att försöka igen."
+
+#: src/features/followingV2/home/PostFeed.tsx:1104
+#: src/screens/Search/Explore.tsx:1052
+#: src/view/com/posts/PostFeed.tsx:828
+msgid "There was an issue fetching Visks. Tap here to try again."
+msgstr ""
 
 #: src/screens/Settings/AppPasswords.tsx:61
 msgid "There was an issue fetching your app passwords"
@@ -14907,8 +14776,8 @@ msgstr "Denna omprövningsbegäran kommer att skickas till Blueskys modereringst
 
 #: src/screens/PostThread/components/ThreadItemAnchorNoUnauthenticated.tsx:27
 #: src/screens/PostThread/components/ThreadItemPostNoUnauthenticated.tsx:47
-msgid "This author has chosen to make their posts visible only to people who are signed in."
-msgstr "Den här författaren har valt att bara visa sina inlägg för inloggade."
+msgid "This author has chosen to make their Visks visible only to people who are signed in."
+msgstr ""
 
 #: src/screens/Profile/components/GermButton.tsx:284
 msgid "This button lets others open the Germ DM app to send you a message. You can manage its visibility from the Germ DM app, or you can disconnect your Viskoe account from Germ DM altogether by clicking the button below."
@@ -15001,8 +14870,8 @@ msgid "This exact phrase"
 msgstr "Exakt denna fras"
 
 #: src/screens/Settings/ActivityPrivacySettings.tsx:56
-msgid "This feature allows users to receive notifications for your new posts and replies. Who do you want to enable this for?"
-msgstr "Den här funktionen gör det möjligt för användare att få notiser när du publicerar nya inlägg och svar. För vem vill du aktivera funktionen?"
+msgid "This feature allows users to receive notifications for your new Visks and replies. Who do you want to enable this for?"
+msgstr ""
 
 #: src/screens/Settings/components/ExportCarDialog.tsx:170
 msgid "This feature is in beta. You can read more about repository exports in <0>this blogpost</0>."
@@ -15068,8 +14937,8 @@ msgid "This is not a valid link"
 msgstr "Det här är inte en giltig länk"
 
 #: src/screens/Settings/AutomationLabelSettings.tsx:174
-msgid "This label lets the world know that this account is automated. If turned on, this label appears next to the account's name on their profile and posts. It can be turned on or off at any time."
-msgstr "Etiketten talar om för världen att kontot är automatiserat. Är den aktiverad visas den bredvid visningsnamnet i kontots profil och inlägg. Etiketten kan när som helst slås på eller av."
+msgid "This label lets the world know that this account is automated. If turned on, this label appears next to the account's name on their profile and Visks. It can be turned on or off at any time."
+msgstr ""
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:254
 msgid "This label was applied by the author."
@@ -15081,8 +14950,8 @@ msgstr "Den här etiketten sattes av dig."
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:156
 #: src/components/moderation/ModerationDetailsDialog.tsx:231
-msgid "This label was applied to the entire user account and will appear on all posts."
-msgstr "Den här etiketten gäller för hela användarkontot och visas på alla inlägg."
+msgid "This label was applied to the entire user account and will appear on all Visks."
+msgstr ""
 
 #: src/screens/Profile/Sections/Labels.tsx:219
 msgid "This labeler hasn't declared what labels it publishes, and may not be active."
@@ -15141,27 +15010,10 @@ msgstr "Den här personen blockerar dig"
 msgid "This post claims to have been created on <0>{0}</0>, but was first seen by Viskoe on <1>{1}</1>."
 msgstr ""
 
-#: src/components/WhoCanReply.tsx:296
-msgid "This post has an unknown type of threadgate on it. Your app may be out of date."
-msgstr "Det här inlägget har en okänd typ av trådrestriktion inställd. Din app kan vara inaktuell."
-
-#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:203
-#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:68
-msgid "This post is only visible to logged-in users."
-msgstr "Det här inlägget visas bara för inloggade användare."
-
-#: src/screens/Bookmarks.tsx:250
-msgid "This post was deleted by its author"
-msgstr "Det här inlägget har raderats av författaren"
-
-#: src/components/PostControls/PostMenu/PostMenuItems.tsx:832
-msgid "This post will be hidden from feeds and threads. This cannot be undone."
-msgstr "Det här inlägget kommer att hållas dolt från flöden och trådar. Det här kan inte ångras."
-
 #: src/view/com/composer/Composer.tsx:397
 #: src/view/com/composer/Composer.tsx:1197
-msgid "This post's author has disabled quote posts."
-msgstr "Författaren till det här inlägget har inaktiverat citatinlägg."
+msgid "This post's author has disabled quote Visks."
+msgstr ""
 
 #: src/view/com/profile/ProfileMenu.tsx:623
 msgid "This profile is only visible to logged-in users."
@@ -15208,9 +15060,9 @@ msgstr "En omprövning har redan begärts för det här ärendet."
 msgid "This user does not have a display name, and therefore cannot be verified."
 msgstr "Den här användaren har inget visningsnamn och kan därför inte verifieras."
 
-#: src/view/com/profile/ProfileFollowers.tsx:217
-msgid "This user doesn't have any followers."
-msgstr "Den här användaren har inga följare."
+#: src/view/com/profile/ProfileFollowers.tsx:215
+msgid "This user doesn't have any Viskers."
+msgstr ""
 
 #: src/components/dms/dialogs/NewChatDialog.tsx:61
 #: src/components/dms/dialogs/ShareViaChatDialog.tsx:76
@@ -15258,7 +15110,24 @@ msgid "This video can’t be previewed in your browser. It will still be uploade
 msgstr "Det här videoklippet kan inte förhandsvisas i din webbläsare. Det kommer fortfarande att laddas upp."
 
 #: src/screens/PostThread/components/PostViewCount.tsx:22
-msgid "This view count estimates how often your post was seen in Viskoe’s apps. Only you can see this number."
+msgid "This view count estimates how often your Visk was seen in Viskoe’s apps. Only you can see this number."
+msgstr ""
+
+#: src/components/WhoCanReply.tsx:296
+msgid "This Visk has an unknown type of threadgate on it. Your app may be out of date."
+msgstr ""
+
+#: src/components/PostControls/ShareMenu/ShareMenuItems.tsx:203
+#: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:68
+msgid "This Visk is only visible to logged-in users."
+msgstr ""
+
+#: src/screens/Bookmarks.tsx:250
+msgid "This Visk was deleted by its author"
+msgstr ""
+
+#: src/components/PostControls/PostMenu/PostMenuItems.tsx:832
+msgid "This Visk will be hidden from feeds and threads. This cannot be undone."
 msgstr ""
 
 #: src/components/dialogs/lists/CreateListFromStarterPackDialog.tsx:155
@@ -15280,8 +15149,8 @@ msgid "This will remove @{0} from the quick access list."
 msgstr "Det här tar bort @{0} från snabbåtkomstlistan."
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:861
-msgid "This will remove your post from this quote post for all users, and replace it with a placeholder."
-msgstr "Det här tar bort ditt inlägg från citatinlägget för alla användare, och ersätter det med en platshållare."
+msgid "This will remove your Visk from this quote Visk for all users, and replace it with a placeholder."
+msgstr ""
 
 #: src/screens/PostThread/components/HeaderDropdown.tsx:25
 #: src/screens/PostThread/components/HeaderDropdown.tsx:28
@@ -16301,9 +16170,9 @@ msgid "Videos must be 10 minutes or less."
 msgstr "Videoklipp får vara högst 10 minuter."
 
 #: src/view/com/composer/Composer.tsx:1304
-msgctxt "Action to view the post the user just created"
+msgctxt "Action to view the Visk the user just created"
 msgid "View"
-msgstr "Visa"
+msgstr ""
 
 #. placeholder {0}: view.source.title
 #. placeholder {0}: view.title
@@ -16354,25 +16223,13 @@ msgstr "Visa alla"
 msgid "View all activity"
 msgstr ""
 
-#: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:135
-msgid "View all followers"
-msgstr "Visa alla följare"
-
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:607
-msgid "View all new posts"
+msgid "View all new Visks"
 msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:608
-msgid "View all new posts from {name}"
+msgid "View all new Visks from {name}"
 msgstr ""
-
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:356
-msgid "View all posts {name} liked"
-msgstr "Visa alla inlägg som {name} gillade"
-
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:387
-msgid "View all posts {name} reposted"
-msgstr "Visa alla inlägg som {name} återpublicerade"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:419
 msgid "View all reposts {name} liked"
@@ -16384,6 +16241,18 @@ msgstr "Visa alla återpubliceringar som {name} återpublicerade"
 
 #: src/features/profileLinks/components/LinkFormDialog.tsx:298
 msgid "View all support sites"
+msgstr ""
+
+#: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:135
+msgid "View all Viskers"
+msgstr ""
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:356
+msgid "View all Visks {name} liked"
+msgstr ""
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:387
+msgid "View all Visks {name} reposted"
 msgstr ""
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:143
@@ -16479,10 +16348,6 @@ msgstr ""
 msgid "View photos in {title}"
 msgstr ""
 
-#: src/view/com/composer/Composer.tsx:1299
-msgid "View post"
-msgstr "Visa inlägg"
-
 #: src/components/ProfileHoverCard/index.web.tsx:499
 #: src/components/ProfileHoverCard/index.web.tsx:519
 #: src/components/ProfileHoverCard/index.web.tsx:546
@@ -16537,13 +16402,17 @@ msgstr "Visa användare som gillar det här flödet"
 msgid "View video"
 msgstr "Visa videoklipp"
 
+#: src/view/com/composer/Composer.tsx:1299
+msgid "View Visk"
+msgstr ""
+
 #: src/screens/Moderation/index.tsx:378
 msgid "View your blocked accounts"
 msgstr "Visa de konton du har blockerat"
 
 #: src/screens/Moderation/index.tsx:318
-msgid "View your default post interaction settings"
-msgstr "Visa dina förvalda interaktionsinställningar för inlägg"
+msgid "View your default Visk interaction settings"
+msgstr ""
 
 #: src/view/com/home/HomeHeaderLayout.web.tsx:58
 #: src/view/com/home/HomeHeaderLayoutMobile.tsx:104
@@ -16613,6 +16482,124 @@ msgstr ""
 msgid "Visit the {title} website"
 msgstr ""
 
+#: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:36
+msgid "Visk"
+msgstr ""
+
+#: src/view/com/composer/Composer.tsx:1973
+msgctxt "action"
+msgid "Visk"
+msgstr ""
+
+#: src/screens/PostThread/index.tsx:578
+msgctxt "description"
+msgid "Visk"
+msgstr ""
+
+#: src/view/screens/Profile.tsx:542
+#: src/view/screens/Profile.tsx:543
+msgid "Visk a photo"
+msgstr ""
+
+#: src/view/screens/Profile.tsx:569
+#: src/view/screens/Profile.tsx:570
+msgid "Visk a video"
+msgstr ""
+
+#: src/view/com/composer/Composer.tsx:1971
+msgctxt "action"
+msgid "Visk All"
+msgstr ""
+
+#: src/view/com/composer/Composer.tsx:1628
+msgid "Visk anyway"
+msgstr ""
+
+#: src/screens/PostThread/components/ThreadItemPostTombstone.tsx:22
+msgid "Visk blocked"
+msgstr ""
+
+#: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:36
+msgid "Visk by {authorName}"
+msgstr ""
+
+#. placeholder {0}: author.handle
+#. placeholder {0}: route.params.name
+#: src/lib/hooks/useSetPostTitle.ts:15
+#: src/Navigation.tsx:317
+#: src/Navigation.tsx:324
+#: src/Navigation.tsx:331
+#: src/Navigation.tsx:338
+msgid "Visk by @{0}"
+msgstr ""
+
+#: src/screens/PostThread/components/ThreadItemAnchor.tsx:135
+#: src/screens/PostThread/components/ThreadItemPost.tsx:121
+#: src/screens/PostThread/components/ThreadItemTreePost.tsx:112
+#: src/screens/VideoFeed/index.tsx:593
+msgid "Visk has been deleted"
+msgstr ""
+
+#: src/components/moderation/ModerationDetailsDialog.tsx:127
+#: src/lib/moderation/useModerationCauseDescription.ts:104
+msgid "Visk Hidden by Muted Word"
+msgstr ""
+
+#: src/components/moderation/ModerationDetailsDialog.tsx:130
+#: src/lib/moderation/useModerationCauseDescription.ts:113
+msgid "Visk Hidden by You"
+msgstr ""
+
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:687
+msgid "Visk interaction settings"
+msgstr ""
+
+#: src/Navigation.tsx:251
+#: src/screens/ModerationInteractionSettings/index.tsx:36
+msgid "Visk Interaction Settings"
+msgstr ""
+
+#: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:187
+msgid "Visk it to Viskoe or share anywhere."
+msgstr ""
+
+#: src/screens/Messages/components/InviteLinkDialog.tsx:393
+#: src/screens/Messages/components/InviteLinkDialog.tsx:409
+msgid "Visk link"
+msgstr ""
+
+#: src/screens/PostThread/components/ThreadError.tsx:33
+#: src/screens/PostThread/components/ThreadItemPostTombstone.tsx:25
+msgid "Visk not found"
+msgstr ""
+
+#: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:258
+msgid "Visk to Viskoe"
+msgstr ""
+
+#. Include search results with or without replies
+#: src/screens/Search/components/AdvancedSearchDialog/index.tsx:392
+msgid "Visk type"
+msgstr ""
+
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:182
+msgid "Visk unavailable"
+msgstr ""
+
+#: src/components/intents/GroupChatJoinDialog.tsx:360
+msgid "Viskers can join"
+msgstr ""
+
+#. placeholder {0}: route.params.name
+#: src/Navigation.tsx:298
+msgid "Viskers of @{0} that you know"
+msgstr ""
+
+#: src/screens/Profile/KnownFollowers.tsx:98
+#: src/screens/Profile/KnownFollowers.tsx:115
+msgid "Viskers you know"
+msgstr ""
+
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:680
 msgid "Viskoe cannot confirm the authenticity of the claimed date."
 msgstr ""
@@ -16663,6 +16650,23 @@ msgstr ""
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:137
 msgid "Viskoe will proactively verify notable and authentic accounts."
+msgstr ""
+
+#: src/components/activity-notifications/SubscribeProfileDialog.tsx:254
+#: src/components/activity-notifications/SubscribeProfileDialog.tsx:266
+#: src/screens/ProfileList/index.tsx:164
+#: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:216
+#: src/screens/StarterPack/StarterPackScreen.tsx:195
+#: src/view/screens/Profile.tsx:269
+msgid "Visks"
+msgstr ""
+
+#: src/components/dialogs/MutedWords.tsx:125
+msgid "Visks can be muted based on their text, their tags, or both. We recommend avoiding common words that appear in many Visks, since it can result in no Visks being shown."
+msgstr ""
+
+#: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:214
+msgid "Visks, Replies"
 msgstr ""
 
 #: src/components/Post/Embed/VideoEmbed/VideoEmbedInner/web-controls/VolumeControl.tsx:80
@@ -16770,8 +16774,8 @@ msgid "We only suggest follows if both people consent"
 msgstr "Vi ger bara följförslag åt personer som båda har givit samtycke"
 
 #: src/view/com/posts/DiscoverFallbackHeader.tsx:29
-msgid "We ran out of posts from your follows. Here's the latest from <0/>."
-msgstr "Vi har slut på inlägg från dina följare. Här är det senaste från <0/>."
+msgid "We ran out of Visks from people you follow. Here's the latest from <0/>."
+msgstr ""
 
 #: src/screens/Settings/InterestsSettings.tsx:184
 msgid "We recommend selecting at least two interests."
@@ -16909,8 +16913,8 @@ msgid "We're sorry, you cannot access this screen at this time."
 msgstr "Tyvärr kan du inte komma åt den här vyn just nu."
 
 #: src/view/com/composer/Composer.tsx:1195
-msgid "We're sorry! The post you are replying to has been deleted."
-msgstr "Beklagar! Inlägget du svarar på har raderats."
+msgid "We're sorry! The Visk you are replying to has been deleted."
+msgstr ""
 
 #: src/components/Lists.tsx:223
 #: src/view/screens/NotFound.tsx:45
@@ -16994,10 +16998,13 @@ msgid "what’s up"
 msgstr "hur är läget"
 
 #: src/view/com/auth/SplashScreen.web.tsx:89
-#: src/view/com/composer/Composer.tsx:1682
-#: src/view/com/feeds/ComposerPrompt.tsx:206
 msgid "What's up?"
 msgstr "Vad händer?"
+
+#: src/view/com/composer/Composer.tsx:1682
+#: src/view/com/feeds/ComposerPrompt.tsx:206
+msgid "What's your Visk?"
+msgstr ""
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:150
 msgid "When you tap on a check, you’ll see which organizations have granted verification."
@@ -17008,8 +17015,8 @@ msgid "Which link do you want to report?"
 msgstr "Vilken länk vill du anmäla?"
 
 #: src/components/WhoCanReply.tsx:248
-msgid "Who can interact with this post?"
-msgstr "Vem får interagera med det här inlägget?"
+msgid "Who can interact with this Visk?"
+msgstr ""
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:245
 msgid "Who can join this group chat and how"
@@ -17076,10 +17083,6 @@ msgstr "Varför borde det här meddelandet granskas?"
 msgid "Why should this photo be reviewed?"
 msgstr ""
 
-#: src/components/moderation/ReportDialog/copy.ts:33
-msgid "Why should this post be reviewed?"
-msgstr "Varför borde det här inlägget granskas?"
-
 #: src/components/moderation/ReportDialog/copy.ts:69
 msgid "Why should this publication be reviewed?"
 msgstr ""
@@ -17095,6 +17098,10 @@ msgstr "Varför borde det här startpaketet granskas?"
 #: src/components/moderation/ReportDialog/copy.ts:20
 msgid "Why should this user be reviewed?"
 msgstr "Varför borde den här användaren granskas?"
+
+#: src/components/moderation/ReportDialog/copy.ts:33
+msgid "Why should this Visk be reviewed?"
+msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:345
 msgid "Wide"
@@ -17126,12 +17133,12 @@ msgstr "Vill du spara det här som ett utkast så att du kan fortsätta på det 
 
 #: src/view/screens/Profile.tsx:500
 #: src/view/screens/Profile.tsx:501
-msgid "Write a post"
-msgstr "Skriv ett inlägg"
+msgid "Write a Visk"
+msgstr ""
 
 #: src/view/com/composer/Composer.tsx:1780
-msgid "Write post"
-msgstr "Skriv inlägg"
+msgid "Write Visk"
+msgstr ""
 
 #: src/screens/PostThread/components/ThreadComposePrompt.tsx:98
 #: src/view/com/composer/Composer.tsx:1680
@@ -17273,7 +17280,7 @@ msgid "You can adjust your interests at any time from \"Content and media\" sett
 msgstr "Du kan när som helst justera dina intressen från ”Innehåll och media” i inställningar."
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:219
-msgid "You can also <0>temporarily deactivate</0> your account instead. Your profile, posts, feeds, and lists will no longer be visible to other Viskoe users. You can reactivate your account at any time by logging in."
+msgid "You can also <0>temporarily deactivate</0> your account instead. Your profile, Visks, feeds, and lists will no longer be visible to other Viskoe users. You can reactivate your account at any time by logging in."
 msgstr ""
 
 #: src/view/com/posts/FollowingEmptyState.tsx:61
@@ -17303,8 +17310,8 @@ msgid "You can continue ongoing conversations regardless of which setting you ch
 msgstr "Du kan fortsätta pågående konversationer oavsett vilken inställning du väljer."
 
 #: src/components/dialogs/nuxs/ActivitySubscriptions.tsx:150
-msgid "You can now choose to be notified when specific people post. If there’s someone you want timely updates from, go to their profile and find the new bell icon near the follow button."
-msgstr "Du kan nu välja att få notiser när specifika personer publicerar inlägg. Om det är någon du vill få snabba uppdateringar från – gå till personens profil och leta efter den nya klockikonen bredvid följknappen."
+msgid "You can now choose to be notified when specific people Visk. If there’s someone you want timely updates from, go to their profile and find the new bell icon near the follow button."
+msgstr ""
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:154
 msgid "You can now invite friends with a link or QR code. Share the link anywhere, or let them scan the code to join you on Viskoe."
@@ -17325,8 +17332,8 @@ msgid "You can only save drafts up to 1000 characters."
 msgstr "Du kan bara spara utkast med upp till 1000 tecken."
 
 #: src/view/com/composer/drafts/DraftsButton.tsx:112
-msgid "You can only save drafts up to 1000 characters. Would you like to discard this post before viewing your drafts?"
-msgstr "Du kan bara spara utkast med upp till 1000 tecken. Vill du slänga det här inlägget innan du går till dina utkast?"
+msgid "You can only save drafts up to 1000 characters. Would you like to discard this Visk before viewing your drafts?"
+msgstr ""
 
 #: src/view/com/composer/SelectMediaButton.tsx:449
 msgid "You can only select one GIF at a time."
@@ -17337,8 +17344,8 @@ msgid "You can only select one video at a time."
 msgstr "Du kan endast välja ett videoklipp åt gången."
 
 #: src/screens/Deactivated.tsx:129
-msgid "You can reactivate your account to continue logging in. Your profile and posts will be visible to other users."
-msgstr "Du kan återaktivera ditt konto för att fortsätta logga in. Din profil och dina inlägg kommer att vara synliga för andra användare."
+msgid "You can reactivate your account to continue logging in. Your profile and Visks will be visible to other users."
+msgstr ""
 
 #: src/components/dms/MessagesListBlockedFooter.tsx:93
 msgid "You can read chat history but can’t send new messages."
@@ -17424,12 +17431,12 @@ msgid "You have entered an invalid code. It should look like XXXXX-XXXXX."
 msgstr "Du har angett en ogiltig kod. Den ska se ut som XXXXX-XXXXX."
 
 #: src/lib/moderation/useModerationCauseDescription.ts:114
-msgid "You have hidden this post"
-msgstr "Du har dolt det här inlägget"
+msgid "You have hidden this Visk"
+msgstr ""
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:131
-msgid "You have hidden this post."
-msgstr "Du har dolt det här inlägget."
+msgid "You have hidden this Visk."
+msgstr ""
 
 #: src/components/BotAccountAlert.tsx:26
 msgid "You have marked this account as automated. You can remove it at any time from your account settings."
@@ -17718,8 +17725,8 @@ msgstr "Du har redan begärt omprövning av den här etiketten som nu granskas a
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:128
 #: src/lib/moderation/useModerationCauseDescription.ts:106
-msgid "You've chosen to hide a word or tag within this post."
-msgstr "Du har valt att dölja ett ord eller en tagg i det här inlägget."
+msgid "You've chosen to hide a word or tag within this Visk."
+msgstr ""
 
 #: src/components/contacts/screens/GetContacts.tsx:315
 msgid "You've denied access to your contacts"
@@ -17941,10 +17948,6 @@ msgstr ""
 msgid "Your first like!"
 msgstr "Din första gillamarkering!"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:498
-msgid "Your followers"
-msgstr "Dina följare"
-
 #: src/view/com/posts/FollowingEmptyState.tsx:42
 msgid "Your following feed is empty! Follow more users to see what's happening."
 msgstr "Ditt följflöde är tomt! Följ fler användare för att se vad som händer."
@@ -18003,27 +18006,6 @@ msgstr "Din anteckning:"
 msgid "Your password must be at least 8 characters long."
 msgstr "Ditt lösenord måste vara minst 8 tecken långt."
 
-#: src/screens/ModerationInbox/components/util/noticeLabels.ts:103
-msgid "Your post"
-msgstr "Ditt inlägg"
-
-#: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:49
-#: src/screens/ModerationInbox/components/util/noticeLabels.ts:84
-msgid "Your post was removed"
-msgstr "Ditt inlägg togs bort"
-
-#: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:56
-msgid "Your post was restored"
-msgstr ""
-
-#: src/view/com/composer/Composer.tsx:1295
-msgid "Your post was sent"
-msgstr "Ditt inlägg har skickats"
-
-#: src/view/com/composer/Composer.tsx:1292
-msgid "Your posts were sent"
-msgstr "Dina inlägg har skickats"
-
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:298
 msgid "Your preferred language"
 msgstr "Ditt föredragna språk"
@@ -18038,7 +18020,7 @@ msgid "Your profile picture surrounded by concentric circles of other users' pro
 msgstr "Din profilbild i mitten, omgiven av andra användares profilbilder i ringar runt omkring"
 
 #: src/screens/Settings/components/DeactivateAccountDialog.tsx:75
-msgid "Your profile, posts, feeds, and lists will no longer be visible to other Viskoe users. You can reactivate your account at any time by logging in."
+msgid "Your profile, Visks, feeds, and lists will no longer be visible to other Viskoe users. You can reactivate your account at any time by logging in."
 msgstr ""
 
 #: src/screens/Profile/Header/PronounsDialog.tsx:129
@@ -18077,8 +18059,8 @@ msgid "Your selected interests help us serve you content you care about."
 msgstr "Dina valda intressen hjälper oss att visa dig innehåll som du bryr dig om."
 
 #: src/view/com/composer/Composer.tsx:1627
-msgid "Your thread has empty posts that will be skipped. The remaining posts will be published as a thread."
-msgstr "Din tråd innehåller tomma inlägg som kommer att hoppas över. De återstående inläggen publiceras som en tråd."
+msgid "Your thread has empty Visks that will be skipped. The remaining Visks will be published as a thread."
+msgstr ""
 
 #: src/screens/Login/components/ConfirmHostingProviderDialog.tsx:80
 msgid "Your username and password will be shared with <0>{host}</0>. If you don’t recognize this provider, double-check your username."
@@ -18087,3 +18069,28 @@ msgstr "Ditt användarnamn och lösenord kommer att delas med <0>{host}</0>. Om 
 #: src/components/verification/VerificationsDialog.tsx:67
 msgid "Your verifications"
 msgstr "Dina verifieringar"
+
+#: src/screens/ModerationInbox/components/util/noticeLabels.ts:103
+msgid "Your Visk"
+msgstr ""
+
+#: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:49
+#: src/screens/ModerationInbox/components/util/noticeLabels.ts:84
+msgid "Your Visk was removed"
+msgstr ""
+
+#: src/screens/ModerationInbox/components/hooks/useActionedSubjectLabels.ts:56
+msgid "Your Visk was restored"
+msgstr ""
+
+#: src/view/com/composer/Composer.tsx:1295
+msgid "Your Visk was sent"
+msgstr ""
+
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:498
+msgid "Your Viskers"
+msgstr ""
+
+#: src/view/com/composer/Composer.tsx:1292
+msgid "Your Visks were sent"
+msgstr ""
