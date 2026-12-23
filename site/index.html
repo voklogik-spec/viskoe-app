@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Viskoé — coming soon</title>
+<meta name="description" content="Viskoé is a new social network for short posts and real conversations, built on the open AT Protocol. Join the waitlist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, quiet, confident — a whisper, not a billboard
+   IDEA: a speech bubble you lean into; the page is the bubble's hush
+   PICTURE: the Viskoe mark, large, its waves breathing outward
+   COLOUR and TYPE: white / deep indigo, sky blue + purple accents; Outfit
+   LAYOUT: one centred column — mark, name, promise, waitlist, three notes */
+:root{color-scheme:light dark;
+  --bg:light-dark(#FFFFFF,#120E26);
+  --ink:light-dark(#211A4A,#F2F0FF);
+  --soft:light-dark(#5B6170,#B9B4D6);
+  --line:light-dark(#E4E2EE,#2C2650);
+  --field:light-dark(#F6F5FB,#1B1636);
+  --sky:#38B6F0;--violet:light-dark(#7B3FF2,#A67CFF);--v:light-dark(#211A4A,#FFFFFF)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Outfit',system-ui,sans-serif;overflow-x:clip}
+a{color:var(--violet)}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px max(5vw,16px)}
+.brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:22px;letter-spacing:-.5px;color:var(--ink);text-decoration:none}
+.brand svg{width:36px;height:36px}
+.soon{font-size:14px;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:6px 14px;white-space:nowrap}
+main{max-width:760px;margin:0 auto;padding:clamp(16px,4vw,48px) max(5vw,16px) 64px;text-align:center}
+.mark{width:clamp(180px,34vw,280px);height:auto;display:block;margin:0 auto}
+.w{animation:breathe 3.6s ease-in-out infinite;transform-origin:100px 70px}
+.w2{animation-delay:.35s}.w3{animation-delay:.7s}
+@keyframes breathe{0%,100%{opacity:1;transform:translateY(0)}50%{opacity:.45;transform:translateY(-3px)}}
+@media (prefers-reduced-motion:reduce){.w{animation:none}}
+.word{margin:18px 0 0;font-weight:600;font-size:clamp(64px,13vw,120px);line-height:1;letter-spacing:-.04em;display:inline-flex;align-items:baseline}
+.e{position:relative;display:inline-block}
+.e::after{content:"";position:absolute;left:.25em;top:-.02em;width:.075em;height:.2em;border-radius:.04em;background:var(--sky);transform:rotate(38deg)}
+.say{margin:10px 0 0;font-size:16px;color:var(--soft);letter-spacing:.5px}
+h1{margin:36px auto 0;max-width:20ch;font-weight:600;font-size:clamp(32px,5vw,46px);line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+.lede{margin:16px auto 0;max-width:52ch;color:var(--soft)}
+form{margin:32px auto 0;max-width:520px;display:flex;flex-wrap:wrap;gap:10px}
+label.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+input[type=email]{flex:1 1 260px;height:54px;padding:0 18px;font:inherit;font-size:16px;color:var(--ink);background:var(--field);border:1px solid var(--line);border-radius:14px}
+input[type=email]:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+button{flex:0 0 auto;height:54px;padding:0 26px;font:inherit;font-size:16px;font-weight:600;color:#fff;border:0;border-radius:14px;cursor:pointer;background:linear-gradient(120deg,#7B3FF2,#38B6F0)}
+button:hover{filter:brightness(1.06)}
+button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+button[disabled]{opacity:.6;cursor:default}
+.msg{min-height:26px;margin:12px 0 0;font-size:15px;color:var(--soft)}
+.msg.ok{color:var(--violet);font-weight:500}
+.msg.err{color:light-dark(#B42318,#FF9C8F)}
+.notes{margin:56px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;text-align:left}
+.notes li{padding:20px;border:1px solid var(--line);border-radius:18px}
+.notes h2{margin:0 0 6px;font-size:18px;font-weight:600}
+.notes p{margin:0;font-size:15px;color:var(--soft)}
+.notes svg{width:28px;height:28px;margin-bottom:10px;color:var(--violet)}
+@media (max-width:640px){.notes{grid-template-columns:minmax(0,1fr)}button{flex:1 1 100%}}
+footer{border-top:1px solid var(--line);padding:24px max(5vw,16px);display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;font-size:14px;color:var(--soft)}
+[data-l]{display:none}
+html[lang=en] [data-l=en],html[lang=fr] [data-l=fr]{display:revert}
+.top{display:flex;align-items:center;gap:10px}
+button.lang{flex:0 0 auto;height:34px;padding:0 12px;font-size:14px;font-weight:500;color:var(--ink);background:transparent;border:1px solid var(--line);border-radius:999px}
+button.lang:hover{filter:none;background:var(--field)}
+.sec{margin:88px 0 0;text-align:left}
+.sec>h2{margin:0;text-align:center;font-weight:600;font-size:clamp(28px,4.2vw,38px);letter-spacing:-.02em;line-height:1.1;text-wrap:balance}
+.sec>.sub{margin:12px auto 0;max-width:56ch;text-align:center;color:var(--soft)}
+.cards{margin:32px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.cards li{padding:22px;border:1px solid var(--line);border-radius:18px}
+.cards h3{margin:0 0 6px;font-size:19px;font-weight:600}
+.cards h3 small{font-weight:400;font-size:14px;color:var(--soft);margin-left:6px}
+.cards p{margin:0;font-size:15px;color:var(--soft)}
+.shapes{margin:28px 0 0;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:16px;align-items:stretch}
+.stage{position:relative;border:1px solid var(--line);border-radius:18px;background:var(--field);min-height:350px;overflow:hidden;cursor:pointer}
+.stage .ol{position:absolute;left:50%;top:22px;width:230px;height:230px;margin-left:-115px;color:var(--violet);transition:opacity .6s ease}
+.stage .seat{position:absolute;width:46px;height:46px;margin:-23px 0 0 -23px;border-radius:50%;border:3px solid var(--violet);background:var(--bg);display:flex;align-items:center;justify-content:center;font-weight:600;font-size:15px;color:light-dark(#B9A7F0,#6E5BB0);border-color:light-dark(#CFC2F6,#4A3D80);transition:left 1s cubic-bezier(.65,0,.35,1),top 1s cubic-bezier(.65,0,.35,1),border-color .4s ease,background .4s ease,color .4s ease}
+.stage .seat.lit{border-color:var(--violet);background:var(--violet);color:#fff}
+.stage .wm{position:absolute;left:0;right:0;top:78px;text-align:center;font-weight:600;font-size:44px;letter-spacing:-.04em;opacity:0;transform:translateY(-10px);transition:opacity .6s ease,transform .6s ease}
+.stage .bar{position:absolute;left:50%;top:190px;height:3px;width:0;border-radius:2px;background:var(--violet);transform:translateX(-50%);transition:width .5s ease-out}
+.stage.done .ol{opacity:0}.stage.done .wm{opacity:1;transform:none}.stage.done .bar{width:212px}
+.stage .cap{position:absolute;left:12px;right:12px;bottom:10px;margin:0;text-align:center;font-size:13px;color:var(--soft)}
+.tiers{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.tiers li{display:flex;gap:14px;align-items:center;padding:16px 18px;border:1px solid var(--line);border-radius:18px;color:var(--violet)}
+.tiers svg{flex:0 0 44px;width:44px;height:44px}
+.tiers b{display:block;font-size:17px;color:var(--ink)}
+.tiers div>span{font-size:14px;color:var(--soft)}
+.pill{display:inline-block;margin-left:6px;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600;vertical-align:2px;background:light-dark(#EDE9FE,#2C2650);color:var(--violet)}
+.draft{display:inline-block;margin:0 0 14px;padding:5px 12px;border-radius:999px;font-size:13px;font-weight:600;border:1px dashed var(--violet);color:var(--violet)}
+.rules{margin:32px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.rules li{padding:20px;border:1px solid var(--line);border-radius:18px}
+.rules h3{margin:0 0 6px;font-size:17px;font-weight:600}
+.rules p{margin:0;font-size:15px;color:var(--soft)}
+.rules li.ok{border-color:light-dark(#C7E8D3,#1F4A33)}
+.rules li.wide{grid-column:1/-1}
+.fine{margin:40px auto 0;max-width:60ch;text-align:center;font-size:14px;color:var(--soft)}
+@media (max-width:640px){.cards,.rules,.shapes{grid-template-columns:minmax(0,1fr)}.rules li.wide{grid-column:auto}}
+@media (prefers-reduced-motion:reduce){.stage *{transition:none!important}}
+</style>
+</head>
+<body>
+<header>
+  <a class="brand" href="#" aria-label="Viskoé home">
+    <svg viewBox="0 0 200 200" aria-hidden="true"><use href="#vk-mark"></use></svg>
+    viskoé
+  </a>
+  <div class="top">
+    <span class="soon"><span data-l="en">Invite-only beta</span><span data-l="fr">Bêta sur invitation</span></span>
+    <button class="lang" id="lang" type="button" aria-label="Français / English">FR</button>
+  </div>
+</header>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <linearGradient id="vkG" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#7B3FF2"></stop>
+      <stop offset="1" stop-color="#38B6F0"></stop>
+    </linearGradient>
+    <g id="vk-mark">
+      <path d="M61 162.5 A78 78 0 1 0 32.5 134 L22 186 Z" fill="none" stroke="url(#vkG)" stroke-width="11" stroke-linejoin="round"></path>
+      <path d="M46 62 L79 62 L100 120 L121 62 L154 62 L115 156 L85 156 Z" style="fill:var(--v)"></path>
+      <path d="M90 70 C93 54 107 54 110 70" fill="none" stroke="#7B3FF2" stroke-width="6.5" stroke-linecap="round"></path>
+      <path d="M82 62 C87 38 113 38 118 62" fill="none" stroke="url(#vkG)" stroke-width="6.5" stroke-linecap="round"></path>
+      <path d="M74 54 C80 22 120 22 126 54" fill="none" stroke="#38B6F0" stroke-opacity=".8" stroke-width="6.5" stroke-linecap="round"></path>
+    </g>
+  </defs>
+</svg>
+
+<main>
+  <svg class="mark" viewBox="0 0 200 200" role="img" aria-label="Viskoé logo: a V in a speech bubble with sound waves">
+    <path d="M61 162.5 A78 78 0 1 0 32.5 134 L22 186 Z" fill="none" stroke="url(#vkG)" stroke-width="11" stroke-linejoin="round"></path>
+    <path d="M46 62 L79 62 L100 120 L121 62 L154 62 L115 156 L85 156 Z" style="fill:var(--v)"></path>
+    <path class="w" d="M90 70 C93 54 107 54 110 70" fill="none" stroke="#7B3FF2" stroke-width="6.5" stroke-linecap="round"></path>
+    <path class="w w2" d="M82 62 C87 38 113 38 118 62" fill="none" stroke="url(#vkG)" stroke-width="6.5" stroke-linecap="round"></path>
+    <path class="w w3" d="M74 54 C80 22 120 22 126 54" fill="none" stroke="#38B6F0" stroke-opacity=".8" stroke-width="6.5" stroke-linecap="round"></path>
+  </svg>
+
+  <div class="word" aria-label="viskoé"><span aria-hidden="true">visko</span><span class="e" aria-hidden="true">e</span></div>
+  <p class="say">viss · ko · AY — <span data-l="en">a whispered voice</span><span data-l="fr">une voix chuchotée</span></p>
+
+  <h1><span data-l="en">Say what you mean. No shouting required.</span><span data-l="fr">Dites l’essentiel. Sans crier.</span></h1>
+  <p class="lede"><span data-l="en">Viskoé is a new social network for short posts and real conversations. Join the waitlist and we'll send you an early invite when the doors open.</span><span data-l="fr">Viskoé est un nouveau réseau social pour des messages courts et de vraies conversations. Inscrivez-vous sur la liste d’attente et nous vous enverrons une invitation dès l’ouverture.</span></p>
+
+  <form id="wait" novalidate>
+    <label class="sr" for="email">Email address</label>
+    <input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+    <input id="website" name="website" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+    <button id="go" type="submit"><span data-l="en">Join the waitlist</span><span data-l="fr">Rejoindre la liste</span></button>
+  </form>
+  <p class="msg" id="msg" role="status" aria-live="polite"></p>
+
+  <ul class="notes">
+    <li>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"></path><path d="M8 9h8M8 12h5"></path></svg>
+      <h2><span data-l="en">Short posts</span><span data-l="fr">Messages courts</span></h2>
+      <p><span data-l="en">Quick thoughts, replies and reposts, the way social used to feel.</span><span data-l="fr">Des pensées rapides, des réponses et des partages, comme les réseaux sociaux d’avant.</span></p>
+    </li>
+    <li>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="12" r="2.5"></circle><circle cx="18" cy="6" r="2.5"></circle><circle cx="18" cy="18" r="2.5"></circle><path d="M8.3 11l7.4-3.8M8.3 13l7.4 3.8"></path></svg>
+      <h2><span data-l="en">An open network</span><span data-l="fr">Un réseau ouvert</span></h2>
+      <p><span data-l="en">Built on the AT Protocol, so your account and followers aren't locked in.</span><span data-l="fr">Construit sur le protocole AT : votre compte et vos abonnés ne sont pas enfermés.</span></p>
+    </li>
+    <li>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="2"></rect><path d="M3 8l9 6 9-6"></path></svg>
+      <h2><span data-l="en">Invite-only beta</span><span data-l="fr">Bêta sur invitation</span></h2>
+      <p><span data-l="en">We're starting small. Waitlist members get the first invites.</span><span data-l="fr">Nous commençons petit. Les inscrits sur la liste reçoivent les premières invitations.</span></p>
+    </li>
+  </ul>
+  <section class="sec" id="how" aria-labelledby="how-h">
+    <h2 id="how-h"><span data-l="en">How Viskoé works</span><span data-l="fr">Comment fonctionne Viskoé</span></h2>
+    <p class="sub"><span data-l="en">A few simple words, and you choose who hears you.</span><span data-l="fr">Quelques mots simples, et vous choisissez qui vous entend.</span></p>
+    <ul class="cards">
+      <li><h3>Visk</h3><p><span data-l="en">A post on Viskoé, up to 140 characters. Say what you mean.</span><span data-l="fr">Un message sur Viskoé, jusqu’à 140 caractères. Dites l’essentiel.</span></p></li>
+      <li><h3>Viskers</h3><p><span data-l="en">The people who follow you. Only your Viskers can be in your groups.</span><span data-l="fr">Les personnes qui vous suivent. Seuls vos Viskers peuvent faire partie de vos groupes.</span></p></li>
+      <li><h3>Tutti <small data-l="en">everyone</small><small data-l="fr">tout le monde</small></h3><p><span data-l="en">A Visk for everyone. This is the default.</span><span data-l="fr">Un Visk pour tout le monde. C’est le choix par défaut.</span></p></li>
+      <li><h3>Whisper <small data-l="en">your group</small><small data-l="fr">votre groupe</small></h3><p><span data-l="en">A Visk for a small group of your Viskers only, stored encrypted. Members can reply inside it.</span><span data-l="fr">Un Visk pour un petit groupe de vos Viskers seulement, stocké chiffré. Les membres peuvent y répondre.</span></p></li>
+    </ul>
+    <div class="shapes">
+      <div class="stage" id="stage" role="img" aria-label="A Losange with four seats. Each seat lights up when that person opens the Whisper. When all four have opened it, the shape unfolds into a line under the viskoé name.">
+        <svg class="ol" viewBox="0 0 230 230" aria-hidden="true"><polygon points="115,10 220,115 115,220 10,115" fill="currentColor" fill-opacity=".08" stroke="currentColor" stroke-width="2" stroke-dasharray="7 6"/></svg>
+        <div class="wm" aria-hidden="true">viskoé</div>
+        <div class="bar" aria-hidden="true"></div>
+        <div class="seat" aria-hidden="true">1</div><div class="seat" aria-hidden="true">2</div><div class="seat" aria-hidden="true">3</div><div class="seat" aria-hidden="true">4</div>
+        <p class="cap"><span data-l="en">Seats light up as each person opens your Whisper. Tap to replay.</span><span data-l="fr">Les places s’allument quand chacun ouvre votre Whisper. Touchez pour revoir.</span></p>
+      </div>
+      <ul class="tiers">
+        <li><svg viewBox="0 0 44 44" aria-hidden="true"><polygon points="22.0,3.0 41.0,22.0 22.0,41.0 3.0,22.0" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><text x="22" y="26.5" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor">4</text></svg><div><b>Losange <span class="pill"><span data-l="en">Free</span><span data-l="fr">Gratuit</span></span></b><span><span data-l="en">Up to 4 Viskers. Live now.</span><span data-l="fr">Jusqu’à 4 Viskers. Disponible.</span></span></div></li>
+        <li><svg viewBox="0 0 44 44" aria-hidden="true"><polygon points="22.0,3.0 33.2,6.6 40.1,16.1 40.1,27.9 33.2,37.4 22.0,41.0 10.8,37.4 3.9,27.9 3.9,16.1 10.8,6.6" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><text x="22" y="26.5" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor">10</text></svg><div><b><span data-l="en">Decagon</span><span data-l="fr">Décagone</span></b><span><span data-l="en">Up to 10 Viskers. Coming for businesses.</span><span data-l="fr">Jusqu’à 10 Viskers. Bientôt pour les entreprises.</span></span></div></li>
+        <li><svg viewBox="0 0 44 44" aria-hidden="true"><polygon points="22.0,3.0 26.0,3.4 29.7,4.6 33.2,6.6 36.1,9.3 38.5,12.5 40.1,16.1 40.9,20.0 40.9,24.0 40.1,27.9 38.5,31.5 36.1,34.7 33.2,37.4 29.7,39.4 26.0,40.6 22.0,41.0 18.0,40.6 14.3,39.4 10.8,37.4 7.9,34.7 5.5,31.5 3.9,27.9 3.1,24.0 3.1,20.0 3.9,16.1 5.5,12.5 7.9,9.3 10.8,6.6 14.3,4.6 18.0,3.4" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><text x="22" y="26.5" text-anchor="middle" font-size="12" font-weight="600" fill="currentColor">30</text></svg><div><b><span data-l="en">Triacontagon</span><span data-l="fr">Triacontagone</span></b><span><span data-l="en">Up to 30 Viskers. Coming for businesses.</span><span data-l="fr">Jusqu’à 30 Viskers. Bientôt pour les entreprises.</span></span></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="rules" aria-labelledby="rules-h">
+    <div style="text-align:center"><span class="draft"><span data-l="en">Draft, not yet in force</span><span data-l="fr">Projet, pas encore en vigueur</span></span></div>
+    <h2 id="rules-h"><span data-l="en">Free speech brings us together. Rules keep us together.</span><span data-l="fr">La liberté d’expression nous rassemble. Les règles nous gardent unis.</span></h2>
+    <p class="sub"><span data-l="en">Viskoé’s community rules protect open conversation, so everyone can take part.</span><span data-l="fr">Les règles de la communauté Viskoé protègent le dialogue, pour que chacun puisse y participer.</span></p>
+    <ul class="rules">
+      <li class="wide"><h3><span data-l="en">The same rules for everyone</span><span data-l="fr">Les mêmes règles pour tous</span></h3><p><span data-l="en">Officials, businesses, public figures and everyday users are held to the same rules, in public Visks and in Whispers.</span><span data-l="fr">Responsables publics, entreprises, personnalités et utilisateurs suivent les mêmes règles, dans les Visks publics comme dans les Whispers.</span></p></li>
+      <li><h3><span data-l="en">No threats, harassment or violence</span><span data-l="fr">Ni menaces, ni harcèlement, ni violence</span></h3><p><span data-l="en">Do not threaten or harass anyone, call for violence, or celebrate violence against real people.</span><span data-l="fr">Ne menacez et ne harcelez personne. N’appelez pas à la violence et ne vous réjouissez pas de violences contre de vraies personnes.</span></p></li>
+      <li><h3><span data-l="en">No terrorist groups</span><span data-l="fr">Pas de groupes terroristes</span></h3><p><span data-l="en">Groups listed for terrorism by the UN Security Council or the US government are banned. So is recruiting, fundraising or spreading propaganda for them.</span><span data-l="fr">Les groupes inscrits pour terrorisme par le Conseil de sécurité de l’ONU ou le gouvernement américain sont interdits. Il est aussi interdit de recruter, de collecter des fonds ou de diffuser de la propagande pour eux.</span></p></li>
+      <li><h3><span data-l="en">No hate groups or hateful attacks</span><span data-l="fr">Ni groupes haineux, ni attaques haineuses</span></h3><p><span data-l="en">Do not attack or dehumanize people for their race, ethnicity, national origin, religion, sex, gender identity, sexual orientation, disability or serious illness. Groups that promote such hatred are banned.</span><span data-l="fr">N’attaquez et ne déshumanisez personne en raison de sa race, son ethnie, son origine nationale, sa religion, son sexe, son identité de genre, son orientation sexuelle, son handicap ou une maladie grave. Les groupes qui propagent cette haine sont interdits.</span></p></li>
+      <li><h3><span data-l="en">No armed groups that target civilians</span><span data-l="fr">Pas de groupes armés qui visent des civils</span></h3><p><span data-l="en">No one may recruit fighters, fund weapons or organize violence here. Opposing a government or calling for peaceful change is allowed.</span><span data-l="fr">Personne ne peut recruter des combattants, financer des armes ou organiser des violences ici. S’opposer à un gouvernement ou appeler à un changement pacifique est permis.</span></p></li>
+      <li><h3><span data-l="en">No Holocaust denial or praise of Hitler</span><span data-l="fr">Ni négation de la Shoah, ni éloge d’Hitler</span></h3><p><span data-l="en">We remove posts that deny or minimize the Holocaust, or that praise or justify Hitler, the Nazis or their crimes.</span><span data-l="fr">Nous retirons les messages qui nient ou minimisent la Shoah, ou qui font l’éloge d’Hitler, des nazis ou de leurs crimes, ou les justifient.</span></p></li>
+      <li><h3><span data-l="en">No false claims that cause real harm</span><span data-l="fr">Pas de fausses informations dangereuses</span></h3><p><span data-l="en">We act when a claim is provably false and could cause real harm, such as a wrong voting date. Opinions, satire and honest disputes are fine.</span><span data-l="fr">Nous agissons quand une affirmation est prouvée fausse et peut causer un réel préjudice, comme une fausse date de vote. Les opinions, la satire et les vrais débats sont permis.</span></p></li>
+      <li class="ok"><h3><span data-l="en">Always welcome</span><span data-l="fr">Toujours les bienvenus</span></h3><p><span data-l="en">News, teaching, history, satire, criticism of any government or idea, and posts that condemn hate.</span><span data-l="fr">L’actualité, l’enseignement, l’histoire, la satire, la critique de tout gouvernement ou de toute idée, et les messages qui condamnent la haine.</span></p></li>
+      <li class="wide"><h3><span data-l="en">If a rule is broken</span><span data-l="fr">En cas d’infraction</span></h3><p><span data-l="en">We label or remove the post, warn or suspend the account, or close it. Banned groups are closed at once. We also hide posts from other services, such as Bluesky, that break these rules. You can report posts in the app and appeal our decisions.</span><span data-l="fr">Nous étiquetons ou retirons le message, avertissons ou suspendons le compte, ou le fermons. Les comptes des groupes interdits sont fermés aussitôt. Nous masquons aussi les messages d’autres services, comme Bluesky, qui enfreignent ces règles. Vous pouvez signaler un message dans l’application et contester nos décisions.</span></p></li>
+    </ul>
+    <p class="fine"><span data-l="en">Viskoé is in invite-only beta, for adults 18 and over.</span><span data-l="fr">Viskoé est en bêta sur invitation, réservée aux 18 ans et plus.</span></p>
+  </section>
+</main>
+
+<footer>
+  <span>© 2026 Viskoé</span>
+  <span>viskoe.com</span>
+</footer>
+
+<script>
+{
+  // Paste your form endpoint here (for example a Formspree URL like
+  // https://formspree.io/f/abcdwxyz). While it is empty, the form only
+  // checks the address and shows a preview message — nothing is saved.
+  const FORM_ENDPOINT = 'https://formspree.io/f/xvkalvpr';
+
+  const form = document.getElementById('wait');
+  const email = document.getElementById('email');
+  const go = document.getElementById('go');
+  const msg = document.getElementById('msg');
+  const trap = document.getElementById('website');
+  const valid = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+  const fr = () => document.documentElement.lang === 'fr';
+  const T = (en, f) => (fr() ? f : en);
+  const say = (text, kind) => { msg.textContent = text; msg.className = 'msg' + (kind ? ' ' + kind : ''); };
+
+  form.addEventListener('submit', async (ev) => {
+    ev.preventDefault();
+    const v = email.value.trim();
+    if (!valid(v)) { say(T('Please enter a valid email address.', 'Veuillez saisir une adresse e-mail valide.'), 'err'); email.focus(); return; }
+    if (!FORM_ENDPOINT) {
+      say(T('Preview only: signups aren’t connected yet, so this address wasn’t saved.', 'Aperçu seulement : cette adresse n’a pas été enregistrée.'), 'ok');
+      return;
+    }
+    go.disabled = true; say(T('Joining…', 'Inscription…'));
+    try {
+      const r = await fetch(FORM_ENDPOINT, {
+        method: 'POST',
+        headers: { 'Accept': 'application/json', 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: v, _subject: 'New Viskoé waitlist signup', _gotcha: trap.value })
+      });
+      if (!r.ok) throw new Error('bad status');
+      form.reset();
+      say(T('You’re on the list. We’ll email you when your invite is ready.', 'Vous êtes sur la liste. Nous vous écrirons quand votre invitation sera prête.'), 'ok');
+    } catch (e) {
+      say(T('Something went wrong. Please try again in a moment.', 'Un problème est survenu. Réessayez dans un instant.'), 'err');
+    } finally {
+      go.disabled = false;
+    }
+  });
+}
+</script>
+<script>
+{
+  // Language: French for French-speaking browsers, switchable, remembered.
+  const root = document.documentElement;
+  const btn = document.getElementById('lang');
+  const email = document.getElementById('email');
+  let saved = null;
+  try { saved = localStorage.getItem('viskoe-lang'); } catch (e) {}
+  const set = (l) => {
+    root.lang = l;
+    btn.textContent = l === 'fr' ? 'EN' : 'FR';
+    email.placeholder = l === 'fr' ? 'vous@exemple.com' : 'you@example.com';
+    document.title = l === 'fr' ? 'Viskoé — bientôt disponible' : 'Viskoé — coming soon';
+  };
+  set(saved || ((navigator.language || 'en').toLowerCase().startsWith('fr') ? 'fr' : 'en'));
+  btn.addEventListener('click', () => {
+    const l = root.lang === 'fr' ? 'en' : 'fr';
+    set(l);
+    try { localStorage.setItem('viskoe-lang', l); } catch (e) {}
+  });
+
+  // Losange demo: seats fill top, right, left, bottom and light up one by
+  // one as people open the Whisper; then the shape unfolds into a line.
+  const stage = document.getElementById('stage');
+  const seats = [...stage.querySelectorAll('.seat')];
+  const ring = [[0, 32], [105, 137], [-105, 137], [0, 242]];
+  const line = [-81, -27, 27, 81];
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let timers = [];
+  const place = (unfolded) => seats.forEach((el, i) => {
+    el.style.left = `calc(50% + ${unfolded ? line[i] : ring[i][0]}px)`;
+    el.style.top = `${unfolded ? 160 : ring[i][1]}px`;
+  });
+  const play = () => {
+    timers.forEach(clearTimeout); timers = [];
+    stage.classList.remove('done'); seats.forEach((el) => el.classList.remove('lit')); place(false);
+    if (reduce) { seats.forEach((el) => el.classList.add('lit')); place(true); stage.classList.add('done'); return; }
+    seats.forEach((el, i) => timers.push(setTimeout(() => el.classList.add('lit'), 700 + i * 650)));
+    timers.push(setTimeout(() => { place(true); stage.classList.add('done'); }, 700 + 4 * 650 + 300));
+  };
+  place(false);
+  stage.addEventListener('click', play);
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver((entries, obs) => {
+      if (entries[0].isIntersecting) { play(); obs.disconnect(); }
+    }, {threshold: 0.5}).observe(stage);
+  } else play();
+}
+</script>
+</body>
+</html>
