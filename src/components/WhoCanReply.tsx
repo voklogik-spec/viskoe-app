@@ -80,8 +80,8 @@ export function WhoCanReply({
   const noOneCanReply = settings.length === 1 && settings[0].type === 'nobody'
   const description = anyoneCanReply
     ? plain
-      ? l`Anyone can reply`
-      : l`Everybody can reply`
+      ? l`Tutti`
+      : l`Tutti: anyone can reply`
     : noOneCanReply
       ? l`Replies disabled`
       : plain
@@ -298,7 +298,7 @@ function Rules({
             out of date.
           </Trans>
         ) : settings[0].type === 'everybody' ? (
-          <Trans>Everybody can reply to this Visk.</Trans>
+          <Trans>Tutti: anyone can reply to this Visk.</Trans>
         ) : settings[0].type === 'nobody' ? (
           <Trans>Replies to this Visk are disabled.</Trans>
         ) : (

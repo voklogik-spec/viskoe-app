@@ -456,13 +456,13 @@ export function PostInteractionSettingsForm({
               <Toggle.Item
                 name="everyone"
                 type="checkbox"
-                label={_(msg`Allow anyone to reply`)}
+                label={_(msg`Tutti: allow anyone to reply`)}
                 style={[a.flex_1]}>
                 {({selected}) => (
                   <Toggle.Panel active={selected}>
                     <Toggle.Radio />
                     <Toggle.PanelText>
-                      <Trans>Anyone</Trans>
+                      <Trans>Tutti (anyone)</Trans>
                     </Toggle.PanelText>
                   </Toggle.Panel>
                 )}

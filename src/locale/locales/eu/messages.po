@@ -2005,10 +2005,6 @@ msgstr "Gorde dituzun feed guztiak, leku bakar batean."
 msgid "Allow access to your direct messages"
 msgstr "Baimendu sarrera zure mezu zuzenetara"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:459
-msgid "Allow anyone to reply"
-msgstr "Utzi edonori erantzuten"
-
 #: src/screens/Messages/Settings.tsx:156
 #: src/screens/Messages/Settings.tsx:171
 msgid "Allow direct messages from"
@@ -2274,14 +2270,6 @@ msgstr ""
 msgid "Any date"
 msgstr "Edozein data"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:465
-msgid "Anyone"
-msgstr "Edonor"
-
-#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:136
-msgid "Anyone can interact"
-msgstr "Edozeinek elkarreragin dezake"
-
 #: src/components/intents/GroupChatJoinDialog.tsx:361
 msgid "Anyone can join"
 msgstr "Edonor sar daiteke"
@@ -2290,10 +2278,6 @@ msgstr "Edonor sar daiteke"
 #: src/screens/Messages/components/InviteLinkDialog.tsx:152
 msgid "Anyone can join instantly"
 msgstr "Edonork bat egin dezake berehala"
-
-#: src/components/WhoCanReply.tsx:83
-msgid "Anyone can reply"
-msgstr ""
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:156
 #: src/screens/Messages/components/InviteLinkDialog.tsx:157
@@ -5678,14 +5662,6 @@ msgstr "Errorea: {error}"
 
 #: src/screens/Atmosphere/components/appCategories.ts:17
 msgid "Events"
-msgstr ""
-
-#: src/components/WhoCanReply.tsx:84
-msgid "Everybody can reply"
-msgstr "Denek erantzun dezakete"
-
-#: src/components/WhoCanReply.tsx:301
-msgid "Everybody can reply to this Visk."
 msgstr ""
 
 #: src/screens/Settings/NotificationSettings/components/PreferenceControls.tsx:170
@@ -15598,8 +15574,29 @@ msgstr ""
 msgid "Turn on notifications"
 msgstr ""
 
+#: src/components/WhoCanReply.tsx:83
+#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:136
+msgid "Tutti"
+msgstr ""
+
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:465
+msgid "Tutti (anyone)"
+msgstr ""
+
 #: src/components/whisper/WhisperBar.tsx:47
 msgid "Tutti or Whisper: you choose who hears you"
+msgstr ""
+
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:459
+msgid "Tutti: allow anyone to reply"
+msgstr ""
+
+#: src/components/WhoCanReply.tsx:84
+msgid "Tutti: anyone can reply"
+msgstr ""
+
+#: src/components/WhoCanReply.tsx:301
+msgid "Tutti: anyone can reply to this Visk."
 msgstr ""
 
 #: src/lib/interests.ts:74

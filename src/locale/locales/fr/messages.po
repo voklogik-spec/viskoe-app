@@ -2005,10 +2005,6 @@ msgstr "Tous les fils d’actu que vous avez enregistrés, au même endroit."
 msgid "Allow access to your direct messages"
 msgstr "Autoriser l’accès à vos messages privés"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:459
-msgid "Allow anyone to reply"
-msgstr "Autoriser n’importe qui à répondre"
-
 #: src/screens/Messages/Settings.tsx:156
 #: src/screens/Messages/Settings.tsx:171
 msgid "Allow direct messages from"
@@ -2274,14 +2270,6 @@ msgstr "La vérification arrive sur Viskoé"
 msgid "Any date"
 msgstr "N’importe quelle date"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:465
-msgid "Anyone"
-msgstr "N’importe qui"
-
-#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:136
-msgid "Anyone can interact"
-msgstr "N’importe qui peut interagir"
-
 #: src/components/intents/GroupChatJoinDialog.tsx:361
 msgid "Anyone can join"
 msgstr "Accessible à n’importe qui"
@@ -2290,10 +2278,6 @@ msgstr "Accessible à n’importe qui"
 #: src/screens/Messages/components/InviteLinkDialog.tsx:152
 msgid "Anyone can join instantly"
 msgstr "N’importe qui peut rejoindre directement"
-
-#: src/components/WhoCanReply.tsx:83
-msgid "Anyone can reply"
-msgstr "Tout le monde peut répondre"
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:156
 #: src/screens/Messages/components/InviteLinkDialog.tsx:157
@@ -5679,14 +5663,6 @@ msgstr "Erreur : {error}"
 #: src/screens/Atmosphere/components/appCategories.ts:17
 msgid "Events"
 msgstr "Événements"
-
-#: src/components/WhoCanReply.tsx:84
-msgid "Everybody can reply"
-msgstr "Tout le monde peut répondre"
-
-#: src/components/WhoCanReply.tsx:301
-msgid "Everybody can reply to this Visk."
-msgstr "Tout le monde peut répondre à ce Visk."
 
 #: src/screens/Settings/NotificationSettings/components/PreferenceControls.tsx:170
 #: src/screens/Settings/NotificationSettings/components/PreferenceControls.tsx:173
@@ -15598,9 +15574,30 @@ msgstr "Activer"
 msgid "Turn on notifications"
 msgstr "Activer les notifications"
 
+#: src/components/WhoCanReply.tsx:83
+#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:136
+msgid "Tutti"
+msgstr "Tutti"
+
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:465
+msgid "Tutti (anyone)"
+msgstr "Tutti (tout le monde)"
+
 #: src/components/whisper/WhisperBar.tsx:47
 msgid "Tutti or Whisper: you choose who hears you"
 msgstr "Tutti ou Whisper : vous choisissez qui vous entend"
+
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:459
+msgid "Tutti: allow anyone to reply"
+msgstr "Tutti : tout le monde peut répondre"
+
+#: src/components/WhoCanReply.tsx:84
+msgid "Tutti: anyone can reply"
+msgstr "Tutti : tout le monde peut répondre"
+
+#: src/components/WhoCanReply.tsx:301
+msgid "Tutti: anyone can reply to this Visk."
+msgstr "Tutti : tout le monde peut répondre à ce Visk."
 
 #: src/lib/interests.ts:74
 msgid "TV"

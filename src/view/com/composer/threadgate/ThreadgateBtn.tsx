@@ -132,9 +132,7 @@ export function ThreadgateBtn({
   const anyoneCanQuote =
     !postgate.embeddingRules || postgate.embeddingRules.length === 0
   const anyoneCanInteract = anyoneCanReply && anyoneCanQuote
-  const label = anyoneCanInteract
-    ? l`Anyone can interact`
-    : l`Interaction limited`
+  const label = anyoneCanInteract ? l`Tutti` : l`Interaction limited`
 
   return (
     <>

@@ -2000,10 +2000,6 @@ msgstr ""
 msgid "Allow access to your direct messages"
 msgstr ""
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:459
-msgid "Allow anyone to reply"
-msgstr ""
-
 #: src/screens/Messages/Settings.tsx:156
 #: src/screens/Messages/Settings.tsx:171
 msgid "Allow direct messages from"
@@ -2269,14 +2265,6 @@ msgstr "Announcing verification on Viskoé"
 msgid "Any date"
 msgstr "Any date"
 
-#: src/components/dialogs/PostInteractionSettingsDialog.tsx:465
-msgid "Anyone"
-msgstr ""
-
-#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:136
-msgid "Anyone can interact"
-msgstr ""
-
 #: src/components/intents/GroupChatJoinDialog.tsx:361
 msgid "Anyone can join"
 msgstr "Anyone can join"
@@ -2285,10 +2273,6 @@ msgstr "Anyone can join"
 #: src/screens/Messages/components/InviteLinkDialog.tsx:152
 msgid "Anyone can join instantly"
 msgstr "Anyone can join instantly"
-
-#: src/components/WhoCanReply.tsx:83
-msgid "Anyone can reply"
-msgstr "Anyone can reply"
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:156
 #: src/screens/Messages/components/InviteLinkDialog.tsx:157
@@ -5674,14 +5658,6 @@ msgstr ""
 #: src/screens/Atmosphere/components/appCategories.ts:17
 msgid "Events"
 msgstr "Events"
-
-#: src/components/WhoCanReply.tsx:84
-msgid "Everybody can reply"
-msgstr ""
-
-#: src/components/WhoCanReply.tsx:301
-msgid "Everybody can reply to this Visk."
-msgstr "Everybody can reply to this Visk."
 
 #: src/screens/Settings/NotificationSettings/components/PreferenceControls.tsx:170
 #: src/screens/Settings/NotificationSettings/components/PreferenceControls.tsx:173
@@ -15593,9 +15569,30 @@ msgstr "Turn on"
 msgid "Turn on notifications"
 msgstr "Turn on notifications"
 
+#: src/components/WhoCanReply.tsx:83
+#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:136
+msgid "Tutti"
+msgstr "Tutti"
+
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:465
+msgid "Tutti (anyone)"
+msgstr "Tutti (anyone)"
+
 #: src/components/whisper/WhisperBar.tsx:47
 msgid "Tutti or Whisper: you choose who hears you"
 msgstr "Tutti or Whisper: you choose who hears you"
+
+#: src/components/dialogs/PostInteractionSettingsDialog.tsx:459
+msgid "Tutti: allow anyone to reply"
+msgstr "Tutti: allow anyone to reply"
+
+#: src/components/WhoCanReply.tsx:84
+msgid "Tutti: anyone can reply"
+msgstr "Tutti: anyone can reply"
+
+#: src/components/WhoCanReply.tsx:301
+msgid "Tutti: anyone can reply to this Visk."
+msgstr "Tutti: anyone can reply to this Visk."
 
 #: src/lib/interests.ts:74
 msgid "TV"
