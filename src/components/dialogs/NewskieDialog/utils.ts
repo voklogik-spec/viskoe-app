@@ -23,26 +23,26 @@ export function getJoinMessage({
   if (diff.unit === 'now') {
     if (isMe) {
       return joinedViaStarterPack
-        ? i18n._(msg`You joined Viskoe using a Starter Pack just now`)
-        : i18n._(msg`You joined Viskoe just now`)
+        ? i18n._(msg`You joined Viskoé using a Starter Pack just now`)
+        : i18n._(msg`You joined Viskoé just now`)
     }
 
     return joinedViaStarterPack
-      ? i18n._(msg`${profileName} joined Viskoe using a Starter Pack just now`)
-      : i18n._(msg`${profileName} joined Viskoe just now`)
+      ? i18n._(msg`${profileName} joined Viskoé using a Starter Pack just now`)
+      : i18n._(msg`${profileName} joined Viskoé just now`)
   }
 
   const timeAgoString = formatDateDiff({diff, i18n, format: 'long'})
 
   if (isMe) {
     return joinedViaStarterPack
-      ? i18n._(msg`You joined Viskoe using a Starter Pack ${timeAgoString} ago`)
-      : i18n._(msg`You joined Viskoe ${timeAgoString} ago`)
+      ? i18n._(msg`You joined Viskoé using a Starter Pack ${timeAgoString} ago`)
+      : i18n._(msg`You joined Viskoé ${timeAgoString} ago`)
   }
 
   return joinedViaStarterPack
     ? i18n._(
-        msg`${profileName} joined Viskoe using a Starter Pack ${timeAgoString} ago`,
+        msg`${profileName} joined Viskoé using a Starter Pack ${timeAgoString} ago`,
       )
-    : i18n._(msg`${profileName} joined Viskoe ${timeAgoString} ago`)
+    : i18n._(msg`${profileName} joined Viskoé ${timeAgoString} ago`)
 }

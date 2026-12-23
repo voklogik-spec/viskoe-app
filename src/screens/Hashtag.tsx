@@ -243,7 +243,7 @@ function HashtagScreenTab({
             <Text> </Text>
             <Text style={t.atoms.text_contrast_medium}>
               to search for news, sports, politics, and everything else
-              happening on Viskoe.
+              happening on Viskoé.
             </Text>
           </Trans>
         </Text>

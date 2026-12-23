@@ -93,7 +93,7 @@ export async function shareImageModal({uri}: {uri: string}) {
   }
 }
 
-const ALBUM_NAME = 'Viskoe'
+const ALBUM_NAME = 'Viskoé'
 
 /**
  * Saves an image to the user's device. Uses the CDN's `download` preset

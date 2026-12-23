@@ -74,7 +74,7 @@ function DeactivateAccountDialogInner({
       <Prompt.DescriptionText>
         <Trans>
           Your profile, Visks, feeds, and lists will no longer be visible to
-          other Viskoe users. You can reactivate your account at any time by
+          other Viskoé users. You can reactivate your account at any time by
           logging in.
         </Trans>
       </Prompt.DescriptionText>

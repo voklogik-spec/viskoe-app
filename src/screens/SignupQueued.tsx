@@ -146,7 +146,7 @@ export function SignupQueued() {
             </Text>
             <P style={[t.atoms.text_contrast_medium]}>
               <Trans>
-                There's been a rush of new users to Viskoe! We'll activate your
+                There's been a rush of new users to Viskoé! We'll activate your
                 account as soon as we can.
               </Trans>
             </P>

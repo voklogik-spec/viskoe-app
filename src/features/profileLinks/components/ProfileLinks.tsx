@@ -161,7 +161,7 @@ function ProfileLinksRow({
             did={profile.did}
             arrow
             opensLink
-            hint={l`Opens ${getLinkHost(link.url)} outside Viskoe`}
+            hint={l`Opens ${getLinkHost(link.url)} outside Viskoé`}
             onPress={() => {
               playTapHaptic()
               logClick(link)

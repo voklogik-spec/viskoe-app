@@ -61,7 +61,7 @@ export function ShareSheetItems({
     authorDid: postAuthor.did,
     url: toShareUrl(href),
     title: l({
-      message: `Post by @${postAuthor.handle} on Viskoe`,
+      message: `Post by @${postAuthor.handle} on Viskoé`,
       comment: 'Prefilled subject line when sharing a post to email or Reddit',
     }),
     loggedInOnlyNotice: hideInPWI

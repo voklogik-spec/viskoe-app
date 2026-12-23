@@ -380,7 +380,7 @@ export function Explore({
     i.push({
       type: 'header',
       key: 'viskoe-members-header',
-      title: l`People on Viskoe`,
+      title: l`People on Viskoé`,
       icon: Person,
       iconSize: 'md',
       searchButton: {
@@ -395,7 +395,7 @@ export function Explore({
       i.push({
         type: 'error',
         key: 'viskoeMembersError',
-        message: l`Failed to load people on Viskoe`,
+        message: l`Failed to load people on Viskoé`,
         error: cleanError(viskoeMembersError),
       })
     } else if (!viskoeMembers?.length || !moderationOpts) {

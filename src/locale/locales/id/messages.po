@@ -31,14 +31,14 @@ msgstr ""
 #. placeholder {0}: info.displayName
 #. placeholder {1}: info.creatorHandle
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:434
-msgid "“{0}” feed by @{1} on Viskoe"
+msgid "“{0}” feed by @{1} on Viskoé"
 msgstr ""
 
 #. Prefilled subject line when sharing a list to email or Reddit
 #. placeholder {0}: list.name
 #. placeholder {1}: list.creator.handle
 #: src/screens/ProfileList/components/MoreOptionsMenu.tsx:392
-msgid "“{0}” list by @{1} on Viskoe"
+msgid "“{0}” list by @{1} on Viskoé"
 msgstr ""
 
 #. Accessibility label for a category (e.g. Art, Video Games, Sports, etc.) that shows suggested accounts for the user to follow. The tab is currently selected.
@@ -269,7 +269,7 @@ msgstr ""
 #. Number of users (always at least 25) who have joined Viskoe using a specific Starter Pack
 #. placeholder {0}: starterPack.joinedAllTimeCount || 0
 #: src/screens/StarterPack/StarterPackScreen.tsx:494
-msgid "{0, plural, other {# people have}} joined Viskoe via this Starter Pack!"
+msgid "{0, plural, other {# people have}} joined Viskoé via this Starter Pack!"
 msgstr ""
 
 #. placeholder {0}: starterPack.list.listItemCount - 4
@@ -940,13 +940,13 @@ msgid "{numMatches, plural, one {# contact found} other {# contacts found}}"
 msgstr ""
 
 #. placeholder {0}: w.seats.length
-#: src/screens/Whisper/Inbox.tsx:120
+#: src/screens/Whisper/Inbox.tsx:148
 msgid "{opened}/{0} opened"
 msgstr ""
 
 #. placeholder {0}: whisper.seats.length
 #. placeholder {1}: SHAPE_NAME[whisper.group.shape]
-#: src/screens/Whisper/Thread.tsx:153
+#: src/screens/Whisper/Thread.tsx:165
 msgid "{openedCount} of {0} opened · {1}"
 msgstr ""
 
@@ -969,19 +969,19 @@ msgid "{policyLabel} – {duration}, now expired"
 msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:47
-msgid "{profileName} joined Viskoe {timeAgoString} ago"
+msgid "{profileName} joined Viskoé {timeAgoString} ago"
 msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:32
-msgid "{profileName} joined Viskoe just now"
+msgid "{profileName} joined Viskoé just now"
 msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:45
-msgid "{profileName} joined Viskoe using a Starter Pack {timeAgoString} ago"
+msgid "{profileName} joined Viskoé using a Starter Pack {timeAgoString} ago"
 msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:31
-msgid "{profileName} joined Viskoe using a Starter Pack just now"
+msgid "{profileName} joined Viskoé using a Starter Pack just now"
 msgstr ""
 
 #. The trending topic rank, i.e. "1. March Madness", "2. The Bachelor"
@@ -1052,7 +1052,7 @@ msgstr "Verifikasi {userName}"
 #. Prefilled subject line when sharing a profile to email or Reddit
 #. placeholder {0}: profile.handle
 #: src/view/com/profile/ProfileMenu.tsx:617
-msgid "@{0} on Viskoe"
+msgid "@{0} on Viskoé"
 msgstr ""
 
 #: src/components/Post/Embed/AtCard/index.tsx:160
@@ -1262,7 +1262,7 @@ msgstr "<0>{displayName}</0><1/><2> menambahkan Anda</2>"
 
 #: src/screens/Hashtag.tsx:232
 #: src/screens/Search/SearchResults.tsx:398
-msgid "<0>Sign in</0><1> or </1><2>create an account</2><3> </3><4>to search for news, sports, politics, and everything else happening on Viskoe.</4>"
+msgid "<0>Sign in</0><1> or </1><2>create an account</2><3> </3><4>to search for news, sports, politics, and everything else happening on Viskoé.</4>"
 msgstr ""
 
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:251
@@ -1393,7 +1393,7 @@ msgstr "Balasan pesan yang dikirim sebelum Anda bergabung"
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:147
-msgid "A screenshot of a post from @esb.lol, showing the user is currently livestreaming content on Twitch. The post reads: \"Hello! I'm live on Twitch, and I'm testing Viskoe's latest feature too!\""
+msgid "A screenshot of a post from @esb.lol, showing the user is currently livestreaming content on Twitch. The post reads: \"Hello! I'm live on Twitch, and I'm testing Viskoé's latest feature too!\""
 msgstr ""
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
@@ -1407,7 +1407,7 @@ msgstr "Tangkapan layar dari halaman profil dengan ikon lonceng sebelah tombol i
 
 #. Contains a post that originally appeared in English. Consider translating the post text if it makes sense in your language, and noting that the post was translated from English.
 #: src/components/dialogs/nuxs/DraftsAnnouncement.tsx:98
-msgid "A screenshot of the post composer with a new button next to the post button that says \"Drafts\", with a rainbow firework effect. Below, the text in the composer reads \"Hey, did you hear the news? Viskoe has drafts now!!!\"."
+msgid "A screenshot of the post composer with a new button next to the post button that says \"Drafts\", with a rainbow firework effect. Below, the text in the composer reads \"Hey, did you hear the news? Viskoé has drafts now!!!\"."
 msgstr ""
 
 #: src/components/dms/dialogs/NewChatDialog.tsx:102
@@ -1595,7 +1595,7 @@ msgid "Account unmuted"
 msgstr "Akun tidak dibisukan"
 
 #: src/components/verification/VerifierDialog.tsx:101
-msgid "Accounts with a scalloped blue check mark <0><1/></0> can verify others. These trusted verifiers are selected by Viskoe."
+msgid "Accounts with a scalloped blue check mark <0><1/></0> can verify others. These trusted verifiers are selected by Viskoé."
 msgstr ""
 
 #: src/screens/ModerationInbox/components/AccountActionTimeline.tsx:107
@@ -1838,7 +1838,7 @@ msgstr ""
 msgid "Add user to list"
 msgstr "Tambahkan pengguna ke daftar"
 
-#: src/screens/Whisper/Compose.tsx:107
+#: src/screens/Whisper/Compose.tsx:109
 msgid "Add Viskers to this group before you Whisper to it."
 msgstr ""
 
@@ -2186,20 +2186,20 @@ msgstr "Kesalahan terjadi. {0}"
 
 #: src/components/contacts/components/HeroImage.tsx:28
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:79
-msgid "An illustration depicting user avatars flowing from a contact book into the Viskoe app"
+msgid "An illustration depicting user avatars flowing from a contact book into the Viskoé app"
 msgstr ""
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:45
-msgid "An illustration of several Viskoe Visks alongside repost, like, and comment icons"
+msgid "An illustration of several Viskoé Visks alongside repost, like, and comment icons"
 msgstr ""
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:111
-msgid "An illustration of the Viskoe app with a paper airplane flying out of it, representing inviting friends"
+msgid "An illustration of the Viskoé app with a paper airplane flying out of it, representing inviting friends"
 msgstr ""
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:87
 #: src/components/verification/VerifierDialog.tsx:89
-msgid "An illustration showing that Viskoe selects trusted verifiers, and trusted verifiers in turn verify individual user accounts."
+msgid "An illustration showing that Viskoé selects trusted verifiers, and trusted verifiers in turn verify individual user accounts."
 msgstr ""
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:196
@@ -2229,7 +2229,7 @@ msgid "An issue occurred, please try again."
 msgstr "Terjadi masalah, silakan coba lagi."
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:122
-msgid "An mockup of a iPhone showing the Viskoe app open to the profile of a verified user with a blue checkmark next to their display name."
+msgid "An mockup of a iPhone showing the Viskoé app open to the profile of a verified user with a blue checkmark next to their display name."
 msgstr ""
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:154
@@ -2262,7 +2262,7 @@ msgid "Announcement"
 msgstr "Pengumuman"
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:39
-msgid "Announcing verification on Viskoe"
+msgid "Announcing verification on Viskoé"
 msgstr ""
 
 #. Placeholder text for a date picker
@@ -3519,7 +3519,7 @@ msgstr "Pilih Feed"
 msgid "Choose for me"
 msgstr "Pilihkan untuk saya"
 
-#: src/screens/Whisper/GroupEdit.tsx:215
+#: src/screens/Whisper/GroupEdit.tsx:227
 msgid "Choose from your Viskers"
 msgstr ""
 
@@ -4592,7 +4592,7 @@ msgid "Customization options"
 msgstr "Opsi penyesuaian"
 
 #: src/screens/Onboarding/Layout.tsx:126
-msgid "Customizes your Viskoe experience"
+msgid "Customizes your Viskoé experience"
 msgstr ""
 
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:199
@@ -4664,10 +4664,10 @@ msgstr "Ikon bawaan"
 #: src/screens/StarterPack/StarterPackScreen.tsx:632
 #: src/screens/StarterPack/StarterPackScreen.tsx:746
 #: src/screens/StarterPack/StarterPackScreen.tsx:877
-#: src/screens/Whisper/GroupEdit.tsx:330
-#: src/screens/Whisper/Thread.tsx:105
-#: src/screens/Whisper/Thread.tsx:184
-#: src/screens/Whisper/Thread.tsx:223
+#: src/screens/Whisper/GroupEdit.tsx:356
+#: src/screens/Whisper/Thread.tsx:109
+#: src/screens/Whisper/Thread.tsx:210
+#: src/screens/Whisper/Thread.tsx:250
 msgid "Delete"
 msgstr "Hapus"
 
@@ -4715,8 +4715,8 @@ msgstr "Hapus percakapan"
 msgid "Delete for me"
 msgstr "Hapus untuk saya"
 
-#: src/screens/Whisper/GroupEdit.tsx:313
-#: src/screens/Whisper/GroupEdit.tsx:319
+#: src/screens/Whisper/GroupEdit.tsx:339
+#: src/screens/Whisper/GroupEdit.tsx:345
 msgid "Delete group"
 msgstr ""
 
@@ -4737,7 +4737,7 @@ msgstr "Hapus pesan untuk saya"
 msgid "Delete my account"
 msgstr "Hapus akun saya"
 
-#: src/screens/Whisper/Thread.tsx:178
+#: src/screens/Whisper/Thread.tsx:204
 msgid "Delete reply"
 msgstr ""
 
@@ -4750,7 +4750,7 @@ msgstr ""
 msgid "Delete Starter Pack?"
 msgstr ""
 
-#: src/screens/Whisper/GroupEdit.tsx:327
+#: src/screens/Whisper/GroupEdit.tsx:353
 msgid "Delete this group?"
 msgstr ""
 
@@ -4762,7 +4762,7 @@ msgstr "Hapus daftar ini?"
 msgid "Delete this Visk?"
 msgstr ""
 
-#: src/screens/Whisper/Thread.tsx:221
+#: src/screens/Whisper/Thread.tsx:248
 msgid "Delete this Whisper?"
 msgstr ""
 
@@ -4772,7 +4772,7 @@ msgstr ""
 msgid "Delete Visk"
 msgstr ""
 
-#: src/screens/Whisper/Thread.tsx:99
+#: src/screens/Whisper/Thread.tsx:103
 msgid "Delete Whisper"
 msgstr ""
 
@@ -5153,7 +5153,7 @@ msgid "Download profile data"
 msgstr ""
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:321
-msgid "Download Viskoe"
+msgid "Download Viskoé"
 msgstr ""
 
 #: src/components/moderation/ReportDialog/utils/useReportOptions.ts:113
@@ -5172,7 +5172,7 @@ msgid "Drop to add images"
 msgstr "Lepaskan untuk menambahkan gambar"
 
 #: src/components/ageAssurance/useAgeAssuranceCopy.ts:20
-msgid "Due to laws in your region, certain features on Viskoe are currently restricted until you're able to verify you're an adult."
+msgid "Due to laws in your region, certain features on Viskoé are currently restricted until you're able to verify you're an adult."
 msgstr ""
 
 #: src/components/dialogs/MutedWords.tsx:164
@@ -5239,7 +5239,7 @@ msgstr ""
 #: src/screens/StarterPack/StarterPackScreen.tsx:621
 #: src/screens/StarterPack/Wizard/index.tsx:330
 #: src/screens/StarterPack/Wizard/index.tsx:335
-#: src/screens/Whisper/Compose.tsx:100
+#: src/screens/Whisper/Compose.tsx:102
 msgid "Edit"
 msgstr "Ubah"
 
@@ -5252,7 +5252,7 @@ msgstr "Ubah"
 #. placeholder {0}: g.name
 #. placeholder {0}: linkLabel(item.link)
 #: src/features/profileLinks/components/ProfileLinksEditor.tsx:83
-#: src/screens/Whisper/Groups.tsx:74
+#: src/screens/Whisper/Groups.tsx:83
 msgid "Edit {0}"
 msgstr ""
 
@@ -5265,8 +5265,8 @@ msgstr "Ubah avatar"
 msgid "Edit Feeds"
 msgstr "Ubah Daftar Feed"
 
-#: src/screens/Whisper/Compose.tsx:92
-#: src/screens/Whisper/GroupEdit.tsx:146
+#: src/screens/Whisper/Compose.tsx:94
+#: src/screens/Whisper/GroupEdit.tsx:156
 msgid "Edit group"
 msgstr ""
 
@@ -5691,7 +5691,7 @@ msgctxt "allow messages from"
 msgid "Everyone"
 msgstr "Semua orang"
 
-#: src/screens/Whisper/Thread.tsx:151
+#: src/screens/Whisper/Thread.tsx:163
 msgid "Everyone has opened it"
 msgstr ""
 
@@ -5997,7 +5997,7 @@ msgid "Failed to load past messages"
 msgstr "Gagal memuat pesan terdahulu"
 
 #: src/screens/Search/Explore.tsx:398
-msgid "Failed to load people on Viskoe"
+msgid "Failed to load people on Viskoé"
 msgstr ""
 
 #: src/screens/Settings/ActivityPrivacySettings.tsx:66
@@ -6197,7 +6197,7 @@ msgstr "Akun palsu atau bot"
 msgid "False information about elections"
 msgstr "Informasi palsu tentang pemilihan umum"
 
-#: src/screens/Whisper/GroupEdit.tsx:196
+#: src/screens/Whisper/GroupEdit.tsx:208
 msgid "Family, Work, Best friends…"
 msgstr ""
 
@@ -6441,7 +6441,7 @@ msgid "Find some friends to start getting notifications!"
 msgstr ""
 
 #: src/screens/Search/Shell.tsx:790
-msgid "Find Visks, users, and feeds on Viskoe"
+msgid "Find Visks, users, and feeds on Viskoé"
 msgstr ""
 
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:98
@@ -6450,7 +6450,7 @@ msgstr "Cari teman Anda"
 
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:46
 #: src/screens/Settings/FindContactsSettings.tsx:139
-msgid "Find your friends on Viskoe by verifying your phone number and matching with your contacts. We protect your information and you control what happens next. <0>Learn more</0>"
+msgid "Find your friends on Viskoé by verifying your phone number and matching with your contacts. We protect your information and you control what happens next. <0>Learn more</0>"
 msgstr ""
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:31
@@ -6725,7 +6725,7 @@ msgstr "Lupa kata sandi?"
 
 #. This is alt text for a marketing image which transcribes English text that appears in the image
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:147
-msgid "Four message bubbles representing a group chat. First message: \"Did you hear the news? Viskoe has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
+msgid "Four message bubbles representing a group chat. First message: \"Did you hear the news? Viskoé has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
 msgstr ""
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:22
@@ -7134,7 +7134,7 @@ msgstr ""
 msgid "Group chats can only have a maximum of {0, plural, other {# people}}."
 msgstr ""
 
-#: src/screens/Whisper/GroupEdit.tsx:126
+#: src/screens/Whisper/GroupEdit.tsx:136
 msgid "Group deleted"
 msgstr ""
 
@@ -7146,7 +7146,7 @@ msgstr ""
 #: src/components/dms/InitiateChatFlow.tsx:292
 #: src/components/dms/InitiateChatFlow.tsx:705
 #: src/screens/Messages/ConversationSettings/prompts.tsx:42
-#: src/screens/Whisper/GroupEdit.tsx:195
+#: src/screens/Whisper/GroupEdit.tsx:207
 msgid "Group name"
 msgstr ""
 
@@ -7155,7 +7155,7 @@ msgstr ""
 msgid "Group name is too long. {MAX_GROUP_NAME_GRAPHEME_LENGTH, plural, other {The maximum number of characters is #.}}"
 msgstr ""
 
-#: src/screens/Whisper/GroupEdit.tsx:110
+#: src/screens/Whisper/GroupEdit.tsx:118
 msgid "Group saved"
 msgstr ""
 
@@ -7247,7 +7247,7 @@ msgid "he/him"
 msgstr ""
 
 #: src/components/contacts/screens/PhoneInput.tsx:290
-msgid "Held by Viskoe for 7 days to prevent abuse, then deleted"
+msgid "Held by Viskoé for 7 days to prevent abuse, then deleted"
 msgstr ""
 
 #: src/screens/Settings/Settings.tsx:284
@@ -7460,7 +7460,7 @@ msgid "Hosting provider: {0}"
 msgstr ""
 
 #: src/screens/Login/LoginForm.tsx:595
-msgid "Hosting provider: Viskoe"
+msgid "Hosting provider: Viskoé"
 msgstr ""
 
 #: src/components/contacts/components/InviteInfo.tsx:54
@@ -7481,7 +7481,7 @@ msgid "Human trafficking"
 msgstr ""
 
 #: src/components/contacts/screens/GetContacts.tsx:269
-msgid "I consent to Viskoe using my contacts for mutual friend discovery and to retain hashed data for matching until I opt out."
+msgid "I consent to Viskoé using my contacts for mutual friend discovery and to retain hashed data for matching until I opt out."
 msgstr ""
 
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:142
@@ -7851,7 +7851,7 @@ msgid "Invite"
 msgstr ""
 
 #: src/components/contacts/screens/ViewMatches.tsx:575
-msgid "Invite {name} to join Viskoe"
+msgid "Invite {name} to join Viskoé"
 msgstr ""
 
 #: src/screens/Signup/StepInfo/index.tsx:207
@@ -7930,7 +7930,7 @@ msgstr ""
 msgid "Invites, but personal"
 msgstr "Undangan, tetapi personal"
 
-#: src/screens/Whisper/Thread.tsx:222
+#: src/screens/Whisper/Thread.tsx:249
 msgid "It disappears for everyone in the group, along with its replies."
 msgstr ""
 
@@ -7985,7 +7985,7 @@ msgstr "Bergabunglah dengan kami"
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:207
 #: src/screens/StarterPack/StarterPackScreen.tsx:468
 #: src/screens/StarterPack/StarterPackScreen.tsx:478
-msgid "Join Viskoe"
+msgid "Join Viskoé"
 msgstr ""
 
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/AccountSubjectPreview.tsx:61
@@ -8167,16 +8167,16 @@ msgstr "Pelajari lebih lanjut tentang peringatan ini"
 #: src/components/verification/VerificationsDialog.tsx:154
 #: src/components/verification/VerifierDialog.tsx:122
 msgctxt "english-only-resource"
-msgid "Learn more about verification on Viskoe"
+msgid "Learn more about verification on Viskoé"
 msgstr ""
 
 #: src/view/com/auth/SplashScreen.web.tsx:158
-msgid "Learn more about Viskoe"
+msgid "Learn more about Viskoé"
 msgstr ""
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:129
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:131
-msgid "Learn more about what is public on Viskoe."
+msgid "Learn more about what is public on Viskoé."
 msgstr ""
 
 #: src/screens/Profile/components/GermButton.tsx:251
@@ -8244,7 +8244,7 @@ msgstr ""
 
 #: src/components/dialogs/LinkWarning.tsx:83
 #: src/components/dialogs/LinkWarning.tsx:91
-msgid "Leaving Viskoe"
+msgid "Leaving Viskoé"
 msgstr ""
 
 #: src/components/moderation/BlockDialog.tsx:396
@@ -8594,7 +8594,7 @@ msgid "Livestream options"
 msgstr ""
 
 #: src/screens/Search/Explore.tsx:85
-#: src/screens/Whisper/Inbox.tsx:140
+#: src/screens/Whisper/Inbox.tsx:168
 msgid "Load more"
 msgstr "Muat lebih banyak"
 
@@ -8603,7 +8603,7 @@ msgstr "Muat lebih banyak"
 msgid "Load more suggested feeds"
 msgstr "Muat lebih banyak feed yang disarankan"
 
-#: src/screens/Whisper/Inbox.tsx:134
+#: src/screens/Whisper/Inbox.tsx:162
 msgid "Load more Whispers"
 msgstr ""
 
@@ -9279,7 +9279,7 @@ msgstr ""
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:426
 #: src/screens/Profile/Header/EditProfileDialog.tsx:418
 #: src/screens/Profile/Header/EditProfileDialog.tsx:424
-#: src/screens/Whisper/GroupEdit.tsx:191
+#: src/screens/Whisper/GroupEdit.tsx:203
 msgid "Name"
 msgstr "Nama"
 
@@ -9386,9 +9386,9 @@ msgstr "Alamat email baru"
 msgid "New Feature"
 msgstr "Fitur Baru"
 
-#: src/screens/Whisper/GroupEdit.tsx:146
-#: src/screens/Whisper/Groups.tsx:49
-#: src/screens/Whisper/Groups.tsx:55
+#: src/screens/Whisper/GroupEdit.tsx:156
+#: src/screens/Whisper/Groups.tsx:50
+#: src/screens/Whisper/Groups.tsx:58
 msgid "New group"
 msgstr ""
 
@@ -9470,7 +9470,7 @@ msgid "New Starter Pack"
 msgstr ""
 
 #: src/screens/Login/LoginForm.tsx:546
-msgid "New to Viskoe? <0>Sign up</0>"
+msgid "New to Viskoé? <0>Sign up</0>"
 msgstr ""
 
 #: src/components/dialogs/NewskieDialog/index.tsx:100
@@ -9567,7 +9567,7 @@ msgid "No activity yet."
 msgstr ""
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:42
-msgid "No ads, no invasive tracking, no engagement traps. Viskoe respects your time and attention."
+msgid "No ads, no invasive tracking, no engagement traps. Viskoé respects your time and attention."
 msgstr ""
 
 #: src/screens/Settings/AppPasswords.tsx:109
@@ -9852,7 +9852,7 @@ msgstr ""
 msgid "No Visks yet"
 msgstr ""
 
-#: src/screens/Whisper/Inbox.tsx:61
+#: src/screens/Whisper/Inbox.tsx:67
 msgid "No Whispers yet. When someone adds you to their Losange, Decagon or Triacontagon, their Whispers appear here."
 msgstr ""
 
@@ -9860,7 +9860,7 @@ msgstr ""
 msgid "Nobody"
 msgstr "Tak seorang pun"
 
-#: src/screens/Whisper/GroupEdit.tsx:228
+#: src/screens/Whisper/GroupEdit.tsx:240
 msgid "Nobody follows you yet. When people follow you, they become your Viskers and you can add them here."
 msgstr ""
 
@@ -9933,7 +9933,7 @@ msgid "Note: This Visk is only visible to logged-in users."
 msgstr ""
 
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:120
-msgid "Note: Viskoe is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
+msgid "Note: Viskoé is part of the Atmosphere, an open public network. These settings ask other apps and websites to limit your visibility, but they can choose not to. Your public content may still appear elsewhere."
 msgstr ""
 
 #: src/screens/Bookmarks.tsx:294
@@ -10035,7 +10035,7 @@ msgid "On this screen, you can discover apps, explore what people are making, an
 msgstr ""
 
 #: src/screens/Settings/components/AlgoVisibilityOptOut.tsx:43
-msgid "On Viskoe, this means your Visks will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
+msgid "On Viskoé, this means your Visks will only appear in the Discover feed to people who follow you. Other apps can choose to use this preference in their own algorithmic recommendations."
 msgstr ""
 
 #: src/components/StarterPack/QrCode.tsx:78
@@ -10135,13 +10135,13 @@ msgstr ""
 msgid "Only secure links can be added. Use a link that starts with https://."
 msgstr ""
 
-#: src/screens/Whisper/Thread.tsx:202
+#: src/screens/Whisper/Thread.tsx:228
 msgid "Only the people in this group see replies."
 msgstr ""
 
 #. placeholder {0}: group.members.length
 #. placeholder {1}: SHAPE_NAME[group.shape]
-#: src/screens/Whisper/Compose.tsx:85
+#: src/screens/Whisper/Compose.tsx:87
 msgid "Only these {0} Viskers will see it · {1}"
 msgstr ""
 
@@ -10172,7 +10172,7 @@ msgid "Only WebVTT (.vtt) files are supported"
 msgstr "Hanya mendukung berkas WebVTT (.vtt)"
 
 #. placeholder {0}: who.join(', ')
-#: src/screens/Whisper/GroupEdit.tsx:116
+#: src/screens/Whisper/GroupEdit.tsx:125
 msgid "Only your Viskers can join your groups. Not following you: {0}"
 msgstr ""
 
@@ -10376,7 +10376,7 @@ msgstr ""
 msgid "Open Visk options menu"
 msgstr ""
 
-#: src/screens/Whisper/Inbox.tsx:77
+#: src/screens/Whisper/Inbox.tsx:83
 msgid "Open Whisper"
 msgstr ""
 
@@ -10388,7 +10388,7 @@ msgstr ""
 #. placeholder {0}: link.url
 #: src/features/profileLinks/components/LinkPreviewSheet.tsx:85
 #: src/features/profileLinks/components/ProfileLinks.tsx:164
-msgid "Opens {0} outside Viskoe"
+msgid "Opens {0} outside Viskoé"
 msgstr ""
 
 #: src/view/shell/desktop/Feeds.tsx:188
@@ -10455,13 +10455,13 @@ msgstr ""
 #: src/screens/Messages/JoinRequest.tsx:309
 #: src/view/com/auth/NativeSplashScreen.tsx:141
 #: src/view/com/auth/SplashScreen.web.tsx:101
-msgid "Opens flow to create a new Viskoe account"
+msgid "Opens flow to create a new Viskoé account"
 msgstr ""
 
 #: src/screens/Messages/JoinRequest.tsx:295
 #: src/view/com/auth/NativeSplashScreen.tsx:170
 #: src/view/com/auth/SplashScreen.web.tsx:115
-msgid "Opens flow to sign in to your existing Viskoe account"
+msgid "Opens flow to sign in to your existing Viskoé account"
 msgstr ""
 
 #: src/components/images/Gallery/index.tsx:305
@@ -10766,7 +10766,7 @@ msgid "People I follow can request to join"
 msgstr ""
 
 #: src/screens/Search/Explore.tsx:383
-msgid "People on Viskoe"
+msgid "People on Viskoé"
 msgstr ""
 
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:524
@@ -10930,7 +10930,7 @@ msgid "Please choose your password."
 msgstr "Masukkan kata sandi Anda."
 
 #: src/components/dialogs/EmailDialog/screens/Update.tsx:283
-msgid "Please click on the link in the email we just sent you to verify your new email address. This is an important step to allow you to continue enjoying all the features of Viskoe."
+msgid "Please click on the link in the email we just sent you to verify your new email address. This is an important step to allow you to continue enjoying all the features of Viskoé."
 msgstr ""
 
 #: src/screens/Signup/state.ts:325
@@ -11070,7 +11070,7 @@ msgid "Please use the native app to sync your contacts."
 msgstr ""
 
 #: src/features/inviteFriends/InviteScannerScreen.web.tsx:40
-msgid "Please use the Viskoe mobile app to scan a QR code."
+msgid "Please use the Viskoé mobile app to scan a QR code."
 msgstr ""
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:59
@@ -11113,7 +11113,7 @@ msgstr ""
 #. Prefilled subject line when sharing a post to email or Reddit
 #. placeholder {0}: postAuthor.handle
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:63
-msgid "Post by @{0} on Viskoe"
+msgid "Post by @{0} on Viskoé"
 msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:203
@@ -11945,7 +11945,7 @@ msgstr ""
 #: src/components/dms/MessageContextMenu.tsx:181
 #: src/components/dms/MessageContextMenu.tsx:184
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:99
-#: src/screens/Whisper/Thread.tsx:211
+#: src/screens/Whisper/Thread.tsx:238
 msgid "Reply"
 msgstr "Balas"
 
@@ -11970,11 +11970,11 @@ msgstr "Balasan Disembunyikan oleh Pembuat Utas"
 msgid "Reply Hidden by You"
 msgstr "Balasan yang Anda Sembunyikan"
 
-#: src/screens/Whisper/Thread.tsx:193
+#: src/screens/Whisper/Thread.tsx:219
 msgid "Reply inside the Whisper"
 msgstr ""
 
-#: src/screens/Whisper/Thread.tsx:194
+#: src/screens/Whisper/Thread.tsx:220
 msgid "Reply inside the Whisper…"
 msgstr ""
 
@@ -12539,8 +12539,8 @@ msgstr ""
 msgid "Save draft?"
 msgstr ""
 
-#: src/screens/Whisper/GroupEdit.tsx:301
-#: src/screens/Whisper/GroupEdit.tsx:307
+#: src/screens/Whisper/GroupEdit.tsx:323
+#: src/screens/Whisper/GroupEdit.tsx:332
 msgid "Save group"
 msgstr ""
 
@@ -12603,7 +12603,7 @@ msgid "Saved Visks"
 msgstr ""
 
 #. placeholder {0}: others.map(h => '@' + h).join(', ')
-#: src/screens/Whisper/GroupEdit.tsx:107
+#: src/screens/Whisper/GroupEdit.tsx:115
 msgid "Saved. Also in another of your groups: {0}"
 msgstr ""
 
@@ -12612,7 +12612,7 @@ msgstr ""
 msgid "Saving draft…"
 msgstr ""
 
-#: src/screens/Whisper/GroupEdit.tsx:307
+#: src/screens/Whisper/GroupEdit.tsx:330
 msgid "Saving…"
 msgstr ""
 
@@ -12792,11 +12792,11 @@ msgstr "Cari..."
 msgid "Searches for profiles"
 msgstr "Mencari profil"
 
-#: src/screens/Whisper/GroupEdit.tsx:221
+#: src/screens/Whisper/GroupEdit.tsx:233
 msgid "Seats fill clockwise from the top."
 msgstr ""
 
-#: src/screens/Whisper/GroupEdit.tsx:219
+#: src/screens/Whisper/GroupEdit.tsx:231
 msgid "Seats fill top, right, left, then bottom."
 msgstr ""
 
@@ -13099,7 +13099,7 @@ msgstr "Kirim masukan"
 msgid "Send message"
 msgstr "Kirim pesan"
 
-#: src/screens/Whisper/Thread.tsx:205
+#: src/screens/Whisper/Thread.tsx:232
 msgid "Send reply"
 msgstr ""
 
@@ -13135,12 +13135,12 @@ msgstr ""
 msgid "Send Visk to..."
 msgstr ""
 
-#: src/screens/Whisper/Compose.tsx:146
-#: src/screens/Whisper/Compose.tsx:154
+#: src/screens/Whisper/Compose.tsx:152
+#: src/screens/Whisper/Compose.tsx:166
 msgid "Send Whisper"
 msgstr ""
 
-#: src/screens/Whisper/Compose.tsx:154
+#: src/screens/Whisper/Compose.tsx:164
 msgid "Sending…"
 msgstr ""
 
@@ -13277,7 +13277,7 @@ msgstr "Aktivitas seksual atau ketelanjangan erotis."
 msgid "Sexually Suggestive"
 msgstr "Bermuatan Seksual"
 
-#: src/screens/Whisper/GroupEdit.tsx:156
+#: src/screens/Whisper/GroupEdit.tsx:166
 msgid "Shape"
 msgstr ""
 
@@ -13368,7 +13368,7 @@ msgid "Share this Starter Pack"
 msgstr ""
 
 #: src/components/StarterPack/ShareDialog.tsx:87
-msgid "Share this Starter Pack and help people join your community on Viskoe."
+msgid "Share this Starter Pack and help people join your community on Viskoé."
 msgstr ""
 
 #: src/components/ShareDialog/ShareRow.tsx:277
@@ -13518,8 +13518,8 @@ msgstr "Perbanyak postingan serupa"
 msgid "Show more replies"
 msgstr "Tampilkan balasan selengkapnya"
 
-#: src/screens/Whisper/GroupEdit.tsx:287
-#: src/screens/Whisper/GroupEdit.tsx:292
+#: src/screens/Whisper/GroupEdit.tsx:309
+#: src/screens/Whisper/GroupEdit.tsx:314
 msgid "Show more Viskers"
 msgstr ""
 
@@ -13673,7 +13673,7 @@ msgid "Sign in to view Visk"
 msgstr ""
 
 #: src/components/dialogs/Signin.tsx:46
-msgid "Sign in to Viskoe or create a new account"
+msgid "Sign in to Viskoé or create a new account"
 msgstr ""
 
 #: src/ageAssurance/components/DataUnavailableScreen.tsx:22
@@ -13876,8 +13876,8 @@ msgstr "Ada sesuatu yang kurang benar dengan data yang Anda laporkan. Silakan hu
 #: src/screens/Messages/Conversation.tsx:136
 #: src/screens/Messages/ConversationSettings/index.tsx:135
 #: src/screens/Messages/JoinRequests.tsx:86
-#: src/screens/Whisper/Compose.tsx:50
-#: src/screens/Whisper/GroupEdit.tsx:118
+#: src/screens/Whisper/Compose.tsx:52
+#: src/screens/Whisper/GroupEdit.tsx:128
 msgid "Something went wrong"
 msgstr "Ada yang tidak beres"
 
@@ -14096,7 +14096,7 @@ msgid "Storybook"
 msgstr "Storybook"
 
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:182
-msgid "Streaming on Twitch? Set your live status on Viskoe to add a badge to your avatar. Tapping it takes people straight to your stream."
+msgid "Streaming on Twitch? Set your live status on Viskoé to add a badge to your avatar. Tapping it takes people straight to your stream."
 msgstr ""
 
 #: src/components/Gallery/Storybook.tsx:370
@@ -14329,7 +14329,7 @@ msgid "Tall card"
 msgstr ""
 
 #: src/components/dialogs/DeviceLocationRequestDialog.tsx:110
-msgid "Tap below to allow Viskoe to access your approximate location via GPS. We will then use that data to more accurately determine the content and features available in your region."
+msgid "Tap below to allow Viskoé to access your approximate location via GPS. We will then use that data to more accurately determine the content and features available in your region."
 msgstr ""
 
 #: src/components/dms/MessageItem.tsx:697
@@ -14353,7 +14353,7 @@ msgid "Tap here to update your location with GPS."
 msgstr ""
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:165
-msgid "Tap to acknowledge that you understand and agree to these updates and continue using Viskoe"
+msgid "Tap to acknowledge that you understand and agree to these updates and continue using Viskoé"
 msgstr ""
 
 #: src/components/ContextMenu/Backdrop.ios.tsx:54
@@ -14481,11 +14481,11 @@ msgid "Thank you for your feedback! It has been sent to the feed operator."
 msgstr "Terima kasih atas umpan balik Anda! Ini telah dikirim ke operator feed."
 
 #: src/screens/ModerationInbox/components/ReportActionSummary.tsx:117
-msgid "Thanks for helping keep Viskoe safe. This post violated our <0>Community Guidelines</0>."
+msgid "Thanks for helping keep Viskoé safe. This post violated our <0>Community Guidelines</0>."
 msgstr ""
 
 #: src/screens/ModerationInbox/components/ReportActionSummary.tsx:130
-msgid "Thanks for helping keep Viskoe safe. We reviewed your report and took action. Read our <0>Community Guidelines</0>."
+msgid "Thanks for helping keep Viskoé safe. We reviewed your report and took action. Read our <0>Community Guidelines</0>."
 msgstr ""
 
 #: src/screens/Settings/components/BetaFeaturesFeedbackDialog.tsx:92
@@ -14563,7 +14563,7 @@ msgid "The appeal window has closed."
 msgstr ""
 
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:36
-msgid "The Atmosphere is an open network of connected apps. Viskoe is one of them, so you’re already part of it!"
+msgid "The Atmosphere is an open network of connected apps. Viskoé is one of them, so you’re already part of it!"
 msgstr ""
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:139
@@ -14600,7 +14600,7 @@ msgid "The Discover feed now knows what you like"
 msgstr "Feed Discover kini tahu apa yang Anda sukai"
 
 #: src/screens/StarterPack/StarterPackLandingScreen.tsx:324
-msgid "The experience is better in the app. Download Viskoe now and we'll pick back up where you left off."
+msgid "The experience is better in the app. Download Viskoé now and we'll pick back up where you left off."
 msgstr ""
 
 #: src/view/com/posts/FeedShutdownMsg.tsx:70
@@ -14717,7 +14717,7 @@ msgid "The video could not be uploaded to your hosting provider. Please try agai
 msgstr ""
 
 #: src/screens/Moderation/index.tsx:468
-msgid "The Viskoe web application"
+msgid "The Viskoé web application"
 msgstr ""
 
 #: src/screens/Settings/AppearanceSettings.tsx:137
@@ -14843,7 +14843,7 @@ msgid "There was an unexpected issue in the application. Please let us know if t
 msgstr "Ada masalah tak terduga dalam aplikasi. Beri tahu kami jika hal ini terjadi pada Anda!"
 
 #: src/screens/SignupQueued.tsx:148
-msgid "There's been a rush of new users to Viskoe! We'll activate your account as soon as we can."
+msgid "There's been a rush of new users to Viskoé! We'll activate your account as soon as we can."
 msgstr ""
 
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:50
@@ -14947,7 +14947,7 @@ msgid "This author has chosen to make their Visks visible only to people who are
 msgstr ""
 
 #: src/screens/Profile/components/GermButton.tsx:284
-msgid "This button lets others open the Germ DM app to send you a message. You can manage its visibility from the Germ DM app, or you can disconnect your Viskoe account from Germ DM altogether by clicking the button below."
+msgid "This button lets others open the Germ DM app to send you a message. You can manage its visibility from the Germ DM app, or you can disconnect your Viskoé account from Germ DM altogether by clicking the button below."
 msgstr ""
 
 #: src/screens/Search/components/SearchHistory.tsx:148
@@ -15012,7 +15012,7 @@ msgid "This content is not available because one of the users involved has block
 msgstr "Konten ini tidak tersedia karena salah satu pengguna yang terlibat telah memblokir pengguna lainnya."
 
 #: src/view/com/posts/PostFeedErrorMessage.tsx:120
-msgid "This content is not viewable without a Viskoe account."
+msgid "This content is not viewable without a Viskoé account."
 msgstr ""
 
 #: src/components/intents/GroupChatJoinDialog.tsx:151
@@ -15074,7 +15074,7 @@ msgstr "Feed ini tidak lagi online. Kami akan menampilkan <0>Discover</0> sebaga
 msgid "This group is locked by a moderation action on the owner"
 msgstr ""
 
-#: src/screens/Whisper/Compose.tsx:73
+#: src/screens/Whisper/Compose.tsx:75
 msgid "This group no longer exists."
 msgstr ""
 
@@ -15129,7 +15129,7 @@ msgid "This labeler hasn't declared what labels it publishes, and may not be act
 msgstr "Pelabel ini belum menyatakan label apa yang diterbitkannya, dan mungkin tidak aktif."
 
 #: src/features/profileLinks/components/LinkFormDialog.tsx:249
-msgid "This link can’t be added. It goes to a site that’s blocked on Viskoe."
+msgid "This link can’t be added. It goes to a site that’s blocked on Viskoé."
 msgstr ""
 
 #: src/components/dialogs/LinkWarning.tsx:95
@@ -15138,11 +15138,11 @@ msgstr "Tautan ini akan membawa Anda ke situs web berikut:"
 
 #. placeholder {0}: sanitizeHandle(list.creator.handle, '@')
 #: src/screens/List/ListHiddenScreen.tsx:154
-msgid "This list – created by <0>{0}</0> – contains possible violations of Viskoe's community guidelines in its name or description."
+msgid "This list – created by <0>{0}</0> – contains possible violations of Viskoé's community guidelines in its name or description."
 msgstr ""
 
 #: src/screens/List/ListHiddenScreen.tsx:149
-msgid "This list – created by you – contains possible violations of Viskoe's community guidelines in its name or description."
+msgid "This list – created by you – contains possible violations of Viskoé's community guidelines in its name or description."
 msgstr ""
 
 #: src/screens/ProfileList/AboutSection.tsx:100
@@ -15178,7 +15178,7 @@ msgstr ""
 #. placeholder {0}: niceDate(i18n, createdAt)
 #. placeholder {1}: niceDate(i18n, indexedAt)
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:667
-msgid "This post claims to have been created on <0>{0}</0>, but was first seen by Viskoe on <1>{1}</1>."
+msgid "This post claims to have been created on <0>{0}</0>, but was first seen by Viskoé on <1>{1}</1>."
 msgstr ""
 
 #: src/view/com/composer/Composer.tsx:397
@@ -15281,7 +15281,7 @@ msgid "This video can’t be previewed in your browser. It will still be uploade
 msgstr ""
 
 #: src/screens/PostThread/components/PostViewCount.tsx:22
-msgid "This view count estimates how often your Visk was seen in Viskoe’s apps. Only you can see this number."
+msgid "This view count estimates how often your Visk was seen in Viskoé’s apps. Only you can see this number."
 msgstr ""
 
 #: src/components/WhoCanReply.tsx:296
@@ -15301,7 +15301,7 @@ msgstr ""
 msgid "This Visk will be hidden from feeds and threads. This cannot be undone."
 msgstr ""
 
-#: src/screens/Whisper/Thread.tsx:119
+#: src/screens/Whisper/Thread.tsx:125
 msgid "This Whisper is no longer available."
 msgstr ""
 
@@ -15315,7 +15315,7 @@ msgid "This will delete \"{0}\" from your muted words. You can always add it bac
 msgstr "Ini akan menghapus \"{0}\" dari daftar kata yang Anda bisukan. Anda tetap dapat menambahkannya lagi nanti."
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:332
-msgid "This will irreversibly delete your Viskoe account <0>{currentHandle}</0> and all associated data. Note that this will affect any other <1>AT Protocol</1> services you use with this account."
+msgid "This will irreversibly delete your Viskoé account <0>{currentHandle}</0> and all associated data. Note that this will affect any other <1>AT Protocol</1> services you use with this account."
 msgstr ""
 
 #. placeholder {0}: account.handle
@@ -15486,7 +15486,7 @@ msgstr ""
 msgid "Tree view"
 msgstr "Tampilan pohon"
 
-#. Header of the small Trending Topics home screen widget, next to the Viskoe logo. Keep it short.
+#. Header of the small Trending Topics home screen widget, next to the Viskoé logo. Keep it short.
 #: src/components/interstitials/FeedTrendingTopics.tsx:99
 #: src/features/trendingWidget/Sync.native.tsx:41
 #: src/screens/Search/modules/ExploreTrendingTopics.tsx:91
@@ -15500,7 +15500,7 @@ msgid "Trending GIFs"
 msgstr ""
 
 #: src/features/trendingWidget/Sync.native.tsx:46
-msgid "Trending on Viskoe"
+msgid "Trending on Viskoé"
 msgstr ""
 
 #: src/components/interstitials/FeedTrendingTopics.tsx:126
@@ -15582,7 +15582,7 @@ msgid "Type:"
 msgstr "Tipe:"
 
 #: src/components/dialogs/DeviceLocationRequestDialog.tsx:87
-msgid "Unable to access location. You'll need to visit your system settings to enable location services for Viskoe."
+msgid "Unable to access location. You'll need to visit your system settings to enable location services for Viskoé."
 msgstr ""
 
 #: src/lib/hooks/useCleanError.ts:32
@@ -15758,11 +15758,11 @@ msgid "Unfortunately, none of your subscribed labelers supports this report type
 msgstr "Sayangnya, tidak ada dari labeler yang Anda langgani mendukung tipe laporan ini."
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:267
-msgid "Unfortunately, the birthdate you have saved to your profile makes you too young to access Viskoe."
+msgid "Unfortunately, the birthdate you have saved to your profile makes you too young to access Viskoé."
 msgstr ""
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:251
-msgid "Unfortunately, your declared age indicates that you are not old enough to access Viskoe in your region."
+msgid "Unfortunately, your declared age indicates that you are not old enough to access Viskoé in your region."
 msgstr ""
 
 #: src/screens/ModerationInbox/Report.tsx:184
@@ -16032,7 +16032,7 @@ msgid "Uploading video..."
 msgstr "Mengunggah video..."
 
 #: src/screens/Settings/AppPasswords.tsx:68
-msgid "Use app passwords to sign in to other Viskoe clients without giving full access to your account or password."
+msgid "Use app passwords to sign in to other Viskoé clients without giving full access to your account or password."
 msgstr ""
 
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:576
@@ -16063,7 +16063,7 @@ msgid "Use this to sign in to the other app along with your handle."
 msgstr "Gunakan sandi ini untuk masuk ke aplikasi lain bersama dengan panggilan Anda."
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:287
-msgid "Use your account email address, or another real email address you control, in case KWS or Viskoe needs to contact you."
+msgid "Use your account email address, or another real email address you control, in case KWS or Viskoé needs to contact you."
 msgstr ""
 
 #: src/view/screens/Profile.tsx:447
@@ -16182,7 +16182,7 @@ msgid "Verification Settings"
 msgstr "Pengaturan Verifikasi"
 
 #: src/screens/Moderation/VerificationSettings.tsx:43
-msgid "Verifications on Viskoe work differently than on other platforms. <0>Learn more here.</0>"
+msgid "Verifications on Viskoé work differently than on other platforms. <0>Learn more here.</0>"
 msgstr ""
 
 #: src/components/verification/VerificationsDialog.tsx:106
@@ -16735,7 +16735,7 @@ msgid "Visk Interaction Settings"
 msgstr ""
 
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:187
-msgid "Visk it to Viskoe or share anywhere."
+msgid "Visk it to Viskoé or share anywhere."
 msgstr ""
 
 #: src/screens/Messages/components/InviteLinkDialog.tsx:393
@@ -16749,7 +16749,7 @@ msgid "Visk not found"
 msgstr ""
 
 #: src/screens/Atmosphere/components/AtmosphereCardMenu.tsx:258
-msgid "Visk to Viskoe"
+msgid "Visk to Viskoé"
 msgstr ""
 
 #. Include search results with or without replies
@@ -16776,55 +16776,55 @@ msgid "Viskers you know"
 msgstr ""
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:680
-msgid "Viskoe cannot confirm the authenticity of the claimed date."
+msgid "Viskoé cannot confirm the authenticity of the claimed date."
 msgstr ""
 
 #: src/components/contacts/screens/GetContacts.tsx:237
-msgid "Viskoe helps friends find each other by creating an encoded digital fingerprint, called a \"hash\", and then looking for matching hashes."
+msgid "Viskoé helps friends find each other by creating an encoded digital fingerprint, called a \"hash\", and then looking for matching hashes."
 msgstr ""
 
 #: src/components/ProgressGuide/List.tsx:115
-msgid "Viskoe is better with friends!"
+msgid "Viskoé is better with friends!"
 msgstr ""
 
 #: src/screens/Signup/StepInfo/index.tsx:330
-msgid "Viskoe is for adults. You must be 18 or older to create an account."
+msgid "Viskoé is for adults. You must be 18 or older to create an account."
 msgstr ""
 
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:43
-msgid "Viskoe is more fun with friends"
+msgid "Viskoé is more fun with friends"
 msgstr ""
 
 #: src/components/dialogs/nuxs/FindContactsAnnouncement.tsx:108
-msgid "Viskoe is more fun with friends! Import your contacts to see who’s already here."
+msgid "Viskoé is more fun with friends! Import your contacts to see who’s already here."
 msgstr ""
 
 #: src/components/contacts/screens/ViewMatches.tsx:323
-msgid "Viskoe is more fun with friends. Do you want to invite some of yours? <0/>"
+msgid "Viskoé is more fun with friends. Do you want to invite some of yours? <0/>"
 msgstr ""
 
 #: src/screens/Atmosphere/components/AtmosphereNux.tsx:106
-msgid "Viskoe is part of an open ecosystem of hundreds of apps and integrations. Your account unlocks them all."
+msgid "Viskoé is part of an open ecosystem of hundreds of apps and integrations. Your account unlocks them all."
 msgstr ""
 
 #: src/features/inviteFriends/InviteScannerScreen.tsx:109
-msgid "Viskoe needs camera access to scan QR codes from other profiles."
+msgid "Viskoé needs camera access to scan QR codes from other profiles."
 msgstr ""
 
 #: src/screens/Settings/FindContactsSettings.tsx:582
-msgid "Viskoe stores your contacts as encoded data. Removing your contacts will immediately delete this data."
+msgid "Viskoé stores your contacts as encoded data. Removing your contacts will immediately delete this data."
 msgstr ""
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:338
-msgid "Viskoe will choose a set of recommended accounts from people in your network."
+msgid "Viskoé will choose a set of recommended accounts from people in your network."
 msgstr ""
 
 #: src/screens/Settings/components/PwiOptOut.tsx:102
-msgid "Viskoe will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
+msgid "Viskoé will not show your account to logged-out users and will ask other apps to do the same. Other apps may not honor this request. It doesn't make your account private."
 msgstr ""
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:137
-msgid "Viskoe will proactively verify notable and authentic accounts."
+msgid "Viskoé will proactively verify notable and authentic accounts."
 msgstr ""
 
 #: src/components/activity-notifications/SubscribeProfileDialog.tsx:254
@@ -16928,7 +16928,7 @@ msgid "We estimate {estimatedTime} until your account is ready."
 msgstr "Kami perkirakan {estimatedTime} hingga akun Anda siap."
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:206
-msgid "We have partnered with <0>KWS</0> to handle age verification. When you click \"Begin\" below, KWS will email you instructions to complete the verification process. If your email address has already been used to verify your age for another game or service that uses KWS, you won’t need to do it again. When you’re done, you'll be brought back to continue using Viskoe."
+msgid "We have partnered with <0>KWS</0> to handle age verification. When you click \"Begin\" below, KWS will email you instructions to complete the verification process. If your email address has already been used to verify your age for another game or service that uses KWS, you won’t need to do it again. When you’re done, you'll be brought back to continue using Viskoé."
 msgstr ""
 
 #. placeholder {0}: currentAccount?.email
@@ -17047,7 +17047,7 @@ msgid "We’re having network issues, try again"
 msgstr ""
 
 #: src/components/dialogs/nuxs/InitialVerificationAnnouncement.tsx:98
-msgid "We’re introducing a new layer of verification on Viskoe — an easy-to-see checkmark."
+msgid "We’re introducing a new layer of verification on Viskoé — an easy-to-see checkmark."
 msgstr ""
 
 #: src/screens/Signup/index.tsx:140
@@ -17055,7 +17055,7 @@ msgid "We’re so excited to have you join us!"
 msgstr ""
 
 #: src/ageAssurance/useVerificationFlow.ts:117
-msgid "We're sorry, but based on the data shared by your device, you are not old enough to access Viskoe."
+msgid "We're sorry, but based on the data shared by your device, you are not old enough to access Viskoé."
 msgstr ""
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:231
@@ -17192,8 +17192,8 @@ msgstr ""
 #: src/components/whisper/WhisperBar.tsx:30
 #: src/Navigation.tsx:434
 #: src/Navigation.tsx:439
-#: src/screens/Whisper/Compose.tsx:60
-#: src/screens/Whisper/Thread.tsx:93
+#: src/screens/Whisper/Compose.tsx:62
+#: src/screens/Whisper/Thread.tsx:97
 msgid "Whisper"
 msgstr ""
 
@@ -17208,11 +17208,11 @@ msgstr ""
 msgid "Whisper groups"
 msgstr ""
 
-#: src/screens/Whisper/Compose.tsx:47
+#: src/screens/Whisper/Compose.tsx:49
 msgid "Whisper sent"
 msgstr ""
 
-#: src/screens/Whisper/Compose.tsx:125
+#: src/screens/Whisper/Compose.tsx:129
 msgid "Whisper something…"
 msgstr ""
 
@@ -17221,7 +17221,7 @@ msgstr ""
 msgid "Whisper to {0}"
 msgstr ""
 
-#: src/screens/Whisper/Groups.tsx:43
+#: src/screens/Whisper/Groups.tsx:44
 msgid "Whisper to a group instead of everyone. A Losange holds 4 of your Viskers, a Decagon 10 and a Triacontagon 30."
 msgstr ""
 
@@ -17235,7 +17235,7 @@ msgstr ""
 msgid "Whispers · {unread} new"
 msgstr ""
 
-#: src/screens/Whisper/GroupEdit.tsx:328
+#: src/screens/Whisper/GroupEdit.tsx:354
 msgid "Whispers sent to this group will be deleted too. This can't be undone."
 msgstr ""
 
@@ -17430,7 +17430,7 @@ msgid "Yesterday"
 msgstr "Kemarin"
 
 #. placeholder {0}: w.group.name ?? ''
-#: src/screens/Whisper/Inbox.tsx:97
+#: src/screens/Whisper/Inbox.tsx:111
 msgid "You → {0}"
 msgstr ""
 
@@ -17439,7 +17439,7 @@ msgid "You are a trusted verifier"
 msgstr "Anda adalah verifikator terpercaya"
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:177
-msgid "You are accessing Viskoe from a region that legally requires us to verify your age before allowing you to access the app."
+msgid "You are accessing Viskoé from a region that legally requires us to verify your age before allowing you to access the app."
 msgstr ""
 
 #. placeholder {0}: sanitizeHandle(profile.handle, '@')
@@ -17465,7 +17465,7 @@ msgstr ""
 
 #: src/ageAssurance/components/NoAccessScreen.tsx:404
 #: src/components/ageAssurance/AgeAssuranceAccountCard.tsx:125
-msgid "You are currently unable to access Viskoe's Age Assurance flow. Please <0>contact our moderation team</0> if you believe this is an error."
+msgid "You are currently unable to access Viskoé's Age Assurance flow. Please <0>contact our moderation team</0> if you believe this is an error."
 msgstr ""
 
 #: src/screens/SignupQueued.tsx:175
@@ -17510,7 +17510,7 @@ msgid "You can adjust your interests at any time from \"Content and media\" sett
 msgstr "Anda dapat menyesuaikan minat Anda kapan saja melalui pengaturan \"Konten dan Media\"."
 
 #: src/screens/Settings/components/DeleteAccountDialog.tsx:219
-msgid "You can also <0>temporarily deactivate</0> your account instead. Your profile, Visks, feeds, and lists will no longer be visible to other Viskoe users. You can reactivate your account at any time by logging in."
+msgid "You can also <0>temporarily deactivate</0> your account instead. Your profile, Visks, feeds, and lists will no longer be visible to other Viskoé users. You can reactivate your account at any time by logging in."
 msgstr ""
 
 #: src/view/com/posts/FollowingEmptyState.tsx:61
@@ -17544,7 +17544,7 @@ msgid "You can now choose to be notified when specific people Visk. If there’s
 msgstr ""
 
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:154
-msgid "You can now invite friends with a link or QR code. Share the link anywhere, or let them scan the code to join you on Viskoe."
+msgid "You can now invite friends with a link or QR code. Share the link anywhere, or let them scan the code to join you on Viskoé."
 msgstr ""
 
 #: src/screens/Login/index.tsx:207
@@ -17596,7 +17596,7 @@ msgid "You can update this later from your settings."
 msgstr "Anda bisa mengubahnya nanti melalui pengaturan."
 
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:43
-msgid "You can use your Viskoe account to explore other Atmosphere apps for blogging, photos, livestreams, and more. You don't have to start over with a new account every time you try something new."
+msgid "You can use your Viskoé account to explore other Atmosphere apps for blogging, photos, livestreams, and more. You don't have to start over with a new account every time you try something new."
 msgstr ""
 
 #: src/components/dms/ActionsWrapper.web.tsx:82
@@ -17618,7 +17618,7 @@ msgstr ""
 msgid "You don't follow any users who follow @{name}."
 msgstr "Anda tidak mengikuti satu pun pengguna yang mengikuti @{name}."
 
-#: src/screens/Whisper/Groups.tsx:67
+#: src/screens/Whisper/Groups.tsx:76
 msgid "You don't have any groups yet."
 msgstr ""
 
@@ -17656,7 +17656,7 @@ msgid "You have blocked this user. You cannot view their content."
 msgstr "Anda telah memblokir pengguna ini. Anda tidak dapat melihat konten mereka."
 
 #: src/components/ageAssurance/useAgeAssuranceCopy.ts:17
-msgid "You have completed the Age Assurance process, but based on the results, we cannot be sure that you are 18 years of age or older. Due to laws in your region, certain features on Viskoe must remain restricted until you're able to verify you're an adult."
+msgid "You have completed the Age Assurance process, but based on the results, we cannot be sure that you are 18 years of age or older. Due to laws in your region, certain features on Viskoé must remain restricted until you're able to verify you're an adult."
 msgstr ""
 
 #: src/screens/Login/SetNewPasswordForm.tsx:49
@@ -17753,19 +17753,19 @@ msgid "You initiated this flow already, {0} ago. It may take up to 5 minutes for
 msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:40
-msgid "You joined Viskoe {timeAgoString} ago"
+msgid "You joined Viskoé {timeAgoString} ago"
 msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:27
-msgid "You joined Viskoe just now"
+msgid "You joined Viskoé just now"
 msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:39
-msgid "You joined Viskoe using a Starter Pack {timeAgoString} ago"
+msgid "You joined Viskoé using a Starter Pack {timeAgoString} ago"
 msgstr ""
 
 #: src/components/dialogs/NewskieDialog/utils.ts:26
-msgid "You joined Viskoe using a Starter Pack just now"
+msgid "You joined Viskoé using a Starter Pack just now"
 msgstr ""
 
 #: src/components/moderation/LabelsOnMeDialog.tsx:83
@@ -17792,7 +17792,7 @@ msgid "You must be a chat owner to remove a member."
 msgstr ""
 
 #: src/components/dialogs/BirthDateSettings.tsx:177
-msgid "You must be at least 18 years old to use Viskoe. Read our <0>Terms of Service</0> for more information."
+msgid "You must be at least 18 years old to use Viskoé. Read our <0>Terms of Service</0> for more information."
 msgstr ""
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:362
@@ -17916,7 +17916,7 @@ msgid "You'll follow these people right away"
 msgstr "Anda akan otomatis mengikuti para pengguna ini"
 
 #: src/components/contacts/screens/GetContacts.tsx:316
-msgid "You'll need to go to the System Settings for Viskoe and give permission if you want to use this feature."
+msgid "You'll need to go to the System Settings for Viskoé and give permission if you want to use this feature."
 msgstr ""
 
 #. placeholder {0}: sanitizeHandle(profile.handle, '@')
@@ -18059,7 +18059,7 @@ msgid "Your account is suspended"
 msgstr ""
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:50
-msgid "Your account is suspended on Viskoe. See your notices for details and available appeal options."
+msgid "Your account is suspended on Viskoé. See your notices for details and available appeal options."
 msgstr ""
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:41
@@ -18069,7 +18069,7 @@ msgid "Your account is temporarily suspended"
 msgstr ""
 
 #: src/screens/ModerationInbox/components/AccountStatus.tsx:55
-msgid "Your account is temporarily suspended on Viskoe. See your notices for details and available appeal options."
+msgid "Your account is temporarily suspended on Viskoé. See your notices for details and available appeal options."
 msgstr ""
 
 #: src/components/dms/InitiateChatFlow.tsx:836
@@ -18136,7 +18136,7 @@ msgid "Your contact {name}"
 msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:355
-msgid "Your contact <0/> is on Viskoe"
+msgid "Your contact <0/> is on Viskoé"
 msgstr ""
 
 #: src/screens/ModerationInbox/components/util/noticeLabels.ts:104
@@ -18175,7 +18175,7 @@ msgid "Your email appears to be invalid."
 msgstr "Email Anda tidak valid."
 
 #: src/components/dialogs/EmailDialog/screens/VerificationReminder.tsx:62
-msgid "Your email has not yet been verified. Please verify your email in order to enjoy all the features of Viskoe."
+msgid "Your email has not yet been verified. Please verify your email in order to enjoy all the features of Viskoé."
 msgstr ""
 
 #: src/state/shell/progress-guide.tsx:214
@@ -18254,7 +18254,7 @@ msgid "Your profile picture surrounded by concentric circles of other users' pro
 msgstr ""
 
 #: src/screens/Settings/components/DeactivateAccountDialog.tsx:75
-msgid "Your profile, Visks, feeds, and lists will no longer be visible to other Viskoe users. You can reactivate your account at any time by logging in."
+msgid "Your profile, Visks, feeds, and lists will no longer be visible to other Viskoé users. You can reactivate your account at any time by logging in."
 msgstr ""
 
 #: src/screens/Profile/Header/PronounsDialog.tsx:129
@@ -18329,6 +18329,6 @@ msgstr ""
 msgid "Your Visks were sent"
 msgstr ""
 
-#: src/screens/Whisper/Compose.tsx:124
+#: src/screens/Whisper/Compose.tsx:128
 msgid "Your Whisper"
 msgstr ""

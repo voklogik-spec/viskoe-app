@@ -41,9 +41,9 @@ export function TrendingTopicsWidgetSync() {
     shortTitle: l({
       message: 'Trending',
       comment:
-        'Header of the small Trending Topics home screen widget, next to the Viskoe logo. Keep it short.',
+        'Header of the small Trending Topics home screen widget, next to the Viskoé logo. Keep it short.',
     }),
-    title: l`Trending on Viskoe`,
+    title: l`Trending on Viskoé`,
   }
 
   useEffect(() => {

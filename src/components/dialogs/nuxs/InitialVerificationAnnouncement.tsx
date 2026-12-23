@@ -36,7 +36,7 @@ export function InitialVerificationAnnouncement() {
       <Dialog.Handle />
 
       <Dialog.ScrollableInner
-        label={_(msg`Announcing verification on Viskoe`)}
+        label={_(msg`Announcing verification on Viskoé`)}
         style={[
           a.w_full,
           gtMobile && web({width: 'auto', maxWidth: 400, minWidth: 200}),
@@ -84,7 +84,7 @@ export function InitialVerificationAnnouncement() {
                 },
               ]}
               alt={_(
-                msg`An illustration showing that Viskoe selects trusted verifiers, and trusted verifiers in turn verify individual user accounts.`,
+                msg`An illustration showing that Viskoé selects trusted verifiers, and trusted verifiers in turn verify individual user accounts.`,
               )}
               useAppleWebpCodec
             />
@@ -96,7 +96,7 @@ export function InitialVerificationAnnouncement() {
             </Text>
             <Text style={[a.leading_snug, a.text_md]}>
               <Trans>
-                We’re introducing a new layer of verification on Viskoe — an
+                We’re introducing a new layer of verification on Viskoé — an
                 easy-to-see checkmark.
               </Trans>
             </Text>
@@ -119,7 +119,7 @@ export function InitialVerificationAnnouncement() {
                 },
               ]}
               alt={_(
-                msg`An mockup of a iPhone showing the Viskoe app open to the profile of a verified user with a blue checkmark next to their display name.`,
+                msg`An mockup of a iPhone showing the Viskoé app open to the profile of a verified user with a blue checkmark next to their display name.`,
               )}
               useAppleWebpCodec
             />
@@ -135,7 +135,7 @@ export function InitialVerificationAnnouncement() {
             <View style={[a.gap_sm]}>
               <Text style={[a.leading_snug, a.text_md]}>
                 <Trans>
-                  Viskoe will proactively verify notable and authentic accounts.
+                  Viskoé will proactively verify notable and authentic accounts.
                 </Trans>
               </Text>
               <Text style={[a.leading_snug, a.text_md]}>

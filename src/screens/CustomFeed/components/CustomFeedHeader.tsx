@@ -432,7 +432,7 @@ export function CustomFeedHeader({
             authorDid: info.creatorDid,
             url: toShareUrl(info.route.href),
             title: l({
-              message: `“${info.displayName}” feed by @${info.creatorHandle} on Viskoe`,
+              message: `“${info.displayName}” feed by @${info.creatorHandle} on Viskoé`,
               comment:
                 'Prefilled subject line when sharing a feed to email or Reddit',
             }),

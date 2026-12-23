@@ -255,7 +255,7 @@ export function AtmosphereCardMenu({
                   openComposer({text: item.uri, logContext: 'Other'}),
                 )
               }}>
-              <Menu.ItemText>{l`Visk to Viskoe`}</Menu.ItemText>
+              <Menu.ItemText>{l`Visk to Viskoé`}</Menu.ItemText>
               <Menu.ItemIcon icon={BlueskyIcon} position="right" />
             </Menu.Item>
             {canSendViaChat && (

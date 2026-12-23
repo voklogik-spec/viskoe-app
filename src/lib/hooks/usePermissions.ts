@@ -8,7 +8,7 @@ import {IS_WEB} from '#/env'
 const openPermissionAlert = (perm: string) => {
   Alert.alert(
     'Permission needed',
-    `Viskoe does not have permission to access your ${perm}.`,
+    `Viskoé does not have permission to access your ${perm}.`,
     [
       {
         text: 'Cancel',

@@ -55,7 +55,7 @@ export function FEEDBACK_FORM_URL({
   if (handle) lines.push(`Handle: @${handle}`)
   if (email) lines.push(`Email: ${email}`)
   return `mailto:${VISKOE_SUPPORT_EMAIL}?subject=${encodeURIComponent(
-    'Viskoe feedback',
+    'Viskoé feedback',
   )}&body=${encodeURIComponent(lines.join('\n'))}`
 }
 

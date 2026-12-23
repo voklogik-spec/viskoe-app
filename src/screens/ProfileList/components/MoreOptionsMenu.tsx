@@ -390,7 +390,7 @@ export function MoreOptionsMenu({
             authorDid: list.creator.did,
             url: shareLink,
             title: l({
-              message: `“${list.name}” list by @${list.creator.handle} on Viskoe`,
+              message: `“${list.name}” list by @${list.creator.handle} on Viskoé`,
               comment:
                 'Prefilled subject line when sharing a list to email or Reddit',
             }),

@@ -199,12 +199,12 @@ function LandingScreenLoaded({
           ) : null}
           <View style={[a.gap_sm]}>
             <Button
-              label={_(msg`Join Viskoe`)}
+              label={_(msg`Join Viskoé`)}
               onPress={onJoinPress}
               color="primary"
               size="large">
               <ButtonText style={[a.text_lg]}>
-                <Trans>Join Viskoe</Trans>
+                <Trans>Join Viskoé</Trans>
               </ButtonText>
             </Button>
             <View style={[a.flex_row, a.align_center, a.gap_xs]}>
@@ -318,11 +318,11 @@ function LandingScreenLoaded({
       <Prompt.Outer control={androidDialogControl}>
         <Prompt.Content>
           <Prompt.TitleText>
-            <Trans>Download Viskoe</Trans>
+            <Trans>Download Viskoé</Trans>
           </Prompt.TitleText>
           <Prompt.DescriptionText>
             <Trans>
-              The experience is better in the app. Download Viskoe now and we'll
+              The experience is better in the app. Download Viskoé now and we'll
               pick back up where you left off.
             </Trans>
           </Prompt.DescriptionText>
@@ -393,7 +393,7 @@ export function AppClipOverlay({
               a.text_4xl,
               {lineHeight: 40, color: 'white'},
             ]}>
-            Download Viskoe to get started!
+            Download Viskoé to get started!
           </Text>
           <Text style={[a.text_lg, {color: 'white'}]}>
             We’ll remember the Starter Pack you chose and use it when you create

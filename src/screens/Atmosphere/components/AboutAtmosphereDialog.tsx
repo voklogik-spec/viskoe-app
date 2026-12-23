@@ -34,14 +34,14 @@ export function AboutAtmosphereDialog({
             </Text>
             <Text style={[a.text_md, a.leading_snug]}>
               <Trans>
-                The Atmosphere is an open network of connected apps. Viskoe is
+                The Atmosphere is an open network of connected apps. Viskoé is
                 one of them, so you’re already part of it!
               </Trans>
             </Text>
           </View>
           <Text style={[a.text_md, a.leading_snug]}>
             <Trans>
-              You can use your Viskoe account to explore other Atmosphere apps
+              You can use your Viskoé account to explore other Atmosphere apps
               for blogging, photos, livestreams, and more. You don't have to
               start over with a new account every time you try something new.
             </Trans>

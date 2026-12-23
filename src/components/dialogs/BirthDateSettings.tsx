@@ -175,7 +175,7 @@ function BirthdayInner({
       {isUnder13 && (
         <Admonition type="error">
           <Trans>
-            You must be at least 18 years old to use Viskoe. Read our{' '}
+            You must be at least 18 years old to use Viskoé. Read our{' '}
             <SimpleInlineLinkText
               to="https://bsky.social/about/support/tos"
               label={l`Terms of Service`}>

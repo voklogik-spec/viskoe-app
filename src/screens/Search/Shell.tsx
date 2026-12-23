@@ -787,7 +787,7 @@ let SearchScreenInner = ({
             style={t.atoms.text_contrast_medium as StyleProp<ViewStyle>}
           />
           <Text style={[t.atoms.text_contrast_medium, a.text_md]}>
-            <Trans>Find Visks, users, and feeds on Viskoe</Trans>
+            <Trans>Find Visks, users, and feeds on Viskoé</Trans>
           </Text>
         </View>
       </View>

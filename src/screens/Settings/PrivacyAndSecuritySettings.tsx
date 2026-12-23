@@ -118,7 +118,7 @@ export function PrivacyAndSecuritySettingsScreen({}: Props) {
                 <Admonition.Content>
                   <Admonition.Text>
                     <Trans>
-                      Note: Viskoe is part of the Atmosphere, an open public
+                      Note: Viskoé is part of the Atmosphere, an open public
                       network. These settings ask other apps and websites to
                       limit your visibility, but they can choose not to. Your
                       public content may still appear elsewhere.
@@ -126,9 +126,9 @@ export function PrivacyAndSecuritySettingsScreen({}: Props) {
                   </Admonition.Text>
                   <Admonition.Text>
                     <InlineLinkText
-                      label={_(msg`Learn more about what is public on Viskoe.`)}
+                      label={_(msg`Learn more about what is public on Viskoé.`)}
                       to="https://blueskyweb.zendesk.com/hc/en-us/articles/15835264007693-Data-Privacy">
-                      <Trans>Learn more about what is public on Viskoe.</Trans>
+                      <Trans>Learn more about what is public on Viskoé.</Trans>
                     </InlineLinkText>
                   </Admonition.Text>
                 </Admonition.Content>

@@ -41,7 +41,7 @@ export function Screen() {
           <SettingsList.Item>
             <Admonition type="tip" style={[a.flex_1]}>
               <Trans>
-                Verifications on Viskoe work differently than on other
+                Verifications on Viskoé work differently than on other
                 platforms.{' '}
                 <InlineLinkText
                   overridePresentation

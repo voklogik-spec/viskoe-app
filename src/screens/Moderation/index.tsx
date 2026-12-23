@@ -465,7 +465,7 @@ export function ModerationScreenInner({
                     <Trans>
                       Adult content can only be enabled via the Web at{' '}
                       <InlineLinkText
-                        label={l`The Viskoe web application`}
+                        label={l`The Viskoé web application`}
                         to=""
                         onPress={evt => {
                           evt.preventDefault()

@@ -138,7 +138,7 @@ export function NativeSplashScreen({
             }}
             label={_(msg`Create new account`)}
             accessibilityHint={_(
-              msg`Opens flow to create a new Viskoe account`,
+              msg`Opens flow to create a new Viskoé account`,
             )}
             size="large"
             color={isDarkMode ? 'secondary_inverted' : 'secondary'}
@@ -167,7 +167,7 @@ export function NativeSplashScreen({
             }}
             label={_(msg`Sign in`)}
             accessibilityHint={_(
-              msg`Opens flow to sign in to your existing Viskoe account`,
+              msg`Opens flow to sign in to your existing Viskoé account`,
             )}
             size="large"
             /*

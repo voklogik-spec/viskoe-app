@@ -321,7 +321,7 @@ export function ViewMatches({
             largeTitle
             subtitleText={
               <Trans>
-                Viskoe is more fun with friends. Do you want to invite some of
+                Viskoé is more fun with friends. Do you want to invite some of
                 yours?{' '}
                 <InviteInfo
                   iconStyle={t.atoms.text_contrast_medium}
@@ -572,7 +572,7 @@ function ContactItem({
         </Text>
         {phoneNumber && currentAccount && (
           <Button
-            label={_(msg`Invite ${name} to join Viskoe`)}
+            label={_(msg`Invite ${name} to join Viskoé`)}
             color="secondary"
             size="small"
             onPress={async () => {

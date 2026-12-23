@@ -353,7 +353,7 @@ export function ContactMatchNotification({
           }>
           <Item.PrimaryText>
             <Trans>
-              Your contact <Item.Name profile={actor} /> is on Viskoe
+              Your contact <Item.Name profile={actor} /> is on Viskoé
             </Trans>
           </Item.PrimaryText>
         </Item.HeadlineWithButton>

@@ -31,7 +31,7 @@ let NavSignupCard = ({}: {}): React.ReactNode => {
 
   return (
     <View style={[{maxWidth: 245}]}>
-      <Link to="/" label="Viskoe - Home">
+      <Link to="/" label="Viskoé - Home">
         <Logo allowVariants={false} width={32} />
       </Link>
 

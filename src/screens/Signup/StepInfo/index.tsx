@@ -328,7 +328,7 @@ export function StepInfo({
                       <Admonition.Text>
                         {!isOverAppMinAccessAge ? (
                           <Trans>
-                            Viskoe is for adults. You must be 18 or older to
+                            Viskoé is for adults. You must be 18 or older to
                             create an account.
                           </Trans>
                         ) : (

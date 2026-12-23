@@ -152,7 +152,7 @@ function Inner({
           to={urls.website.blog.initialVerificationAnnouncement}
           label={_(
             msg({
-              message: `Learn more about verification on Viskoe`,
+              message: `Learn more about verification on Viskoé`,
               context: `english-only-resource`,
             }),
           )}

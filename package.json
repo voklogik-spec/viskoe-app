@@ -92,6 +92,7 @@
     "perf:test:measure": "NODE_ENV=test flashlight test --bundleId xyz.blueskyweb.app --testCommand \"pnpm perf:test\" --duration 150000 --resultsFilePath .perf/results.json",
     "perf:test:results": "NODE_ENV=test flashlight report .perf/results.json",
     "perf:measure": "NODE_ENV=test flashlight measure",
+    "ship": "pnpm intl:build && pnpm build-web && find dist -name \"*.map\" -delete && mkdir -p dist/static && cp -r dist/_expo dist/assets dist/favicon.ico dist/static/ && npx wrangler pages deploy dist --project-name=viskoe-app --branch=viskoe-rebrand",
     "intl:build": "pnpm intl:extract:all && pnpm intl:compile",
     "intl:extract": "lingui extract --clean --locale en",
     "intl:extract:all": "lingui extract --clean",

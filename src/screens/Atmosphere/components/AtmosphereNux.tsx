@@ -104,7 +104,7 @@ export function AtmosphereNux({style}: {style?: StyleProp<ViewStyle>}) {
             ]}
             numberOfLines={4}>
             <Trans>
-              Viskoe is part of an open ecosystem of hundreds of apps and
+              Viskoé is part of an open ecosystem of hundreds of apps and
               integrations. Your account unlocks them all.
             </Trans>
           </Text>

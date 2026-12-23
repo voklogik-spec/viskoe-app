@@ -86,7 +86,7 @@ function Inner({
               },
             ]}
             alt={_(
-              msg`An illustration showing that Viskoe selects trusted verifiers, and trusted verifiers in turn verify individual user accounts.`,
+              msg`An illustration showing that Viskoé selects trusted verifiers, and trusted verifiers in turn verify individual user accounts.`,
             )}
             useAppleWebpCodec
           />
@@ -103,7 +103,7 @@ function Inner({
               <RNText>
                 <VerifierCheck width={14} />
               </RNText>{' '}
-              can verify others. These trusted verifiers are selected by Viskoe.
+              can verify others. These trusted verifiers are selected by Viskoé.
             </Trans>
           </Text>
         </View>
@@ -120,7 +120,7 @@ function Inner({
             to={urls.website.blog.initialVerificationAnnouncement}
             label={_(
               msg({
-                message: `Learn more about verification on Viskoe`,
+                message: `Learn more about verification on Viskoé`,
                 context: `english-only-resource`,
               }),
             )}

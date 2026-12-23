@@ -45,7 +45,7 @@ export const Logo = forwardRef(function LogoImpl(props: Props, ref) {
       // @ts-expect-error it's fiiiiine
       ref={ref}
       viewBox="14 8 172 188"
-      accessibilityLabel="Viskoe"
+      accessibilityLabel="Viskoé"
       accessibilityHint=""
       {...rest}
       style={[{width: size, height: size * ratio}, styles]}>

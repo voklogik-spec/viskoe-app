@@ -169,7 +169,7 @@ function TrendingTopicsWidget(
           ]}>
           {isSmall
             ? (props.shortTitle ?? 'Trending')
-            : (props.title ?? 'Trending on Viskoe')}
+            : (props.title ?? 'Trending on Viskoé')}
         </Text>
         <Spacer minLength={0} />
       </HStack>
@@ -198,7 +198,7 @@ function TrendingTopicsWidget(
               foregroundStyle(secondaryTextColor),
               lineLimit(3),
             ]}>
-            {props.emptyMessage ?? 'Open Viskoe to load trending topics.'}
+            {props.emptyMessage ?? 'Open Viskoé to load trending topics.'}
           </Text>
           {/* the whole widget opens the app, this just makes that obvious */}
           {props.topics ? null : (
@@ -211,7 +211,7 @@ function TrendingTopicsWidget(
                 clipShape('capsule'),
                 padding({top: 6}),
               ]}>
-              Open Viskoe
+              Open Viskoé
             </Text>
           )}
         </VStack>

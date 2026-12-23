@@ -292,7 +292,7 @@ function ActionButtons({
           setScreenState(LoggedOutScreenState.S_Login)
         }}
         label={l`Sign in`}
-        accessibilityHint={l`Opens flow to sign in to your existing Viskoe account`}
+        accessibilityHint={l`Opens flow to sign in to your existing Viskoé account`}
         size="large"
         color="primary"
         style={[a.w_full]}>
@@ -306,7 +306,7 @@ function ActionButtons({
           setScreenState(LoggedOutScreenState.S_CreateAccount)
         }}
         label={l`Create new account`}
-        accessibilityHint={l`Opens flow to create a new Viskoe account`}
+        accessibilityHint={l`Opens flow to create a new Viskoé account`}
         size="large"
         color={isDarkMode ? 'secondary_inverted' : 'secondary'}
         style={[a.w_full]}>

@@ -118,7 +118,8 @@ export function hydrateFeedGenerator(
     },
     avatar: view.avatar,
     displayName: view.displayName
-      ? sanitizeDisplayName(view.displayName)
+      ? // Viskoe: the brand is always written with its accent.
+        sanitizeDisplayName(view.displayName).replace(/\bViskoe\b/g, 'Viskoé')
       : t`Feed by ${sanitizeHandle(view.creator.handle, '@')}`,
     description,
     creatorDid: view.creator.did,

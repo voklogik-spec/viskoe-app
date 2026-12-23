@@ -31,7 +31,7 @@ export function DiscoverFallbackHeader() {
             <TextLink
               type="md-medium"
               href="/profile/viskoe.com/feed/viskoe"
-              text="Viskoe"
+              text="Viskoé"
               style={pal.link}
             />
             .
