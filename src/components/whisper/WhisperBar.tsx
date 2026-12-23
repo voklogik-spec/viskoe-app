@@ -10,6 +10,7 @@ import {atoms as a, useTheme} from '#/alf'
 import {Button, ButtonText} from '#/components/Button'
 import {Text} from '#/components/Typography'
 import {ShapeBadge} from '#/components/whisper/Shapes'
+import {device, useStorage} from '#/storage'
 
 /**
  * Home-screen row under "What's your Visk?": your Whisper groups as their
@@ -21,10 +22,55 @@ export function WhisperBar() {
   const navigation = useNavigation<NavigationProp>()
   const {data: groups, error} = useWhisperGroupsQuery()
   const {data: unread = 0} = useUnreadWhispersQuery()
+  const [introSeen = false, setIntroSeen] = useStorage(device, [
+    'whisperIntroSeen',
+  ])
   if (error) return null // e.g. an account that is not hosted on Viskoe
 
   return (
     <View style={[a.border_b, t.atoms.border_contrast_low, a.py_sm]}>
+      {!introSeen && (
+        <View
+          style={[
+            a.mx_lg,
+            a.mb_sm,
+            a.p_md,
+            a.rounded_md,
+            a.gap_xs,
+            {
+              backgroundColor: '#F5F3FF',
+              borderWidth: 1,
+              borderColor: '#DDD6FE',
+            },
+          ]}>
+          <Text style={[a.text_md, a.font_bold, {color: '#4C1D95'}]}>
+            <Trans>Tutti or Whisper: you choose who hears you</Trans>
+          </Text>
+          <Text style={[a.text_sm, a.leading_snug, t.atoms.text_contrast_high]}>
+            <Trans>
+              A Visk above goes to everyone (Tutti). A Whisper goes only to a
+              small group of your Viskers, the people who follow you. Tap a
+              shape below to make a group: a Losange holds 4 and is free.
+            </Trans>
+          </Text>
+          <Text style={[a.text_sm, a.leading_snug, t.atoms.text_contrast_high]}>
+            <Trans>
+              Each person's seat lights up when they open your Whisper. When
+              everyone has opened it, the shape unfolds.
+            </Trans>
+          </Text>
+          <Button
+            label={l`Close the Whisper introduction`}
+            size="small"
+            color="primary"
+            style={[a.self_start, a.mt_xs]}
+            onPress={() => setIntroSeen(true)}>
+            <ButtonText>
+              <Trans>Got it</Trans>
+            </ButtonText>
+          </Button>
+        </View>
+      )}
       <View style={[a.flex_row, a.align_center, a.px_lg, a.pb_xs]}>
         <Text style={[a.text_sm, a.font_bold, t.atoms.text_contrast_medium]}>
           <Trans>Whisper</Trans>

@@ -1414,6 +1414,10 @@ msgstr "A selected recipient is not followed by the sender."
 msgid "A small kawaii scene with no ratio on record"
 msgstr "A small kawaii scene with no ratio on record"
 
+#: src/components/whisper/WhisperBar.tsx:44
+msgid "A Visk above goes to everyone (Tutti). A Whisper goes only to a small group of your Viskers, the people who follow you. Tap a shape below to make a group: a Losange holds 4 and is free."
+msgstr "A Visk above goes to everyone (Tutti). A Whisper goes only to a small group of your Viskers, the people who follow you. Tap a shape below to make a group: a Losange holds 4 and is free."
+
 #: src/Navigation.tsx:564
 #: src/screens/Settings/AboutSettings.tsx:85
 #: src/screens/Settings/Settings.tsx:292
@@ -3780,6 +3784,10 @@ msgstr "Close scanner"
 msgid "Close the incoming requests banner"
 msgstr "Close the incoming requests banner"
 
+#: src/components/whisper/WhisperBar.tsx:57
+msgid "Close the Whisper introduction"
+msgstr "Close the Whisper introduction"
+
 #: src/components/intents/GroupChatJoinDialog.tsx:244
 #: src/components/intents/GroupChatJoinDialog.tsx:245
 #: src/components/intents/GroupChatJoinDialog.tsx:281
@@ -5218,6 +5226,10 @@ msgstr "e.g. they/them"
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:385
 msgid "e.g. Users that repeatedly reply with ads."
 msgstr ""
+
+#: src/components/whisper/WhisperBar.tsx:51
+msgid "Each person's seat lights up when they open your Whisper. When everyone has opened it, the shape unfolds."
+msgstr "Each person's seat lights up when they open your Whisper. When everyone has opened it, the shape unfolds."
 
 #: src/screens/Notifications/components/PageList.tsx:538
 msgctxt "Notifications section header"
@@ -7052,6 +7064,7 @@ msgstr ""
 
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:115
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:120
+#: src/components/whisper/WhisperBar.tsx:63
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:67
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:73
 #: src/screens/Profile/components/GermButton.tsx:293
@@ -9338,7 +9351,7 @@ msgid "New"
 msgstr "New"
 
 #. placeholder {0}: SHAPE_NAME[s]
-#: src/components/whisper/WhisperBar.tsx:70
+#: src/components/whisper/WhisperBar.tsx:110
 msgid "New {0}"
 msgstr "New {0}"
 
@@ -10391,7 +10404,7 @@ msgstr "Open Visk options menu"
 msgid "Open Whisper"
 msgstr "Open Whisper"
 
-#: src/components/whisper/WhisperBar.tsx:34
+#: src/components/whisper/WhisperBar.tsx:74
 msgid "Open your Whispers"
 msgstr "Open your Whispers"
 
@@ -15580,6 +15593,10 @@ msgstr "Turn on"
 msgid "Turn on notifications"
 msgstr "Turn on notifications"
 
+#: src/components/whisper/WhisperBar.tsx:41
+msgid "Tutti or Whisper: you choose who hears you"
+msgstr "Tutti or Whisper: you choose who hears you"
+
 #: src/lib/interests.ts:74
 msgid "TV"
 msgstr ""
@@ -17208,7 +17225,7 @@ msgstr ""
 msgid "Which link do you want to report?"
 msgstr "Which link do you want to report?"
 
-#: src/components/whisper/WhisperBar.tsx:30
+#: src/components/whisper/WhisperBar.tsx:70
 #: src/Navigation.tsx:434
 #: src/Navigation.tsx:439
 #: src/screens/Whisper/Compose.tsx:62
@@ -17236,7 +17253,7 @@ msgid "Whisper something…"
 msgstr "Whisper something…"
 
 #. placeholder {0}: g.name
-#: src/components/whisper/WhisperBar.tsx:55
+#: src/components/whisper/WhisperBar.tsx:95
 msgid "Whisper to {0}"
 msgstr "Whisper to {0}"
 
@@ -17244,13 +17261,13 @@ msgstr "Whisper to {0}"
 msgid "Whisper to a group instead of everyone. A Losange holds 4 of your Viskers, a Decagon 10 and a Triacontagon 30."
 msgstr "Whisper to a group instead of everyone. A Losange holds 4 of your Viskers, a Decagon 10 and a Triacontagon 30."
 
-#: src/components/whisper/WhisperBar.tsx:43
+#: src/components/whisper/WhisperBar.tsx:83
 #: src/Navigation.tsx:429
 #: src/screens/Whisper/Inbox.tsx:50
 msgid "Whispers"
 msgstr "Whispers"
 
-#: src/components/whisper/WhisperBar.tsx:41
+#: src/components/whisper/WhisperBar.tsx:81
 msgid "Whispers · {unread} new"
 msgstr "Whispers · {unread} new"
 

@@ -56,6 +56,8 @@ export type Device = {
   mergedGeolocation?: Geolocation
 
   trendingBetaEnabled: boolean
+  /** Viskoé: the one-time Whisper intro card above the Whisper row was closed. */
+  whisperIntroSeen?: boolean
   devMode: boolean
   demoMode: boolean
   activitySubscriptionsNudged?: boolean
