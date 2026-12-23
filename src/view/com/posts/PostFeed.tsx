@@ -66,6 +66,7 @@ import {TrendingVideos as TrendingVideosInterstitial} from '#/components/interst
 import {isStandardSiteEmbed} from '#/components/Post/Embed/StandardSiteEmbed/utils'
 import {PostFeedSkeleton} from '#/components/PostFeedSkeleton'
 import {RichText} from '#/components/RichText'
+import {WhisperBar} from '#/components/whisper/WhisperBar'
 import {useAnalytics} from '#/analytics'
 import {IS_IOS, IS_NATIVE, IS_WEB} from '#/env'
 import {useFeedFeedbackContext} from '#/features/feedFeedback'
@@ -858,7 +859,12 @@ let PostFeed = ({
       } else if (row.type === 'liveEventFeedsAndTrendingBanner') {
         return <DiscoverFeedLiveEventFeedsAndTrendingBanner />
       } else if (row.type === 'composerPrompt') {
-        return <ComposerPrompt />
+        return (
+          <>
+            <ComposerPrompt />
+            <WhisperBar />
+          </>
+        )
       } else if (row.type === 'interstitialTrendingVideos') {
         return <TrendingVideosInterstitial />
       } else if (row.type === 'fallbackMarker') {

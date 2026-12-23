@@ -1,0 +1,25 @@
+import {call, ok, follow, unfollow} from './client.mjs'
+const B='did:plc:bob',C='did:plc:carol',D='did:plc:dave'
+let [s,r]=await call(null,'GET','/groups'); ok(s===401,'no token -> 401')
+;[s,r]=await call('alice','GET','/groups',null,{aud:'did:web:evil'}); ok(s===401,'wrong audience -> 401')
+;[s,r]=await call('alice','GET','/groups',null,{exp:-10}); ok(s===401,'expired -> 401')
+;[s,r]=await call('eve','GET','/groups'); ok(s===401&&/Viskoe accounts/.test(r.message),'non-Viskoe account -> 401')
+;[s,r]=await call('alice','POST','/groups',{shape:'losange',name:'Family',members:[B,D]}); ok(s===400&&r.error==='NotAVisker'&&r.dids[0]===D,'non-follower rejected')
+;[s,r]=await call('alice','POST','/groups',{shape:'losange',name:'Family',members:[B,C,'did:plc:x1','did:plc:x2','did:plc:x3']}); ok(s===400,'too many for losange')
+;[s,r]=await call('alice','POST','/groups',{shape:'losange',name:'Family',members:[B,C]}); ok(s===200&&r.group.members.length===2&&r.group.members[0].seat===1,'create losange with seats')
+const g=r.group.id
+;[s,r]=await call('alice','POST','/groups',{shape:'decagon',name:'Work',members:[C]}); ok(s===200&&r.alsoInOtherGroups[0]===C,'note when already in another group (ES256 key)')
+;[s,r]=await call('bob','POST','/whispers',{groupId:g,text:'hi'}); ok(s===403,'only owner can whisper')
+;[s,r]=await call('alice','POST','/whispers',{groupId:g,text:'x'.repeat(141)}); ok(s===400&&r.error==='TooLong','141 chars rejected')
+;[s,r]=await call('alice','POST','/whispers',{groupId:g,text:'Dîner chez moi samedi ? 🍝'}); ok(s===200&&r.whisper.seats.length===2,'whisper sent to 2 seats')
+const w=r.whisper.id
+;[s,r]=await call('bob','GET','/whispers'); ok(s===200&&r.whispers[0].text==='Dîner chez moi samedi ? 🍝'&&r.whispers[0].group.name===undefined,'member reads it, cannot see group name')
+;[s,r]=await call('dave','GET','/whispers/'+w); ok(s===404,'outsider cannot read')
+;[s,r]=await call('bob','POST','/whispers/'+w+'/open'); ok(s===200&&r.whisper.seats.find(x=>x.did===B).openedAt,'open -> seat lit')
+;[s,r]=await call('alice','GET','/whispers/'+w); ok(r.whisper.seats.filter(x=>x.openedAt).length===1&&r.whisper.group.name==='Family','sender sees 1 of 2 opened')
+await unfollow(C)
+;[s,r]=await call('alice','POST','/whispers',{groupId:g,text:'second'}); ok(s===200&&r.whisper.seats.length===1,'unfollower no longer receives')
+await follow(C)
+;[s,r]=await call('bob','DELETE','/groups/'+g); ok(s===403,'non-owner cannot delete group')
+;[s,r]=await call('alice','DELETE','/groups/'+g); ok(s===200,'owner deletes group')
+;[s,r]=await call('bob','GET','/whispers'); ok(r.whispers.length===0,'whispers gone with group')

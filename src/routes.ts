@@ -52,6 +52,11 @@ export const router = new Router<AllNavigatableRoutes>({
   // settings
   LanguageSettings: '/settings/language',
   AppPasswords: '/settings/app-passwords',
+  WhisperGroups: '/groups',
+  WhispersInbox: '/whispers',
+  WhisperCompose: '/whispers/new/:groupId',
+  WhisperThread: '/whispers/:id',
+  WhisperGroupEdit: '/groups/:id',
   PreferencesFollowingFeed: '/settings/following-feed',
   PreferencesThreads: '/settings/threads',
   PreferencesExternalEmbeds: '/settings/external-embeds',

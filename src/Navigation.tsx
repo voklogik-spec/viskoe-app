@@ -149,6 +149,11 @@ import {
 import {Wizard} from '#/screens/StarterPack/Wizard'
 import TopicScreen from '#/screens/Topic'
 import {VideoFeed} from '#/screens/VideoFeed'
+import {WhisperComposeScreen} from '#/screens/Whisper/Compose'
+import {WhisperGroupEditScreen} from '#/screens/Whisper/GroupEdit'
+import {WhisperGroupsScreen} from '#/screens/Whisper/Groups'
+import {WhispersInboxScreen} from '#/screens/Whisper/Inbox'
+import {WhisperThreadScreen} from '#/screens/Whisper/Thread'
 import {type Theme, useBreakpoints, useTheme} from '#/alf'
 import {
   EmailDialogScreenID,
@@ -407,6 +412,31 @@ function commonScreens(Stack: typeof Flat, unreadCountLabel?: string) {
         name="AppPasswords"
         getComponent={() => AppPasswordsScreen}
         options={{title: title(msg`App Passwords`), requireAuth: true}}
+      />
+      <Stack.Screen
+        name="WhisperGroups"
+        getComponent={() => WhisperGroupsScreen}
+        options={{title: title(msg`Whisper groups`), requireAuth: true}}
+      />
+      <Stack.Screen
+        name="WhisperGroupEdit"
+        getComponent={() => WhisperGroupEditScreen}
+        options={{title: title(msg`Whisper group`), requireAuth: true}}
+      />
+      <Stack.Screen
+        name="WhispersInbox"
+        getComponent={() => WhispersInboxScreen}
+        options={{title: title(msg`Whispers`), requireAuth: true}}
+      />
+      <Stack.Screen
+        name="WhisperCompose"
+        getComponent={() => WhisperComposeScreen}
+        options={{title: title(msg`Whisper`), requireAuth: true}}
+      />
+      <Stack.Screen
+        name="WhisperThread"
+        getComponent={() => WhisperThreadScreen}
+        options={{title: title(msg`Whisper`), requireAuth: true}}
       />
       <Stack.Screen
         name="SavedFeeds"

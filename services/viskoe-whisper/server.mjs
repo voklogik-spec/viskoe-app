@@ -74,6 +74,15 @@ db.exec(`
     PRIMARY KEY (whisper_id, seat)
   );
   CREATE INDEX IF NOT EXISTS seats_member ON whisper_seats(member_did);
+  -- Replies stay inside the group: only the sender and the seats can see them.
+  CREATE TABLE IF NOT EXISTS whisper_replies (
+    id TEXT PRIMARY KEY,
+    whisper_id TEXT NOT NULL REFERENCES whispers(id) ON DELETE CASCADE,
+    author_did TEXT NOT NULL,
+    text_enc TEXT NOT NULL,
+    created_at TEXT NOT NULL
+  );
+  CREATE INDEX IF NOT EXISTS replies_whisper ON whisper_replies(whisper_id, created_at);
 `)
 
 function encrypt(text) {
@@ -327,7 +336,15 @@ function whisperView(w, viewer) {
       name: g && g.owner_did === viewer ? decrypt(g.name_enc) : undefined,
     },
     seats,
+    replyCount: db.prepare('SELECT COUNT(*) AS n FROM whisper_replies WHERE whisper_id = ?').get(w.id).n,
   }
+}
+
+function repliesOf(whisperId) {
+  return db
+    .prepare('SELECT * FROM whisper_replies WHERE whisper_id = ? ORDER BY created_at')
+    .all(whisperId)
+    .map(r => ({id: r.id, author: r.author_did, text: decrypt(r.text_enc), createdAt: r.created_at}))
 }
 
 function canSee(w, viewer) {
@@ -426,7 +443,37 @@ route('GET', '/whispers', async (did, _b, _p, query) => {
 route('GET', '/whispers/:id', async (did, _b, {id}) => {
   const w = db.prepare('SELECT * FROM whispers WHERE id = ?').get(id)
   if (!w || !canSee(w, did)) throw httpError(404, 'NotFound', 'Whisper not found')
-  return {whisper: whisperView(w, did)}
+  return {whisper: whisperView(w, did), replies: repliesOf(id)}
+})
+
+// Unread Whispers sent to me (my seat not opened yet).
+route('GET', '/unread', async did => {
+  const row = db
+    .prepare(
+      `SELECT COUNT(*) AS n FROM whisper_seats s JOIN whispers w ON w.id = s.whisper_id
+       WHERE s.member_did = ? AND s.opened_at IS NULL AND w.author_did != ?`,
+    )
+    .get(did, did)
+  return {count: row.n}
+})
+
+route('POST', '/whispers/:id/replies', async (did, body, {id}) => {
+  const w = db.prepare('SELECT * FROM whispers WHERE id = ?').get(id)
+  if (!w || !canSee(w, did)) throw httpError(404, 'NotFound', 'Whisper not found')
+  const text = String(body.text || '').trim()
+  if (!text) throw httpError(400, 'InvalidRequest', 'A reply needs text')
+  if (graphemes(text) > MAX_TEXT) throw httpError(400, 'TooLong', `A Visk is up to ${MAX_TEXT} characters`)
+  db.prepare('INSERT INTO whisper_replies (id, whisper_id, author_did, text_enc, created_at) VALUES (?, ?, ?, ?, ?)').run(
+    newId(), id, did, encrypt(text), now(),
+  )
+  return {replies: repliesOf(id)}
+})
+
+route('DELETE', '/whispers/:id/replies/:replyId', async (did, _b, {id, replyId}) => {
+  const r = db.prepare('SELECT * FROM whisper_replies WHERE id = ? AND whisper_id = ?').get(replyId, id)
+  if (!r || r.author_did !== did) throw httpError(404, 'NotFound', 'Reply not found')
+  db.prepare('DELETE FROM whisper_replies WHERE id = ?').run(replyId)
+  return {replies: repliesOf(id)}
 })
 
 // A member opens the Whisper: their seat lights up.

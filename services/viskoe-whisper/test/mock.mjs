@@ -1,0 +1,25 @@
+// Fake PLC directory + AppView for local tests. Writes test keys to $TEST_DIR/users.json.
+import http from 'node:http'
+import crypto from 'node:crypto'
+import fs from 'node:fs'
+const DIR = process.env.TEST_DIR || '/tmp/whisper-test'
+const B58='123456789ABCDEFGHJKLMNPQRSTUVWXYZabcdefghijkmnopqrstuvwxyz'
+function b58(buf){let n=BigInt('0x'+buf.toString('hex'));let s='';while(n>0n){s=B58[Number(n%58n)]+s;n/=58n}for(const b of buf){if(b)break;s='1'+s}return s}
+const users={}
+for (const [name,curve,prefix,alg] of [['alice','secp256k1',[0xe7,0x01],'ES256K'],['bob','secp256k1',[0xe7,0x01],'ES256K'],['carol','prime256v1',[0x80,0x24],'ES256'],['dave','secp256k1',[0xe7,0x01],'ES256K'],['eve','secp256k1',[0xe7,0x01],'ES256K']]){
+  const {privateKey,publicKey}=crypto.generateKeyPairSync('ec',{namedCurve:curve})
+  const jwk=publicKey.export({format:'jwk'});const x=Buffer.from(jwk.x,'base64url'),y=Buffer.from(jwk.y,'base64url')
+  const comp=Buffer.concat([Buffer.from([y[31]&1?3:2]),x])
+  const did='did:plc:'+name
+  const pds = name==='eve' ? 'https://bsky.social' : 'https://pds.viskoe.com'
+  users[name]={did,alg,pem:privateKey.export({format:'pem',type:'pkcs8'}),doc:{id:did,verificationMethod:[{id:did+'#atproto',type:'Multikey',controller:did,publicKeyMultibase:'z'+b58(Buffer.concat([Buffer.from(prefix),comp]))}],service:[{id:'#atproto_pds',type:'AtprotoPersonalDataServer',serviceEndpoint:pds}]}}
+}
+fs.mkdirSync(DIR,{recursive:true}); fs.writeFileSync(DIR+'/users.json',JSON.stringify(users))
+const followsAlice=new Set(['did:plc:bob','did:plc:carol'])
+http.createServer((q,r)=>{const u=new URL(q.url,'http://x');r.setHeader('content-type','application/json')
+ const m=/^\/(did:plc:\w+)$/.exec(u.pathname); if(m){const n=m[1].split(':')[2];return r.end(JSON.stringify(users[n].doc))}
+ if(u.pathname.endsWith('getRelationships')){const actor=u.searchParams.get('actor');const others=u.searchParams.getAll('others');
+  return r.end(JSON.stringify({relationships:others.map(d=>({did:d,followedBy:actor==='did:plc:alice'&&followsAlice.has(d)?'at://x':undefined}))}))}
+ if(u.pathname==='/unfollow'){followsAlice.delete(u.searchParams.get('did'));return r.end('{}')}
+ if(u.pathname==='/follow'){followsAlice.add(u.searchParams.get('did'));return r.end('{}')}
+ r.statusCode=404;r.end('{}')}).listen(5999)

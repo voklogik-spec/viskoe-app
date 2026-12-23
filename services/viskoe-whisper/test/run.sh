@@ -1,0 +1,12 @@
+#!/bin/sh
+# Runs the Whisper service against fake PLC/AppView and checks the rules.
+set -e
+cd "$(dirname "$0")"
+export TEST_DIR=$(mktemp -d)
+node mock.mjs & MOCK=$!
+sleep 1
+WHISPER_KEY=$(node -e "console.log(require('crypto').randomBytes(32).toString('hex'))") DB_PATH=$TEST_DIR/w.db PORT=3021 PLC_URL=http://127.0.0.1:5999 APPVIEW_URL=http://127.0.0.1:5999 node --no-warnings ../server.mjs > $TEST_DIR/server.log & SRV=$!
+sleep 1
+node groups.test.mjs && node replies.test.mjs; STATUS=$?
+kill $MOCK $SRV
+exit $STATUS
