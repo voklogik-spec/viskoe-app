@@ -1,4 +1,16 @@
+import {useEffect} from 'react'
 import {View} from 'react-native'
+import Animated, {
+  Easing,
+  Extrapolation,
+  interpolate,
+  type SharedValue,
+  useAnimatedStyle,
+  useReducedMotion,
+  useSharedValue,
+  withDelay,
+  withTiming,
+} from 'react-native-reanimated'
 import Svg, {Polygon, Text as SvgText} from 'react-native-svg'
 
 import {type Shape, SHAPE_CAPACITY} from '#/lib/whisper/api'
@@ -84,7 +96,7 @@ export function ShapeSeats({
   const t = useTheme()
   const n = SHAPE_CAPACITY[shape]
   if (seats.length > 0 && seats.every(m => m.opened === true)) {
-    return <ShapeComplete seats={seats} size={size} />
+    return <ShapeUnfold shape={shape} seats={seats} size={size} />
   }
   const seatSize = n <= 4 ? 44 : n <= 10 ? 36 : 22
   const inset = seatSize / 2 + 2
@@ -166,63 +178,206 @@ export function ShapeSeats({
 }
 
 /**
- * Everyone opened the Whisper: the shape unfolds into a straight line of
- * Viskers, with the viskoé wordmark above it.
+ * Everyone opened the Whisper: the shape unfolds. The outline fades, each
+ * Visker slides from their seat into one straight line, and the viskoé
+ * wordmark settles above them.
  */
-function ShapeComplete({
+const UNFOLD_MS = 1400
+
+function ShapeUnfold({
+  shape,
   seats,
   size,
 }: {
+  shape: Shape
   seats: {did: string; avatar?: string; seat?: number}[]
   size: number
 }) {
+  const reducedMotion = useReducedMotion()
+  const n = SHAPE_CAPACITY[shape]
+  const seatSize = n <= 4 ? 44 : n <= 10 ? 36 : 22
+  const inset = seatSize / 2 + 2
+  const width = size + 40
+  const ox = (width - size) / 2
+
+  // Where each Visker starts (their seat) and ends (their place in the line).
+  const start = seatPoints(shape, size, inset)
   const ordered = [...seats].sort((x, y) => (x.seat ?? 0) - (y.seat ?? 0))
   const gap = 6
-  const avatar = Math.max(
+  const end = Math.max(
     18,
     Math.min(
       44,
-      Math.floor((size + 40 - gap * (ordered.length - 1)) / ordered.length),
+      Math.floor((width - gap * (ordered.length - 1)) / ordered.length),
     ),
   )
+  const perRow = Math.max(1, Math.floor((width + gap) / (end + gap)))
+  const rows = Math.ceil(ordered.length / perRow)
+  const lineTop = size * 0.5 - ((rows - 1) * (end + gap)) / 2
+  const target = ordered.map((_, i) => {
+    const row = Math.floor(i / perRow)
+    const inRow = Math.min(perRow, ordered.length - row * perRow)
+    const rowWidth = inRow * end + (inRow - 1) * gap
+    const col = i - row * perRow
+    return {
+      x: (width - rowWidth) / 2 + col * (end + gap) + end / 2,
+      y: lineTop + row * (end + gap),
+    }
+  })
+  const lineWidth = Math.min(
+    width,
+    Math.min(perRow, ordered.length) * (end + gap) - gap,
+  )
+  const lineY = lineTop + (rows - 1) * (end + gap) + end / 2 + 10
+
+  const outline = corners(shape, size, inset)
+    .map(p => `${p.x},${p.y}`)
+    .join(' ')
+
+  const progress = useSharedValue(reducedMotion ? 1 : 0)
+  useEffect(() => {
+    if (reducedMotion) return
+    progress.set(
+      withDelay(
+        250,
+        withTiming(1, {
+          duration: UNFOLD_MS,
+          easing: Easing.inOut(Easing.cubic),
+        }),
+      ),
+    )
+  }, [progress, reducedMotion])
+
+  const outlineStyle = useAnimatedStyle(() => ({
+    opacity: interpolate(
+      progress.get(),
+      [0, 0.45],
+      [1, 0],
+      Extrapolation.CLAMP,
+    ),
+  }))
+  const wordmarkStyle = useAnimatedStyle(() => ({
+    opacity: interpolate(
+      progress.get(),
+      [0.55, 1],
+      [0, 1],
+      Extrapolation.CLAMP,
+    ),
+    transform: [
+      {
+        translateY: interpolate(
+          progress.get(),
+          [0.55, 1],
+          [-10, 0],
+          Extrapolation.CLAMP,
+        ),
+      },
+    ],
+  }))
+  const lineStyle = useAnimatedStyle(() => ({
+    width: interpolate(
+      progress.get(),
+      [0.6, 1],
+      [0, lineWidth],
+      Extrapolation.CLAMP,
+    ),
+  }))
+
   return (
-    <View
-      style={[
-        a.self_center,
-        a.align_center,
-        a.justify_center,
-        a.gap_md,
-        {minHeight: size * 0.75},
-      ]}>
-      <Logotype width={Math.min(160, size * 0.6)} />
-      <View
+    <View style={[a.self_center, {width, height: size}]}>
+      <Animated.View style={[a.absolute, {left: ox, top: 0}, outlineStyle]}>
+        <Svg width={size} height={size} viewBox={`0 0 ${size} ${size}`}>
+          <Polygon
+            points={outline}
+            fill={LILAC}
+            fillOpacity={0.5}
+            stroke={VIOLET}
+            strokeWidth={2}
+            strokeLinejoin="round"
+          />
+        </Svg>
+      </Animated.View>
+      <Animated.View
         style={[
-          a.flex_row,
-          a.flex_wrap,
-          a.justify_center,
-          {gap, maxWidth: size + 40},
+          a.absolute,
+          a.align_center,
+          {left: 0, right: 0, top: Math.max(0, lineTop - 70)},
+          wordmarkStyle,
         ]}>
-        {ordered.map(m => (
-          <View
-            key={m.did}
-            style={[
-              a.rounded_full,
-              {borderWidth: 2.5, borderColor: VIOLET, padding: 1},
-            ]}>
-            <UserAvatar type="user" size={avatar - 7} avatar={m.avatar} />
-          </View>
-        ))}
-      </View>
-      <View
+        <Logotype width={Math.min(150, size * 0.55)} />
+      </Animated.View>
+      <Animated.View
         style={[
+          a.absolute,
           {
+            top: lineY,
+            left: (width - lineWidth) / 2,
             height: 3,
-            width: Math.min(size + 40, ordered.length * (avatar + gap)),
-            backgroundColor: VIOLET,
             borderRadius: 2,
+            backgroundColor: VIOLET,
           },
+          lineStyle,
         ]}
       />
+      {ordered.map((m, i) => {
+        const from = start[(m.seat ?? i + 1) - 1] ?? start[i % start.length]
+        return (
+          <UnfoldingSeat
+            key={m.did}
+            avatar={m.avatar}
+            progress={progress}
+            from={{x: from.x + ox, y: from.y, size: seatSize}}
+            to={{x: target[i].x, y: target[i].y, size: end}}
+          />
+        )
+      })}
     </View>
+  )
+}
+
+function UnfoldingSeat({
+  avatar,
+  progress,
+  from,
+  to,
+}: {
+  avatar?: string
+  progress: SharedValue<number>
+  from: {x: number; y: number; size: number}
+  to: {x: number; y: number; size: number}
+}) {
+  const style = useAnimatedStyle(() => {
+    const p = interpolate(
+      progress.get(),
+      [0.15, 0.85],
+      [0, 1],
+      Extrapolation.CLAMP,
+    )
+    const s = from.size + (to.size - from.size) * p
+    return {
+      left: from.x + (to.x - from.x) * p - to.size / 2,
+      top: from.y + (to.y - from.y) * p - to.size / 2,
+      transform: [{scale: s / to.size}],
+    }
+  })
+  return (
+    <Animated.View
+      style={[
+        a.absolute,
+        a.rounded_full,
+        a.overflow_hidden,
+        a.align_center,
+        a.justify_center,
+        {
+          width: to.size,
+          height: to.size,
+          borderWidth: 2.5,
+          borderColor: VIOLET,
+          backgroundColor: LILAC,
+        },
+        style,
+      ]}>
+      <UserAvatar type="user" size={to.size - 5} avatar={avatar} />
+    </Animated.View>
   )
 }
