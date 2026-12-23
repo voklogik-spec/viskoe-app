@@ -29,7 +29,7 @@ header{display:flex;align-items:center;justify-content:space-between;gap:16px;pa
 .brand{display:flex;align-items:center;gap:10px;font-weight:600;font-size:22px;letter-spacing:-.5px;color:var(--ink);text-decoration:none}
 .brand svg{width:36px;height:36px}
 .soon{font-size:14px;color:var(--soft);border:1px solid var(--line);border-radius:999px;padding:6px 14px;white-space:nowrap}
-main{max-width:760px;margin:0 auto;padding:clamp(16px,4vw,48px) max(5vw,16px) 64px;text-align:center}
+main{max-width:1180px;margin:0 auto;padding:clamp(16px,4vw,48px) max(5vw,16px) 64px;text-align:center}
 .mark{width:clamp(180px,34vw,280px);height:auto;display:block;margin:0 auto}
 .w{animation:breathe 3.6s ease-in-out infinite;transform-origin:100px 70px}
 .w2{animation-delay:.35s}.w3{animation-delay:.7s}
@@ -39,8 +39,8 @@ main{max-width:760px;margin:0 auto;padding:clamp(16px,4vw,48px) max(5vw,16px) 64
 .e{position:relative;display:inline-block}
 .e::after{content:"";position:absolute;left:.25em;top:-.02em;width:.075em;height:.2em;border-radius:.04em;background:var(--sky);transform:rotate(38deg)}
 .say{margin:10px 0 0;font-size:16px;color:var(--soft);letter-spacing:.5px}
-h1{margin:36px auto 0;max-width:20ch;font-weight:600;font-size:clamp(32px,5vw,46px);line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
-.lede{margin:16px auto 0;max-width:52ch;color:var(--soft)}
+h1{margin:36px auto 0;max-width:20ch;font-weight:600;font-size:clamp(32px,4.6vw,60px);line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+.lede{margin:16px auto 0;max-width:56ch;font-size:clamp(17px,1.4vw,20px);color:var(--soft)}
 form{margin:32px auto 0;max-width:520px;display:flex;flex-wrap:wrap;gap:10px}
 label.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 input[type=email]{flex:1 1 260px;height:54px;padding:0 18px;font:inherit;font-size:16px;color:var(--ink);background:var(--field);border:1px solid var(--line);border-radius:14px}
@@ -97,6 +97,23 @@ button.lang:hover{filter:none;background:var(--field)}
 .fine{margin:40px auto 0;max-width:60ch;text-align:center;font-size:14px;color:var(--soft)}
 @media (max-width:640px){.cards,.rules,.shapes{grid-template-columns:minmax(0,1fr)}.rules li.wide{grid-column:auto}}
 @media (prefers-reduced-motion:reduce){.stage *{transition:none!important}}
+@media (min-width:1000px){
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:72px;align-items:center;min-height:calc(100vh - 170px)}
+.hb{text-align:left}
+.hb h1{margin:0;max-width:16ch}
+.hb .lede{margin:20px 0 0}
+.hb form{margin:32px 0 0}
+.hb .msg{text-align:left}
+.mark{width:clamp(220px,24vw,320px)}
+.notes{gap:20px}.notes li{padding:26px}
+.cards{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.shapes{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:20px}
+
+.tiers li{padding:22px 24px}
+.rules{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.rules li.ok{grid-column:1/-1}
+.sec>.sub{font-size:19px}
+}
 </style>
 </head>
 <body>
@@ -128,6 +145,7 @@ button.lang:hover{filter:none;background:var(--field)}
 </svg>
 
 <main>
+  <div class="hero"><div class="ha">
   <svg class="mark" viewBox="0 0 200 200" role="img" aria-label="Viskoé logo: a V in a speech bubble with sound waves">
     <path d="M61 162.5 A78 78 0 1 0 32.5 134 L22 186 Z" fill="none" stroke="url(#vkG)" stroke-width="11" stroke-linejoin="round"></path>
     <path d="M46 62 L79 62 L100 120 L121 62 L154 62 L115 156 L85 156 Z" style="fill:var(--v)"></path>
@@ -138,6 +156,7 @@ button.lang:hover{filter:none;background:var(--field)}
 
   <div class="word" aria-label="viskoé"><span aria-hidden="true">visko</span><span class="e" aria-hidden="true">e</span></div>
   <p class="say">viss · ko · AY — <span data-l="en">a whispered voice</span><span data-l="fr">une voix chuchotée</span></p>
+  </div><div class="hb">
 
   <h1><span data-l="en">Say what you mean. No shouting required.</span><span data-l="fr">Dites l’essentiel. Sans crier.</span></h1>
   <p class="lede"><span data-l="en">Viskoé is a new social network for short posts and real conversations. Join the waitlist and we'll send you an early invite when the doors open.</span><span data-l="fr">Viskoé est un nouveau réseau social pour des messages courts et de vraies conversations. Inscrivez-vous sur la liste d’attente et nous vous enverrons une invitation dès l’ouverture.</span></p>
@@ -149,6 +168,7 @@ button.lang:hover{filter:none;background:var(--field)}
     <button id="go" type="submit"><span data-l="en">Join the waitlist</span><span data-l="fr">Rejoindre la liste</span></button>
   </form>
   <p class="msg" id="msg" role="status" aria-live="polite"></p>
+  </div></div>
 
   <ul class="notes">
     <li>
