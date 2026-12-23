@@ -1419,7 +1419,7 @@ msgstr "Um destinatário selecionado não é seguido pelo remetente."
 msgid "A small kawaii scene with no ratio on record"
 msgstr ""
 
-#: src/components/whisper/WhisperBar.tsx:44
+#: src/components/whisper/WhisperBar.tsx:50
 msgid "A Visk above goes to everyone (Tutti). A Whisper goes only to a small group of your Viskers, the people who follow you. Tap a shape below to make a group: a Losange holds 4 and is free."
 msgstr ""
 
@@ -3789,7 +3789,7 @@ msgstr "Fechar leitor"
 msgid "Close the incoming requests banner"
 msgstr "Fechar o banner de solicitações recebidas"
 
-#: src/components/whisper/WhisperBar.tsx:57
+#: src/components/whisper/WhisperBar.tsx:63
 msgid "Close the Whisper introduction"
 msgstr ""
 
@@ -5232,7 +5232,7 @@ msgstr ""
 msgid "e.g. Users that repeatedly reply with ads."
 msgstr "ex.: Perfis que são irritantes."
 
-#: src/components/whisper/WhisperBar.tsx:51
+#: src/components/whisper/WhisperBar.tsx:57
 msgid "Each person's seat lights up when they open your Whisper. When everyone has opened it, the shape unfolds."
 msgstr ""
 
@@ -7069,7 +7069,7 @@ msgstr "O modo Ao Vivo está desabilitado para a sua conta no momento"
 
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:115
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:120
-#: src/components/whisper/WhisperBar.tsx:63
+#: src/components/whisper/WhisperBar.tsx:69
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:67
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:73
 #: src/screens/Profile/components/GermButton.tsx:293
@@ -9356,7 +9356,7 @@ msgid "New"
 msgstr "Novo"
 
 #. placeholder {0}: SHAPE_NAME[s]
-#: src/components/whisper/WhisperBar.tsx:110
+#: src/components/whisper/WhisperBar.tsx:116
 msgid "New {0}"
 msgstr ""
 
@@ -10409,7 +10409,7 @@ msgstr ""
 msgid "Open Whisper"
 msgstr ""
 
-#: src/components/whisper/WhisperBar.tsx:74
+#: src/components/whisper/WhisperBar.tsx:80
 msgid "Open your Whispers"
 msgstr ""
 
@@ -15598,7 +15598,7 @@ msgstr ""
 msgid "Turn on notifications"
 msgstr ""
 
-#: src/components/whisper/WhisperBar.tsx:41
+#: src/components/whisper/WhisperBar.tsx:47
 msgid "Tutti or Whisper: you choose who hears you"
 msgstr ""
 
@@ -17230,7 +17230,7 @@ msgstr "Quando você tocar em uma verificação, verá quais organizações conc
 msgid "Which link do you want to report?"
 msgstr ""
 
-#: src/components/whisper/WhisperBar.tsx:70
+#: src/components/whisper/WhisperBar.tsx:76
 #: src/Navigation.tsx:434
 #: src/Navigation.tsx:439
 #: src/screens/Whisper/Compose.tsx:62
@@ -17258,7 +17258,7 @@ msgid "Whisper something…"
 msgstr ""
 
 #. placeholder {0}: g.name
-#: src/components/whisper/WhisperBar.tsx:95
+#: src/components/whisper/WhisperBar.tsx:101
 msgid "Whisper to {0}"
 msgstr ""
 
@@ -17266,13 +17266,13 @@ msgstr ""
 msgid "Whisper to a group instead of everyone. A Losange holds 4 of your Viskers, a Decagon 10 and a Triacontagon 30."
 msgstr ""
 
-#: src/components/whisper/WhisperBar.tsx:83
+#: src/components/whisper/WhisperBar.tsx:89
 #: src/Navigation.tsx:429
 #: src/screens/Whisper/Inbox.tsx:50
 msgid "Whispers"
 msgstr ""
 
-#: src/components/whisper/WhisperBar.tsx:81
+#: src/components/whisper/WhisperBar.tsx:87
 msgid "Whispers · {unread} new"
 msgstr ""
 
