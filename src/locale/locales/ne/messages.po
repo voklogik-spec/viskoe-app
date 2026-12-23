@@ -940,13 +940,13 @@ msgid "{numMatches, plural, one {# contact found} other {# contacts found}}"
 msgstr ""
 
 #. placeholder {0}: w.seats.length
-#: src/screens/Whisper/Inbox.tsx:148
+#: src/screens/Whisper/Inbox.tsx:154
 msgid "{opened}/{0} opened"
 msgstr ""
 
 #. placeholder {0}: whisper.seats.length
 #. placeholder {1}: SHAPE_NAME[whisper.group.shape]
-#: src/screens/Whisper/Thread.tsx:165
+#: src/screens/Whisper/Thread.tsx:166
 msgid "{openedCount} of {0} opened · {1}"
 msgstr ""
 
@@ -4665,9 +4665,9 @@ msgstr ""
 #: src/screens/StarterPack/StarterPackScreen.tsx:746
 #: src/screens/StarterPack/StarterPackScreen.tsx:877
 #: src/screens/Whisper/GroupEdit.tsx:356
-#: src/screens/Whisper/Thread.tsx:109
-#: src/screens/Whisper/Thread.tsx:210
-#: src/screens/Whisper/Thread.tsx:250
+#: src/screens/Whisper/Thread.tsx:110
+#: src/screens/Whisper/Thread.tsx:211
+#: src/screens/Whisper/Thread.tsx:252
 msgid "Delete"
 msgstr "मेटाउनुहोस्"
 
@@ -4737,7 +4737,7 @@ msgstr "मेरो लागि सन्देश मेटाउनुहो
 msgid "Delete my account"
 msgstr "मेरो खाता मेटाउनुहोस्"
 
-#: src/screens/Whisper/Thread.tsx:204
+#: src/screens/Whisper/Thread.tsx:205
 msgid "Delete reply"
 msgstr ""
 
@@ -4762,7 +4762,7 @@ msgstr "यो सूची मेटाउनुहोस्?"
 msgid "Delete this Visk?"
 msgstr ""
 
-#: src/screens/Whisper/Thread.tsx:248
+#: src/screens/Whisper/Thread.tsx:250
 msgid "Delete this Whisper?"
 msgstr ""
 
@@ -4772,7 +4772,7 @@ msgstr ""
 msgid "Delete Visk"
 msgstr ""
 
-#: src/screens/Whisper/Thread.tsx:103
+#: src/screens/Whisper/Thread.tsx:104
 msgid "Delete Whisper"
 msgstr ""
 
@@ -5691,7 +5691,7 @@ msgctxt "allow messages from"
 msgid "Everyone"
 msgstr "सबै जना"
 
-#: src/screens/Whisper/Thread.tsx:163
+#: src/screens/Whisper/Thread.tsx:164
 msgid "Everyone has opened it"
 msgstr ""
 
@@ -6242,7 +6242,7 @@ msgstr ""
 #. placeholder {0}: sanitizeHandle(feed.creatorHandle, '@')
 #. placeholder {0}: sanitizeHandle(view.creator.handle, '@')
 #: src/components/FeedCard.tsx:174
-#: src/state/queries/feed.ts:122
+#: src/state/queries/feed.ts:123
 #: src/view/com/feeds/FeedSourceCard.tsx:149
 msgid "Feed by {0}"
 msgstr "{0} द्वारा फिड"
@@ -6814,6 +6814,10 @@ msgstr ""
 
 #: src/screens/Profile/components/GermButton.tsx:199
 msgid "Germ DM reconnected"
+msgstr ""
+
+#: src/components/whisper/PushCard.tsx:34
+msgid "Get a notification when someone Whispers to you. It shows who it's from, never what it says."
 msgstr ""
 
 #: src/screens/Settings/BetaFeaturesSettings.tsx:142
@@ -7930,7 +7934,7 @@ msgstr ""
 msgid "Invites, but personal"
 msgstr "निमन्त्रणहरू, तर व्यक्तिगत"
 
-#: src/screens/Whisper/Thread.tsx:249
+#: src/screens/Whisper/Thread.tsx:251
 msgid "It disappears for everyone in the group, along with its replies."
 msgstr ""
 
@@ -8009,6 +8013,10 @@ msgstr ""
 #. Name for a feature flag
 #: src/analytics/features/index.ts:114
 msgid "Keep your place in the Following feed"
+msgstr ""
+
+#: src/components/whisper/PushCard.tsx:29
+msgid "Know when you've been Visked"
 msgstr ""
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:209
@@ -8594,7 +8602,7 @@ msgid "Livestream options"
 msgstr ""
 
 #: src/screens/Search/Explore.tsx:85
-#: src/screens/Whisper/Inbox.tsx:168
+#: src/screens/Whisper/Inbox.tsx:174
 msgid "Load more"
 msgstr "थप लोड गर्नुहोस्"
 
@@ -8603,7 +8611,7 @@ msgstr "थप लोड गर्नुहोस्"
 msgid "Load more suggested feeds"
 msgstr "थप सुझाइएका फीडहरू लोड गर्नुहोस्।"
 
-#: src/screens/Whisper/Inbox.tsx:162
+#: src/screens/Whisper/Inbox.tsx:168
 msgid "Load more Whispers"
 msgstr ""
 
@@ -9852,7 +9860,7 @@ msgstr ""
 msgid "No Visks yet"
 msgstr ""
 
-#: src/screens/Whisper/Inbox.tsx:67
+#: src/screens/Whisper/Inbox.tsx:73
 msgid "No Whispers yet. When someone adds you to their Losange, Decagon or Triacontagon, their Whispers appear here."
 msgstr ""
 
@@ -9975,6 +9983,10 @@ msgstr "सूचना ध्वनीहरू"
 msgid "Notifications"
 msgstr "सूचनाहरू"
 
+#: src/components/whisper/PushCard.tsx:65
+msgid "Notifications are off for Viskoé on this device. You can turn them on in your phone's settings."
+msgstr ""
+
 #: src/lib/hooks/useTimeAgo.ts:135
 msgid "now"
 msgstr "अहिले"
@@ -10028,6 +10040,10 @@ msgstr "सबैभन्दा पुराना उत्तर पहिल
 
 #: src/screens/Settings/AccountSettings.tsx:162
 msgid "On"
+msgstr ""
+
+#: src/components/whisper/PushCard.tsx:57
+msgid "On iPhone, add Viskoé to your home screen first: tap Share, then “Add to Home Screen”, and open Viskoé from there."
 msgstr ""
 
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:58
@@ -10135,7 +10151,7 @@ msgstr ""
 msgid "Only secure links can be added. Use a link that starts with https://."
 msgstr ""
 
-#: src/screens/Whisper/Thread.tsx:228
+#: src/screens/Whisper/Thread.tsx:229
 msgid "Only the people in this group see replies."
 msgstr ""
 
@@ -10376,7 +10392,7 @@ msgstr ""
 msgid "Open Visk options menu"
 msgstr ""
 
-#: src/screens/Whisper/Inbox.tsx:83
+#: src/screens/Whisper/Inbox.tsx:89
 msgid "Open Whisper"
 msgstr ""
 
@@ -11945,7 +11961,7 @@ msgstr ""
 #: src/components/dms/MessageContextMenu.tsx:181
 #: src/components/dms/MessageContextMenu.tsx:184
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:99
-#: src/screens/Whisper/Thread.tsx:238
+#: src/screens/Whisper/Thread.tsx:239
 msgid "Reply"
 msgstr "उत्तर दिनुहोस्"
 
@@ -11970,11 +11986,11 @@ msgstr "थ्रेड लेखकद्वारा उत्तर लुक
 msgid "Reply Hidden by You"
 msgstr "तपाईँद्वारा उत्तर लुकाइएको"
 
-#: src/screens/Whisper/Thread.tsx:219
+#: src/screens/Whisper/Thread.tsx:220
 msgid "Reply inside the Whisper"
 msgstr ""
 
-#: src/screens/Whisper/Thread.tsx:220
+#: src/screens/Whisper/Thread.tsx:221
 msgid "Reply inside the Whisper…"
 msgstr ""
 
@@ -13099,7 +13115,7 @@ msgstr "प्रतिक्रिया पठाउनुहोस्"
 msgid "Send message"
 msgstr "सन्देश पठाउनुहोस्"
 
-#: src/screens/Whisper/Thread.tsx:232
+#: src/screens/Whisper/Thread.tsx:233
 msgid "Send reply"
 msgstr ""
 
@@ -15301,7 +15317,7 @@ msgstr ""
 msgid "This Visk will be hidden from feeds and threads. This cannot be undone."
 msgstr ""
 
-#: src/screens/Whisper/Thread.tsx:125
+#: src/screens/Whisper/Thread.tsx:126
 msgid "This Whisper is no longer available."
 msgstr ""
 
@@ -15559,6 +15575,14 @@ msgstr ""
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:165
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:171
 msgid "Try it"
+msgstr ""
+
+#: src/components/whisper/PushCard.tsx:50
+msgid "Turn on"
+msgstr ""
+
+#: src/components/whisper/PushCard.tsx:40
+msgid "Turn on notifications"
 msgstr ""
 
 #: src/lib/interests.ts:74
@@ -16108,7 +16132,7 @@ msgid "User list by {0}"
 msgstr "{0} द्वारा प्रयोगकर्ता सूची"
 
 #. placeholder {0}: sanitizeHandle(view.creator.handle, '@')
-#: src/state/queries/feed.ts:168
+#: src/state/queries/feed.ts:169
 msgid "User List by {0}"
 msgstr ""
 
@@ -17193,7 +17217,7 @@ msgstr ""
 #: src/Navigation.tsx:434
 #: src/Navigation.tsx:439
 #: src/screens/Whisper/Compose.tsx:62
-#: src/screens/Whisper/Thread.tsx:97
+#: src/screens/Whisper/Thread.tsx:98
 msgid "Whisper"
 msgstr ""
 
@@ -17227,7 +17251,7 @@ msgstr ""
 
 #: src/components/whisper/WhisperBar.tsx:43
 #: src/Navigation.tsx:429
-#: src/screens/Whisper/Inbox.tsx:45
+#: src/screens/Whisper/Inbox.tsx:50
 msgid "Whispers"
 msgstr ""
 
@@ -17430,7 +17454,7 @@ msgid "Yesterday"
 msgstr "हिजो"
 
 #. placeholder {0}: w.group.name ?? ''
-#: src/screens/Whisper/Inbox.tsx:111
+#: src/screens/Whisper/Inbox.tsx:117
 msgid "You → {0}"
 msgstr ""
 

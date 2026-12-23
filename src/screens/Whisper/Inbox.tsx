@@ -1,4 +1,4 @@
-import {useMemo} from 'react'
+import {useEffect, useMemo} from 'react'
 import {View} from 'react-native'
 import {Trans, useLingui} from '@lingui/react/macro'
 import {useNavigation} from '@react-navigation/native'
@@ -10,6 +10,7 @@ import {
   type NavigationProp,
 } from '#/lib/routes/types'
 import {cleanError} from '#/lib/strings/errors'
+import {clearAppBadge} from '#/lib/whisper/push'
 import {useProfilesByDid} from '#/state/queries/whisper-profiles'
 import {useWhispersQuery} from '#/state/queries/whispers'
 import {useSession} from '#/state/session'
@@ -20,6 +21,7 @@ import {Button, ButtonText} from '#/components/Button'
 import * as Layout from '#/components/Layout'
 import {Loader} from '#/components/Loader'
 import {Text} from '#/components/Typography'
+import {WhisperPushCard} from '#/components/whisper/PushCard'
 import {ShapeBadge} from '#/components/whisper/Shapes'
 
 type Props = NativeStackScreenProps<CommonNavigatorParams, 'WhispersInbox'>
@@ -35,6 +37,9 @@ export function WhispersInboxScreen(_props: Props) {
     [query.data],
   )
   const {data: profiles} = useProfilesByDid(whispers.map(w => w.author))
+  useEffect(() => {
+    if (typeof window !== 'undefined') clearAppBadge()
+  }, [])
 
   return (
     <Layout.Screen testID="WhispersInboxScreen">
@@ -48,6 +53,7 @@ export function WhispersInboxScreen(_props: Props) {
         <Layout.Header.Slot />
       </Layout.Header.Outer>
       <Layout.Content>
+        <WhisperPushCard />
         {query.isLoading ? (
           <View style={[a.py_5xl, a.align_center]}>
             <Loader size="xl" />

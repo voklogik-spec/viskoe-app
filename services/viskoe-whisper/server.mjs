@@ -10,6 +10,8 @@
 //   PDS_HOST      only accounts hosted here may use Whispers (default pds.viskoe.com)
 //   PLC_URL       default https://plc.directory
 //   APPVIEW_URL   default https://public.api.bsky.app (used to check who follows whom)
+//   PUSH_SUBJECT  contact for push services (default mailto:voka@voklogik.com)
+//   PUSH_TEST_HOSTS  comma-separated extra push hosts, http allowed (tests only)
 //
 // Auth: every request carries "Authorization: Bearer <token>", where the token
 // is an atproto service-auth JWT the app gets from the user's PDS
@@ -104,6 +106,171 @@ const graphemes = t =>
   typeof Intl.Segmenter === 'function'
     ? [...new Intl.Segmenter('en', {granularity: 'grapheme'}).segment(t)].length
     : [...t].length
+
+// ---------- push notifications (Web Push, RFC 8030 / 8291 / 8292) ----------
+//
+// A notification never carries the Whisper's text: only who sent it. The
+// person opens the Whisper to read it, which lights their seat.
+
+const PUSH_SUBJECT = process.env.PUSH_SUBJECT || 'mailto:voka@voklogik.com'
+const PUSH_TEST_HOSTS = (process.env.PUSH_TEST_HOSTS || '').split(',').filter(Boolean)
+// Only real push services may be called, so the server can't be pointed elsewhere.
+const PUSH_HOST_SUFFIXES = [
+  'fcm.googleapis.com',
+  '.push.apple.com',
+  '.push.services.mozilla.com',
+  '.notify.windows.com',
+]
+
+db.exec(`
+  CREATE TABLE IF NOT EXISTS meta (k TEXT PRIMARY KEY, v TEXT NOT NULL);
+  CREATE TABLE IF NOT EXISTS push_subs (
+    endpoint TEXT PRIMARY KEY,
+    did TEXT NOT NULL,
+    p256dh TEXT NOT NULL,
+    auth TEXT NOT NULL,
+    lang TEXT NOT NULL DEFAULT 'en',
+    created_at TEXT NOT NULL
+  );
+  CREATE INDEX IF NOT EXISTS push_subs_did ON push_subs (did);
+`)
+
+// VAPID key pair, made once and kept in the database.
+const vapid = (() => {
+  let row = db.prepare("SELECT v FROM meta WHERE k = 'vapid'").get()
+  if (!row) {
+    const ecdh = crypto.createECDH('prime256v1')
+    ecdh.generateKeys()
+    const v = JSON.stringify({pub: ecdh.getPublicKey('base64url'), priv: ecdh.getPrivateKey('base64url')})
+    db.prepare("INSERT INTO meta (k, v) VALUES ('vapid', ?)").run(v)
+    row = {v}
+  }
+  const {pub, priv} = JSON.parse(row.v)
+  const raw = Buffer.from(pub, 'base64url')
+  const key = crypto.createPrivateKey({
+    format: 'jwk',
+    key: {
+      kty: 'EC',
+      crv: 'P-256',
+      d: priv,
+      x: raw.subarray(1, 33).toString('base64url'),
+      y: raw.subarray(33, 65).toString('base64url'),
+    },
+  })
+  return {pub, key}
+})()
+
+function pushHostAllowed(endpoint) {
+  let u
+  try {
+    u = new URL(endpoint)
+  } catch {
+    return false
+  }
+  if (PUSH_TEST_HOSTS.includes(u.host)) return true
+  if (u.protocol !== 'https:') return false
+  return PUSH_HOST_SUFFIXES.some(h => (h.startsWith('.') ? u.hostname.endsWith(h) : u.hostname === h))
+}
+
+function vapidHeader(endpoint) {
+  const aud = new URL(endpoint).origin
+  const enc = o => Buffer.from(JSON.stringify(o)).toString('base64url')
+  const unsigned = `${enc({typ: 'JWT', alg: 'ES256'})}.${enc({aud, exp: Math.floor(Date.now() / 1000) + 12 * 3600, sub: PUSH_SUBJECT})}`
+  const sig = crypto.sign('sha256', Buffer.from(unsigned), {key: vapid.key, dsaEncoding: 'ieee-p1363'})
+  return `vapid t=${unsigned}.${sig.toString('base64url')}, k=${vapid.pub}`
+}
+
+// RFC 8291 "aes128gcm" encryption of one payload for one subscription.
+function encryptPush(payload, p256dhB64, authB64) {
+  const uaPublic = Buffer.from(p256dhB64, 'base64url')
+  const authSecret = Buffer.from(authB64, 'base64url')
+  const as = crypto.createECDH('prime256v1')
+  as.generateKeys()
+  const asPublic = as.getPublicKey()
+  const shared = as.computeSecret(uaPublic)
+  const ikm = Buffer.from(
+    crypto.hkdfSync('sha256', shared, authSecret, Buffer.concat([Buffer.from('WebPush: info\0'), uaPublic, asPublic]), 32),
+  )
+  const salt = crypto.randomBytes(16)
+  const cek = Buffer.from(crypto.hkdfSync('sha256', ikm, salt, Buffer.from('Content-Encoding: aes128gcm\0'), 16))
+  const nonce = Buffer.from(crypto.hkdfSync('sha256', ikm, salt, Buffer.from('Content-Encoding: nonce\0'), 12))
+  const cipher = crypto.createCipheriv('aes-128-gcm', cek, nonce)
+  const body = Buffer.concat([cipher.update(Buffer.concat([Buffer.from(payload), Buffer.from([2])])), cipher.final(), cipher.getAuthTag()])
+  const rs = Buffer.alloc(4)
+  rs.writeUInt32BE(4096)
+  return Buffer.concat([salt, rs, Buffer.from([asPublic.length]), asPublic, body])
+}
+
+async function pushTo(sub, message) {
+  try {
+    const res = await fetch(sub.endpoint, {
+      method: 'POST',
+      headers: {
+        authorization: vapidHeader(sub.endpoint),
+        'content-encoding': 'aes128gcm',
+        'content-type': 'application/octet-stream',
+        ttl: '86400',
+        urgency: 'high',
+      },
+      body: encryptPush(JSON.stringify(message), sub.p256dh, sub.auth),
+    })
+    // The browser dropped this subscription: forget it.
+    if (res.status === 404 || res.status === 410) {
+      db.prepare('DELETE FROM push_subs WHERE endpoint = ?').run(sub.endpoint)
+    } else if (!res.ok) {
+      console.error(`push ${res.status} for ${new URL(sub.endpoint).host}`)
+    }
+  } catch (e) {
+    console.error('push failed', e.message)
+  }
+}
+
+// Display names for notifications (public profile), cached 10 minutes.
+const nameCache = new Map()
+async function displayName(did) {
+  const hit = nameCache.get(did)
+  if (hit && Date.now() - hit.at < 10 * 60_000) return hit.name
+  let name = 'Someone'
+  try {
+    const res = await fetch(`${APPVIEW_URL}/xrpc/app.bsky.actor.getProfile?actor=${encodeURIComponent(did)}`)
+    if (res.ok) {
+      const p = await res.json()
+      name = p.displayName || p.handle || name
+    }
+  } catch {}
+  nameCache.set(did, {name, at: Date.now()})
+  return name
+}
+
+const SHAPE_MARK = {losange: '◆', decagon: '⬟', triacontagon: '●'}
+const TEXTS = {
+  whisper: {
+    en: (n, m) => ({title: "You've been Visked", body: `${n} sent you a Whisper ${m}`}),
+    fr: (n, m) => ({title: 'Vous avez été Viské', body: `${n} vous a envoyé un Whisper ${m}`}),
+  },
+  reply: {
+    en: n => ({title: `${n} replied in a Whisper`, body: 'Tap to read'}),
+    fr: n => ({title: `${n} a répondu dans un Whisper`, body: 'Touchez pour lire'}),
+  },
+  allOpened: {
+    en: (g, m) => ({title: 'Everyone opened your Whisper', body: `${g} ${m}`}),
+    fr: (g, m) => ({title: 'Tout le monde a ouvert votre Whisper', body: `${g} ${m}`}),
+  },
+}
+
+// Send one kind of notification to everyone in `dids` (all their devices).
+// Runs in the background: the request that caused it does not wait.
+function notify(dids, kind, whisperId, args) {
+  if (!dids.length) return
+  setImmediate(async () => {
+    const q = db.prepare(`SELECT * FROM push_subs WHERE did IN (${dids.map(() => '?').join(',')})`)
+    for (const sub of q.all(...dids)) {
+      const lang = sub.lang.startsWith('fr') ? 'fr' : 'en'
+      const text = TEXTS[kind][lang](...args)
+      await pushTo(sub, {...text, url: `/whispers/${whisperId}`, tag: `whisper-${whisperId}`})
+    }
+  })
+}
 
 // ---------- identity: DID documents and service-auth JWTs ----------
 
@@ -421,6 +588,7 @@ route('POST', '/whispers', async (did, body) => {
   )
   const ins = db.prepare('INSERT INTO whisper_seats (whisper_id, seat, member_did) VALUES (?, ?, ?)')
   for (const s of seats) ins.run(id, s.seat, s.member_did)
+  notify(seats.map(s => s.member_did), 'whisper', id, [await displayName(did), SHAPE_MARK[g.shape]])
   return {whisper: whisperView(db.prepare('SELECT * FROM whispers WHERE id = ?').get(id), did)}
 })
 
@@ -466,6 +634,8 @@ route('POST', '/whispers/:id/replies', async (did, body, {id}) => {
   db.prepare('INSERT INTO whisper_replies (id, whisper_id, author_did, text_enc, created_at) VALUES (?, ?, ?, ?, ?)').run(
     newId(), id, did, encrypt(text), now(),
   )
+  const group = db.prepare('SELECT member_did FROM whisper_seats WHERE whisper_id = ?').all(id).map(r => r.member_did)
+  notify([w.author_did, ...group].filter(d => d !== did), 'reply', id, [await displayName(did)])
   return {replies: repliesOf(id)}
 })
 
@@ -476,13 +646,43 @@ route('DELETE', '/whispers/:id/replies/:replyId', async (did, _b, {id, replyId})
   return {replies: repliesOf(id)}
 })
 
+// Push subscriptions: one per device. The same device signing in as someone
+// else moves the subscription to them.
+route('POST', '/push/subscribe', async (did, body) => {
+  const sub = body.subscription || {}
+  const endpoint = String(sub.endpoint || '')
+  const {p256dh, auth} = sub.keys || {}
+  if (!pushHostAllowed(endpoint) || typeof p256dh !== 'string' || typeof auth !== 'string')
+    throw httpError(400, 'InvalidRequest', 'Not a valid push subscription')
+  if (Buffer.from(p256dh, 'base64url').length !== 65 || Buffer.from(auth, 'base64url').length !== 16)
+    throw httpError(400, 'InvalidRequest', 'Not a valid push subscription')
+  const lang = String(body.lang || 'en').slice(0, 10)
+  db.prepare(
+    `INSERT INTO push_subs (endpoint, did, p256dh, auth, lang, created_at) VALUES (?, ?, ?, ?, ?, ?)
+     ON CONFLICT(endpoint) DO UPDATE SET did = excluded.did, p256dh = excluded.p256dh, auth = excluded.auth, lang = excluded.lang`,
+  ).run(endpoint, did, p256dh, auth, lang, now())
+  return {ok: true}
+})
+
+route('POST', '/push/unsubscribe', async (did, body) => {
+  db.prepare('DELETE FROM push_subs WHERE endpoint = ? AND did = ?').run(String(body.endpoint || ''), did)
+  return {ok: true}
+})
+
 // A member opens the Whisper: their seat lights up.
 route('POST', '/whispers/:id/open', async (did, _b, {id}) => {
   const w = db.prepare('SELECT * FROM whispers WHERE id = ?').get(id)
   if (!w || !canSee(w, did)) throw httpError(404, 'NotFound', 'Whisper not found')
-  db.prepare(
+  const changed = db.prepare(
     'UPDATE whisper_seats SET opened_at = ? WHERE whisper_id = ? AND member_did = ? AND opened_at IS NULL',
-  ).run(now(), id, did)
+  ).run(now(), id, did).changes
+  if (changed) {
+    const left = db.prepare('SELECT COUNT(*) AS n FROM whisper_seats WHERE whisper_id = ? AND opened_at IS NULL').get(id).n
+    if (left === 0) {
+      const g = db.prepare('SELECT * FROM groups WHERE id = ?').get(w.group_id)
+      if (g) notify([w.author_did], 'allOpened', id, [decrypt(g.name_enc), SHAPE_MARK[g.shape]])
+    }
+  }
   return {whisper: whisperView(w, did)}
 })
 
@@ -529,6 +729,7 @@ const server = http.createServer(async (req, res) => {
     return res.end()
   }
   if (url.pathname === '/health') return send(res, 200, {ok: true})
+  if (url.pathname === '/push/key') return send(res, 200, {key: vapid.pub})
   if (url.pathname === '/.well-known/did.json') {
     return send(res, 200, {
       '@context': ['https://www.w3.org/ns/did/v1'],

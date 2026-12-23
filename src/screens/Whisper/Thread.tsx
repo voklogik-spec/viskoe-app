@@ -31,6 +31,7 @@ import {Loader} from '#/components/Loader'
 import * as Prompt from '#/components/Prompt'
 import * as Toast from '#/components/Toast'
 import {Text} from '#/components/Typography'
+import {WhisperPushCard} from '#/components/whisper/PushCard'
 import {ShapeSeats} from '#/components/whisper/Shapes'
 
 const MAX = 140
@@ -240,6 +241,7 @@ export function WhisperThreadScreen({route}: Props) {
                 </Button>
               </View>
             </View>
+            {!mine && <WhisperPushCard />}
           </View>
         )}
       </Layout.Content>

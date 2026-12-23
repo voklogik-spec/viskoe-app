@@ -940,13 +940,13 @@ msgid "{numMatches, plural, one {# contact found} other {# contacts found}}"
 msgstr "{numMatches, plural, one {Un contact trouvé} other {# contacts trouvés}}"
 
 #. placeholder {0}: w.seats.length
-#: src/screens/Whisper/Inbox.tsx:148
+#: src/screens/Whisper/Inbox.tsx:154
 msgid "{opened}/{0} opened"
 msgstr "{opened}/{0} ouverts"
 
 #. placeholder {0}: whisper.seats.length
 #. placeholder {1}: SHAPE_NAME[whisper.group.shape]
-#: src/screens/Whisper/Thread.tsx:165
+#: src/screens/Whisper/Thread.tsx:166
 msgid "{openedCount} of {0} opened · {1}"
 msgstr "{openedCount} sur {0} ouverts · {1}"
 
@@ -4665,9 +4665,9 @@ msgstr "Icônes par défaut"
 #: src/screens/StarterPack/StarterPackScreen.tsx:746
 #: src/screens/StarterPack/StarterPackScreen.tsx:877
 #: src/screens/Whisper/GroupEdit.tsx:356
-#: src/screens/Whisper/Thread.tsx:109
-#: src/screens/Whisper/Thread.tsx:210
-#: src/screens/Whisper/Thread.tsx:250
+#: src/screens/Whisper/Thread.tsx:110
+#: src/screens/Whisper/Thread.tsx:211
+#: src/screens/Whisper/Thread.tsx:252
 msgid "Delete"
 msgstr "Supprimer"
 
@@ -4737,7 +4737,7 @@ msgstr "Supprimer le message pour moi"
 msgid "Delete my account"
 msgstr "Supprimer mon compte"
 
-#: src/screens/Whisper/Thread.tsx:204
+#: src/screens/Whisper/Thread.tsx:205
 msgid "Delete reply"
 msgstr "Supprimer la réponse"
 
@@ -4762,7 +4762,7 @@ msgstr "Supprimer cette liste ?"
 msgid "Delete this Visk?"
 msgstr "Supprimer ce Visk ?"
 
-#: src/screens/Whisper/Thread.tsx:248
+#: src/screens/Whisper/Thread.tsx:250
 msgid "Delete this Whisper?"
 msgstr "Supprimer ce Whisper ?"
 
@@ -4772,7 +4772,7 @@ msgstr "Supprimer ce Whisper ?"
 msgid "Delete Visk"
 msgstr "Supprimer le Visk"
 
-#: src/screens/Whisper/Thread.tsx:103
+#: src/screens/Whisper/Thread.tsx:104
 msgid "Delete Whisper"
 msgstr "Supprimer le Whisper"
 
@@ -5691,7 +5691,7 @@ msgctxt "allow messages from"
 msgid "Everyone"
 msgstr "Tout le monde"
 
-#: src/screens/Whisper/Thread.tsx:163
+#: src/screens/Whisper/Thread.tsx:164
 msgid "Everyone has opened it"
 msgstr "Tout le monde l'a ouvert"
 
@@ -6242,7 +6242,7 @@ msgstr "Fil d’actu « {0} »"
 #. placeholder {0}: sanitizeHandle(feed.creatorHandle, '@')
 #. placeholder {0}: sanitizeHandle(view.creator.handle, '@')
 #: src/components/FeedCard.tsx:174
-#: src/state/queries/feed.ts:122
+#: src/state/queries/feed.ts:123
 #: src/view/com/feeds/FeedSourceCard.tsx:149
 msgid "Feed by {0}"
 msgstr "Fil d’actu par {0}"
@@ -6815,6 +6815,10 @@ msgstr "Lien avec Germ DM"
 #: src/screens/Profile/components/GermButton.tsx:199
 msgid "Germ DM reconnected"
 msgstr "Germ DM reconnecté"
+
+#: src/components/whisper/PushCard.tsx:34
+msgid "Get a notification when someone Whispers to you. It shows who it's from, never what it says."
+msgstr "Recevez une notification quand quelqu'un vous envoie un Whisper. Elle indique de qui il vient, jamais ce qu'il dit."
 
 #: src/screens/Settings/BetaFeaturesSettings.tsx:142
 msgid "Get early access to experimental features we’re testing."
@@ -7930,7 +7934,7 @@ msgstr "Invité·e"
 msgid "Invites, but personal"
 msgstr "Invitations, mais personnelles"
 
-#: src/screens/Whisper/Thread.tsx:249
+#: src/screens/Whisper/Thread.tsx:251
 msgid "It disappears for everyone in the group, along with its replies."
 msgstr "Il disparaît pour tout le groupe, avec ses réponses."
 
@@ -8010,6 +8014,10 @@ msgstr "Tenez-moi au courant"
 #: src/analytics/features/index.ts:114
 msgid "Keep your place in the Following feed"
 msgstr "Garder votre position dans le fil d’actu Abonnements"
+
+#: src/components/whisper/PushCard.tsx:29
+msgid "Know when you've been Visked"
+msgstr "Sachez quand vous avez été Viské"
 
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:209
 msgid "KWS website"
@@ -8594,7 +8602,7 @@ msgid "Livestream options"
 msgstr "Options du direct"
 
 #: src/screens/Search/Explore.tsx:85
-#: src/screens/Whisper/Inbox.tsx:168
+#: src/screens/Whisper/Inbox.tsx:174
 msgid "Load more"
 msgstr "Charger plus"
 
@@ -8603,7 +8611,7 @@ msgstr "Charger plus"
 msgid "Load more suggested feeds"
 msgstr "Charger d’autres fils d’actu suggérés"
 
-#: src/screens/Whisper/Inbox.tsx:162
+#: src/screens/Whisper/Inbox.tsx:168
 msgid "Load more Whispers"
 msgstr "Afficher plus de Whispers"
 
@@ -9852,7 +9860,7 @@ msgstr "Aucun Visk ici"
 msgid "No Visks yet"
 msgstr "Aucun Visk pour l’instant"
 
-#: src/screens/Whisper/Inbox.tsx:67
+#: src/screens/Whisper/Inbox.tsx:73
 msgid "No Whispers yet. When someone adds you to their Losange, Decagon or Triacontagon, their Whispers appear here."
 msgstr "Pas encore de Whispers. Quand quelqu'un vous ajoute à son Losange, Décagone ou Triacontagone, ses Whispers apparaissent ici."
 
@@ -9975,6 +9983,10 @@ msgstr "Sons de notification"
 msgid "Notifications"
 msgstr "Notifications"
 
+#: src/components/whisper/PushCard.tsx:65
+msgid "Notifications are off for Viskoé on this device. You can turn them on in your phone's settings."
+msgstr "Les notifications de Viskoé sont désactivées sur cet appareil. Vous pouvez les activer dans les réglages de votre téléphone."
+
 #: src/lib/hooks/useTimeAgo.ts:135
 msgid "now"
 msgstr "maintenant"
@@ -10029,6 +10041,10 @@ msgstr "Plus anciennes réponses en premier"
 #: src/screens/Settings/AccountSettings.tsx:162
 msgid "On"
 msgstr "Activé"
+
+#: src/components/whisper/PushCard.tsx:57
+msgid "On iPhone, add Viskoé to your home screen first: tap Share, then “Add to Home Screen”, and open Viskoé from there."
+msgstr "Sur iPhone, ajoutez d'abord Viskoé à votre écran d'accueil : touchez Partager, puis « Sur l'écran d'accueil », et ouvrez Viskoé depuis là."
 
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:58
 msgid "On this screen, you can discover apps, explore what people are making, and keep up with people you follow."
@@ -10135,7 +10151,7 @@ msgstr "Uniquement les réponses"
 msgid "Only secure links can be added. Use a link that starts with https://."
 msgstr "Seuls les liens sécurisés peuvent être ajoutés. Utilisez un lien qui commence par https://."
 
-#: src/screens/Whisper/Thread.tsx:228
+#: src/screens/Whisper/Thread.tsx:229
 msgid "Only the people in this group see replies."
 msgstr "Seules les personnes de ce groupe voient les réponses."
 
@@ -10376,7 +10392,7 @@ msgstr "Ouvrir le Visk"
 msgid "Open Visk options menu"
 msgstr "Ouvrir le menu d’options du Visk"
 
-#: src/screens/Whisper/Inbox.tsx:83
+#: src/screens/Whisper/Inbox.tsx:89
 msgid "Open Whisper"
 msgstr "Ouvrir le Whisper"
 
@@ -11945,7 +11961,7 @@ msgstr "Les réponses à ce Visk sont désactivées."
 #: src/components/dms/MessageContextMenu.tsx:181
 #: src/components/dms/MessageContextMenu.tsx:184
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:99
-#: src/screens/Whisper/Thread.tsx:238
+#: src/screens/Whisper/Thread.tsx:239
 msgid "Reply"
 msgstr "Répondre"
 
@@ -11970,11 +11986,11 @@ msgstr "Réponse cachée par l’auteur·ice du fil de discussion"
 msgid "Reply Hidden by You"
 msgstr "Réponse cachée par vous"
 
-#: src/screens/Whisper/Thread.tsx:219
+#: src/screens/Whisper/Thread.tsx:220
 msgid "Reply inside the Whisper"
 msgstr "Répondre dans le Whisper"
 
-#: src/screens/Whisper/Thread.tsx:220
+#: src/screens/Whisper/Thread.tsx:221
 msgid "Reply inside the Whisper…"
 msgstr "Répondre dans le Whisper…"
 
@@ -13099,7 +13115,7 @@ msgstr "Envoyer des commentaires"
 msgid "Send message"
 msgstr "Envoyer le message"
 
-#: src/screens/Whisper/Thread.tsx:232
+#: src/screens/Whisper/Thread.tsx:233
 msgid "Send reply"
 msgstr "Envoyer la réponse"
 
@@ -15301,7 +15317,7 @@ msgstr "Ce Visk a été supprimé par son auteur"
 msgid "This Visk will be hidden from feeds and threads. This cannot be undone."
 msgstr "Ce Visk sera masqué des fils et des discussions. Cette action est irréversible."
 
-#: src/screens/Whisper/Thread.tsx:125
+#: src/screens/Whisper/Thread.tsx:126
 msgid "This Whisper is no longer available."
 msgstr "Ce Whisper n'est plus disponible."
 
@@ -15560,6 +15576,14 @@ msgstr "Essayer avec Google Traduction"
 #: src/components/dialogs/nuxs/InviteFriendsAnnouncement.tsx:171
 msgid "Try it"
 msgstr "Essayer"
+
+#: src/components/whisper/PushCard.tsx:50
+msgid "Turn on"
+msgstr "Activer"
+
+#: src/components/whisper/PushCard.tsx:40
+msgid "Turn on notifications"
+msgstr "Activer les notifications"
 
 #: src/lib/interests.ts:74
 msgid "TV"
@@ -16108,7 +16132,7 @@ msgid "User list by {0}"
 msgstr "Liste de compte de {0}"
 
 #. placeholder {0}: sanitizeHandle(view.creator.handle, '@')
-#: src/state/queries/feed.ts:168
+#: src/state/queries/feed.ts:169
 msgid "User List by {0}"
 msgstr "Liste de comptes par {0}"
 
@@ -17193,7 +17217,7 @@ msgstr "Quel lien voulez-vous signaler ?"
 #: src/Navigation.tsx:434
 #: src/Navigation.tsx:439
 #: src/screens/Whisper/Compose.tsx:62
-#: src/screens/Whisper/Thread.tsx:97
+#: src/screens/Whisper/Thread.tsx:98
 msgid "Whisper"
 msgstr "Whisper"
 
@@ -17227,7 +17251,7 @@ msgstr "Envoyez un Whisper à un groupe plutôt qu'à tout le monde. Un Losange 
 
 #: src/components/whisper/WhisperBar.tsx:43
 #: src/Navigation.tsx:429
-#: src/screens/Whisper/Inbox.tsx:45
+#: src/screens/Whisper/Inbox.tsx:50
 msgid "Whispers"
 msgstr "Whispers"
 
@@ -17430,7 +17454,7 @@ msgid "Yesterday"
 msgstr "Hier"
 
 #. placeholder {0}: w.group.name ?? ''
-#: src/screens/Whisper/Inbox.tsx:111
+#: src/screens/Whisper/Inbox.tsx:117
 msgid "You → {0}"
 msgstr "Vous → {0}"
 

@@ -15,11 +15,15 @@ for (const [name,curve,prefix,alg] of [['alice','secp256k1',[0xe7,0x01],'ES256K'
   users[name]={did,alg,pem:privateKey.export({format:'pem',type:'pkcs8'}),doc:{id:did,verificationMethod:[{id:did+'#atproto',type:'Multikey',controller:did,publicKeyMultibase:'z'+b58(Buffer.concat([Buffer.from(prefix),comp]))}],service:[{id:'#atproto_pds',type:'AtprotoPersonalDataServer',serviceEndpoint:pds}]}}
 }
 fs.mkdirSync(DIR,{recursive:true}); fs.writeFileSync(DIR+'/users.json',JSON.stringify(users))
+const pushLog=[]
 const followsAlice=new Set(['did:plc:bob','did:plc:carol'])
 http.createServer((q,r)=>{const u=new URL(q.url,'http://x');r.setHeader('content-type','application/json')
  const m=/^\/(did:plc:\w+)$/.exec(u.pathname); if(m){const n=m[1].split(':')[2];return r.end(JSON.stringify(users[n].doc))}
  if(u.pathname.endsWith('getRelationships')){const actor=u.searchParams.get('actor');const others=u.searchParams.getAll('others');
   return r.end(JSON.stringify({relationships:others.map(d=>({did:d,followedBy:actor==='did:plc:alice'&&followsAlice.has(d)?'at://x':undefined}))}))}
+ if(u.pathname.endsWith('getProfile')){const d=u.searchParams.get('actor');const n=d.split(':')[2];return r.end(JSON.stringify({did:d,handle:n+'.viskoe.com',displayName:n[0].toUpperCase()+n.slice(1)}))}
+ if(u.pathname.startsWith('/push/')){const name=u.pathname.slice(6);const ch=[];q.on('data',c=>ch.push(c));q.on('end',()=>{pushLog.push({name,headers:q.headers,body:Buffer.concat(ch).toString('base64')});r.statusCode=name==='gone'?410:201;r.end('{}')});return}
+ if(u.pathname==='/pushlog'){const out=pushLog.splice(0);return r.end(JSON.stringify(out))}
  if(u.pathname==='/unfollow'){followsAlice.delete(u.searchParams.get('did'));return r.end('{}')}
  if(u.pathname==='/follow'){followsAlice.add(u.searchParams.get('did'));return r.end('{}')}
  r.statusCode=404;r.end('{}')}).listen(5999)
