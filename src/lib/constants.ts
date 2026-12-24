@@ -14,8 +14,8 @@ export const PUBLIC_BSKY_SERVICE = 'https://public.api.bsky.app'
 export const VISKOE_SERVICE = 'https://pds.viskoe.com'
 export const DEFAULT_SERVICE = VISKOE_SERVICE
 // Viskoe: help and feedback go to the founder's inbox during the beta
-export const VISKOE_SUPPORT_EMAIL = 'voka@voklogik.com'
-export const HELP_DESK_URL = `mailto:${VISKOE_SUPPORT_EMAIL}?subject=${encodeURIComponent('Viskoe help')}`
+export const VISKOE_SUPPORT_EMAIL = 'voka@viskoe.com'
+export const HELP_DESK_URL = `mailto:${VISKOE_SUPPORT_EMAIL}?subject=${encodeURIComponent('Viskoé help')}`
 export const CHAT_SERVICE = 'https://api.bsky.chat'
 export const EMBED_SERVICE = 'https://embed.bsky.app'
 export const EMBED_SCRIPT = `${EMBED_SERVICE}/static/embed.js`

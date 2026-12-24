@@ -11,6 +11,9 @@
 //   PLC_URL       default https://plc.directory
 //   APPVIEW_URL   default https://public.api.bsky.app (used to check who follows whom)
 //   PUSH_SUBJECT  contact for push services (default mailto:voka@voklogik.com)
+//   ADMIN_HANDLES comma-separated handles told when someone joins Viskoé (default voka.viskoe.com)
+//   PDS_URL       where to list accounts (default https://<PDS_HOST>)
+//   MEMBER_POLL_MS how often to look for new accounts (default 60000)
 //   PUSH_TEST_HOSTS  comma-separated extra push hosts, http allowed (tests only)
 //
 // Auth: every request carries "Authorization: Bearer <token>", where the token
@@ -26,6 +29,7 @@ const PORT = Number(process.env.PORT || 3020)
 const SERVICE_HOST = process.env.SERVICE_HOST || 'whisper.svc.viskoe.com'
 const SERVICE_DID = `did:web:${SERVICE_HOST}`
 const PDS_HOST = process.env.PDS_HOST || 'pds.viskoe.com'
+const PDS_URL = process.env.PDS_URL || `https://${PDS_HOST}`
 const PLC_URL = process.env.PLC_URL || 'https://plc.directory'
 const APPVIEW_URL = process.env.APPVIEW_URL || 'https://public.api.bsky.app'
 const DB_PATH = process.env.DB_PATH || './whisper.db'
@@ -252,6 +256,10 @@ const TEXTS = {
     en: n => ({title: `${n} replied in a Whisper`, body: 'Tap to read'}),
     fr: n => ({title: `${n} a répondu dans un Whisper`, body: 'Touchez pour lire'}),
   },
+  joined: {
+    en: h => ({title: 'New on Viskoé', body: `@${h} joined`}),
+    fr: h => ({title: 'Nouveau sur Viskoé', body: `@${h} a rejoint Viskoé`}),
+  },
   allOpened: {
     en: (g, m) => ({title: 'Everyone opened your Whisper', body: `${g} ${m}`}),
     fr: (g, m) => ({title: 'Tout le monde a ouvert votre Whisper', body: `${g} ${m}`}),
@@ -267,10 +275,67 @@ function notify(dids, kind, whisperId, args) {
     for (const sub of q.all(...dids)) {
       const lang = sub.lang.startsWith('fr') ? 'fr' : 'en'
       const text = TEXTS[kind][lang](...args)
-      await pushTo(sub, {...text, url: `/whispers/${whisperId}`, tag: `whisper-${whisperId}`})
+      const url = kind === 'joined' ? `/profile/${whisperId}` : `/whispers/${whisperId}`
+      await pushTo(sub, {...text, url, tag: `${kind}-${whisperId}`})
     }
   })
 }
+
+// ---------- new members: tell the admins when someone joins ----------
+
+const ADMIN_HANDLES = (process.env.ADMIN_HANDLES || 'voka.viskoe.com').split(',').map(h => h.trim()).filter(Boolean)
+const MEMBER_POLL_MS = Number(process.env.MEMBER_POLL_MS || 60_000)
+db.exec('CREATE TABLE IF NOT EXISTS known_members (did TEXT PRIMARY KEY, seen_at TEXT NOT NULL)')
+
+async function xrpc(method, params) {
+  const res = await fetch(`${PDS_URL}/xrpc/${method}?${new URLSearchParams(params)}`)
+  if (!res.ok) throw new Error(`${method} ${res.status}`)
+  return res.json()
+}
+
+async function listAccounts() {
+  const dids = []
+  let cursor
+  do {
+    const page = await xrpc('com.atproto.sync.listRepos', {limit: '1000', ...(cursor ? {cursor} : {})})
+    for (const r of page.repos || []) if (r.active !== false) dids.push(r.did)
+    cursor = page.cursor
+  } while (cursor)
+  return dids
+}
+
+let adminDids = []
+async function checkNewMembers() {
+  try {
+    if (!adminDids.length) {
+      for (const h of ADMIN_HANDLES) {
+        try {
+          adminDids.push((await xrpc('com.atproto.identity.resolveHandle', {handle: h})).did)
+        } catch {}
+      }
+    }
+    const dids = await listAccounts()
+    const known = db.prepare('SELECT COUNT(*) AS n FROM known_members').get().n
+    const isKnown = db.prepare('SELECT 1 FROM known_members WHERE did = ?')
+    const add = db.prepare('INSERT OR IGNORE INTO known_members (did, seen_at) VALUES (?, ?)')
+    const fresh = dids.filter(d => !isKnown.get(d))
+    for (const d of fresh) add.run(d, now())
+    // The first look only learns who is already here; nobody is announced.
+    if (!known) return
+    for (const did of fresh) {
+      if (adminDids.includes(did)) continue
+      let handle = did
+      try {
+        handle = (await xrpc('com.atproto.repo.describeRepo', {repo: did})).handle || did
+      } catch {}
+      notify(adminDids, 'joined', did, [handle])
+    }
+  } catch (e) {
+    console.error('member check failed:', e.message)
+  }
+}
+setTimeout(checkNewMembers, 2_000)
+setInterval(checkNewMembers, MEMBER_POLL_MS)
 
 // ---------- identity: DID documents and service-auth JWTs ----------
 
