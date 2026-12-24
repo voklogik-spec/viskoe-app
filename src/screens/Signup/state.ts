@@ -337,7 +337,10 @@ export function useSubmitSignup() {
             handle: createFullHandle(state.handle, state.userDomain),
             password: state.password,
             birthDate: dateOfBirth,
-            inviteCode: state.inviteCode.trim(),
+            inviteCode: state.inviteCode
+              .trim()
+              .replace(/\s+/g, '')
+              .toLowerCase(),
             verificationCode,
           },
           {

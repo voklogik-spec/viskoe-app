@@ -1,6 +1,7 @@
 // Viskoé admin: named invite codes and who joined.
 // Runs next to the PDS:  docker run --rm -v /pds:/pds -v /opt/viskoe-admin:/app node:22-alpine node --no-warnings /app/invite.mjs <command>
 //   create <code> <uses>   make a code (e.g. topcongofm-2026 30)
+//   set <code> <uses>      change how many people a code allows (e.g. raise it)
 //   uses <code>            who joined with a code
 //   members                the newest accounts on Viskoé
 import {DatabaseSync} from 'node:sqlite'
@@ -29,6 +30,15 @@ if (cmd === 'create') {
     ...cols.map(c => row[c]),
   )
   console.log(`Created invite code ${code} for ${n} people.`)
+} else if (cmd === 'set') {
+  const c = db.prepare('SELECT availableUses FROM invite_code WHERE code = ?').get(code)
+  if (!c || !(Number(n) > 0)) {
+    console.log(c ? 'Usage: set <code> <number of people>' : `No code named ${code}.`)
+    process.exit(1)
+  }
+  const used = db.prepare('SELECT COUNT(*) AS n FROM invite_code_use WHERE code = ?').get(code).n
+  db.prepare('UPDATE invite_code SET availableUses = ? WHERE code = ?').run(Number(n), code)
+  console.log(`${code} now allows ${n} people (${used} have joined, was ${c.availableUses}).`)
 } else if (cmd === 'uses') {
   const c = db.prepare('SELECT availableUses FROM invite_code WHERE code = ?').get(code)
   if (!c) {
@@ -48,5 +58,5 @@ if (cmd === 'create') {
   console.log(`Newest Viskoé accounts (${db.prepare('SELECT COUNT(*) AS n FROM actor').get().n} in all):`)
   for (const r of rows) console.log(`  ${r.createdAt.slice(0, 16).replace('T', ' ')}  @${r.handle}`)
 } else {
-  console.log('Commands: create <code> <uses> | uses <code> | members')
+  console.log('Commands: create <code> <uses> | set <code> <uses> | uses <code> | members')
 }
