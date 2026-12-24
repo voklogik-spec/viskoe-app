@@ -350,14 +350,14 @@ export function MultiPostLikeNotification({
       notification={notification}
       glyph="like"
       label={l`${name} liked ${count} of your ${plural(count, {
-        one: 'post',
-        other: 'posts',
+        one: 'Visk',
+        other: 'Visks',
       })}`}
       viewAllLabel={l`View all Visks ${name} liked`}>
       <Item.PrimaryText>
         <Trans>
           <Item.Name profile={actor} /> liked {count} of your{' '}
-          <Plural value={count} one="post" other="posts" />
+          <Plural value={count} one="Visk" other="Visks" />
         </Trans>
       </Item.PrimaryText>
     </MultiPostRow>
@@ -381,14 +381,14 @@ export function MultiPostRepostNotification({
       notification={notification}
       glyph="repost"
       label={l`${name} reposted ${count} of your ${plural(count, {
-        one: 'post',
-        other: 'posts',
+        one: 'Visk',
+        other: 'Visks',
       })}`}
       viewAllLabel={l`View all Visks ${name} reposted`}>
       <Item.PrimaryText>
         <Trans>
           <Item.Name profile={actor} /> reposted {count} of your{' '}
-          <Plural value={count} one="post" other="posts" />
+          <Plural value={count} one="Visk" other="Visks" />
         </Trans>
       </Item.PrimaryText>
     </MultiPostRow>
@@ -562,7 +562,7 @@ export function SubscribedPostNotification({
               })}`
             : replyParent
               ? l`New reply from ${name}`
-              : l`New ${plural(count, {one: 'post', other: 'posts'})} from ${name}`
+              : l`New ${plural(count, {one: 'Visk', other: 'Visks'})} from ${name}`
       }
       testID={`notification-${notification.type}-${notification.id}`}>
       {isOneAuthor ? (
@@ -591,7 +591,7 @@ export function SubscribedPostNotification({
             </Trans>
           ) : (
             <Trans>
-              New <Plural value={count} one="post" other="posts" /> from{' '}
+              New <Plural value={count} one="Visk" other="Visks" /> from{' '}
               <Item.Name profile={actor} />
             </Trans>
           )}

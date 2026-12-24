@@ -255,8 +255,8 @@ function TrendRow({
                     {formattedPostCount}{' '}
                     <Plural
                       value={{postCount: trend.postCount}}
-                      one="post"
-                      other="posts"
+                      one="Visk"
+                      other="Visks"
                     />
                   </Trans>
                 </Text>

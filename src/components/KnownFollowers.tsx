@@ -250,7 +250,7 @@ function EmptyFallback({show}: {show?: boolean}) {
 
   return (
     <Text style={[a.text_sm, a.leading_snug, t.atoms.text_contrast_medium]}>
-      <Trans>Not followed by anyone you’re following</Trans>
+      <Trans>Not followed by anyone you’re Visking</Trans>
     </Text>
   )
 }

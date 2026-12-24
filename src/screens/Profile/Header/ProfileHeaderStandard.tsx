@@ -262,7 +262,7 @@ export function HeaderStandardButtons({
         }
         Toast.show(
           _(
-            msg`Following ${sanitizeDisplayName(
+            msg`Visking ${sanitizeDisplayName(
               displayNameOrHandle,
               moderation.ui('displayName'),
             )}`,
@@ -291,7 +291,7 @@ export function HeaderStandardButtons({
         }
         Toast.show(
           _(
-            msg`No longer following ${sanitizeDisplayName(
+            msg`No longer Visking ${sanitizeDisplayName(
               displayNameOrHandle,
               moderation.ui('displayName'),
             )}`,
@@ -423,7 +423,7 @@ export function HeaderStandardButtons({
               {!profile.viewer?.following && <ButtonIcon icon={Plus} />}
               <ButtonText>
                 {profile.viewer?.following ? (
-                  <Trans>Following</Trans>
+                  <Trans>Visking</Trans>
                 ) : profile.viewer?.followedBy ? (
                   <Trans>Follow back</Trans>
                 ) : (

@@ -45,7 +45,7 @@ function AtmosphereScreenInner() {
 
   const sections = [
     {title: l`Discover`, component: <AtmosphereDiscoverTab />},
-    {title: l`Following`, component: <ActivityTab />},
+    {title: l`Visking`, component: <ActivityTab />},
     {
       title: l`Explore`,
       component: (

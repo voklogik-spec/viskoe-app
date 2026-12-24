@@ -476,12 +476,12 @@ function Inner({
   const following = formatCount(i18n, profile.followsCount || 0)
   const followers = formatCount(i18n, profile.followersCount || 0)
   const pluralizedFollowers = plural(profile.followersCount || 0, {
-    one: 'follower',
-    other: 'followers',
+    one: 'Visker',
+    other: 'Viskers',
   })
   const pluralizedFollowings = plural(profile.followsCount || 0, {
-    one: 'following',
-    other: 'following',
+    one: 'Visking',
+    other: 'Visking',
   })
   const profileURL = makeProfileLink({
     did: profile.did,
@@ -525,7 +525,7 @@ function Inner({
               variant="solid"
               label={
                 profileShadow.viewer?.following
-                  ? _(msg`Following`)
+                  ? _(msg`Visking`)
                   : _(msg`Follow`)
               }
               style={[a.rounded_full]}
@@ -536,7 +536,7 @@ function Inner({
               />
               <ButtonText>
                 {profileShadow.viewer?.following
-                  ? _(msg`Following`)
+                  ? _(msg`Visking`)
                   : _(msg`Follow`)}
               </ButtonText>
             </Button>
@@ -598,7 +598,7 @@ function Inner({
             </InlineLinkText>
             <InlineLinkText
               to={makeProfileLink(profile, 'follows')}
-              label={_(msg`${following} following`)}
+              label={_(msg`${following} Visking`)}
               style={[t.atoms.text]}
               onPress={hide}>
               <Text style={[a.text_md, a.font_semi_bold]}>{following} </Text>

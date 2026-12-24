@@ -1037,7 +1037,7 @@ function Overlay({
                     <Button
                       label={
                         profile.viewer?.following
-                          ? l`Following ${handle}`
+                          ? l`Visking ${handle}`
                           : l`Follow ${handle}`
                       }
                       accessibilityHint={
@@ -1057,7 +1057,7 @@ function Overlay({
                       )}
                       <ButtonText>
                         {profile.viewer?.following ? (
-                          <Trans>Following</Trans>
+                          <Trans>Visking</Trans>
                         ) : (
                           <Trans>Follow</Trans>
                         )}

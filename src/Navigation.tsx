@@ -288,7 +288,7 @@ function commonScreens(Stack: typeof Flat, unreadCountLabel?: string) {
         name="ProfileFollowers"
         getComponent={() => ProfileFollowersScreen}
         options={({route}) => ({
-          title: title(msg`People following @${route.params.name}`),
+          title: title(msg`Viskers of @${route.params.name}`),
         })}
       />
       <Stack.Screen
@@ -459,7 +459,7 @@ function commonScreens(Stack: typeof Flat, unreadCountLabel?: string) {
         name="PreferencesFollowingFeed"
         getComponent={() => FollowingFeedPreferencesScreen}
         options={{
-          title: title(msg`Following Feed Preferences`),
+          title: title(msg`Visking Feed Preferences`),
           requireAuth: true,
         }}
       />

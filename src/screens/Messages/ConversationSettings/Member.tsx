@@ -63,7 +63,7 @@ export function Member({
     requireAuth(async () => {
       try {
         await queueFollow()
-        Toast.show(l`Following ${displayName}`)
+        Toast.show(l`Visking ${displayName}`)
       } catch (err) {
         const e = err as Error
         if (e?.name !== 'AbortError') {

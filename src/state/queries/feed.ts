@@ -526,7 +526,7 @@ export function usePinnedFeedsInfos() {
         } else if (pinnedItem.type === 'timeline') {
           result.push({
             type: 'feed',
-            displayName: 'Following',
+            displayName: 'Visking',
             uri: pinnedItem.value,
             feedDescriptor: 'following',
             route: {

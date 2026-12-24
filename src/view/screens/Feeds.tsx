@@ -594,7 +594,7 @@ function FollowingFeed() {
           />
         </View>
         <FeedCard.TitleAndByline
-          title={_(msg({message: 'Following', context: 'feed-name'}))}
+          title={_(msg({message: 'Visking', context: 'feed-name'}))}
         />
       </FeedCard.Header>
     </View>

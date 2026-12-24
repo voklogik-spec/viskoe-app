@@ -20,12 +20,12 @@ export function ProfileHeaderMetrics({
   const following = formatCount(i18n, profile.followsCount || 0)
   const followers = formatCount(i18n, profile.followersCount || 0)
   const pluralizedFollowers = plural(profile.followersCount || 0, {
-    one: 'follower',
-    other: 'followers',
+    one: 'Visker',
+    other: 'Viskers',
   })
   const pluralizedFollowings = plural(profile.followsCount || 0, {
-    one: 'following',
-    other: 'following',
+    one: 'Visking',
+    other: 'Visking',
   })
 
   return (
@@ -47,7 +47,7 @@ export function ProfileHeaderMetrics({
         testID="profileHeaderFollowsButton"
         style={[a.flex_row, t.atoms.text]}
         to={makeProfileLink(profile, 'follows')}
-        label={_(msg`${profile.followsCount || 0} following`)}>
+        label={_(msg`${profile.followsCount || 0} Visking`)}>
         <Text style={[a.font_semi_bold, a.text_md]}>{following} </Text>
         <Text style={[t.atoms.text_contrast_medium, a.text_md]}>
           {pluralizedFollowings}
@@ -56,7 +56,7 @@ export function ProfileHeaderMetrics({
       <Text style={[a.font_semi_bold, t.atoms.text, a.text_md]}>
         {formatCount(i18n, profile.postsCount || 0)}{' '}
         <Text style={[t.atoms.text_contrast_medium, a.font_normal, a.text_md]}>
-          {plural(profile.postsCount || 0, {one: 'post', other: 'posts'})}
+          {plural(profile.postsCount || 0, {one: 'Visk', other: 'Visks'})}
         </Text>
       </Text>
     </View>

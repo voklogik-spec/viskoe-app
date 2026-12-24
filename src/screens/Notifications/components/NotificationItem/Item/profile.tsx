@@ -208,10 +208,10 @@ function FollowButtonInner({
     try {
       if (isFollowing) {
         await queueUnfollow()
-        Toast.show(l`No longer following ${name}`)
+        Toast.show(l`No longer Visking ${name}`)
       } else {
         await queueFollow()
-        Toast.show(l`Following ${name}`)
+        Toast.show(l`Visking ${name}`)
       }
     } catch (error) {
       if ((error as Error)?.name !== 'AbortError') {
@@ -222,7 +222,7 @@ function FollowButtonInner({
 
   const label = isFollowing
     ? l({
-        message: 'Following',
+        message: 'Visking',
         comment: 'User is following this account, click to unfollow',
       })
     : profile.viewer.followedBy

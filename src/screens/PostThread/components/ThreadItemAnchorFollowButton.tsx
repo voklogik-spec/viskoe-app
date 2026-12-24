@@ -170,7 +170,7 @@ function PostThreadFollowBtnLoaded({
             <Trans>Follow</Trans>
           )
         ) : (
-          <Trans>Following</Trans>
+          <Trans>Visking</Trans>
         )}
       </ButtonText>
     </Button>

@@ -233,7 +233,7 @@ function HomeScreenReady({
             onPressSelected={onPressSelected}
             feeds={[
               {
-                displayName: 'Following',
+                displayName: 'Visking',
                 uri: TIMELINE_SAVED_FEED.value,
               },
               {displayName: 'Discover', uri: DISCOVER_FEED_URI},

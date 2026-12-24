@@ -54,7 +54,7 @@ export function FollowingFeedPreferencesScreen({}: Props) {
         <Layout.Header.BackButton />
         <Layout.Header.Content>
           <Layout.Header.TitleText>
-            <Trans>Following Feed Preferences</Trans>
+            <Trans>Visking Feed Preferences</Trans>
           </Layout.Header.TitleText>
         </Layout.Header.Content>
         <Layout.Header.Slot />
@@ -63,7 +63,7 @@ export function FollowingFeedPreferencesScreen({}: Props) {
         <SettingsList.Container>
           <SettingsList.Item>
             <Admonition type="tip" style={[a.flex_1]}>
-              <Trans>These settings only apply to the Following feed.</Trans>
+              <Trans>These settings only apply to the Visking feed.</Trans>
             </Admonition>
           </SettingsList.Item>
           <Toggle.Item
@@ -130,7 +130,7 @@ export function FollowingFeedPreferencesScreen({}: Props) {
               type="checkbox"
               name="merge-feed"
               label={_(
-                msg`Show samples of your saved feeds in your Following feed`,
+                msg`Show samples of your saved feeds in your Visking feed`,
               )}
               value={mergeFeedEnabled}
               onChange={value =>
@@ -141,7 +141,7 @@ export function FollowingFeedPreferencesScreen({}: Props) {
               style={[a.w_full, a.gap_md]}>
               <Toggle.LabelText style={[a.flex_1]}>
                 <Trans>
-                  Show samples of your saved feeds in your Following feed
+                  Show samples of your saved feeds in your Visking feed
                 </Trans>
               </Toggle.LabelText>
               <Toggle.Platform />

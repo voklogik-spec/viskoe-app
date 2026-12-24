@@ -359,7 +359,7 @@ function Empty() {
       <Prompt.Basic
         control={followersDialogControl}
         title={l`Oops!`}
-        description={l`You must be following at least seven other people to generate a Starter Pack.`}
+        description={l`You must be Visking at least seven other people to generate a Starter Pack.`}
         onConfirm={() => {}}
         showCancel={false}
       />

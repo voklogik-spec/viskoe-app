@@ -40,7 +40,7 @@ export function FollowingEmptyState() {
         </View>
         <Text type="xl-medium" style={[s.textCenter, pal.text]}>
           <Trans>
-            Your following feed is empty! Follow more users to see what's
+            Your Visking feed is empty! Follow more users to see what's
             happening.
           </Trans>
         </Text>

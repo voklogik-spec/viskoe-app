@@ -32,8 +32,8 @@ export const ProfileFollowsScreen = ({route}: Props) => {
               <Layout.Header.SubtitleText>
                 <Plural
                   value={profile.followsCount ?? 0}
-                  one="# following"
-                  other="# following"
+                  one="# Visking"
+                  other="# Visking"
                 />
               </Layout.Header.SubtitleText>
             </>

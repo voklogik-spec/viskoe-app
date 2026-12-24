@@ -185,8 +185,8 @@ let DrawerProfileCard = ({
           </Text>{' '}
           <Plural
             value={profile?.followersCount || 0}
-            one="follower"
-            other="followers"
+            one="Visker"
+            other="Viskers"
           />
         </Trans>{' '}
         &middot;{' '}
@@ -196,8 +196,8 @@ let DrawerProfileCard = ({
           </Text>{' '}
           <Plural
             value={profile?.followsCount || 0}
-            one="following"
-            other="following"
+            one="Visking"
+            other="Visking"
           />
         </Trans>
       </Text>

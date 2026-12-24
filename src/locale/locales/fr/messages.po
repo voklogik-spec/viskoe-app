@@ -102,7 +102,7 @@ msgstr "(pas d’e-mail)"
 msgid "(no text)"
 msgstr "(sans texte)"
 
-#: src/screens/Admin/Reports.tsx:179
+#: src/screens/Admin/Reports.tsx:213
 msgid "(not on Viskoé’s server)"
 msgstr "(pas sur le serveur de Viskoé)"
 
@@ -111,7 +111,7 @@ msgstr "(pas sur le serveur de Viskoé)"
 msgid "(quoted post)"
 msgstr "(post cité)"
 
-#: src/screens/Admin/Reports.tsx:185
+#: src/screens/Admin/Reports.tsx:219
 msgid "(this Visk could not be loaded)"
 msgstr "(ce Visk n’a pas pu être chargé)"
 
@@ -137,11 +137,6 @@ msgstr "{0, plural, one {# jour} other {# jours}}"
 #: src/screens/Profile/ProfileFollowers.tsx:33
 msgid "{0, plural, one {# follower} other {# followers}}"
 msgstr "{0, plural, one {# compte abonné} other {# comptes abonnés}}"
-
-#. placeholder {0}: profile.followsCount ?? 0
-#: src/screens/Profile/ProfileFollows.tsx:33
-msgid "{0, plural, one {# following} other {# following}}"
-msgstr "{0, plural, one {# abonnement} other {# abonnements}}"
 
 #. placeholder {0}: item.count
 #: src/components/contacts/screens/ViewMatches.tsx:276
@@ -223,6 +218,11 @@ msgstr "{0, plural, one {# élément non lu} other {# éléments non lus}}"
 msgid "{0, plural, one {# Visker you know} other {# Viskers you know}}"
 msgstr "{0, plural, one {# Visker que vous connaissez} other {# Viskers que vous connaissez}}"
 
+#. placeholder {0}: profile.followsCount ?? 0
+#: src/screens/Profile/ProfileFollows.tsx:33
+msgid "{0, plural, one {# Visking} other {# Visking}}"
+msgstr "{0, plural, one {# Visking} other {# Visking}}"
+
 #. How long it takes to read an article, in minutes. Displayed in a short form, e.g. "5m" for 5 minutes.
 #. How long it takes to read an article, in minutes. Displayed in a short form, e.g. "5m" for 5 minutes.
 #. placeholder {0}: view.readingTime
@@ -247,32 +247,32 @@ msgstr "{0, plural, one {un autre post} other {# autres posts}}"
 msgid "{0, plural, one {Add # more to continue} other {Add # more to continue}}"
 msgstr "{0, plural, one {Ajoutez-en # de plus pour continuer} other {Ajoutez-en # de plus pour continuer}}"
 
-#. placeholder {0}: profile.followersCount || 0
-#: src/components/ProfileHoverCard/index.web.tsx:478
-#: src/screens/Profile/Header/Metrics.tsx:22
-msgid "{0, plural, one {follower} other {followers}}"
-msgstr "{0, plural, one {abonné·e} other {abonné·e·s}}"
-
-#. placeholder {0}: profile.followsCount || 0
-#: src/components/ProfileHoverCard/index.web.tsx:482
-#: src/screens/Profile/Header/Metrics.tsx:26
-msgid "{0, plural, one {following} other {following}}"
-msgstr "{0, plural, one {abonnement} other {abonnements}}"
-
 #. placeholder {0}: content.count
 #: src/components/NewPostsPill/index.tsx:169
 msgid "{0, plural, one {Load # new post} other {Load # new posts}}"
 msgstr "Charger {0, plural, one {un autre post} other {# autres posts}}"
 
-#. placeholder {0}: profile.postsCount || 0
-#: src/screens/Profile/Header/Metrics.tsx:59
-msgid "{0, plural, one {post} other {posts}}"
-msgstr "{0, plural, one {post} other {posts}}"
-
 #. placeholder {0}: policies.length
 #: src/screens/ModerationInbox/Notice.tsx:260
 msgid "{0, plural, one {Rule violated:} other {Rules violated:}}"
 msgstr "{0, plural, one {Règle enfreinte :} other {Règles enfreintes :}}"
+
+#. placeholder {0}: profile.postsCount || 0
+#: src/screens/Profile/Header/Metrics.tsx:59
+msgid "{0, plural, one {Visk} other {Visks}}"
+msgstr "{0, plural, one {Visk} other {Visks}}"
+
+#. placeholder {0}: profile.followersCount || 0
+#: src/components/ProfileHoverCard/index.web.tsx:478
+#: src/screens/Profile/Header/Metrics.tsx:22
+msgid "{0, plural, one {Visker} other {Viskers}}"
+msgstr "{0, plural, one {Visker} other {Viskers}}"
+
+#. placeholder {0}: profile.followsCount || 0
+#: src/components/ProfileHoverCard/index.web.tsx:482
+#: src/screens/Profile/Header/Metrics.tsx:26
+msgid "{0, plural, one {Visking} other {Visking}}"
+msgstr "{0, plural, one {Visking} other {Visking}}"
 
 #. Number of users (always at least 25) who have joined Viskoe using a specific Starter Pack
 #. placeholder {0}: starterPack.joinedAllTimeCount || 0
@@ -329,11 +329,6 @@ msgstr "{0} et {1} ajouté·e·s à la discussion"
 #: src/screens/Atmosphere/components/AppDialog.tsx:45
 msgid "{0} details"
 msgstr "Détails de {0}"
-
-#. placeholder {0}: profile.followsCount || 0
-#: src/screens/Profile/Header/Metrics.tsx:50
-msgid "{0} following"
-msgstr "{0} abonnements"
 
 #. placeholder {0}: provider.name
 #: src/features/profileLinks/components/LinkFormDialog.tsx:354
@@ -414,7 +409,7 @@ msgid "{0} tab, selected"
 msgstr "Onglet {0}, sélectionné"
 
 #. placeholder {0}: data.openReports
-#: src/screens/Admin/Stats.tsx:122
+#: src/screens/Admin/Stats.tsx:126
 msgid "{0} to review ›"
 msgstr "{0} à examiner ›"
 
@@ -423,6 +418,11 @@ msgstr "{0} à examiner ›"
 #: src/view/shell/bottom-bar/BottomBar.tsx:250
 msgid "{0} unread items"
 msgstr "{0} éléments non plus"
+
+#. placeholder {0}: profile.followsCount || 0
+#: src/screens/Profile/Header/Metrics.tsx:50
+msgid "{0} Visking"
+msgstr "{0} Visking"
 
 #. placeholder {0}: action.displayName
 #: src/components/dms/getSystemMessageInfo.ts:58
@@ -702,8 +702,8 @@ msgid "{filterCount, plural, one {+# filter} other {+# filters}}"
 msgstr "{filterCount, plural, one {+ # filtre} other {+ # filtres}}"
 
 #: src/components/ProfileHoverCard/index.web.tsx:601
-msgid "{following} following"
-msgstr "{following} abonnements"
+msgid "{following} Visking"
+msgstr "{following} Visking"
 
 #. How long ago something happened, e.g. "7m ago". The time is already abbreviated and translated.
 #: src/lib/hooks/useTimeAgo.ts:207
@@ -714,8 +714,8 @@ msgstr "il y a {formatted}"
 #. '{postCount} {posts}', e.g., '1.2K posts'
 #: src/components/interstitials/FeedTrendingTopics.tsx:254
 #: src/screens/Search/modules/ExploreTrendingTopics.tsx:213
-msgid "{formattedPostCount} {postCount, plural, one {post} other {posts}}"
-msgstr "{formattedPostCount} {postCount, plural, one {post} other {posts}}"
+msgid "{formattedPostCount} {postCount, plural, one {Visk} other {Visks}}"
+msgstr "{formattedPostCount} {postCount, plural, one {Visk} other {Visks}}"
 
 #: src/components/dms/components/GroupChatProfileCard.tsx:35
 #: src/components/dms/InitiateChatFlow.tsx:1146
@@ -882,13 +882,13 @@ msgstr "{name} s’est abonné·e en retour à votre compte"
 msgid "{name} followed you back via starter pack {starterPackName}"
 msgstr "{name} s’est abonné·e en retour à votre compte via le kit de démarrage {starterPackName}"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:352
-msgid "{name} liked {count} of your {count, plural, one {post} other {posts}}"
-msgstr "{name} a aimé {count} de {count, plural, one {vos posts} other {vos posts}}"
-
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:415
 msgid "{name} liked {count} of your {count, plural, one {repost} other {reposts}}"
 msgstr "{name} a aimé {count} de {count, plural, one {vos reposts} other {vos reposts}}"
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:352
+msgid "{name} liked {count} of your {count, plural, one {Visk} other {Visks}}"
+msgstr "{name} a aimé {count} de vos {count, plural, one {Visks} other {Visks}}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:490
 msgid "{name} liked your custom feed"
@@ -911,13 +911,13 @@ msgstr "{name} a réagi {0} à {target}"
 msgid "{name} removed their verification from your account"
 msgstr "{name} a retiré sa vérification de votre compte"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:383
-msgid "{name} reposted {count} of your {count, plural, one {post} other {posts}}"
-msgstr "{name} a reposté {count} de {count, plural, one {vos posts} other {vos posts}}"
-
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:447
 msgid "{name} reposted {count} of your {count, plural, one {repost} other {reposts}}"
 msgstr "{name} a reposté {count} de {count, plural, one {vos reposts} other {vos reposts}}"
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:383
+msgid "{name} reposted {count} of your {count, plural, one {Visk} other {Visks}}"
+msgstr "{name} a republié {count} de vos {count, plural, one {Visks} other {Visks}}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:244
 msgid "{name} reposted your repost"
@@ -1141,13 +1141,13 @@ msgstr "<0/> s’est abonné·e à votre compte"
 msgid "<0/> followed you back! 🎉"
 msgstr "<0/> s’est abonné·e à votre compte en retour ! 🎉"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:358
-msgid "<0/> liked {count} of your {count, plural, one {post} other {posts}}"
-msgstr "<0/> ont aimé {count} de vos {count, plural, one {posts} other {posts}}"
-
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:421
 msgid "<0/> liked {count} of your {count, plural, one {repost} other {reposts}}"
 msgstr "<0/> ont aimé {count} de vos {count, plural, one {reposts} other {reposts}}"
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:358
+msgid "<0/> liked {count} of your {count, plural, one {Visk} other {Visks}}"
+msgstr "<0/> a aimé {count} de vos {count, plural, one {Visks} other {Visks}}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:512
 msgid "<0/> liked your custom feed"
@@ -1165,13 +1165,13 @@ msgstr "<0/> a aimé votre repost"
 msgid "<0/> removed their verification from your account"
 msgstr "<0/> a retiré sa vérification de votre compte"
 
-#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:389
-msgid "<0/> reposted {count} of your {count, plural, one {post} other {posts}}"
-msgstr "<0/> ont reposté {count} de vos {count, plural, one {posts} other {posts}}"
-
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:453
 msgid "<0/> reposted {count} of your {count, plural, one {repost} other {reposts}}"
 msgstr "<0/> ont reposté {count} de vos {count, plural, one {reposts} other {reposts}}"
+
+#: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:389
+msgid "<0/> reposted {count} of your {count, plural, one {Visk} other {Visks}}"
+msgstr "<0/> a republié {count} de vos {count, plural, one {Visks} other {Visks}}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:159
 msgid "<0/> reposted your post"
@@ -1205,18 +1205,6 @@ msgctxt "profiles"
 msgid "<0>{0}, </0><1>{1}, </1>and {2, plural, one {# other} other {# others}} are included in your Starter Pack"
 msgstr "<0>{0}, </0><1>{1} </1>et {2, plural, one {# autre} other {# autres}} sont inclus dans votre kit de démarrage"
 
-#. placeholder {0}: formatCount(i18n, profile?.followersCount ?? 0)
-#. placeholder {1}: profile?.followersCount || 0
-#: src/view/shell/Drawer.tsx:182
-msgid "<0>{0}</0> {1, plural, one {follower} other {followers}}"
-msgstr "<0>{0}</0> {1, plural, one {abonné·e} other {abonné·e·s}}"
-
-#. placeholder {0}: formatCount(i18n, profile?.followsCount ?? 0)
-#. placeholder {1}: profile?.followsCount || 0
-#: src/view/shell/Drawer.tsx:193
-msgid "<0>{0}</0> {1, plural, one {following} other {following}}"
-msgstr "<0>{0}</0> {1, plural, one {abonnement} other {abonnements}}"
-
 #. Quote count display, the <0> tags enclose the number of quotes in bold (will never be 0)
 #. placeholder {0}: formatPostStatCount(post.quoteCount)
 #. placeholder {1}: post.quoteCount
@@ -1237,6 +1225,18 @@ msgstr "<0>{0}</0> {1, plural, one {repost} other {reposts}}"
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:469
 msgid "<0>{0}</0> {1, plural, one {save} other {saves}}"
 msgstr "<0>{0}</0> {1, plural, one {conservé} other {conservés}}"
+
+#. placeholder {0}: formatCount(i18n, profile?.followersCount ?? 0)
+#. placeholder {1}: profile?.followersCount || 0
+#: src/view/shell/Drawer.tsx:182
+msgid "<0>{0}</0> {1, plural, one {Visker} other {Viskers}}"
+msgstr "<0>{0}</0> {1, plural, one {Visker} other {Viskers}}"
+
+#. placeholder {0}: formatCount(i18n, profile?.followsCount ?? 0)
+#. placeholder {1}: profile?.followsCount || 0
+#: src/view/shell/Drawer.tsx:193
+msgid "<0>{0}</0> {1, plural, one {Visking} other {Visking}}"
+msgstr "<0>{0}</0> {1, plural, one {Visking} other {Visking}}"
 
 #. Post view count. The number is bold and may use compact notation, such as 1.8K.
 #. placeholder {0}: formatCount(count)
@@ -1574,8 +1574,8 @@ msgstr "État du compte"
 msgid "Account status by {authorName}"
 msgstr "Statut du compte par {authorName}"
 
-#: src/screens/Admin/Reports.tsx:50
-#: src/screens/Admin/Reports.tsx:240
+#: src/screens/Admin/Reports.tsx:57
+#: src/screens/Admin/Reports.tsx:276
 #: src/screens/ModerationInbox/components/util/reportActionLabel.ts:30
 #: src/screens/ModerationInbox/components/util/reportedSubjectStatus.ts:19
 msgid "Account suspended"
@@ -4351,7 +4351,7 @@ msgstr "Impossible de charger les recommandations. Veuillez réessayer."
 msgid "Could not load the admin page."
 msgstr "Impossible de charger la page admin."
 
-#: src/screens/Admin/Reports.tsx:111
+#: src/screens/Admin/Reports.tsx:118
 msgid "Could not load the reports."
 msgstr "Impossible de charger les signalements."
 
@@ -5002,7 +5002,7 @@ msgstr "Découvrir l’Atmosphère"
 
 #: src/components/Dialog/index.tsx:606
 #: src/features/inviteFriends/components/FollowersPromoBanner.tsx:86
-#: src/screens/Admin/Reports.tsx:231
+#: src/screens/Admin/Reports.tsx:267
 msgid "Dismiss"
 msgstr "Ignorer"
 
@@ -5031,7 +5031,7 @@ msgstr "Ignorer les centres d’intérêt"
 msgid "Dismiss live event banner"
 msgstr "Ignorer la bannière du direct"
 
-#: src/screens/Admin/Reports.tsx:225
+#: src/screens/Admin/Reports.tsx:261
 msgid "Dismiss this report"
 msgstr "Classer ce signalement"
 
@@ -5043,7 +5043,7 @@ msgstr "Ignorer cette section"
 msgid "Dismiss this suggestion"
 msgstr "Ignorer cette suggestion"
 
-#: src/screens/Admin/Reports.tsx:242
+#: src/screens/Admin/Reports.tsx:278
 msgid "Dismissed"
 msgstr "Classé"
 
@@ -6625,55 +6625,6 @@ msgctxt "Notifications section header"
 msgid "Followed you"
 msgstr "Abonné·e·s à vous"
 
-#. User is following this account, click to unfollow
-#. User is following this account, click to unfollow
-#: src/components/ProfileCard.tsx:542
-#: src/components/ProfileHoverCard/index.web.tsx:528
-#: src/components/ProfileHoverCard/index.web.tsx:539
-#: src/screens/Atmosphere/index.tsx:48
-#: src/screens/Notifications/components/NotificationItem/Item/profile.tsx:224
-#: src/screens/PostThread/components/ThreadItemAnchorFollowButton.tsx:173
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:426
-#: src/screens/VideoFeed/index.tsx:1060
-msgid "Following"
-msgstr "Abonné·e"
-
-#: src/lib/strings/feed-names.ts:13
-#: src/screens/SavedFeeds.tsx:618
-#: src/view/screens/Feeds.tsx:597
-msgctxt "feed-name"
-msgid "Following"
-msgstr "Abonnements"
-
-#. placeholder {0}: sanitizeDisplayName( displayNameOrHandle, moderation.ui('displayName'), )
-#. placeholder {0}: sanitizeDisplayName( displayNameOrHandle, moderation.ui('displayName'), )
-#: src/components/ProfileCard.tsx:496
-#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:265
-msgid "Following {0}"
-msgstr "Abonné·e à {0}"
-
-#: src/screens/Messages/ConversationSettings/Member.tsx:66
-msgid "Following {displayName}"
-msgstr "Abonné·e à {displayName}"
-
-#: src/screens/VideoFeed/index.tsx:1040
-msgid "Following {handle}"
-msgstr "Abonné·e à {handle}"
-
-#: src/screens/Notifications/components/NotificationItem/Item/profile.tsx:214
-msgid "Following {name}"
-msgstr "Abonné·e désormais à {name}"
-
-#: src/screens/Settings/ContentAndMediaSettings.tsx:78
-#: src/screens/Settings/ContentAndMediaSettings.tsx:81
-msgid "Following feed preferences"
-msgstr "Préférences du fil Abonnements"
-
-#: src/Navigation.tsx:462
-#: src/screens/Settings/FollowingFeedPreferences.tsx:57
-msgid "Following Feed Preferences"
-msgstr "Préférences du fil Abonnements"
-
 #. Tab label in Notifications that shows people who followed you. Space is tight, so keep it as short as possible.
 #: src/screens/Notifications/index.tsx:133
 msgctxt "notifications tab"
@@ -7374,12 +7325,12 @@ msgstr "Cacher cette carte"
 msgid "Hide this reply?"
 msgstr "Cacher cette réponse ?"
 
-#: src/screens/Admin/Reports.tsx:204
+#: src/screens/Admin/Reports.tsx:240
 msgid "Hide this Visk"
 msgstr "Masquer ce Visk"
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:831
-#: src/screens/Admin/Reports.tsx:248
+#: src/screens/Admin/Reports.tsx:284
 msgid "Hide this Visk?"
 msgstr "Masquer ce Visk ?"
 
@@ -7403,8 +7354,8 @@ msgstr "Cacher les vidéos tendances ?"
 msgid "Hide verification badges"
 msgstr "Masquer les badges de vérification"
 
-#: src/screens/Admin/Reports.tsx:210
-#: src/screens/Admin/Reports.tsx:250
+#: src/screens/Admin/Reports.tsx:246
+#: src/screens/Admin/Reports.tsx:286
 msgid "Hide Visk"
 msgstr "Masquer le Visk"
 
@@ -7897,7 +7848,7 @@ msgstr "Code d’invitation"
 msgid "Invite code not accepted. Check that you input it correctly and try again."
 msgstr "Code d’invitation refusé. Vérifiez que vous l’avez saisi correctement et réessayez."
 
-#: src/screens/Admin/Stats.tsx:138
+#: src/screens/Admin/Stats.tsx:142
 msgid "Invite codes"
 msgstr "Codes d’invitation"
 
@@ -7977,7 +7928,7 @@ msgstr "Il disparaît pour tout le groupe, avec ses réponses."
 msgid "It looks like some of your contacts have not tried to find you here yet. You can personally invite them by customizing a draft message we will provide."
 msgstr "On dirait que certains de vos contacts n’ont pas encore essayé de vous retrouver par ici. Vous pouvez les inviter personnellement grâce à un brouillon de message à personnaliser que nous vous proposerons."
 
-#: src/screens/Admin/Reports.tsx:249
+#: src/screens/Admin/Reports.tsx:285
 msgid "It will no longer appear in Viskoé for anyone."
 msgstr "Il n’apparaîtra plus dans Viskoé, pour personne."
 
@@ -8051,8 +8002,8 @@ msgstr "Tenez-moi au courant"
 
 #. Name for a feature flag
 #: src/analytics/features/index.ts:114
-msgid "Keep your place in the Following feed"
-msgstr "Garder votre position dans le fil d’actu Abonnements"
+msgid "Keep your place in the Visking feed"
+msgstr "Garder votre position dans le fil Visking"
 
 #: src/components/whisper/PushCard.tsx:29
 msgid "Know when you've been Visked"
@@ -8132,11 +8083,11 @@ msgstr "Langues"
 msgid "Larger"
 msgstr "Plus grande"
 
-#: src/screens/Admin/Stats.tsx:132
+#: src/screens/Admin/Stats.tsx:136
 msgid "last 24 hours"
 msgstr "dernières 24 heures"
 
-#: src/screens/Admin/Stats.tsx:133
+#: src/screens/Admin/Stats.tsx:137
 msgid "last 7 days"
 msgstr "7 derniers jours"
 
@@ -8779,8 +8730,8 @@ msgid "Looks like you unpinned all your feeds. But don't worry, you can add some
 msgstr "On dirait que vous avez désépinglé tous vos fils d’actu. Mais pas d’inquiétudes : vous pouvez en ajouter ci-dessous 😄"
 
 #: src/screens/Feeds/NoFollowingFeed.tsx:36
-msgid "Looks like you're missing a following feed. <0>Click here to add one.</0>"
-msgstr "On dirait que vous n’avez plus de fil Abonnements. <0>Cliquez ici pour en rajouter un.</0>"
+msgid "Looks like you're missing a Visking feed. <0>Click here to add one.</0>"
+msgstr "Il semble que votre fil Visking manque. <0>Cliquez ici pour l’ajouter.</0>"
 
 #. Accessibility label for the icon-only pill that filters the GIF picker to GIFs about love/affection.
 #: src/features/gifPicker/components/GifCategoryPills.tsx:55
@@ -8929,7 +8880,7 @@ msgstr "Carte moyenne"
 msgid "Member removed from group chat."
 msgstr "Membre retiré de la discussion de groupe."
 
-#: src/screens/Admin/Stats.tsx:131
+#: src/screens/Admin/Stats.tsx:135
 msgid "members"
 msgstr "membres"
 
@@ -9399,12 +9350,12 @@ msgid "New {0}"
 msgstr "Nouveau {0}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:565
-msgid "New {count, plural, one {post} other {posts}} from {name}"
-msgstr "{count, plural, one {Nouveau post} other {Nouveaux posts}} de {name}"
+msgid "New {count, plural, one {Visk} other {Visks}} from {name}"
+msgstr "{count, plural, one {Nouveau Visk} other {Nouveaux Visks}} de {name}"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/aggregate.tsx:593
-msgid "New {count, plural, one {post} other {posts}} from <0/>"
-msgstr "{count, plural, one {Nouveau post} other {Nouveaux posts}} de <0/>"
+msgid "New {count, plural, one {Visk} other {Visks}} from <0/>"
+msgstr "{count, plural, one {Nouveau Visk} other {Nouveaux Visks}} de <0/>"
 
 #: src/components/dms/dialogs/NewChatDialog.tsx:162
 #: src/components/dms/dialogs/NewChatDialog.tsx:177
@@ -9567,7 +9518,7 @@ msgstr "Nouveaux Visks de {name} et {others, plural, one {# autre personne} othe
 msgid "New Visks from {name} and {secondName}"
 msgstr "Nouveaux Visks de {name} et {secondName}"
 
-#: src/screens/Admin/Stats.tsx:171
+#: src/screens/Admin/Stats.tsx:175
 msgid "Newest members"
 msgstr "Nouveaux membres"
 
@@ -9717,12 +9668,12 @@ msgstr "Aucune liste"
 #. placeholder {0}: sanitizeDisplayName( displayNameOrHandle, moderation.ui('displayName'), )
 #: src/components/ProfileCard.tsx:524
 #: src/screens/Profile/Header/ProfileHeaderStandard.tsx:294
-msgid "No longer following {0}"
-msgstr "Plus abonné·e à {0}"
+msgid "No longer Visking {0}"
+msgstr "Vous ne viskez plus {0}"
 
 #: src/screens/Notifications/components/NotificationItem/Item/profile.tsx:211
-msgid "No longer following {name}"
-msgstr "Plus abonné·e à {name}"
+msgid "No longer Visking {name}"
+msgstr "Vous ne viskez plus {name}"
 
 #: src/screens/Search/components/AdvancedSearchDialog/MediaDropdown.tsx:22
 #: src/screens/Search/components/AdvancedSearchDialog/MediaDropdown.tsx:27
@@ -9822,7 +9773,7 @@ msgstr "Aucune réponse pour l’instant"
 msgid "No reports match this filter"
 msgstr "Aucun signalement ne correspondant à ce filtre"
 
-#: src/screens/Admin/Reports.tsx:117
+#: src/screens/Admin/Reports.tsx:130
 msgid "No reports to review. All quiet."
 msgstr "Aucun signalement à examiner. Tout est calme."
 
@@ -9830,7 +9781,7 @@ msgstr "Aucun signalement à examiner. Tout est calme."
 msgid "No reposts yet"
 msgstr "Pas encore de reposts"
 
-#: src/screens/Admin/Reports.tsx:119
+#: src/screens/Admin/Reports.tsx:132
 msgid "No resolved reports yet."
 msgstr "Aucun signalement traité pour l’instant."
 
@@ -9973,7 +9924,7 @@ msgstr "Aucun"
 msgid "None of these words"
 msgstr "Aucun de ces mots"
 
-#: src/screens/Admin/Stats.tsx:124
+#: src/screens/Admin/Stats.tsx:128
 msgid "None to review ›"
 msgstr "Aucun à examiner ›"
 
@@ -9987,8 +9938,8 @@ msgid "Not available on this platform."
 msgstr "Indisponible sur cette plateforme."
 
 #: src/components/KnownFollowers.tsx:253
-msgid "Not followed by anyone you’re following"
-msgstr "N’a aucun abonné·e auquel vous êtes abonné·e"
+msgid "Not followed by anyone you’re Visking"
+msgstr "Suivi par personne de votre Visking"
 
 #: src/Navigation.tsx:197
 #: src/view/screens/Profile.tsx:154
@@ -10256,8 +10207,8 @@ msgstr "Seuls les fichiers WebVTT (.vtt) sont pris en charge"
 
 #. placeholder {0}: who.join(', ')
 #: src/screens/Whisper/GroupEdit.tsx:125
-msgid "Only your Viskers can join your groups. Not following you: {0}"
-msgstr "Seuls vos Viskers peuvent rejoindre vos groupes. Ne vous suit pas : {0}"
+msgid "Only your Viskers can join your groups. Not your Viskers: {0}"
+msgstr ""
 
 #: src/components/Lists.tsx:99
 msgid "Oops, something went wrong!"
@@ -10417,7 +10368,7 @@ msgid "Open profile"
 msgstr "Ouvrir le profil"
 
 #. placeholder {0}: m.handle
-#: src/screens/Admin/Stats.tsx:176
+#: src/screens/Admin/Stats.tsx:180
 msgid "Open profile of {0}"
 msgstr "Ouvrir le profil de {0}"
 
@@ -10425,7 +10376,7 @@ msgstr "Ouvrir le profil de {0}"
 msgid "Open QR code scanner"
 msgstr "Ouvrir le scanner de QR code"
 
-#: src/screens/Admin/Reports.tsx:86
+#: src/screens/Admin/Reports.tsx:93
 #: src/screens/Admin/Stats.tsx:94
 msgid "Open reports"
 msgstr "Signalements à examiner"
@@ -10469,7 +10420,7 @@ msgstr "Ouvrir le Visk"
 msgid "Open Visk options menu"
 msgstr "Ouvrir le menu d’options du Visk"
 
-#: src/screens/Admin/Reports.tsx:172
+#: src/screens/Admin/Reports.tsx:194
 msgid "Open what was reported"
 msgstr "Ouvrir ce qui a été signalé"
 
@@ -10822,11 +10773,6 @@ msgstr "Les personnes à qui {ownerName} est abonné·e peuvent demander à rejo
 #: src/Navigation.tsx:298
 msgid "People followed by @{0}"
 msgstr "Abonnements de @{0}"
-
-#. placeholder {0}: route.params.name
-#: src/Navigation.tsx:291
-msgid "People following @{0}"
-msgstr "Personnes abonnées à @{0}"
 
 #: src/screens/Settings/NotificationSettings/components/PreferenceControls.tsx:180
 #: src/screens/Settings/NotificationSettings/components/PreferenceControls.tsx:184
@@ -11659,8 +11605,8 @@ msgid "Reconnect"
 msgstr "Se reconnecter"
 
 #. Pill on the notifications list, shown when there are new notifications to load.
-#: src/screens/Admin/Reports.tsx:71
 #: src/screens/Admin/Reports.tsx:78
+#: src/screens/Admin/Reports.tsx:85
 #: src/screens/Admin/Stats.tsx:68
 #: src/screens/Admin/Stats.tsx:75
 #: src/screens/Notifications/components/RefreshPill.tsx:101
@@ -12142,7 +12088,7 @@ msgstr "Signaler la conversation"
 msgid "Report dialog"
 msgstr "Fenêtre de dialogue de signalement"
 
-#: src/screens/Admin/Reports.tsx:51
+#: src/screens/Admin/Reports.tsx:58
 msgid "Report dismissed"
 msgstr "Signalement classé"
 
@@ -12265,7 +12211,7 @@ msgid "Report Visk"
 msgstr "Signaler le Visk"
 
 #. placeholder {0}: r.reporter.handle
-#: src/screens/Admin/Reports.tsx:198
+#: src/screens/Admin/Reports.tsx:234
 msgid "Reported by @{0}"
 msgstr "Signalé par @{0}"
 
@@ -12274,7 +12220,7 @@ msgid "Reporting restricted"
 msgstr "Signalement restreint"
 
 #: src/Navigation.tsx:431
-#: src/screens/Admin/Reports.tsx:66
+#: src/screens/Admin/Reports.tsx:73
 #: src/screens/Admin/Stats.tsx:113
 msgid "Reports"
 msgstr "Signalements"
@@ -12468,7 +12414,7 @@ msgstr "Réinitialiser mot de passe"
 msgid "Reset your password by sending a code to your email"
 msgstr "Réinitialise votre mot de passe en vous envoyant un code par e-mail"
 
-#: src/screens/Admin/Reports.tsx:100
+#: src/screens/Admin/Reports.tsx:107
 msgid "Resolved"
 msgstr "Traités"
 
@@ -12477,7 +12423,7 @@ msgctxt "moderation-report-filter"
 msgid "Resolved"
 msgstr "Résolus"
 
-#: src/screens/Admin/Reports.tsx:95
+#: src/screens/Admin/Reports.tsx:102
 msgid "Resolved reports"
 msgstr "Signalements traités"
 
@@ -12694,10 +12640,10 @@ msgstr "Enregistrer ces choix pour la prochaine fois"
 msgid "Save to my feeds"
 msgstr "Enregistrer dans mes fils d’actu"
 
-#. Description of a feature flag (Keep your place in the Following feed)
+#. Description of a feature flag (Keep your place in the Visking feed)
 #: src/analytics/features/index.ts:120
-msgid "Save your position in the Following feed between sessions. New posts wait above you until you’re ready to view them."
-msgstr "Enregistre votre position dans le fil d’actu Abonnements entre les sessions. Les nouveaux posts vous attendront au-dessus jusqu’à ce que vous soyez prêt·e à les voir."
+msgid "Save your position in the Visking feed between sessions. New posts wait above you until you’re ready to view them."
+msgstr "Garde votre position dans le fil Visking d’une session à l’autre. Les nouveaux Visks vous attendent au-dessus jusqu’à ce que vous soyez prêt à les voir."
 
 #. Share menu toggle label once the post is in saved posts; tapping again removes it
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:78
@@ -13687,8 +13633,8 @@ msgstr "Réafficher ses reposts dans les fils d’actu"
 
 #: src/screens/Settings/FollowingFeedPreferences.tsx:133
 #: src/screens/Settings/FollowingFeedPreferences.tsx:143
-msgid "Show samples of your saved feeds in your Following feed"
-msgstr "Afficher des extraits de vos fils d’actu enregistrés dans votre fil Abonnements"
+msgid "Show samples of your saved feeds in your Visking feed"
+msgstr "Afficher des extraits de vos fils enregistrés dans votre fil Visking"
 
 #: src/screens/Settings/ThreadPreferences.tsx:99
 msgid "Show Visk replies in a threaded tree view"
@@ -14380,20 +14326,20 @@ msgstr "Soutenir sur {0}"
 msgid "Supported sites"
 msgstr "Sites pris en charge"
 
-#: src/screens/Admin/Reports.tsx:261
+#: src/screens/Admin/Reports.tsx:297
 msgid "Suspend"
 msgstr "Suspendre"
 
 #. placeholder {0}: r.subject.handle
-#: src/screens/Admin/Reports.tsx:255
+#: src/screens/Admin/Reports.tsx:291
 msgid "Suspend @{0}?"
 msgstr "Suspendre @{0} ?"
 
-#: src/screens/Admin/Reports.tsx:221
+#: src/screens/Admin/Reports.tsx:257
 msgid "Suspend account"
 msgstr "Suspendre le compte"
 
-#: src/screens/Admin/Reports.tsx:215
+#: src/screens/Admin/Reports.tsx:251
 msgid "Suspend this account"
 msgstr "Suspendre ce compte"
 
@@ -14861,7 +14807,7 @@ msgstr "La vidéo n’a pas pu être envoyée à votre hébergeur. Veuillez rée
 msgid "The Viskoé web application"
 msgstr "L’application web Viskoé"
 
-#: src/screens/Admin/Reports.tsx:189
+#: src/screens/Admin/Reports.tsx:223
 msgid "The whole account was reported."
 msgstr "C’est le compte entier qui a été signalé."
 
@@ -15010,8 +14956,8 @@ msgid "These hashtags"
 msgstr "Ces mot-clés"
 
 #: src/screens/Settings/FollowingFeedPreferences.tsx:66
-msgid "These settings only apply to the Following feed."
-msgstr "Ces paramètres s’appliquent seulement pour votre fil Abonnements."
+msgid "These settings only apply to the Visking feed."
+msgstr "Ces réglages ne s’appliquent qu’au fil Visking."
 
 #. Advanced search filter
 #: src/screens/Search/components/AdvancedSearchDialog/hooks.tsx:58
@@ -15022,7 +14968,7 @@ msgstr "Ces URLs"
 msgid "They own this chat"
 msgstr "Ce compte est propriétaire de la discussion"
 
-#: src/screens/Admin/Reports.tsx:258
+#: src/screens/Admin/Reports.tsx:294
 msgid "They will no longer be able to sign in, and their Visks disappear from Viskoé."
 msgstr "Cette personne ne pourra plus se connecter et ses Visks disparaissent de Viskoé."
 
@@ -15064,7 +15010,7 @@ msgstr "Ce compte a demandé aux personnes de se connecter pour voir son profil.
 msgid "This account is blocked by one or more of your moderation lists. To unblock, please visit the lists directly and remove this user."
 msgstr "Ce compte est bloqué par un ou plusieurs de vos listes de modération. Pour le débloquer, visitez vos listes directement et retirez-en ce compte."
 
-#: src/screens/Admin/Reports.tsx:259
+#: src/screens/Admin/Reports.tsx:295
 msgid "This account is hosted elsewhere (for example Bluesky), so Viskoé can’t close it. The reported Visk is hidden, and the account is put on Viskoé’s blocked list."
 msgstr "Ce compte est hébergé ailleurs (par exemple sur Bluesky) : Viskoé ne peut pas le fermer. Le Visk signalé est masqué et le compte est ajouté à la liste de blocage de Viskoé."
 
@@ -15422,8 +15368,8 @@ msgid "This user is new here. Press for more info about when they joined."
 msgstr "Ce compte est nouveau ici. Appuyez pour obtenir plus d’informations sur sa date d’arrivée."
 
 #: src/view/com/profile/ProfileFollows.tsx:197
-msgid "This user isn't following anyone."
-msgstr "Ce compte n’est abonné à personne."
+msgid "This user isn't Visking anyone."
+msgstr "Cette personne ne viske personne."
 
 #: src/components/Post/Embed/VideoEmbed/index.web.tsx:396
 msgid "This video can’t be played on your device. Your browser or system may be missing the required video codecs (H.264/AAC)."
@@ -15547,7 +15493,7 @@ msgstr "Pour désactiver le 2FA par e-mail, veuillez prouver que vous avez accè
 msgid "To log out, <0>click here</0>. Or if you’d prefer, you can <1>delete your account</1>."
 msgstr "Pour vous déconnecter, <0>cliquez ici</0>. Ou si vous préférez, vous pouvez <1>supprimer votre compte</1>."
 
-#: src/screens/Admin/Reports.tsx:91
+#: src/screens/Admin/Reports.tsx:98
 msgid "To review"
 msgstr "À examiner"
 
@@ -16345,11 +16291,6 @@ msgstr "Pseudo ou e-mail"
 msgid "users followed by <0>@{0}</0>"
 msgstr "abonnements de <0>@{0}</0>"
 
-#. placeholder {0}: post.author.handle
-#: src/components/WhoCanReply.tsx:346
-msgid "users following <0>@{0}</0>"
-msgstr "comptes abonnés à <0>@{0}</0>"
-
 #: src/screens/Atmosphere/components/appCategories.ts:18
 msgid "Utils"
 msgstr "Utilitaires"
@@ -16905,8 +16846,8 @@ msgstr "Visk de @{0}"
 msgid "Visk has been deleted"
 msgstr "Le Visk a été supprimé"
 
-#: src/screens/Admin/Reports.tsx:48
-#: src/screens/Admin/Reports.tsx:238
+#: src/screens/Admin/Reports.tsx:55
+#: src/screens/Admin/Reports.tsx:274
 msgid "Visk hidden"
 msgstr "Visk masqué"
 
@@ -16961,14 +16902,73 @@ msgid "Viskers can join"
 msgstr "Les Viskers peuvent rejoindre"
 
 #. placeholder {0}: route.params.name
+#: src/Navigation.tsx:291
+msgid "Viskers of @{0}"
+msgstr "Viskers de @{0}"
+
+#. placeholder {0}: route.params.name
 #: src/Navigation.tsx:305
 msgid "Viskers of @{0} that you know"
 msgstr "Viskers de @{0} que vous connaissez"
+
+#. placeholder {0}: post.author.handle
+#: src/components/WhoCanReply.tsx:346
+msgid "Viskers of <0>@{0}</0>"
+msgstr "Viskers de <0>@{0}</0>"
 
 #: src/screens/Profile/KnownFollowers.tsx:98
 #: src/screens/Profile/KnownFollowers.tsx:115
 msgid "Viskers you know"
 msgstr "Viskers que vous connaissez"
+
+#. User is following this account, click to unfollow
+#. User is following this account, click to unfollow
+#: src/components/ProfileCard.tsx:542
+#: src/components/ProfileHoverCard/index.web.tsx:528
+#: src/components/ProfileHoverCard/index.web.tsx:539
+#: src/screens/Atmosphere/index.tsx:48
+#: src/screens/Notifications/components/NotificationItem/Item/profile.tsx:224
+#: src/screens/PostThread/components/ThreadItemAnchorFollowButton.tsx:173
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:426
+#: src/screens/VideoFeed/index.tsx:1060
+msgid "Visking"
+msgstr "Visking"
+
+#: src/lib/strings/feed-names.ts:13
+#: src/screens/SavedFeeds.tsx:618
+#: src/view/screens/Feeds.tsx:597
+msgctxt "feed-name"
+msgid "Visking"
+msgstr "Visking"
+
+#. placeholder {0}: sanitizeDisplayName( displayNameOrHandle, moderation.ui('displayName'), )
+#. placeholder {0}: sanitizeDisplayName( displayNameOrHandle, moderation.ui('displayName'), )
+#: src/components/ProfileCard.tsx:496
+#: src/screens/Profile/Header/ProfileHeaderStandard.tsx:265
+msgid "Visking {0}"
+msgstr "Visking {0}"
+
+#: src/screens/Messages/ConversationSettings/Member.tsx:66
+msgid "Visking {displayName}"
+msgstr "Visking {displayName}"
+
+#: src/screens/VideoFeed/index.tsx:1040
+msgid "Visking {handle}"
+msgstr "Visking {handle}"
+
+#: src/screens/Notifications/components/NotificationItem/Item/profile.tsx:214
+msgid "Visking {name}"
+msgstr "Visking {name}"
+
+#: src/screens/Settings/ContentAndMediaSettings.tsx:78
+#: src/screens/Settings/ContentAndMediaSettings.tsx:81
+msgid "Visking feed preferences"
+msgstr "Préférences du fil Visking"
+
+#: src/Navigation.tsx:462
+#: src/screens/Settings/FollowingFeedPreferences.tsx:57
+msgid "Visking Feed Preferences"
+msgstr "Préférences du fil Visking"
 
 #: src/Navigation.tsx:436
 #: src/screens/Admin/Stats.tsx:63
@@ -17688,8 +17688,8 @@ msgid "You are not allowed to upload videos."
 msgstr "Vous n’êtes pas autorisé à envoyer des vidéos."
 
 #: src/view/com/profile/ProfileFollows.tsx:196
-msgid "You are not following anyone yet"
-msgstr "Vous n’êtes abonné·e à personne pour l’instant"
+msgid "You are not Visking anyone yet"
+msgstr "Vous ne viskez encore personne"
 
 #: src/features/liveNow/index.tsx:320
 msgid "You are now live!"
@@ -17998,8 +17998,8 @@ msgid "You must be at least 18 years old to use Viskoé. Read our <0>Terms of Se
 msgstr "Vous devez avoir au moins 18 ans pour utiliser Viskoé. Lisez nos <0>conditions d’utilisation</0> pour en savoir plus."
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:362
-msgid "You must be following at least seven other people to generate a Starter Pack."
-msgstr "Vous devez être abonné·e à au moins sept autres personnes pour générer un kit de démarrage."
+msgid "You must be Visking at least seven other people to generate a Starter Pack."
+msgstr "Vous devez visker au moins sept autres personnes pour créer un kit de démarrage."
 
 #: src/components/StarterPack/QrCodeDialog.tsx:69
 #: src/features/inviteFriends/InviteFriendsDialogInner.tsx:89
@@ -18384,10 +18384,6 @@ msgstr "Votre e-mail n’a pas encore été vérifié. Veuillez le vérifier pou
 msgid "Your first like!"
 msgstr "Votre première mention « j’aime » !"
 
-#: src/view/com/posts/FollowingEmptyState.tsx:42
-msgid "Your following feed is empty! Follow more users to see what's happening."
-msgstr "Votre fil d’actu Abonnements est vide ! Abonnez-vous à plus de comptes pour voir ce qui se passe."
-
 #. placeholder {0}: createFullHandle(subdomain, host)
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:247
 msgid "Your full handle will be <0>@{0}</0>"
@@ -18526,6 +18522,10 @@ msgstr "Votre Visk a été envoyé"
 #: src/components/dialogs/PostInteractionSettingsDialog.tsx:508
 msgid "Your Viskers"
 msgstr "Vos Viskers"
+
+#: src/view/com/posts/FollowingEmptyState.tsx:42
+msgid "Your Visking feed is empty! Follow more users to see what's happening."
+msgstr "Votre fil Visking est vide ! Suivez plus de personnes pour voir ce qui se passe."
 
 #: src/view/com/composer/Composer.tsx:1292
 msgid "Your Visks were sent"

@@ -122,7 +122,7 @@ export function WhisperGroupEditScreen({route}: Props) {
       if (e instanceof WhisperError && e.code === 'NotAVisker') {
         const who = (e.dids ?? []).map(d => profileByDid.get(d)?.handle ?? d)
         setError(
-          l`Only your Viskers can join your groups. Not following you: ${who.join(', ')}`,
+          l`Only your Viskers can join your groups. Not your Viskers: ${who.join(', ')}`,
         )
       } else {
         setError(e instanceof Error ? e.message : l`Something went wrong`)

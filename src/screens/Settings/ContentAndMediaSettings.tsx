@@ -75,10 +75,10 @@ export function ContentAndMediaSettingsScreen({}: Props) {
           </SettingsList.LinkItem>
           <SettingsList.LinkItem
             to="/settings/following-feed"
-            label={_(msg`Following feed preferences`)}>
+            label={_(msg`Visking feed preferences`)}>
             <SettingsList.ItemIcon icon={HomeIcon} />
             <SettingsList.ItemText>
-              <Trans>Following feed preferences</Trans>
+              <Trans>Visking feed preferences</Trans>
             </SettingsList.ItemText>
           </SettingsList.LinkItem>
           <SettingsList.LinkItem

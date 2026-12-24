@@ -344,7 +344,7 @@ function Rule({
   if (rule.type === 'followers') {
     return (
       <Trans>
-        users following{' '}
+        Viskers of{' '}
         <InlineLinkText
           label={`@${post.author.handle}`}
           to={makeProfileLink(post.author)}

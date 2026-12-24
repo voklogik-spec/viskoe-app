@@ -493,7 +493,7 @@ export function FollowButtonInner({
     try {
       await queueFollow()
       Toast.show(
-        l`Following ${sanitizeDisplayName(
+        l`Visking ${sanitizeDisplayName(
           displayNameOrHandle,
           moderation.ui('displayName'),
         )}`,
@@ -521,7 +521,7 @@ export function FollowButtonInner({
     try {
       await queueUnfollow()
       Toast.show(
-        l`No longer following ${sanitizeDisplayName(
+        l`No longer Visking ${sanitizeDisplayName(
           displayNameOrHandle,
           moderation.ui('displayName'),
         )}`,
@@ -540,7 +540,7 @@ export function FollowButtonInner({
   }
 
   const unfollowLabel = l({
-    message: 'Following',
+    message: 'Visking',
     comment: 'User is following this account, click to unfollow',
   })
   const followLabel = profile.viewer?.followedBy

@@ -193,8 +193,8 @@ export function ProfileFollows({name}: {name: string}) {
         emptyType="results"
         emptyMessage={
           isMe
-            ? l`You are not following anyone yet`
-            : l`This user isn't following anyone.`
+            ? l`You are not Visking anyone yet`
+            : l`This user isn't Visking anyone.`
         }
         errorMessage={cleanError(resolveError || error)}
         onRetry={isError ? refetch : undefined}
