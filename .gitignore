@@ -147,3 +147,7 @@ docs/superpowers/
 # Cloudflare wrangler temp files
 .wrangler/
 .icon-sheet.svg
+
+# Viskoé server secrets (never commit)
+services/viskoe-whisper/pds-admin-password
+services/viskoe-whisper/key

@@ -75,6 +75,7 @@ export type CommonNavigatorParams = {
   AppPasswords: undefined
   WhisperGroups: undefined
   WhispersInbox: undefined
+  AdminStats: undefined
   WhisperCompose: {groupId: string}
   WhisperThread: {id: string}
   WhisperGroupEdit: {id: string; shape?: 'losange' | 'decagon' | 'triacontagon'}

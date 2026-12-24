@@ -85,6 +85,7 @@ import {BottomBar} from '#/view/shell/bottom-bar/BottomBar'
 import {createNativeStackNavigatorWithAuth} from '#/view/shell/createNativeStackNavigatorWithAuth'
 import {DesktopLeftNav} from '#/view/shell/desktop/LeftNav'
 import {getNativeTabBarVisibility} from '#/view/shell/nativeTabBarVisibility'
+import {AdminStatsScreen} from '#/screens/Admin/Stats'
 import {AtmosphereScreen} from '#/screens/Atmosphere'
 import {AtmosphereActivityListScreen} from '#/screens/Atmosphere/ActivityList'
 import {BookmarksScreen} from '#/screens/Bookmarks'
@@ -422,6 +423,11 @@ function commonScreens(Stack: typeof Flat, unreadCountLabel?: string) {
         name="WhisperGroupEdit"
         getComponent={() => WhisperGroupEditScreen}
         options={{title: title(msg`Whisper group`), requireAuth: true}}
+      />
+      <Stack.Screen
+        name="AdminStats"
+        getComponent={() => AdminStatsScreen}
+        options={{title: title(msg`Viskoé admin`), requireAuth: true}}
       />
       <Stack.Screen
         name="WhispersInbox"

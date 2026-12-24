@@ -1,5 +1,4 @@
 import {useCallback} from 'react'
-import {type DidString} from '@atproto/syntax'
 
 import {usePdsClient} from '#/state/session'
 import {com} from '#/lexicons'
@@ -96,4 +95,15 @@ export type WhisperReply = {
   author: string
   text: string
   createdAt: string
+}
+
+/** Handles that see the admin page (members and invite codes). */
+export const ADMIN_HANDLES = ['voka.viskoe.com']
+
+export type AdminStats = {
+  total: number
+  day: number
+  week: number
+  newest: {did: string; handle: string; joinedAt: string; code: string | null}[]
+  codes: {code: string; used: number; places: number}[]
 }

@@ -18,6 +18,7 @@ import {
 } from '#/lib/routes/types'
 import {sanitizeDisplayName} from '#/lib/strings/display-names'
 import {sanitizeHandle} from '#/lib/strings/handles'
+import {ADMIN_HANDLES} from '#/lib/whisper/api'
 import {useProfileShadow} from '#/state/cache/profile-shadow'
 import * as persisted from '#/state/persisted'
 import {clearStorage} from '#/state/persisted'
@@ -64,6 +65,7 @@ import {
   PersonX_Stroke2_Corner0_Rounded as PersonXIcon,
 } from '#/components/icons/Person'
 import {RaisingHand4Finger_Stroke2_Corner2_Rounded as HandIcon} from '#/components/icons/RaisingHand'
+import {Shield_Stroke2_Corner0_Rounded as ShieldIcon} from '#/components/icons/Shield'
 import {Window_Stroke2_Corner2_Rounded as WindowIcon} from '#/components/icons/Window'
 import * as Layout from '#/components/Layout'
 import {Loader} from '#/components/Loader'
@@ -184,6 +186,14 @@ export function SettingsScreen({}: Props) {
             <AddAccountRow />
           )}
           <SettingsList.Divider />
+          {currentAccount && ADMIN_HANDLES.includes(currentAccount.handle) && (
+            <SettingsList.LinkItem to="/admin" label={l`Viskoé admin`}>
+              <SettingsList.ItemIcon icon={ShieldIcon} />
+              <SettingsList.ItemText>
+                <Trans>Viskoé admin</Trans>
+              </SettingsList.ItemText>
+            </SettingsList.LinkItem>
+          )}
           <SettingsList.LinkItem to="/groups" label={l`Whisper groups`}>
             <SettingsList.ItemIcon icon={GroupIcon} />
             <SettingsList.ItemText>

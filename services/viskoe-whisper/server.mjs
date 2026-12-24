@@ -14,6 +14,8 @@
 //   ADMIN_HANDLES comma-separated handles told when someone joins Viskoé (default voka.viskoe.com)
 //   PDS_URL       where to list accounts (default https://<PDS_HOST>)
 //   MEMBER_POLL_MS how often to look for new accounts (default 60000)
+//   PDS admin password: read from the file pds-admin-password next to this
+//     script (for the admin page: members and invite codes). Optional.
 //   PUSH_TEST_HOSTS  comma-separated extra push hosts, http allowed (tests only)
 //
 // Auth: every request carries "Authorization: Bearer <token>", where the token
@@ -23,6 +25,7 @@
 
 import crypto from 'node:crypto'
 import http from 'node:http'
+import fs from 'node:fs'
 import {DatabaseSync} from 'node:sqlite'
 
 const PORT = Number(process.env.PORT || 3020)
@@ -246,6 +249,9 @@ async function displayName(did) {
   return name
 }
 
+const joinList = (hs, more) =>
+  hs.slice(0, 3).map(h => '@' + h).join(', ') + (hs.length > 3 ? ` +${hs.length - 3} ${more}` : '')
+
 const SHAPE_MARK = {losange: '◆', decagon: '⬟', triacontagon: '●'}
 const TEXTS = {
   whisper: {
@@ -257,8 +263,14 @@ const TEXTS = {
     fr: n => ({title: `${n} a répondu dans un Whisper`, body: 'Touchez pour lire'}),
   },
   joined: {
-    en: h => ({title: 'New on Viskoé', body: `@${h} joined`}),
-    fr: h => ({title: 'Nouveau sur Viskoé', body: `@${h} a rejoint Viskoé`}),
+    en: hs =>
+      hs.length === 1
+        ? {title: 'New on Viskoé', body: `@${hs[0]} joined`}
+        : {title: `${hs.length} new on Viskoé`, body: joinList(hs, 'more')},
+    fr: hs =>
+      hs.length === 1
+        ? {title: 'Nouveau sur Viskoé', body: `@${hs[0]} a rejoint Viskoé`}
+        : {title: `${hs.length} nouveaux sur Viskoé`, body: joinList(hs, 'autres')},
   },
   allOpened: {
     en: (g, m) => ({title: 'Everyone opened your Whisper', body: `${g} ${m}`}),
@@ -275,7 +287,8 @@ function notify(dids, kind, whisperId, args) {
     for (const sub of q.all(...dids)) {
       const lang = sub.lang.startsWith('fr') ? 'fr' : 'en'
       const text = TEXTS[kind][lang](...args)
-      const url = kind === 'joined' ? `/profile/${whisperId}` : `/whispers/${whisperId}`
+      const url =
+        kind !== 'joined' ? `/whispers/${whisperId}` : whisperId.startsWith('did:') ? `/profile/${whisperId}` : '/search'
       await pushTo(sub, {...text, url, tag: `${kind}-${whisperId}`})
     }
   })
@@ -285,7 +298,12 @@ function notify(dids, kind, whisperId, args) {
 
 const ADMIN_HANDLES = (process.env.ADMIN_HANDLES || 'voka.viskoe.com').split(',').map(h => h.trim()).filter(Boolean)
 const MEMBER_POLL_MS = Number(process.env.MEMBER_POLL_MS || 60_000)
-db.exec('CREATE TABLE IF NOT EXISTS known_members (did TEXT PRIMARY KEY, seen_at TEXT NOT NULL)')
+// At most one "new on Viskoé" notification per JOIN_BATCH_MS (default one hour).
+const JOIN_BATCH_MS = Number(process.env.JOIN_BATCH_MS || 3_600_000)
+db.exec(`
+  CREATE TABLE IF NOT EXISTS known_members (did TEXT PRIMARY KEY, seen_at TEXT NOT NULL);
+  CREATE TABLE IF NOT EXISTS pending_joins (did TEXT PRIMARY KEY, handle TEXT NOT NULL, at TEXT NOT NULL);
+`)
 
 async function xrpc(method, params) {
   const res = await fetch(`${PDS_URL}/xrpc/${method}?${new URLSearchParams(params)}`)
@@ -322,13 +340,24 @@ async function checkNewMembers() {
     for (const d of fresh) add.run(d, now())
     // The first look only learns who is already here; nobody is announced.
     if (!known) return
+    const queue = db.prepare('INSERT OR IGNORE INTO pending_joins (did, handle, at) VALUES (?, ?, ?)')
     for (const did of fresh) {
       if (adminDids.includes(did)) continue
       let handle = did
       try {
         handle = (await xrpc('com.atproto.repo.describeRepo', {repo: did})).handle || did
       } catch {}
-      notify(adminDids, 'joined', did, [handle])
+      queue.run(did, handle, now())
+    }
+    // Send what is waiting, unless a notice already went out within the hour.
+    const waiting = db.prepare('SELECT did, handle FROM pending_joins ORDER BY at').all()
+    const last = Number(db.prepare("SELECT v FROM meta WHERE k = 'joins_sent_at'").get()?.v || 0)
+    if (waiting.length && Date.now() - last >= JOIN_BATCH_MS) {
+      notify(adminDids, 'joined', waiting.length === 1 ? waiting[0].did : 'many', [waiting.map(w => w.handle)])
+      db.prepare("INSERT INTO meta (k, v) VALUES ('joins_sent_at', ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v").run(
+        String(Date.now()),
+      )
+      db.prepare('DELETE FROM pending_joins').run()
     }
   } catch (e) {
     console.error('member check failed:', e.message)
@@ -336,6 +365,56 @@ async function checkNewMembers() {
 }
 setTimeout(checkNewMembers, 2_000)
 setInterval(checkNewMembers, MEMBER_POLL_MS)
+
+// ---------- admin page: members and invite codes ----------
+
+function pdsAdminAuth() {
+  try {
+    const file = process.env.PDS_ADMIN_PASSWORD_FILE || new URL('./pds-admin-password', import.meta.url)
+    const pw = fs.readFileSync(file, 'utf8').trim()
+    return pw ? 'Basic ' + Buffer.from(`admin:${pw}`).toString('base64') : null
+  } catch {
+    return null
+  }
+}
+
+async function adminXrpc(method, params) {
+  const auth = pdsAdminAuth()
+  if (!auth) throw httpError(503, 'NotConfigured', 'The PDS admin password file is missing on the server')
+  const res = await fetch(`${PDS_URL}/xrpc/${method}?${params}`, {headers: {authorization: auth}})
+  if (!res.ok) throw new Error(`${method} ${res.status}`)
+  return res.json()
+}
+
+let statsCache = null
+async function adminStats() {
+  if (statsCache && Date.now() - statsCache.at < 30_000) return statsCache.data
+  const dids = await listAccounts()
+  const infos = []
+  for (let i = 0; i < dids.length; i += 50) {
+    const q = new URLSearchParams()
+    for (const d of dids.slice(i, i + 50)) q.append('dids', d)
+    infos.push(...((await adminXrpc('com.atproto.admin.getAccountInfos', q)).infos || []))
+  }
+  const DAY = 86_400_000
+  const age = i => Date.now() - Date.parse(i.indexedAt || 0)
+  const members = infos
+    .map(i => ({did: i.did, handle: i.handle, joinedAt: i.indexedAt, code: i.invitedBy?.code || null}))
+    .sort((a, b) => (b.joinedAt || '').localeCompare(a.joinedAt || ''))
+  const codes = ((await adminXrpc('com.atproto.admin.getInviteCodes', new URLSearchParams({sort: 'recent', limit: '100'}))).codes || [])
+    .filter(c => !c.disabled)
+    .map(c => ({code: c.code, used: (c.uses || []).length, places: c.available}))
+    .filter(c => c.used > 0 || c.places > 1)
+  const data = {
+    total: members.length,
+    day: infos.filter(i => age(i) < DAY).length,
+    week: infos.filter(i => age(i) < 7 * DAY).length,
+    newest: members.slice(0, 50),
+    codes,
+  }
+  statsCache = {at: Date.now(), data}
+  return data
+}
 
 // ---------- identity: DID documents and service-auth JWTs ----------
 
@@ -732,6 +811,12 @@ route('POST', '/push/subscribe', async (did, body) => {
 route('POST', '/push/unsubscribe', async (did, body) => {
   db.prepare('DELETE FROM push_subs WHERE endpoint = ? AND did = ?').run(String(body.endpoint || ''), did)
   return {ok: true}
+})
+
+// The admin page (only for ADMIN_HANDLES; everyone else gets "not found").
+route('GET', '/admin/stats', async did => {
+  if (!adminDids.includes(did)) throw httpError(404, 'NotFound', 'Not found')
+  return adminStats()
 })
 
 // A member opens the Whisper: their seat lights up.

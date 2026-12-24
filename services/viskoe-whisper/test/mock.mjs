@@ -28,6 +28,9 @@ http.createServer((q,r)=>{const u=new URL(q.url,'http://x');r.setHeader('content
  if(u.pathname.endsWith('com.atproto.sync.listRepos')){return r.end(JSON.stringify({repos:repos.map(did=>({did,active:true}))}))}
  if(u.pathname.endsWith('com.atproto.identity.resolveHandle')){return r.end(JSON.stringify({did:'did:plc:'+u.searchParams.get('handle').split('.')[0]}))}
  if(u.pathname.endsWith('com.atproto.repo.describeRepo')){const d=u.searchParams.get('repo');return r.end(JSON.stringify({did:d,handle:d.split(':')[2]+'.viskoe.com'}))}
+ if(u.pathname.includes('com.atproto.admin.')){if(q.headers.authorization!=='Basic '+Buffer.from('admin:testpw').toString('base64')){r.statusCode=401;return r.end('{}')}
+  if(u.pathname.endsWith('getAccountInfos')){return r.end(JSON.stringify({infos:u.searchParams.getAll('dids').map((d,i)=>({did:d,handle:d.split(':')[2]+'.viskoe.com',email:'x@y.z',indexedAt:new Date(Date.now()-(d.endsWith('alice')?30:0)*86400000).toISOString(),invitedBy:d.endsWith('frank')?{code:'topcongofm-2026'}:undefined}))}))}
+  if(u.pathname.endsWith('getInviteCodes')){return r.end(JSON.stringify({codes:[{code:'topcongofm-2026',available:30,disabled:false,uses:[{usedBy:'did:plc:frank',usedAt:'x'}]},{code:'old',available:1,disabled:true,uses:[]}]}))}}
  if(u.pathname==='/addrepo'){repos.push(u.searchParams.get('did'));return r.end('{}')}
  if(u.pathname==='/unfollow'){followsAlice.delete(u.searchParams.get('did'));return r.end('{}')}
  if(u.pathname==='/follow'){followsAlice.add(u.searchParams.get('did'));return r.end('{}')}
