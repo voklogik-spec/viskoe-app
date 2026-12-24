@@ -1,7 +1,9 @@
 import {createContext, useContext, useMemo} from 'react'
 import {Client} from '@atproto/lex'
 import {type ModerationOpts} from '@bsky/sdk/moderation'
+import {useQuery} from '@tanstack/react-query'
 
+import {WHISPER_URL} from '#/lib/whisper/api'
 import {useHiddenPosts, useLabelDefinitions} from '#/state/preferences'
 import {DEFAULT_LOGGED_OUT_LABEL_PREFERENCES} from '#/state/queries/preferences/const'
 import {useSession} from '#/state/session'
@@ -38,6 +40,17 @@ export function Provider({children}: React.PropsWithChildren<{}>) {
   const prefs = usePreferencesQuery()
   const {labelDefs} = useLabelDefinitions()
   const hiddenPosts = useHiddenPosts() // TODO move this into pds-stored prefs
+  // Viskoé: Visks the admin hid after a report are hidden for everyone.
+  const {data: viskoeHidden} = useQuery({
+    queryKey: ['viskoe-hidden'],
+    queryFn: async () => {
+      const res = await fetch(`${WHISPER_URL}/moderation/hidden`)
+      if (!res.ok) throw new Error(`hidden list ${res.status}`)
+      return (await res.json()) as {uris: string[]; dids: string[]}
+    },
+    staleTime: 5 * 60_000,
+    refetchInterval: 5 * 60_000,
+  })
 
   const userDid = currentAccount?.did
   const moderationPrefs = prefs.data?.moderationPrefs
@@ -59,12 +72,14 @@ export function Provider({children}: React.PropsWithChildren<{}>) {
          * `hiddenPosts` comes from persisted storage typed as plain `string`,
          * so brand it to the SDK's `AtUriString` slot.
          */
-        hiddenPosts: (hiddenPosts ||
-          []) as ModerationOpts['prefs']['hiddenPosts'],
+        hiddenPosts: [
+          ...(hiddenPosts || []),
+          ...(viskoeHidden?.uris || []),
+        ] as ModerationOpts['prefs']['hiddenPosts'],
       },
       labelDefs,
     }
-  }, [userDid, labelDefs, moderationPrefs, hiddenPosts])
+  }, [userDid, labelDefs, moderationPrefs, hiddenPosts, viskoeHidden])
 
   return (
     <moderationOptsContext.Provider value={value}>

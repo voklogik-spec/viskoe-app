@@ -272,6 +272,10 @@ const TEXTS = {
         ? {title: 'Nouveau sur Viskoé', body: `@${hs[0]} a rejoint Viskoé`}
         : {title: `${hs.length} nouveaux sur Viskoé`, body: joinList(hs, 'autres')},
   },
+  report: {
+    en: (r, who) => ({title: 'New report on Viskoé', body: `${r} · ${who}`}),
+    fr: (r, who) => ({title: 'Nouveau signalement sur Viskoé', body: `${r} · ${who}`}),
+  },
   allOpened: {
     en: (g, m) => ({title: 'Everyone opened your Whisper', body: `${g} ${m}`}),
     fr: (g, m) => ({title: 'Tout le monde a ouvert votre Whisper', body: `${g} ${m}`}),
@@ -288,7 +292,13 @@ function notify(dids, kind, whisperId, args) {
       const lang = sub.lang.startsWith('fr') ? 'fr' : 'en'
       const text = TEXTS[kind][lang](...args)
       const url =
-        kind !== 'joined' ? `/whispers/${whisperId}` : whisperId.startsWith('did:') ? `/profile/${whisperId}` : '/search'
+        kind === 'report'
+          ? '/admin/reports'
+          : kind !== 'joined'
+            ? `/whispers/${whisperId}`
+            : whisperId.startsWith('did:')
+              ? `/profile/${whisperId}`
+              : '/search'
       await pushTo(sub, {...text, url, tag: `${kind}-${whisperId}`})
     }
   })
@@ -384,6 +394,97 @@ async function adminXrpc(method, params) {
   const res = await fetch(`${PDS_URL}/xrpc/${method}?${params}`, {headers: {authorization: auth}})
   if (!res.ok) throw new Error(`${method} ${res.status}`)
   return res.json()
+}
+
+async function adminPost(method, body) {
+  const auth = pdsAdminAuth()
+  if (!auth) throw httpError(503, 'NotConfigured', 'The PDS admin password file is missing on the server')
+  const res = await fetch(`${PDS_URL}/xrpc/${method}`, {
+    method: 'POST',
+    headers: {authorization: auth, 'content-type': 'application/json'},
+    body: JSON.stringify(body),
+  })
+  if (!res.ok) throw new Error(`${method} ${res.status}`)
+  return res.json().catch(() => ({}))
+}
+
+// ---------- reports and moderation ----------
+//
+// Reports from the app land here (as well as at Bluesky). The admin can hide
+// a Visk or suspend an account. Accounts hosted on Viskoé are taken down on
+// the PDS; anything else is hidden inside the Viskoé app (GET /moderation/hidden).
+
+db.exec(`
+  CREATE TABLE IF NOT EXISTS reports (
+    id TEXT PRIMARY KEY,
+    reporter_did TEXT NOT NULL,
+    subject_did TEXT,
+    subject_uri TEXT,
+    subject_cid TEXT,
+    reason_type TEXT NOT NULL,
+    reason_enc TEXT,
+    status TEXT NOT NULL DEFAULT 'open',
+    action TEXT,
+    created_at TEXT NOT NULL,
+    resolved_at TEXT
+  );
+  CREATE INDEX IF NOT EXISTS reports_status ON reports (status, created_at);
+  CREATE TABLE IF NOT EXISTS hidden_records (uri TEXT PRIMARY KEY, report_id TEXT, at TEXT NOT NULL);
+  CREATE TABLE IF NOT EXISTS hidden_accounts (did TEXT PRIMARY KEY, report_id TEXT, at TEXT NOT NULL);
+`)
+
+const REASONS = {
+  spam: ['Spam', 'Spam'],
+  violation: ['Breaks the rules', 'Enfreint les règles'],
+  violence: ['Violence or threats', 'Violence ou menaces'],
+  threat: ['Violence or threats', 'Violence ou menaces'],
+  harass: ['Harassment', 'Harcèlement'],
+  hate: ['Hate', 'Haine'],
+  terror: ['Terrorism', 'Terrorisme'],
+  misleading: ['False or misleading', 'Faux ou trompeur'],
+  sexual: ['Sexual content', 'Contenu sexuel'],
+  child: ['Child safety', 'Protection des enfants'],
+  rude: ['Rude', 'Impoli'],
+  impersonation: ['Impersonation', 'Usurpation d’identité'],
+  selfharm: ['Self-harm', 'Automutilation'],
+}
+function reasonLabel(type, lang = 'en') {
+  const t = String(type || '').toLowerCase().split('#').pop().replace(/^reason/, '')
+  const key = Object.keys(REASONS).find(k => t.includes(k))
+  return key ? REASONS[key][lang === 'fr' ? 1 : 0] : lang === 'fr' ? 'Autre' : 'Other'
+}
+
+const didOfUri = uri => (/^at:\/\/(did:[^/]+)/.exec(uri || '') || [])[1] || null
+
+async function hostedHere(did) {
+  try {
+    return (await listAccounts()).includes(did)
+  } catch {
+    return false
+  }
+}
+
+async function handleOf(did) {
+  try {
+    return (await xrpc('com.atproto.repo.describeRepo', {repo: did})).handle
+  } catch {}
+  try {
+    const res = await fetch(`${APPVIEW_URL}/xrpc/app.bsky.actor.getProfile?actor=${encodeURIComponent(did)}`)
+    if (res.ok) return (await res.json()).handle
+  } catch {}
+  return did
+}
+
+async function postText(uri) {
+  try {
+    const res = await fetch(`${APPVIEW_URL}/xrpc/app.bsky.feed.getPosts?uris=${encodeURIComponent(uri)}`)
+    if (res.ok) return (await res.json()).posts?.[0]?.record?.text ?? null
+  } catch {}
+  try {
+    const [, repo, collection, rkey] = /^at:\/\/([^/]+)\/([^/]+)\/([^/]+)$/.exec(uri) || []
+    if (repo) return (await xrpc('com.atproto.repo.getRecord', {repo, collection, rkey})).value?.text ?? null
+  } catch {}
+  return null
 }
 
 let statsCache = null
@@ -816,7 +917,97 @@ route('POST', '/push/unsubscribe', async (did, body) => {
 // The admin page (only for ADMIN_HANDLES; everyone else gets "not found").
 route('GET', '/admin/stats', async did => {
   if (!adminDids.includes(did)) throw httpError(404, 'NotFound', 'Not found')
-  return adminStats()
+  const openReports = db.prepare("SELECT COUNT(*) AS n FROM reports WHERE status = 'open'").get().n
+  return {...(await adminStats()), openReports}
+})
+
+// Anyone on Viskoé can report an account or a Visk.
+route('POST', '/reports', async (did, body) => {
+  const subj = body.subject || {}
+  const uri = typeof subj.uri === 'string' && subj.uri.startsWith('at://') ? subj.uri : null
+  const subjectDid = uri ? didOfUri(uri) : typeof subj.did === 'string' && subj.did.startsWith('did:') ? subj.did : null
+  if (!subjectDid) throw httpError(400, 'InvalidRequest', 'Report an account or a Visk')
+  const reasonType = String(body.reasonType || 'other').slice(0, 200)
+  const reason = String(body.reason || '').slice(0, 2000)
+  const id = newId()
+  db.prepare(
+    `INSERT INTO reports (id, reporter_did, subject_did, subject_uri, subject_cid, reason_type, reason_enc, created_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?)`,
+  ).run(id, did, subjectDid, uri, uri ? String(subj.cid || '') : null, reasonType, reason ? encrypt(reason) : null, now())
+  const who = '@' + (await handleOf(subjectDid))
+  setImmediate(() => {
+    const q = db.prepare(`SELECT * FROM push_subs WHERE did IN (${adminDids.map(() => '?').join(',') || "''"})`)
+    for (const sub of q.all(...adminDids)) {
+      const lang = sub.lang.startsWith('fr') ? 'fr' : 'en'
+      pushTo(sub, {...TEXTS.report[lang](reasonLabel(reasonType, lang), who), url: '/admin/reports', tag: `report-${id}`})
+    }
+  })
+  return {ok: true, id}
+})
+
+route('GET', '/admin/reports', async (did, _b, _p, query) => {
+  if (!adminDids.includes(did)) throw httpError(404, 'NotFound', 'Not found')
+  const status = query.get('status') === 'resolved' ? 'resolved' : 'open'
+  const rows = db.prepare('SELECT * FROM reports WHERE status = ? ORDER BY created_at DESC LIMIT 100').all(status)
+  const out = []
+  for (const r of rows) {
+    out.push({
+      id: r.id,
+      reason: reasonLabel(r.reason_type),
+      reasonType: r.reason_type,
+      details: r.reason_enc ? decrypt(r.reason_enc) : '',
+      reporter: {did: r.reporter_did, handle: await handleOf(r.reporter_did)},
+      subject: {
+        did: r.subject_did,
+        handle: await handleOf(r.subject_did),
+        uri: r.subject_uri,
+        text: r.subject_uri ? await postText(r.subject_uri) : null,
+        hostedHere: await hostedHere(r.subject_did),
+      },
+      status: r.status,
+      action: r.action,
+      createdAt: r.created_at,
+      resolvedAt: r.resolved_at,
+    })
+  }
+  return {reports: out, open: db.prepare("SELECT COUNT(*) AS n FROM reports WHERE status = 'open'").get().n}
+})
+
+// Act on a report: dismiss, hide the Visk, or suspend the account.
+route('POST', '/admin/reports/:id/resolve', async (did, body, {id}) => {
+  if (!adminDids.includes(did)) throw httpError(404, 'NotFound', 'Not found')
+  const r = db.prepare('SELECT * FROM reports WHERE id = ?').get(id)
+  if (!r) throw httpError(404, 'NotFound', 'Report not found')
+  const action = String(body.action || '')
+  if (!['dismiss', 'hide', 'suspend'].includes(action)) throw httpError(400, 'InvalidRequest', 'Unknown action')
+  if (action === 'hide' && !r.subject_uri) throw httpError(400, 'InvalidRequest', 'This report is about an account, not a Visk')
+  if (action === 'suspend' && adminDids.includes(r.subject_did)) throw httpError(400, 'InvalidRequest', 'You cannot suspend an admin')
+  const local = await hostedHere(r.subject_did)
+  if (action === 'hide') {
+    db.prepare('INSERT OR IGNORE INTO hidden_records (uri, report_id, at) VALUES (?, ?, ?)').run(r.subject_uri, id, now())
+    if (local && r.subject_cid) {
+      await adminPost('com.atproto.admin.updateSubjectStatus', {
+        subject: {$type: 'com.atproto.repo.strongRef', uri: r.subject_uri, cid: r.subject_cid},
+        takedown: {applied: true, ref: `viskoe-report-${id}`},
+      })
+    }
+  }
+  if (action === 'suspend') {
+    if (r.subject_uri) db.prepare('INSERT OR IGNORE INTO hidden_records (uri, report_id, at) VALUES (?, ?, ?)').run(r.subject_uri, id, now())
+    db.prepare('INSERT OR IGNORE INTO hidden_accounts (did, report_id, at) VALUES (?, ?, ?)').run(r.subject_did, id, now())
+    if (local) {
+      await adminPost('com.atproto.admin.updateSubjectStatus', {
+        subject: {$type: 'com.atproto.admin.defs#repoRef', did: r.subject_did},
+        takedown: {applied: true, ref: `viskoe-report-${id}`},
+      })
+    }
+  }
+  // Resolving one report resolves the other open reports about the same thing.
+  const same = r.subject_uri && action !== 'suspend' ? 'subject_uri = ?' : 'subject_did = ?'
+  db.prepare(`UPDATE reports SET status = 'resolved', action = ?, resolved_at = ? WHERE status = 'open' AND (id = ? OR ${same})`).run(
+    action, now(), id, r.subject_uri && action !== 'suspend' ? r.subject_uri : r.subject_did,
+  )
+  return {ok: true, action, onServer: local && action !== 'dismiss'}
 })
 
 // A member opens the Whisper: their seat lights up.
@@ -880,6 +1071,13 @@ const server = http.createServer(async (req, res) => {
   }
   if (url.pathname === '/health') return send(res, 200, {ok: true})
   if (url.pathname === '/push/key') return send(res, 200, {key: vapid.pub})
+  // What the Viskoé app hides: Visks and accounts removed by the admin. Public.
+  if (url.pathname === '/moderation/hidden') {
+    return send(res, 200, {
+      uris: db.prepare('SELECT uri FROM hidden_records').all().map(r => r.uri),
+      dids: db.prepare('SELECT did FROM hidden_accounts').all().map(r => r.did),
+    })
+  }
   if (url.pathname === '/.well-known/did.json') {
     return send(res, 200, {
       '@context': ['https://www.w3.org/ns/did/v1'],

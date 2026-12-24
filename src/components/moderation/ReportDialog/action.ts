@@ -4,6 +4,7 @@ import {msg} from '@lingui/core/macro'
 import {useLingui} from '@lingui/react'
 import {useMutation} from '@tanstack/react-query'
 
+import {useWhisperFetch} from '#/lib/whisper/api'
 import {logger} from '#/logger'
 import {useAppviewClient} from '#/state/session'
 import {com} from '#/lexicons'
@@ -16,6 +17,7 @@ type ReportInput = com.atproto.moderation.createReport.$InputBody
 export function useSubmitReportMutation() {
   const {_} = useLingui()
   const client = useAppviewClient()
+  const viskoe = useWhisperFetch()
 
   return useMutation({
     async mutationFn({
@@ -137,6 +139,18 @@ export function useSubmitReportMutation() {
           name: REPORT_MOD_TOOL_NAME,
           meta: modToolMeta,
         }
+      }
+
+      // Viskoé: every report also goes to Viskoé's own moderation, so the
+      // admin sees it. Accounts hosted elsewhere can't, which is fine.
+      try {
+        await viskoe('POST', '/reports', {
+          reasonType: report.reasonType,
+          reason: report.reason,
+          subject: report.subject,
+        })
+      } catch (e) {
+        logger.warn('Viskoé report failed', {safeMessage: String(e)})
       }
 
       if (__DEV__) {

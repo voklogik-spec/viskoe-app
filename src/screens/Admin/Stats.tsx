@@ -90,6 +90,47 @@ export function AdminStatsScreen(_props: Props) {
           </View>
         ) : (
           <View style={[a.p_lg, a.gap_xl]}>
+            <Button
+              label={l`Open reports`}
+              onPress={() => navigation.navigate('AdminReports')}>
+              {({hovered, pressed}) => (
+                <View
+                  style={[
+                    a.flex_1,
+                    a.flex_row,
+                    a.justify_between,
+                    a.align_center,
+                    a.p_md,
+                    a.rounded_md,
+                    {
+                      backgroundColor: data.openReports ? '#FEF3F2' : undefined,
+                      borderWidth: 1,
+                      borderColor: data.openReports ? '#FECDCA' : '#E4E2EE',
+                    },
+                    (hovered || pressed) && {opacity: 0.85},
+                  ]}>
+                  <Text style={[a.text_md, a.font_bold]}>
+                    <Trans>Reports</Trans>
+                  </Text>
+                  <Text
+                    style={[
+                      a.text_md,
+                      a.font_bold,
+                      {
+                        color: data.openReports
+                          ? '#B42318'
+                          : t.atoms.text_contrast_medium.color,
+                      },
+                    ]}>
+                    {data.openReports ? (
+                      <Trans>{data.openReports} to review ›</Trans>
+                    ) : (
+                      <Trans>None to review ›</Trans>
+                    )}
+                  </Text>
+                </View>
+              )}
+            </Button>
             <View style={[a.flex_row, a.gap_sm]}>
               <Stat n={data.total} label={l`members`} />
               <Stat n={data.day} label={l`last 24 hours`} />

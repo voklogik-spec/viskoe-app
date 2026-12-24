@@ -106,4 +106,24 @@ export type AdminStats = {
   week: number
   newest: {did: string; handle: string; joinedAt: string; code: string | null}[]
   codes: {code: string; used: number; places: number}[]
+  openReports?: number
+}
+
+export type AdminReport = {
+  id: string
+  reason: string
+  reasonType: string
+  details: string
+  reporter: {did: string; handle: string}
+  subject: {
+    did: string
+    handle: string
+    uri: string | null
+    text: string | null
+    hostedHere: boolean
+  }
+  status: 'open' | 'resolved'
+  action: 'dismiss' | 'hide' | 'suspend' | null
+  createdAt: string
+  resolvedAt: string | null
 }

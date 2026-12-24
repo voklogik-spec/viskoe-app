@@ -16,6 +16,7 @@ for (const [name,curve,prefix,alg] of [['alice','secp256k1',[0xe7,0x01],'ES256K'
 }
 fs.mkdirSync(DIR,{recursive:true}); fs.writeFileSync(DIR+'/users.json',JSON.stringify(users))
 const pushLog=[]
+const takedowns=[]
 const repos=['did:plc:alice','did:plc:bob','did:plc:carol','did:plc:dave']
 const followsAlice=new Set(['did:plc:bob','did:plc:carol'])
 http.createServer((q,r)=>{const u=new URL(q.url,'http://x');r.setHeader('content-type','application/json')
@@ -28,6 +29,9 @@ http.createServer((q,r)=>{const u=new URL(q.url,'http://x');r.setHeader('content
  if(u.pathname.endsWith('com.atproto.sync.listRepos')){return r.end(JSON.stringify({repos:repos.map(did=>({did,active:true}))}))}
  if(u.pathname.endsWith('com.atproto.identity.resolveHandle')){return r.end(JSON.stringify({did:'did:plc:'+u.searchParams.get('handle').split('.')[0]}))}
  if(u.pathname.endsWith('com.atproto.repo.describeRepo')){const d=u.searchParams.get('repo');return r.end(JSON.stringify({did:d,handle:d.split(':')[2]+'.viskoe.com'}))}
+ if(u.pathname.endsWith('app.bsky.feed.getPosts')){return r.end(JSON.stringify({posts:[{uri:u.searchParams.get('uris'),record:{text:'Buy cheap followers!!!'}}]}))}
+ if(u.pathname.endsWith('updateSubjectStatus')){const ch=[];q.on('data',c=>ch.push(c));q.on('end',()=>{takedowns.push(JSON.parse(Buffer.concat(ch).toString()));r.end('{}')});return}
+ if(u.pathname==='/takedowns'){return r.end(JSON.stringify(takedowns.splice(0)))}
  if(u.pathname.includes('com.atproto.admin.')){if(q.headers.authorization!=='Basic '+Buffer.from('admin:testpw').toString('base64')){r.statusCode=401;return r.end('{}')}
   if(u.pathname.endsWith('getAccountInfos')){return r.end(JSON.stringify({infos:u.searchParams.getAll('dids').map((d,i)=>({did:d,handle:d.split(':')[2]+'.viskoe.com',email:'x@y.z',indexedAt:new Date(Date.now()-(d.endsWith('alice')?30:0)*86400000).toISOString(),invitedBy:d.endsWith('frank')?{code:'topcongofm-2026'}:undefined}))}))}
   if(u.pathname.endsWith('getInviteCodes')){return r.end(JSON.stringify({codes:[{code:'topcongofm-2026',available:30,disabled:false,uses:[{usedBy:'did:plc:frank',usedAt:'x'}]},{code:'old',available:1,disabled:true,uses:[]}]}))}}

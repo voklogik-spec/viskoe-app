@@ -102,10 +102,18 @@ msgstr "（没有电子邮箱）"
 msgid "(no text)"
 msgstr "（没有文字）"
 
+#: src/screens/Admin/Reports.tsx:179
+msgid "(not on Viskoé’s server)"
+msgstr ""
+
 #. A reply summary in chat
 #: src/components/dms/replyPreview.ts:104
 msgid "(quoted post)"
 msgstr "（引用帖文）"
+
+#: src/screens/Admin/Reports.tsx:185
+msgid "(this Visk could not be loaded)"
+msgstr ""
 
 #. Number of people subscribed to a publication.
 #. placeholder {0}: view.subscriptionCount
@@ -403,6 +411,11 @@ msgstr "{0} 作出了 {1} 反应"
 #. placeholder {0}: tab.label
 #: src/screens/Notifications/components/TabPills.tsx:428
 msgid "{0} tab, selected"
+msgstr ""
+
+#. placeholder {0}: data.openReports
+#: src/screens/Admin/Stats.tsx:122
+msgid "{0} to review ›"
 msgstr ""
 
 #. Accessibility hint for the bottom bar chat icon when the number of unread messages exceeds the cap, with the + symbol already included – for example, 99+ unread items
@@ -1423,7 +1436,7 @@ msgstr ""
 msgid "A Visk above goes to everyone (Tutti). A Whisper goes only to a small group of your Viskers, the people who follow you. Tap a shape below to make a group: a Losange holds 4 and is free."
 msgstr ""
 
-#: src/Navigation.tsx:570
+#: src/Navigation.tsx:576
 #: src/screens/Settings/AboutSettings.tsx:85
 #: src/screens/Settings/Settings.tsx:302
 #: src/screens/Settings/Settings.tsx:305
@@ -1472,11 +1485,11 @@ msgstr "已发送申请！请等待群组所有者同意以加入群组。"
 msgid "Accessibility"
 msgstr "无障碍"
 
-#: src/Navigation.tsx:477
+#: src/Navigation.tsx:483
 msgid "Accessibility Settings"
 msgstr "无障碍设置"
 
-#: src/Navigation.tsx:493
+#: src/Navigation.tsx:499
 #: src/screens/ModerationInbox/components/hooks/useSubjectPreviewProfile.ts:22
 #: src/screens/ModerationInbox/components/hooks/useSubjectPreviewProfile.ts:23
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/AccountSubjectPreview.tsx:74
@@ -1561,6 +1574,8 @@ msgstr ""
 msgid "Account status by {authorName}"
 msgstr ""
 
+#: src/screens/Admin/Reports.tsx:50
+#: src/screens/Admin/Reports.tsx:240
 #: src/screens/ModerationInbox/components/util/reportActionLabel.ts:30
 #: src/screens/ModerationInbox/components/util/reportedSubjectStatus.ts:19
 msgid "Account suspended"
@@ -1618,7 +1633,7 @@ msgstr ""
 msgid "Active index {0} (from {1}), {2} user navigation events"
 msgstr ""
 
-#: src/Navigation.tsx:206
+#: src/Navigation.tsx:207
 #: src/screens/Atmosphere/ActivityList/index.tsx:55
 msgid "Activity"
 msgstr ""
@@ -1629,7 +1644,7 @@ msgstr ""
 msgid "Activity from others"
 msgstr "其他人的动态"
 
-#: src/Navigation.tsx:546
+#: src/Navigation.tsx:552
 msgid "Activity notifications"
 msgstr "活动通知"
 
@@ -2294,7 +2309,7 @@ msgstr "关注我的人"
 msgid "Anyone who has it will no longer be able to join or request to join. You can always create a new one."
 msgstr "任何人都无法再通过此链接加入对话，但你随时可以重新创建链接。"
 
-#: src/Navigation.tsx:578
+#: src/Navigation.tsx:584
 #: src/screens/Settings/AppIconSettings/index.tsx:65
 #: src/screens/Settings/AppIconSettings/SettingsListItem.tsx:19
 #: src/screens/Settings/AppIconSettings/SettingsListItem.tsx:24
@@ -2332,7 +2347,7 @@ msgstr "应用密码名称至少应包含 4 个字符"
 msgid "App passwords"
 msgstr "应用密码"
 
-#: src/Navigation.tsx:415
+#: src/Navigation.tsx:416
 #: src/screens/Settings/AppPasswords.tsx:52
 msgid "App Passwords"
 msgstr "应用密码"
@@ -2413,7 +2428,7 @@ msgstr "对此标记提出申诉"
 msgid "Appeal under review"
 msgstr ""
 
-#: src/Navigation.tsx:485
+#: src/Navigation.tsx:491
 #: src/screens/Settings/AppearanceSettings.tsx:71
 #: src/screens/Settings/Settings.tsx:264
 #: src/screens/Settings/Settings.tsx:267
@@ -2573,7 +2588,7 @@ msgstr "至少应包含 8 个字符"
 msgid "AT Protocol FAQ"
 msgstr "AT 协议常见问题"
 
-#: src/Navigation.tsx:201
+#: src/Navigation.tsx:202
 #: src/screens/Atmosphere/index.tsx:78
 #: src/view/shell/desktop/LeftNav.tsx:774
 #: src/view/shell/Drawer.tsx:649
@@ -2609,7 +2624,7 @@ msgstr "自动"
 msgid "Automation label"
 msgstr "自动化标记"
 
-#: src/Navigation.tsx:509
+#: src/Navigation.tsx:515
 #: src/screens/Settings/AutomationLabelSettings.tsx:104
 msgid "Automation Label"
 msgstr "自动化标记"
@@ -2750,7 +2765,7 @@ msgstr ""
 msgid "Beta Feature"
 msgstr "测试功能"
 
-#: src/Navigation.tsx:501
+#: src/Navigation.tsx:507
 #: src/screens/Settings/BetaFeaturesSettings.tsx:118
 #: src/screens/Settings/Settings.tsx:286
 #: src/screens/Settings/Settings.tsx:289
@@ -2870,7 +2885,7 @@ msgstr "已被屏蔽"
 msgid "Blocked accounts"
 msgstr "已屏蔽账户"
 
-#: src/Navigation.tsx:251
+#: src/Navigation.tsx:252
 #: src/view/screens/ModerationBlockedAccounts.tsx:94
 msgid "Blocked Accounts"
 msgstr "已屏蔽账户"
@@ -3340,7 +3355,7 @@ msgid "Channel"
 msgstr "通道"
 
 #: src/lib/hooks/useNotificationHandler.ts:134
-#: src/Navigation.tsx:596
+#: src/Navigation.tsx:602
 #: src/view/shell/bottom-bar/BottomBar.tsx:246
 #: src/view/shell/desktop/LeftNav.tsx:761
 #: src/view/shell/Drawer.tsx:593
@@ -3400,7 +3415,7 @@ msgstr "对话所有者无法离开对话。"
 msgid "Chat recipient is not followed by the sender."
 msgstr "对话收信人未被发信人关注。"
 
-#: src/Navigation.tsx:616
+#: src/Navigation.tsx:622
 msgid "Chat request inbox"
 msgstr "对话邀请收件箱"
 
@@ -3410,7 +3425,7 @@ msgid "Chat requests"
 msgstr "对话邀请"
 
 #: src/components/dms/ConvoMenu.tsx:88
-#: src/Navigation.tsx:611
+#: src/Navigation.tsx:617
 #: src/screens/Messages/ChatList.tsx:97
 #: src/screens/Messages/ChatList.tsx:101
 #: src/screens/Messages/ChatList.tsx:671
@@ -3832,7 +3847,7 @@ msgid "Communication sent"
 msgstr ""
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:46
-#: src/Navigation.tsx:405
+#: src/Navigation.tsx:406
 #: src/view/screens/CommunityGuidelines.tsx:28
 msgid "Community Guidelines"
 msgstr "社群准则"
@@ -3959,7 +3974,7 @@ msgstr "内容与媒体"
 msgid "Content and media"
 msgstr "内容与媒体"
 
-#: src/Navigation.tsx:554
+#: src/Navigation.tsx:560
 msgid "Content and Media"
 msgstr "内容与媒体"
 
@@ -4245,7 +4260,7 @@ msgstr ""
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:41
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:108
-#: src/Navigation.tsx:410
+#: src/Navigation.tsx:411
 #: src/view/screens/CopyrightPolicy.tsx:25
 msgid "Copyright Policy"
 msgstr "版权许可"
@@ -4332,8 +4347,12 @@ msgstr "无法加载资料"
 msgid "Could not load recommendations. Please try again."
 msgstr ""
 
-#: src/screens/Admin/Stats.tsx:79
+#: src/screens/Admin/Stats.tsx:88
 msgid "Could not load the admin page."
+msgstr ""
+
+#: src/screens/Admin/Reports.tsx:111
+msgid "Could not load the reports."
 msgstr ""
 
 #: src/components/dms/ConvoMenu.tsx:212
@@ -4434,7 +4453,7 @@ msgstr "为新手包创建二维码"
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:206
 #: src/components/StarterPack/ProfileStarterPacks.tsx:315
-#: src/Navigation.tsx:647
+#: src/Navigation.tsx:653
 #: src/view/screens/Profile.tsx:629
 #: src/view/screens/Profile.tsx:630
 msgid "Create a Starter Pack"
@@ -4983,6 +5002,7 @@ msgstr ""
 
 #: src/components/Dialog/index.tsx:606
 #: src/features/inviteFriends/components/FollowersPromoBanner.tsx:86
+#: src/screens/Admin/Reports.tsx:231
 msgid "Dismiss"
 msgstr "跳过"
 
@@ -5011,6 +5031,10 @@ msgstr "忽略兴趣"
 msgid "Dismiss live event banner"
 msgstr "关闭直播活动横幅"
 
+#: src/screens/Admin/Reports.tsx:225
+msgid "Dismiss this report"
+msgstr ""
+
 #: src/components/interstitials/TrendingVideos.tsx:91
 msgid "Dismiss this section"
 msgstr "忽略此部分"
@@ -5018,6 +5042,10 @@ msgstr "忽略此部分"
 #: src/components/FeedInterstitials.tsx:352
 msgid "Dismiss this suggestion"
 msgstr "忽略此建议"
+
+#: src/screens/Admin/Reports.tsx:242
+msgid "Dismissed"
+msgstr ""
 
 #: src/features/inviteFriends/InviteScannerScreen.tsx:172
 msgid "Dismisses the QR scanner"
@@ -5323,7 +5351,7 @@ msgstr "编辑直播状态"
 msgid "Edit moderation list"
 msgstr "编辑内容审核列表"
 
-#: src/Navigation.tsx:450
+#: src/Navigation.tsx:456
 #: src/view/screens/Feeds.tsx:512
 msgid "Edit My Feeds"
 msgstr "编辑我的动态源"
@@ -5384,7 +5412,7 @@ msgstr ""
 msgid "Edit who can reply"
 msgstr "编辑哪些人可以回复"
 
-#: src/Navigation.tsx:652
+#: src/Navigation.tsx:658
 msgid "Edit your Starter Pack"
 msgstr "编辑你的新手包"
 
@@ -5783,7 +5811,7 @@ msgstr "血腥、露骨或其他可能引起不适的媒体内容。"
 msgid "Explicit sexual images."
 msgstr "露骨的色情图片。"
 
-#: src/Navigation.tsx:970
+#: src/Navigation.tsx:976
 #: src/screens/Atmosphere/index.tsx:50
 #: src/screens/Search/Shell.tsx:573
 #: src/view/shell/desktop/LeftNav.tsx:741
@@ -5826,7 +5854,7 @@ msgstr "外部媒体"
 msgid "External media may allow websites to collect information about you and your device. No information is sent or requested until you press the \"play\" button."
 msgstr "外部媒体可能会收集你或设备储存的个人信息。在你按下“播放”按钮之前，平台不会发送任何请求给外部媒体。"
 
-#: src/Navigation.tsx:469
+#: src/Navigation.tsx:475
 #: src/screens/Settings/ExternalMediaPreferences.tsx:35
 msgid "External Media Preferences"
 msgstr "外部媒体偏好设置"
@@ -6216,7 +6244,7 @@ msgstr ""
 msgid "Featured publications"
 msgstr ""
 
-#: src/Navigation.tsx:350
+#: src/Navigation.tsx:351
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/FeedSubjectPreview.tsx:51
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/FeedSubjectPreview.tsx:86
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:52
@@ -6287,7 +6315,7 @@ msgctxt "toast"
 msgid "Feedback sent to feed operator"
 msgstr "已提交反馈给动态源维护者"
 
-#: src/Navigation.tsx:632
+#: src/Navigation.tsx:638
 #: src/screens/Atmosphere/components/appCategories.ts:13
 #: src/screens/SavedFeeds.tsx:112
 #: src/screens/SavedFeeds.tsx:303
@@ -6401,8 +6429,8 @@ msgstr "去关注更多账户"
 msgid "Find and invite friends"
 msgstr "寻找并邀请朋友"
 
-#: src/Navigation.tsx:533
-#: src/Navigation.tsx:674
+#: src/Navigation.tsx:539
+#: src/Navigation.tsx:680
 msgid "Find Contacts"
 msgstr "寻找联系人"
 
@@ -6641,7 +6669,7 @@ msgstr ""
 msgid "Following feed preferences"
 msgstr "“Following”动态源偏好设置"
 
-#: src/Navigation.tsx:456
+#: src/Navigation.tsx:462
 #: src/screens/Settings/FollowingFeedPreferences.tsx:57
 msgid "Following Feed Preferences"
 msgstr "“Following”动态源偏好设置"
@@ -7102,7 +7130,7 @@ msgctxt "toast"
 msgid "Group chat name updated"
 msgstr "已更新群组对话名称"
 
-#: src/Navigation.tsx:601
+#: src/Navigation.tsx:607
 #: src/screens/Messages/ConversationSettings/index.tsx:111
 msgid "Group chat settings"
 msgstr "群组对话设置"
@@ -7213,7 +7241,7 @@ msgstr "有害或高风险活动"
 msgid "Harming or endangering minors"
 msgstr "伤害或危及未成年人安全"
 
-#: src/Navigation.tsx:585
+#: src/Navigation.tsx:591
 msgid "Hashtag"
 msgstr "标签"
 
@@ -7346,7 +7374,12 @@ msgstr "隐藏这张卡片"
 msgid "Hide this reply?"
 msgstr "要隐藏这则回复吗？"
 
+#: src/screens/Admin/Reports.tsx:204
+msgid "Hide this Visk"
+msgstr ""
+
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:831
+#: src/screens/Admin/Reports.tsx:248
 msgid "Hide this Visk?"
 msgstr ""
 
@@ -7369,6 +7402,11 @@ msgstr "要隐藏热门视频吗？"
 #: src/screens/Moderation/VerificationSettings.tsx:97
 msgid "Hide verification badges"
 msgstr "隐藏认证徽章"
+
+#: src/screens/Admin/Reports.tsx:210
+#: src/screens/Admin/Reports.tsx:250
+msgid "Hide Visk"
+msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:674
 #: src/components/PostControls/PostMenu/PostMenuItems.tsx:677
@@ -7432,8 +7470,8 @@ msgstr "抱歉，我们无法加载该内容审核提供服务方。"
 msgid "Hold up! We’re gradually giving access to video, and you’re still waiting in line. Check back soon!"
 msgstr "请稍等！我们正在逐步开放上传视频的权限。你目前仍在等待队伍中，请稍后再回来查看！"
 
-#: src/Navigation.tsx:965
-#: src/Navigation.tsx:986
+#: src/Navigation.tsx:971
+#: src/Navigation.tsx:992
 #: src/view/shell/bottom-bar/BottomBar.tsx:200
 #: src/view/shell/desktop/LeftNav.tsx:729
 #: src/view/shell/Drawer.tsx:567
@@ -7859,7 +7897,7 @@ msgstr "邀请码"
 msgid "Invite code not accepted. Check that you input it correctly and try again."
 msgstr "邀请码无效，请检查你输入的邀请码并重试。"
 
-#: src/screens/Admin/Stats.tsx:92
+#: src/screens/Admin/Stats.tsx:138
 msgid "Invite codes"
 msgstr ""
 
@@ -7938,6 +7976,10 @@ msgstr ""
 #: src/components/contacts/components/InviteInfo.tsx:47
 msgid "It looks like some of your contacts have not tried to find you here yet. You can personally invite them by customizing a draft message we will provide."
 msgstr "看起来你的一些联系人还没有试着在这里找到你。你可以参考我们提供的信息草稿来发送邀请。"
+
+#: src/screens/Admin/Reports.tsx:249
+msgid "It will no longer appear in Viskoé for anyone."
+msgstr ""
 
 #: src/screens/Signup/StepInfo/index.tsx:395
 msgid "It's correct"
@@ -8076,7 +8118,7 @@ msgstr ""
 msgid "Language"
 msgstr "语言"
 
-#: src/Navigation.tsx:277
+#: src/Navigation.tsx:278
 msgid "Language Settings"
 msgstr "语言设置"
 
@@ -8090,11 +8132,11 @@ msgstr "语言"
 msgid "Larger"
 msgstr "更大"
 
-#: src/screens/Admin/Stats.tsx:86
+#: src/screens/Admin/Stats.tsx:132
 msgid "last 24 hours"
 msgstr ""
 
-#: src/screens/Admin/Stats.tsx:87
+#: src/screens/Admin/Stats.tsx:133
 msgid "last 7 days"
 msgstr ""
 
@@ -8319,8 +8361,8 @@ msgstr "喜欢此动态源"
 msgid "Like this labeler"
 msgstr "喜欢此标记者"
 
-#: src/Navigation.tsx:355
-#: src/Navigation.tsx:360
+#: src/Navigation.tsx:356
+#: src/Navigation.tsx:361
 msgid "Liked by"
 msgstr "喜欢的用户"
 
@@ -8425,7 +8467,7 @@ msgstr ""
 msgid "Links to these sites show as a green support button."
 msgstr ""
 
-#: src/Navigation.tsx:310
+#: src/Navigation.tsx:311
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/ListSubjectPreview.tsx:50
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/ListSubjectPreview.tsx:91
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:50
@@ -8529,7 +8571,7 @@ msgctxt "toast"
 msgid "List unmuted"
 msgstr "已取消隐藏该列表"
 
-#: src/Navigation.tsx:211
+#: src/Navigation.tsx:212
 #: src/view/screens/Lists.tsx:60
 #: src/view/screens/Profile.tsx:268
 #: src/view/screens/Profile.tsx:276
@@ -8706,7 +8748,7 @@ msgstr "锁定此群组对话"
 msgid "Locked"
 msgstr "已锁定"
 
-#: src/Navigation.tsx:385
+#: src/Navigation.tsx:386
 msgid "Log"
 msgstr "日志"
 
@@ -8887,7 +8929,7 @@ msgstr ""
 msgid "Member removed from group chat."
 msgstr "已从群组对话中移除成员。"
 
-#: src/screens/Admin/Stats.tsx:85
+#: src/screens/Admin/Stats.tsx:131
 msgid "members"
 msgstr ""
 
@@ -8988,7 +9030,7 @@ msgstr "信息选项"
 
 #. Share target that opens the iPhone’s Messages app
 #: src/components/ShareDialog/SharePlatformIcon.tsx:173
-#: src/Navigation.tsx:980
+#: src/Navigation.tsx:986
 msgid "Messages"
 msgstr "信息"
 
@@ -9021,11 +9063,11 @@ msgstr "缺失媒体文件"
 msgid "Mixed content and sizes"
 msgstr ""
 
-#: src/Navigation.tsx:226
+#: src/Navigation.tsx:227
 msgid "Mod inbox settings"
 msgstr "审核收件箱设置"
 
-#: src/Navigation.tsx:216
+#: src/Navigation.tsx:217
 #: src/screens/Moderation/index.tsx:102
 msgid "Moderation"
 msgstr "内容审核"
@@ -9034,7 +9076,7 @@ msgstr "内容审核"
 msgid "Moderation details"
 msgstr "内容审核详情"
 
-#: src/Navigation.tsx:221
+#: src/Navigation.tsx:222
 #: src/screens/Moderation/index.tsx:291
 #: src/screens/ModerationInbox/index.tsx:98
 msgid "Moderation inbox"
@@ -9075,7 +9117,7 @@ msgstr "已更新内容审核列表"
 msgid "Moderation lists"
 msgstr "内容审核列表"
 
-#: src/Navigation.tsx:241
+#: src/Navigation.tsx:242
 #: src/view/screens/ModerationModlists.tsx:60
 msgid "Moderation Lists"
 msgstr "内容审核列表"
@@ -9089,7 +9131,7 @@ msgstr ""
 msgid "moderation settings"
 msgstr "内容审核设置"
 
-#: src/Navigation.tsx:370
+#: src/Navigation.tsx:371
 msgid "Moderation states"
 msgstr "内容审核状态"
 
@@ -9249,7 +9291,7 @@ msgstr "已隐藏"
 msgid "Muted accounts"
 msgstr "已隐藏账户"
 
-#: src/Navigation.tsx:246
+#: src/Navigation.tsx:247
 #: src/view/screens/ModerationMutedAccounts.tsx:107
 msgid "Muted Accounts"
 msgstr "已隐藏账户"
@@ -9525,7 +9567,7 @@ msgstr ""
 msgid "New Visks from {name} and {secondName}"
 msgstr ""
 
-#: src/screens/Admin/Stats.tsx:120
+#: src/screens/Admin/Stats.tsx:171
 msgid "Newest members"
 msgstr ""
 
@@ -9780,9 +9822,17 @@ msgstr "目前还没有回复"
 msgid "No reports match this filter"
 msgstr ""
 
+#: src/screens/Admin/Reports.tsx:117
+msgid "No reports to review. All quiet."
+msgstr ""
+
 #: src/view/com/post-thread/PostRepostedBy.tsx:90
 msgid "No reposts yet"
 msgstr "目前还没有转发"
+
+#: src/screens/Admin/Reports.tsx:119
+msgid "No resolved reports yet."
+msgstr ""
 
 #: src/view/com/composer/text-input/mobile/Autocomplete.tsx:60
 #: src/view/com/composer/text-input/web/Autocomplete.tsx:193
@@ -9923,6 +9973,10 @@ msgstr "无"
 msgid "None of these words"
 msgstr "不包含这些字词"
 
+#: src/screens/Admin/Stats.tsx:124
+msgid "None to review ›"
+msgstr ""
+
 #: src/features/inviteFriends/InviteScannerScreen.web.tsx:31
 msgid "Not available on this platform"
 msgstr "此功能无法在这个平台上使用"
@@ -9936,7 +9990,7 @@ msgstr "此功能无法在这个平台上使用。"
 msgid "Not followed by anyone you’re following"
 msgstr "没有被任何你认识的人关注"
 
-#: src/Navigation.tsx:196
+#: src/Navigation.tsx:197
 #: src/view/screens/Profile.tsx:154
 msgid "Not Found"
 msgstr "找不到"
@@ -9961,14 +10015,14 @@ msgstr ""
 msgid "Nothing saved yet"
 msgstr "目前没有收藏内容"
 
-#: src/Navigation.tsx:236
+#: src/Navigation.tsx:237
 #: src/screens/ModerationInbox/Notice.tsx:130
 msgid "Notice"
 msgstr "通知"
 
 #: src/components/dialogs/NotificationSettingsDialog.tsx:72
-#: src/Navigation.tsx:540
-#: src/Navigation.tsx:627
+#: src/Navigation.tsx:546
+#: src/Navigation.tsx:633
 #: src/screens/Notifications/index.tsx:662
 msgid "Notification settings"
 msgstr "通知设置"
@@ -9982,8 +10036,8 @@ msgstr ""
 msgid "Notification sounds"
 msgstr "通知提示音"
 
-#: src/Navigation.tsx:622
-#: src/Navigation.tsx:975
+#: src/Navigation.tsx:628
+#: src/Navigation.tsx:981
 #: src/screens/Messages/Settings.tsx:255
 #: src/screens/Notifications/ActivityList.tsx:29
 #: src/screens/Notifications/index.tsx:656
@@ -10363,13 +10417,18 @@ msgid "Open profile"
 msgstr "打开个人资料"
 
 #. placeholder {0}: m.handle
-#: src/screens/Admin/Stats.tsx:125
+#: src/screens/Admin/Stats.tsx:176
 msgid "Open profile of {0}"
 msgstr ""
 
 #: src/features/inviteFriends/components/ActionButtons.tsx:39
 msgid "Open QR code scanner"
 msgstr "开启二维码扫描器"
+
+#: src/screens/Admin/Reports.tsx:86
+#: src/screens/Admin/Stats.tsx:94
+msgid "Open reports"
+msgstr ""
 
 #: src/components/BotAccountAlert.tsx:62
 #: src/components/BotAccountAlert.tsx:71
@@ -10408,6 +10467,10 @@ msgstr ""
 
 #: src/components/PostControls/PostMenu/index.tsx:65
 msgid "Open Visk options menu"
+msgstr ""
+
+#: src/screens/Admin/Reports.tsx:172
+msgid "Open what was reported"
 msgstr ""
 
 #: src/screens/Whisper/Inbox.tsx:89
@@ -10756,12 +10819,12 @@ msgid "People {ownerName} follows can request to join"
 msgstr "{ownerName} 的关注者可以申请加入"
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:297
+#: src/Navigation.tsx:298
 msgid "People followed by @{0}"
 msgstr "被 @{0} 关注的用户"
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:290
+#: src/Navigation.tsx:291
 msgid "People following @{0}"
 msgstr "关注 @{0} 的用户"
 
@@ -11076,11 +11139,11 @@ msgstr "请提供你认为支持团队所需要的任何额外补充信息，以
 msgid "Please select a language"
 msgstr "请选择语言"
 
-#: src/components/moderation/ReportDialog/action.ts:38
+#: src/components/moderation/ReportDialog/action.ts:40
 msgid "Please select a moderation service"
 msgstr "请选择内容审核服务提供方"
 
-#: src/components/moderation/ReportDialog/action.ts:35
+#: src/components/moderation/ReportDialog/action.ts:37
 msgid "Please select a reason for this report"
 msgstr "请选择你要举报的违规项目"
 
@@ -11272,8 +11335,8 @@ msgstr "首选语言"
 msgid "Privacy and security"
 msgstr "隐私与安全"
 
-#: src/Navigation.tsx:517
-#: src/Navigation.tsx:525
+#: src/Navigation.tsx:523
+#: src/Navigation.tsx:531
 #: src/screens/Settings/ActivityPrivacySettings.tsx:41
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:47
 msgid "Privacy and Security"
@@ -11286,7 +11349,7 @@ msgstr "隐私与安全设置"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:36
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:103
-#: src/Navigation.tsx:395
+#: src/Navigation.tsx:396
 #: src/view/screens/PrivacyPolicy.tsx:25
 msgid "Privacy Policy"
 msgstr "隐私政策"
@@ -11596,8 +11659,10 @@ msgid "Reconnect"
 msgstr "重新连接"
 
 #. Pill on the notifications list, shown when there are new notifications to load.
-#: src/screens/Admin/Stats.tsx:59
-#: src/screens/Admin/Stats.tsx:66
+#: src/screens/Admin/Reports.tsx:71
+#: src/screens/Admin/Reports.tsx:78
+#: src/screens/Admin/Stats.tsx:68
+#: src/screens/Admin/Stats.tsx:75
 #: src/screens/Notifications/components/RefreshPill.tsx:101
 msgid "Refresh"
 msgstr ""
@@ -12077,6 +12142,10 @@ msgstr "举报对话"
 msgid "Report dialog"
 msgstr "举报页面"
 
+#: src/screens/Admin/Reports.tsx:51
+msgid "Report dismissed"
+msgstr ""
+
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:639
 #: src/screens/CustomFeed/components/CustomFeedHeader.tsx:645
 msgid "Report feed"
@@ -12195,8 +12264,19 @@ msgstr ""
 msgid "Report Visk"
 msgstr ""
 
+#. placeholder {0}: r.reporter.handle
+#: src/screens/Admin/Reports.tsx:198
+msgid "Reported by @{0}"
+msgstr ""
+
 #: src/screens/ModerationInbox/components/util/reportActionLabel.ts:42
 msgid "Reporting restricted"
+msgstr ""
+
+#: src/Navigation.tsx:431
+#: src/screens/Admin/Reports.tsx:66
+#: src/screens/Admin/Stats.tsx:113
+msgid "Reports"
 msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:157
@@ -12306,7 +12386,7 @@ msgstr "已发送申请"
 msgid "Requests"
 msgstr "邀请"
 
-#: src/Navigation.tsx:606
+#: src/Navigation.tsx:612
 #: src/screens/Messages/JoinRequests.tsx:57
 #: src/screens/Messages/JoinRequests.tsx:429
 msgid "Requests to join"
@@ -12388,10 +12468,18 @@ msgstr "重置密码"
 msgid "Reset your password by sending a code to your email"
 msgstr "通过向你的邮箱发送验证码来重置密码"
 
+#: src/screens/Admin/Reports.tsx:100
+msgid "Resolved"
+msgstr ""
+
 #: src/screens/ModerationInbox/components/FilterMenu.tsx:31
 msgctxt "moderation-report-filter"
 msgid "Resolved"
 msgstr "已解决"
+
+#: src/screens/Admin/Reports.tsx:95
+msgid "Resolved reports"
+msgstr ""
 
 #: src/components/OTAChannelNotice.tsx:109
 msgid "Restore default"
@@ -12633,7 +12721,7 @@ msgid "Saved to your feeds"
 msgstr "已保存到你的动态源"
 
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:145
-#: src/Navigation.tsx:666
+#: src/Navigation.tsx:672
 #: src/screens/Bookmarks.tsx:61
 msgid "Saved Visks"
 msgstr ""
@@ -12676,7 +12764,7 @@ msgstr "扫描"
 
 #: src/features/inviteFriends/InviteScannerScreen.tsx:86
 #: src/features/inviteFriends/InviteScannerScreen.web.tsx:23
-#: src/Navigation.tsx:375
+#: src/Navigation.tsx:376
 msgid "Scan QR code"
 msgstr "扫描二维码"
 
@@ -12722,7 +12810,7 @@ msgstr "搜索"
 
 #. placeholder {0}: profile.handle
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:316
+#: src/Navigation.tsx:317
 #: src/screens/Profile/ProfileSearch.tsx:37
 msgid "Search @{0}'s Visks"
 msgstr ""
@@ -13239,7 +13327,7 @@ msgstr "手动设置托管服务提供商"
 msgid "Sets email for password reset"
 msgstr "设置用于重置密码的电子邮箱"
 
-#: src/Navigation.tsx:272
+#: src/Navigation.tsx:273
 #: src/screens/Settings/Settings.tsx:114
 #: src/view/shell/desktop/LeftNav.tsx:820
 #: src/view/shell/Drawer.tsx:767
@@ -13442,7 +13530,7 @@ msgstr "分享你的联系人来寻找朋友"
 msgid "Share your thoughts…"
 msgstr "分享你的想法……"
 
-#: src/Navigation.tsx:380
+#: src/Navigation.tsx:381
 msgid "Shared Preferences Tester"
 msgstr "共享偏好测试器"
 
@@ -14028,8 +14116,8 @@ msgstr "开始对话"
 msgid "Start chat with {displayName}"
 msgstr "与 {displayName} 开始对话"
 
-#: src/Navigation.tsx:637
-#: src/Navigation.tsx:642
+#: src/Navigation.tsx:643
+#: src/Navigation.tsx:648
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StarterPackSubjectPreview.tsx:64
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StarterPackSubjectPreview.tsx:122
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:56
@@ -14126,7 +14214,7 @@ msgstr "已清除数据，请立即重新启动应用。"
 msgid "Stored as part of a secure code for matching with others"
 msgstr "存储为安全代码的一部分，以匹配其他人"
 
-#: src/Navigation.tsx:365
+#: src/Navigation.tsx:366
 #: src/screens/Settings/Settings.tsx:505
 msgid "Storybook"
 msgstr "Storybook"
@@ -14266,7 +14354,7 @@ msgctxt "Name of app icon variant"
 msgid "Sunset"
 msgstr "日落"
 
-#: src/Navigation.tsx:390
+#: src/Navigation.tsx:391
 #: src/view/screens/Support.tsx:25
 #: src/view/screens/Support.tsx:28
 msgid "Support"
@@ -14290,6 +14378,23 @@ msgstr ""
 #: src/features/profileLinks/components/SupportedSitesDialog.tsx:39
 #: src/features/profileLinks/components/SupportedSitesDialog.tsx:42
 msgid "Supported sites"
+msgstr ""
+
+#: src/screens/Admin/Reports.tsx:261
+msgid "Suspend"
+msgstr ""
+
+#. placeholder {0}: r.subject.handle
+#: src/screens/Admin/Reports.tsx:255
+msgid "Suspend @{0}?"
+msgstr ""
+
+#: src/screens/Admin/Reports.tsx:221
+msgid "Suspend account"
+msgstr ""
+
+#: src/screens/Admin/Reports.tsx:215
+msgid "Suspend this account"
 msgstr ""
 
 #: src/components/dms/dialogs/NewChatDialog.tsx:93
@@ -14489,7 +14594,7 @@ msgstr "暂时停用你的账户"
 #: src/components/dialogs/BirthDateSettings.tsx:181
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:31
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:98
-#: src/Navigation.tsx:400
+#: src/Navigation.tsx:401
 #: src/view/screens/TermsOfService.tsx:25
 msgid "Terms of Service"
 msgstr "服务条款"
@@ -14756,6 +14861,10 @@ msgstr "视频无法上传到你的托管服务提供商，请重试。"
 msgid "The Viskoé web application"
 msgstr ""
 
+#: src/screens/Admin/Reports.tsx:189
+msgid "The whole account was reported."
+msgstr ""
+
 #: src/screens/Settings/AppearanceSettings.tsx:137
 msgid "Theme"
 msgstr "主题"
@@ -14913,6 +15022,10 @@ msgstr "这些链接"
 msgid "They own this chat"
 msgstr "他们是此对话的所有者"
 
+#: src/screens/Admin/Reports.tsx:258
+msgid "They will no longer be able to sign in, and their Visks disappear from Viskoé."
+msgstr ""
+
 #: src/screens/Messages/ConversationSettings/prompts.tsx:169
 msgid "They won’t be able to rejoin unless you invite them again."
 msgstr "除非你再次发出邀请，否则他们将无法重新加入。"
@@ -14950,6 +15063,10 @@ msgstr "该账户要求登录后才能查看其个人资料。"
 #: src/components/dms/BlockedByListDialog.tsx:33
 msgid "This account is blocked by one or more of your moderation lists. To unblock, please visit the lists directly and remove this user."
 msgstr "该账户已被一个或多个内容审核列表所屏蔽。如要取消对该账户的屏蔽，请查看内容审核列表并从中删除该账户。"
+
+#: src/screens/Admin/Reports.tsx:259
+msgid "This account is hosted elsewhere (for example Bluesky). Its Visks will be hidden everywhere in Viskoé."
+msgstr ""
 
 #: src/components/verification/VerificationCreatePrompt.tsx:56
 msgid "This action can be undone at any time."
@@ -15382,7 +15499,7 @@ msgstr "讨论串偏好设置"
 msgid "Threaded"
 msgstr "树形视图"
 
-#: src/Navigation.tsx:463
+#: src/Navigation.tsx:469
 msgid "Threads Preferences"
 msgstr "讨论串偏好设置"
 
@@ -15429,6 +15546,10 @@ msgstr "如果需要停用电子邮箱两步验证，请首先验证你的电子
 #: src/ageAssurance/components/NoAccessScreen.tsx:319
 msgid "To log out, <0>click here</0>. Or if you’d prefer, you can <1>delete your account</1>."
 msgstr "需要登出请<0>点击此处</0>。或者如果需要的话，你也可以<1>删除你的账户</1>。"
+
+#: src/screens/Admin/Reports.tsx:91
+msgid "To review"
+msgstr ""
 
 #: src/components/dms/DateDivider.tsx:28
 msgid "Today"
@@ -15487,7 +15608,7 @@ msgstr "热门"
 msgid "Top replies first"
 msgstr "热门回复优先"
 
-#: src/Navigation.tsx:590
+#: src/Navigation.tsx:596
 msgid "Topic"
 msgstr "话题"
 
@@ -16245,7 +16366,7 @@ msgstr "无法授予认证，请重试。"
 msgid "Verification settings"
 msgstr "认证设置"
 
-#: src/Navigation.tsx:265
+#: src/Navigation.tsx:266
 #: src/screens/Moderation/VerificationSettings.tsx:34
 msgid "Verification Settings"
 msgstr "认证设置"
@@ -16359,7 +16480,7 @@ msgstr "视频"
 msgid "Video failed to process"
 msgstr "视频处理失败"
 
-#: src/Navigation.tsx:658
+#: src/Navigation.tsx:664
 msgid "Video Feed"
 msgstr "视频动态源"
 
@@ -16770,10 +16891,10 @@ msgstr ""
 #. placeholder {0}: author.handle
 #. placeholder {0}: route.params.name
 #: src/lib/hooks/useSetPostTitle.ts:15
-#: src/Navigation.tsx:323
-#: src/Navigation.tsx:330
-#: src/Navigation.tsx:337
-#: src/Navigation.tsx:344
+#: src/Navigation.tsx:324
+#: src/Navigation.tsx:331
+#: src/Navigation.tsx:338
+#: src/Navigation.tsx:345
 msgid "Visk by @{0}"
 msgstr ""
 
@@ -16782,6 +16903,11 @@ msgstr ""
 #: src/screens/PostThread/components/ThreadItemTreePost.tsx:112
 #: src/screens/VideoFeed/index.tsx:593
 msgid "Visk has been deleted"
+msgstr ""
+
+#: src/screens/Admin/Reports.tsx:48
+#: src/screens/Admin/Reports.tsx:238
+msgid "Visk hidden"
 msgstr ""
 
 #: src/components/moderation/ModerationDetailsDialog.tsx:127
@@ -16798,7 +16924,7 @@ msgstr ""
 msgid "Visk interaction settings"
 msgstr ""
 
-#: src/Navigation.tsx:257
+#: src/Navigation.tsx:258
 #: src/screens/ModerationInteractionSettings/index.tsx:36
 msgid "Visk Interaction Settings"
 msgstr ""
@@ -16835,7 +16961,7 @@ msgid "Viskers can join"
 msgstr ""
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:304
+#: src/Navigation.tsx:305
 msgid "Viskers of @{0} that you know"
 msgstr ""
 
@@ -16844,8 +16970,8 @@ msgstr ""
 msgid "Viskers you know"
 msgstr ""
 
-#: src/Navigation.tsx:430
-#: src/screens/Admin/Stats.tsx:54
+#: src/Navigation.tsx:436
+#: src/screens/Admin/Stats.tsx:63
 #: src/screens/Settings/Settings.tsx:190
 #: src/screens/Settings/Settings.tsx:193
 msgid "Viskoé admin"
@@ -17266,18 +17392,18 @@ msgid "Which link do you want to report?"
 msgstr ""
 
 #: src/components/whisper/WhisperBar.tsx:76
-#: src/Navigation.tsx:440
-#: src/Navigation.tsx:445
+#: src/Navigation.tsx:446
+#: src/Navigation.tsx:451
 #: src/screens/Whisper/Compose.tsx:62
 #: src/screens/Whisper/Thread.tsx:98
 msgid "Whisper"
 msgstr ""
 
-#: src/Navigation.tsx:425
+#: src/Navigation.tsx:426
 msgid "Whisper group"
 msgstr ""
 
-#: src/Navigation.tsx:420
+#: src/Navigation.tsx:421
 #: src/screens/Settings/Settings.tsx:197
 #: src/screens/Settings/Settings.tsx:200
 #: src/screens/Whisper/Groups.tsx:35
@@ -17302,7 +17428,7 @@ msgid "Whisper to a group instead of everyone. A Losange holds 4 of your Viskers
 msgstr ""
 
 #: src/components/whisper/WhisperBar.tsx:89
-#: src/Navigation.tsx:435
+#: src/Navigation.tsx:441
 #: src/screens/Whisper/Inbox.tsx:50
 msgid "Whispers"
 msgstr ""
@@ -18279,7 +18405,7 @@ msgstr "你的托管服务提供商不支持这么大的视频，请尝试使用
 msgid "Your hosting provider is detected automatically from the username you enter."
 msgstr "你的托管服务提供商将根据你输入的用户名自动检测。"
 
-#: src/Navigation.tsx:562
+#: src/Navigation.tsx:568
 #: src/screens/Search/modules/ExploreInterestsCard.tsx:62
 #: src/screens/Settings/ContentAndMediaSettings.tsx:94
 #: src/screens/Settings/ContentAndMediaSettings.tsx:97
@@ -18341,7 +18467,7 @@ msgstr ""
 msgid "Your reply was sent"
 msgstr "已发布你的回复"
 
-#: src/Navigation.tsx:231
+#: src/Navigation.tsx:232
 #: src/screens/ModerationInbox/Report.tsx:113
 msgid "Your report"
 msgstr "你的举报"
