@@ -7759,7 +7759,7 @@ msgstr "카운터 증가"
 msgid "Input new password"
 msgstr "새 비밀번호를 입력합니다"
 
-#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:137
+#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:135
 msgid "Interaction limited"
 msgstr "상호작용 제한됨"
 
@@ -10408,7 +10408,7 @@ msgstr ""
 msgid "Opens a dialog to change the hosting provider you sign in to"
 msgstr "로그인할 호스팅 제공자를 변경하는 대화 상자를 엽니다"
 
-#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:152
+#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:150
 msgid "Opens a dialog to choose who can interact with this Visk"
 msgstr ""
 
@@ -11321,8 +11321,8 @@ msgstr "금지 품목 또는 서비스의 홍보 또는 판매"
 msgid "Pronouns"
 msgstr ""
 
-#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:161
-#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:162
+#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:159
+#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:160
 msgid "Psst! You can edit who can interact with this Visk."
 msgstr ""
 
@@ -15575,7 +15575,7 @@ msgid "Turn on notifications"
 msgstr ""
 
 #: src/components/WhoCanReply.tsx:83
-#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:136
+#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:135
 msgid "Tutti"
 msgstr ""
 

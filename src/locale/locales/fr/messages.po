@@ -7759,7 +7759,7 @@ msgstr "Incrémenter le compteur"
 msgid "Input new password"
 msgstr "Entrez le nouveau mot de passe"
 
-#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:137
+#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:135
 msgid "Interaction limited"
 msgstr "Interaction limitée"
 
@@ -10408,7 +10408,7 @@ msgstr "Ouvre une fenêtre pour ajouter un avertissement de contenu à votre Vis
 msgid "Opens a dialog to change the hosting provider you sign in to"
 msgstr "Ouvre une boîte de dialogue pour changer l’hébergeur auquel vous vous connectez"
 
-#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:152
+#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:150
 msgid "Opens a dialog to choose who can interact with this Visk"
 msgstr "Ouvre une fenêtre pour choisir qui peut interagir avec ce Visk"
 
@@ -11321,8 +11321,8 @@ msgstr "Promotion ou vente de produits ou services interdits"
 msgid "Pronouns"
 msgstr "Pronoms"
 
-#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:161
-#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:162
+#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:159
+#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:160
 msgid "Psst! You can edit who can interact with this Visk."
 msgstr "Psst ! Vous pouvez choisir qui peut interagir avec ce Visk."
 
@@ -15575,7 +15575,7 @@ msgid "Turn on notifications"
 msgstr "Activer les notifications"
 
 #: src/components/WhoCanReply.tsx:83
-#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:136
+#: src/view/com/composer/threadgate/ThreadgateBtn.tsx:135
 msgid "Tutti"
 msgstr "Tutti"
 
