@@ -11320,7 +11320,7 @@ msgstr "Prozesatzen..."
 msgid "Production image adapter"
 msgstr "Produkziorako irudi egokitzailea"
 
-#: src/view/screens/DebugMod/index.tsx:865
+#: src/view/screens/DebugMod/index.tsx:873
 msgid "profile"
 msgstr "profila"
 

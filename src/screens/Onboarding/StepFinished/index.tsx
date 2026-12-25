@@ -11,10 +11,10 @@ import {useQueryClient} from '@tanstack/react-query'
 
 import {uploadBlob} from '#/lib/api'
 import {
-  BSKY_APP_ACCOUNT_DID,
   DISCOVER_SAVED_FEED,
   TIMELINE_SAVED_FEED,
   VIDEO_SAVED_FEED,
+  VISKOE_FOUNDER_HANDLE,
 } from '#/lib/constants'
 import {useRequestNotificationsPermission} from '#/lib/notifications/notifications'
 import {logger} from '#/logger'
@@ -44,7 +44,7 @@ import {ArrowRight_Stroke2_Corner0_Rounded as ArrowRight} from '#/components/ico
 import {Loader} from '#/components/Loader'
 import {useAnalytics} from '#/analytics'
 import {IS_WEB} from '#/env'
-import {app} from '#/lexicons'
+import {app, com} from '#/lexicons'
 import * as bsky from '#/types/bsky'
 import {ValuePropositionPager} from './ValuePropositionPager'
 
@@ -94,12 +94,25 @@ export function StepFinished() {
       }
     }
 
+    // Viskoé: follow the founder (instead of Bluesky's account), so his
+    // welcome messages can reach the new member.
+    let founderDid: string | undefined
+    try {
+      founderDid = (
+        await pdsClient.call(com.atproto.identity.resolveHandle, {
+          handle: VISKOE_FOUNDER_HANDLE,
+        })
+      ).did
+    } catch (e) {
+      logger.error('Failed to resolve the founder account', {safeMessage: e})
+    }
+
     /*
      * Hoisted above the `try`: React Compiler cannot lower these inside one, and
      * `listItems` is already settled by the earlier try/catch.
      */
     const followDids = [
-      BSKY_APP_ACCOUNT_DID,
+      ...(founderDid && founderDid !== pdsClient.did ? [founderDid] : []),
       ...(listItems?.map(i => i.subject.did) ?? []),
     ]
     const starterPackRef = starterPack

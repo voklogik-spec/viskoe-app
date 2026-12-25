@@ -14,6 +14,11 @@
 //   ADMIN_HANDLES comma-separated handles told when someone joins Viskoé (default voka.viskoe.com)
 //   PDS_URL       where to list accounts (default https://<PDS_HOST>)
 //   MEMBER_POLL_MS how often to look for new accounts (default 60000)
+//   Welcome messages: sent from WELCOME_HANDLE (default voka.viskoe.com) with
+//     the app password in the file welcome-app-password next to this script
+//     (or WELCOME_PASSWORD_FILE). Optional: without it, nothing is sent.
+//   CHAT_SERVICE  default did:web:api.bsky.chat#bsky_chat
+//   WELCOME_DELAY_MS / WELCOME_NUDGE_MS  default 10 minutes / 24 hours
 //   PDS admin password: read from the file pds-admin-password next to this
 //     script (for the admin page: members and invite codes). Optional.
 //   PUSH_TEST_HOSTS  comma-separated extra push hosts, http allowed (tests only)
@@ -358,6 +363,7 @@ async function checkNewMembers() {
         handle = (await xrpc('com.atproto.repo.describeRepo', {repo: did})).handle || did
       } catch {}
       queue.run(did, handle, now())
+      db.prepare('INSERT OR IGNORE INTO welcome (did, handle, joined_at) VALUES (?, ?, ?)').run(did, handle, now())
     }
     // Send what is waiting, unless a notice already went out within the hour.
     const waiting = db.prepare('SELECT did, handle FROM pending_joins ORDER BY at').all()
@@ -375,6 +381,158 @@ async function checkNewMembers() {
 }
 setTimeout(checkNewMembers, 2_000)
 setInterval(checkNewMembers, MEMBER_POLL_MS)
+
+// ---------- welcome messages from the founder ----------
+//
+// About 10 minutes after someone joins, they get a direct message from
+// WELCOME_HANDLE. 24 hours later, if they still have not posted, a second one.
+// New members follow the founder at signup, which lets the messages through.
+
+const WELCOME_HANDLE = process.env.WELCOME_HANDLE || 'voka.viskoe.com'
+const CHAT_SERVICE = process.env.CHAT_SERVICE || 'did:web:api.bsky.chat#bsky_chat'
+const WELCOME_DELAY_MS = Number(process.env.WELCOME_DELAY_MS || 10 * 60_000)
+const WELCOME_NUDGE_MS = Number(process.env.WELCOME_NUDGE_MS || 24 * 3_600_000)
+const WELCOME_GIVE_UP_MS = 6 * 3_600_000 // stop retrying message 1 after 6 hours
+
+db.exec(`
+  CREATE TABLE IF NOT EXISTS welcome (
+    did TEXT PRIMARY KEY,
+    handle TEXT NOT NULL,
+    joined_at TEXT NOT NULL,
+    first_sent_at TEXT,
+    second_at TEXT,
+    second_status TEXT,
+    attempts INTEGER NOT NULL DEFAULT 0,
+    last_error TEXT
+  );
+`)
+
+const WELCOME_1 = (name, handle) => `Bienvenue sur Viskoé, ${name} ! 🔥 Ton compte @${handle} fait partie des tout premiers membres.
+
+Pour bien démarrer, 3 petites étapes :
+1. Publie ton premier Visk pour te présenter : d'où tu viens, ce que tu aimes partager.
+2. Réagis à 2 ou 3 Visks dans le fil Viskoé pour lancer les discussions.
+3. Invite 2 ou 3 proches de confiance avec le code Viskoe100K.
+
+Un bug, une idée ? Réponds-moi directement ici, je lis tout.
+Voka, fondateur de Viskoé`
+
+const WELCOME_2 = name => `Salut ${name} ! Bienvenue encore sur Viskoé 🙌
+
+Une idée simple pour ton premier Visk : présente-toi en une phrase, ou partage une photo de ton quotidien. Les premiers membres se découvrent en ce moment, c'est le meilleur moment pour trouver tes premiers Viskers !
+
+Et si tu connais quelqu'un qui aimerait Viskoé, partage-lui le code Viskoe100K.`
+
+function welcomePassword() {
+  try {
+    const file = process.env.WELCOME_PASSWORD_FILE || new URL('./welcome-app-password', import.meta.url)
+    return fs.readFileSync(file, 'utf8').trim() || null
+  } catch {
+    return null
+  }
+}
+
+let senderSession = null
+async function senderJwt(fresh = false) {
+  if (senderSession && !fresh) return senderSession.accessJwt
+  const password = welcomePassword()
+  if (!password) return null
+  const res = await fetch(`${PDS_URL}/xrpc/com.atproto.server.createSession`, {
+    method: 'POST',
+    headers: {'content-type': 'application/json'},
+    body: JSON.stringify({identifier: WELCOME_HANDLE, password}),
+  })
+  if (!res.ok) throw new Error(`sender sign-in failed (${res.status})`)
+  senderSession = await res.json()
+  return senderSession.accessJwt
+}
+
+async function chatCall(method, {query, body}, retry = true) {
+  const jwt = await senderJwt()
+  if (!jwt) throw new Error('no welcome app password')
+  const url = `${PDS_URL}/xrpc/${method}${query ? '?' + new URLSearchParams(query) : ''}`
+  const res = await fetch(url, {
+    method: body ? 'POST' : 'GET',
+    headers: {
+      authorization: `Bearer ${jwt}`,
+      'atproto-proxy': CHAT_SERVICE,
+      ...(body ? {'content-type': 'application/json'} : {}),
+    },
+    body: body ? JSON.stringify(body) : undefined,
+  })
+  if (res.status === 401 && retry) {
+    await senderJwt(true)
+    return chatCall(method, {query, body}, false)
+  }
+  const data = await res.json().catch(() => ({}))
+  if (!res.ok) throw new Error(`${method} ${res.status} ${data.error || ''} ${data.message || ''}`.trim())
+  return data
+}
+
+async function sendDm(did, text) {
+  const {convo} = await chatCall('chat.bsky.convo.getConvoForMembers', {query: {members: did}})
+  await chatCall('chat.bsky.convo.sendMessage', {body: {convoId: convo.id, message: {text}}})
+}
+
+async function firstName(did, handle) {
+  try {
+    const res = await fetch(`${APPVIEW_URL}/xrpc/app.bsky.actor.getProfile?actor=${encodeURIComponent(did)}`)
+    if (res.ok) {
+      const name = String((await res.json()).displayName || '').trim().split(/\s+/)[0]
+      if (name) return name
+    }
+  } catch {}
+  return handle.split('.')[0]
+}
+
+async function hasPosted(did) {
+  const r = await xrpc('com.atproto.repo.listRecords', {repo: did, collection: 'app.bsky.feed.post', limit: '1'})
+  return (r.records || []).length > 0
+}
+
+let welcomeRunning = false
+async function runWelcome() {
+  if (welcomeRunning || !welcomePassword()) return
+  welcomeRunning = true
+  try {
+    const nowMs = Date.now()
+    const rows = db.prepare("SELECT * FROM welcome WHERE second_at IS NULL").all()
+    for (const w of rows) {
+      const age = nowMs - Date.parse(w.joined_at)
+      if (!w.first_sent_at) {
+        if (age < WELCOME_DELAY_MS) continue
+        if (age > WELCOME_GIVE_UP_MS) {
+          db.prepare("UPDATE welcome SET second_at = ?, second_status = 'gave-up' WHERE did = ?").run(now(), w.did)
+          continue
+        }
+        try {
+          await sendDm(w.did, WELCOME_1(await firstName(w.did, w.handle), w.handle))
+          db.prepare('UPDATE welcome SET first_sent_at = ?, last_error = NULL WHERE did = ?').run(now(), w.did)
+        } catch (e) {
+          // Usually: they have not finished signup (and followed the founder) yet. Try again later.
+          db.prepare('UPDATE welcome SET attempts = attempts + 1, last_error = ? WHERE did = ?').run(String(e.message).slice(0, 300), w.did)
+        }
+      } else if (age >= WELCOME_NUDGE_MS) {
+        try {
+          if (await hasPosted(w.did)) {
+            db.prepare("UPDATE welcome SET second_at = ?, second_status = 'posted' WHERE did = ?").run(now(), w.did)
+          } else {
+            await sendDm(w.did, WELCOME_2(await firstName(w.did, w.handle)))
+            db.prepare("UPDATE welcome SET second_at = ?, second_status = 'sent' WHERE did = ?").run(now(), w.did)
+          }
+        } catch (e) {
+          db.prepare('UPDATE welcome SET attempts = attempts + 1, last_error = ? WHERE did = ?').run(String(e.message).slice(0, 300), w.did)
+          if (w.attempts > 20) db.prepare("UPDATE welcome SET second_at = ?, second_status = 'failed' WHERE did = ?").run(now(), w.did)
+        }
+      }
+    }
+  } catch (e) {
+    console.error('welcome run failed:', e.message)
+  } finally {
+    welcomeRunning = false
+  }
+}
+setInterval(runWelcome, Math.min(MEMBER_POLL_MS * 5, 5 * 60_000))
 
 // ---------- admin page: members and invite codes ----------
 

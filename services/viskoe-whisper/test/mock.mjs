@@ -17,6 +17,7 @@ for (const [name,curve,prefix,alg] of [['alice','secp256k1',[0xe7,0x01],'ES256K'
 fs.mkdirSync(DIR,{recursive:true}); fs.writeFileSync(DIR+'/users.json',JSON.stringify(users))
 const pushLog=[]
 const takedowns=[]
+const dms=[]
 const repos=['did:plc:alice','did:plc:bob','did:plc:carol','did:plc:dave']
 const followsAlice=new Set(['did:plc:bob','did:plc:carol'])
 http.createServer((q,r)=>{const u=new URL(q.url,'http://x');r.setHeader('content-type','application/json')
@@ -29,6 +30,11 @@ http.createServer((q,r)=>{const u=new URL(q.url,'http://x');r.setHeader('content
  if(u.pathname.endsWith('com.atproto.sync.listRepos')){return r.end(JSON.stringify({repos:repos.map(did=>({did,active:true}))}))}
  if(u.pathname.endsWith('com.atproto.identity.resolveHandle')){return r.end(JSON.stringify({did:'did:plc:'+u.searchParams.get('handle').split('.')[0]}))}
  if(u.pathname.endsWith('com.atproto.repo.describeRepo')){const d=u.searchParams.get('repo');return r.end(JSON.stringify({did:d,handle:d.split(':')[2]+'.viskoe.com'}))}
+ if(u.pathname.endsWith('com.atproto.server.createSession')){const ch=[];q.on('data',c=>ch.push(c));q.on('end',()=>{const b=JSON.parse(Buffer.concat(ch).toString());if(b.password!=='welcomepw'||b.identifier!=='alice.viskoe.com'){r.statusCode=401;return r.end('{}')}r.end(JSON.stringify({accessJwt:'jwt-alice',did:'did:plc:alice'}))});return}
+ if(u.pathname.endsWith('chat.bsky.convo.getConvoForMembers')){if(q.headers.authorization!=='Bearer jwt-alice'||q.headers['atproto-proxy']!=='did:web:api.bsky.chat#bsky_chat'){r.statusCode=401;return r.end('{}')}return r.end(JSON.stringify({convo:{id:'c-'+u.searchParams.get('members')}}))}
+ if(u.pathname.endsWith('chat.bsky.convo.sendMessage')){const ch=[];q.on('data',c=>ch.push(c));q.on('end',()=>{const b=JSON.parse(Buffer.concat(ch).toString());dms.push({to:b.convoId.slice(2),text:b.message.text});r.end('{}')});return}
+ if(u.pathname==='/dms'){return r.end(JSON.stringify(dms.splice(0)))}
+ if(u.pathname.endsWith('com.atproto.repo.listRecords')){const repo=u.searchParams.get('repo');return r.end(JSON.stringify({records:repo==='did:plc:jade'?[{uri:'at://x'}]:[]}))}
  if(u.pathname.endsWith('app.bsky.feed.getPosts')){return r.end(JSON.stringify({posts:[{uri:u.searchParams.get('uris'),record:{text:'Buy cheap followers!!!'}}]}))}
  if(u.pathname.endsWith('updateSubjectStatus')){const ch=[];q.on('data',c=>ch.push(c));q.on('end',()=>{takedowns.push(JSON.parse(Buffer.concat(ch).toString()));r.end('{}')});return}
  if(u.pathname==='/takedowns'){return r.end(JSON.stringify(takedowns.splice(0)))}

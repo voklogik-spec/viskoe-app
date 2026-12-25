@@ -159,6 +159,10 @@ export const MAX_POST_LINES = 25
 
 export const BSKY_APP_ACCOUNT_DID = 'did:plc:z72i7hdynmk6r22z27h6tvur'
 
+/** Viskoé: new members follow the founder at the end of signup, so his
+ * welcome messages can reach them. */
+export const VISKOE_FOUNDER_HANDLE = 'voka.viskoe.com'
+
 export const BSKY_FEED_OWNER_DIDS = [
   BSKY_APP_ACCOUNT_DID,
   'did:plc:vpkhqolt662uhesyj6nxm7ys',

@@ -11320,7 +11320,7 @@ msgstr "Traitement…"
 msgid "Production image adapter"
 msgstr "Adaptateur d'image de production"
 
-#: src/view/screens/DebugMod/index.tsx:865
+#: src/view/screens/DebugMod/index.tsx:873
 msgid "profile"
 msgstr "profil"
 

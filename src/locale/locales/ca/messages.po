@@ -11320,7 +11320,7 @@ msgstr "Processant…"
 msgid "Production image adapter"
 msgstr "Adaptador d'imatge de producció"
 
-#: src/view/screens/DebugMod/index.tsx:865
+#: src/view/screens/DebugMod/index.tsx:873
 msgid "profile"
 msgstr "perfil"
 

@@ -11320,7 +11320,7 @@ msgstr "प्रशोधन हुँदैछ।"
 msgid "Production image adapter"
 msgstr ""
 
-#: src/view/screens/DebugMod/index.tsx:865
+#: src/view/screens/DebugMod/index.tsx:873
 msgid "profile"
 msgstr "प्रोफाइल"
 

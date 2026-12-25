@@ -11315,7 +11315,7 @@ msgstr ""
 msgid "Production image adapter"
 msgstr "Production image adapter"
 
-#: src/view/screens/DebugMod/index.tsx:865
+#: src/view/screens/DebugMod/index.tsx:873
 msgid "profile"
 msgstr ""
 

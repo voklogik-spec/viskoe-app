@@ -11320,7 +11320,7 @@ msgstr "幫緊你……"
 msgid "Production image adapter"
 msgstr ""
 
-#: src/view/screens/DebugMod/index.tsx:865
+#: src/view/screens/DebugMod/index.tsx:873
 msgid "profile"
 msgstr "個人檔案"
 

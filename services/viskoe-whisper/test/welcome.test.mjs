@@ -1,0 +1,17 @@
+import {ok} from './client.mjs'
+const sleep=ms=>new Promise(r=>setTimeout(r,ms))
+const M='http://127.0.0.1:5999'
+await sleep(2500); await fetch(M+'/dms')
+await fetch(M+'/addrepo?did=did:plc:ivan'); await fetch(M+'/addrepo?did=did:plc:jade')
+await sleep(3000)
+let D=await (await fetch(M+'/dms')).json()
+const iv=D.find(d=>d.to==='did:plc:ivan'), ja=D.find(d=>d.to==='did:plc:jade')
+ok(iv&&ja,'both newcomers get the welcome message')
+ok(iv&&iv.text.startsWith('Bienvenue sur Viskoé, Ivan !')&&iv.text.includes('@ivan.viskoe.com')&&iv.text.includes('Viskoe100K'),'message 1 uses their first name and handle')
+ok(!D.some(d=>d.to==='did:plc:alice'),'the founder does not welcome himself')
+await sleep(5000)
+D=await (await fetch(M+'/dms')).json()
+ok(D.some(d=>d.to==='did:plc:ivan'&&d.text.startsWith('Salut Ivan !')),'24h later: nudge to someone who has not posted')
+ok(!D.some(d=>d.to==='did:plc:jade'),'no nudge to someone who already posted')
+await sleep(3000); D=await (await fetch(M+'/dms')).json()
+ok(!D.some(d=>d.to==='did:plc:ivan'||d.to==='did:plc:jade'),'nothing sent twice')

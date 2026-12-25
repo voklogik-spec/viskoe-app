@@ -11320,7 +11320,7 @@ msgstr "처리 중…"
 msgid "Production image adapter"
 msgstr "프로덕션 이미지 어댑터"
 
-#: src/view/screens/DebugMod/index.tsx:865
+#: src/view/screens/DebugMod/index.tsx:873
 msgid "profile"
 msgstr "프로필"
 

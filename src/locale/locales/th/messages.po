@@ -11320,7 +11320,7 @@ msgstr "ดำเนินการ..."
 msgid "Production image adapter"
 msgstr ""
 
-#: src/view/screens/DebugMod/index.tsx:865
+#: src/view/screens/DebugMod/index.tsx:873
 msgid "profile"
 msgstr "ข้อมูลส่วนตัว"
 

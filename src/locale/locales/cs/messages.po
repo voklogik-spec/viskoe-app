@@ -11320,7 +11320,7 @@ msgstr "Zpracovává se..."
 msgid "Production image adapter"
 msgstr "Produkční adaptér obrázků"
 
-#: src/view/screens/DebugMod/index.tsx:865
+#: src/view/screens/DebugMod/index.tsx:873
 msgid "profile"
 msgstr "profil"
 
