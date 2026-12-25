@@ -23,7 +23,7 @@ msgid "Your account may already be suspended or at risk of suspension. See your 
 msgstr ""
 
 #. placeholder {0}: record.text
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:104
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:105
 msgid "“{0}”"
 msgstr "“{0}”"
 
@@ -2877,7 +2877,7 @@ msgstr "사용자를 차단하거나 이 대화를 삭제하기"
 msgid "Block user and/or leave this conversation"
 msgstr "사용자를 차단하거나 이 대화에서 나가기"
 
-#: src/components/Post/Embed/index.tsx:266
+#: src/components/Post/Embed/index.tsx:263
 msgid "Blocked"
 msgstr "차단됨"
 
@@ -4593,7 +4593,7 @@ msgstr "현재 대화"
 msgid "Current status:"
 msgstr ""
 
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:152
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:153
 msgid "Current version of Visk"
 msgstr ""
 
@@ -4791,7 +4791,7 @@ msgstr ""
 msgid "Delete Whisper"
 msgstr ""
 
-#: src/components/Post/Embed/index.tsx:259
+#: src/components/Post/Embed/index.tsx:256
 msgid "Deleted"
 msgstr "삭제됨"
 
@@ -7844,7 +7844,7 @@ msgstr ""
 msgid "Invite code"
 msgstr "초대 코드"
 
-#: src/screens/Signup/state.ts:366
+#: src/screens/Signup/state.ts:369
 msgid "Invite code not accepted. Check that you input it correctly and try again."
 msgstr "초대 코드가 올바르지 않습니다. 코드를 올바르게 입력했는지 확인한 후 다시 시도해 주세요."
 
@@ -9748,7 +9748,7 @@ msgstr "아직 게시물이 없습니다. 다른 사람의 프로필에서 {bell
 msgid "No posts or replies found in recent activity. Older posts are unavailable at this time."
 msgstr ""
 
-#: src/view/com/post-thread/PostQuotes.tsx:140
+#: src/view/com/post-thread/PostQuotes.tsx:141
 msgid "No quotes yet"
 msgstr "아직 인용 없음"
 
@@ -9891,7 +9891,7 @@ msgstr ""
 msgid "Nobody has liked this yet. Maybe you should be the first!"
 msgstr "아직 아무도 좋아요를 누르지 않았습니다. 첫 번째가 되어 보세요!"
 
-#: src/view/com/post-thread/PostQuotes.tsx:142
+#: src/view/com/post-thread/PostQuotes.tsx:143
 msgid "Nobody has quoted this yet. Maybe you should be the first!"
 msgstr "아직 아무도 인용하지 않았습니다. 첫 번째가 되어 보세요!"
 
@@ -10410,8 +10410,8 @@ msgstr "시스템 로그 열기"
 msgid "Open this group chat"
 msgstr "이 그룹 대화를 엽니다"
 
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:169
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:173
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:170
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:174
 #: src/screens/ModerationInbox/components/SubjectPreview.tsx:51
 msgid "Open Visk"
 msgstr ""
@@ -11195,8 +11195,8 @@ msgstr "미디어가 포함된 게시물"
 
 #. placeholder {0}: i18n.date(POSTED_AT, { month: 'short', day: 'numeric', year: 'numeric', })
 #. placeholder {0}: i18n.date(new Date(record.createdAt), {dateStyle: 'medium'})
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:156
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:186
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:157
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:187
 #: src/screens/ModerationInbox/components/SubjectPreview.tsx:35
 msgid "Posted {0}"
 msgstr "{0}에 게시함"
@@ -11320,7 +11320,7 @@ msgstr "처리 중…"
 msgid "Production image adapter"
 msgstr "프로덕션 이미지 어댑터"
 
-#: src/view/screens/DebugMod/index.tsx:873
+#: src/view/screens/DebugMod/index.tsx:865
 msgid "profile"
 msgstr "프로필"
 
@@ -11848,11 +11848,11 @@ msgstr "인증 취소"
 msgid "Remove your verification for this account?"
 msgstr "이 계정을 인증 취소하시겠습니까?"
 
-#: src/components/Post/Embed/index.tsx:294
+#: src/components/Post/Embed/index.tsx:291
 msgid "Removed by author"
 msgstr "작성자가 제거함"
 
-#: src/components/Post/Embed/index.tsx:292
+#: src/components/Post/Embed/index.tsx:289
 msgid "Removed by you"
 msgstr "내가 제거함"
 
@@ -11991,7 +11991,7 @@ msgstr ""
 
 #: src/components/dms/MessageContextMenu.tsx:181
 #: src/components/dms/MessageContextMenu.tsx:184
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:99
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:100
 #: src/screens/Whisper/Thread.tsx:239
 msgid "Reply"
 msgstr "답글 보내기"
@@ -12037,7 +12037,7 @@ msgstr "답글 정렬"
 msgid "Reply to {handle}"
 msgstr "{handle} 님에게 보내는 답글"
 
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:98
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:99
 msgid "Reply to {parentName}"
 msgstr "{parentName} 님에게 보내는 답글"
 
@@ -14613,7 +14613,7 @@ msgstr "스타터 팩을 찾을 수 없습니다."
 msgid "That username is already taken"
 msgstr "이 사용자 이름은 이미 사용 중입니다"
 
-#: src/view/com/post-thread/PostQuotes.tsx:174
+#: src/view/com/post-thread/PostQuotes.tsx:175
 msgid "That's all, folks!"
 msgstr "이상입니다, 여러분!"
 
@@ -15011,7 +15011,7 @@ msgid "This account is blocked by one or more of your moderation lists. To unblo
 msgstr "이 계정은 하나 이상의 검토 리스트에 의해 차단되었습니다. 차단을 해제하려면 해당 리스트로 직접 이동하여 이 사용자를 제거하세요."
 
 #: src/screens/Admin/Reports.tsx:295
-msgid "This account is hosted elsewhere (for example Bluesky), so Viskoé can’t close it. The reported Visk is hidden, and the account is put on Viskoé’s blocked list."
+msgid "This account is hosted elsewhere (for example Bluesky), so Viskoé can’t close it. All its Visks will be hidden in Viskoé."
 msgstr ""
 
 #: src/components/verification/VerificationCreatePrompt.tsx:56
@@ -16893,7 +16893,7 @@ msgstr ""
 msgid "Visk type"
 msgstr ""
 
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:182
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:183
 msgid "Visk unavailable"
 msgstr ""
 

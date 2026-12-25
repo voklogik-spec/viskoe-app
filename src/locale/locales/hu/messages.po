@@ -23,7 +23,7 @@ msgid "Your account may already be suspended or at risk of suspension. See your 
 msgstr ""
 
 #. placeholder {0}: record.text
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:104
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:105
 msgid "“{0}”"
 msgstr "„{0}”"
 
@@ -2877,7 +2877,7 @@ msgstr "A másik fél letiltása és/vagy a beszélgetés törlése"
 msgid "Block user and/or leave this conversation"
 msgstr "A másik fél letiltása és/vagy a beszélgetés elhagyása"
 
-#: src/components/Post/Embed/index.tsx:266
+#: src/components/Post/Embed/index.tsx:263
 msgid "Blocked"
 msgstr "Letiltva"
 
@@ -4593,7 +4593,7 @@ msgstr "Jelenlegi csevegés"
 msgid "Current status:"
 msgstr ""
 
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:152
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:153
 msgid "Current version of Visk"
 msgstr ""
 
@@ -4791,7 +4791,7 @@ msgstr ""
 msgid "Delete Whisper"
 msgstr ""
 
-#: src/components/Post/Embed/index.tsx:259
+#: src/components/Post/Embed/index.tsx:256
 msgid "Deleted"
 msgstr "Törölt tartalom"
 
@@ -7844,7 +7844,7 @@ msgstr ""
 msgid "Invite code"
 msgstr "Meghívókód"
 
-#: src/screens/Signup/state.ts:366
+#: src/screens/Signup/state.ts:369
 msgid "Invite code not accepted. Check that you input it correctly and try again."
 msgstr "Érvénytelen meghívókód. Ellenőrizd a helyességét, majd próbáld újra."
 
@@ -9748,7 +9748,7 @@ msgstr "Még nincs itt semmi. Koppints valaki profilján a {bell} harang ikonra,
 msgid "No posts or replies found in recent activity. Older posts are unavailable at this time."
 msgstr ""
 
-#: src/view/com/post-thread/PostQuotes.tsx:140
+#: src/view/com/post-thread/PostQuotes.tsx:141
 msgid "No quotes yet"
 msgstr "Még nincsenek idézések"
 
@@ -9891,7 +9891,7 @@ msgstr ""
 msgid "Nobody has liked this yet. Maybe you should be the first!"
 msgstr "Ezt a tartalmat még senki sem kedvelte. Talán Te lehetnél az első!"
 
-#: src/view/com/post-thread/PostQuotes.tsx:142
+#: src/view/com/post-thread/PostQuotes.tsx:143
 msgid "Nobody has quoted this yet. Maybe you should be the first!"
 msgstr "Ezt a tartalmat még senki sem idézte. Talán Te lehetnél az első!"
 
@@ -10410,8 +10410,8 @@ msgstr "Rendszernapló megnyitása"
 msgid "Open this group chat"
 msgstr "Csoportbeszélgetés megnyitása"
 
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:169
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:173
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:170
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:174
 #: src/screens/ModerationInbox/components/SubjectPreview.tsx:51
 msgid "Open Visk"
 msgstr ""
@@ -11195,8 +11195,8 @@ msgstr "Bejegyzés melléklettel"
 
 #. placeholder {0}: i18n.date(POSTED_AT, { month: 'short', day: 'numeric', year: 'numeric', })
 #. placeholder {0}: i18n.date(new Date(record.createdAt), {dateStyle: 'medium'})
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:156
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:186
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:157
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:187
 #: src/screens/ModerationInbox/components/SubjectPreview.tsx:35
 msgid "Posted {0}"
 msgstr "Közzétéve: {0}"
@@ -11320,7 +11320,7 @@ msgstr "Feldolgozás folyamatban…"
 msgid "Production image adapter"
 msgstr "Éles képadapter"
 
-#: src/view/screens/DebugMod/index.tsx:873
+#: src/view/screens/DebugMod/index.tsx:865
 msgid "profile"
 msgstr "profil"
 
@@ -11848,11 +11848,11 @@ msgstr "Hitelesítés eltávolítása"
 msgid "Remove your verification for this account?"
 msgstr "Biztosan el akarod távolítani a hitelesítésedet erről a fiókról?"
 
-#: src/components/Post/Embed/index.tsx:294
+#: src/components/Post/Embed/index.tsx:291
 msgid "Removed by author"
 msgstr "Eltávolította a szerző"
 
-#: src/components/Post/Embed/index.tsx:292
+#: src/components/Post/Embed/index.tsx:289
 msgid "Removed by you"
 msgstr "Eltávolítottad ezt a tartalmat"
 
@@ -11991,7 +11991,7 @@ msgstr ""
 
 #: src/components/dms/MessageContextMenu.tsx:181
 #: src/components/dms/MessageContextMenu.tsx:184
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:99
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:100
 #: src/screens/Whisper/Thread.tsx:239
 msgid "Reply"
 msgstr "Válasz"
@@ -12037,7 +12037,7 @@ msgstr "Válaszok rendezése"
 msgid "Reply to {handle}"
 msgstr "Válasz neki: {handle}"
 
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:98
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:99
 msgid "Reply to {parentName}"
 msgstr "Válasz neki: {parentName}"
 
@@ -14615,7 +14615,7 @@ msgstr "Ez a kezdőcsomag nem található."
 msgid "That username is already taken"
 msgstr "Ez a felhasználónév már foglalt"
 
-#: src/view/com/post-thread/PostQuotes.tsx:174
+#: src/view/com/post-thread/PostQuotes.tsx:175
 msgid "That's all, folks!"
 msgstr "Ez van, srácok!"
 
@@ -15013,7 +15013,7 @@ msgid "This account is blocked by one or more of your moderation lists. To unblo
 msgstr "Ezt a felhasználót legalább egy aktív moderálólista letiltotta. Ha szeretnéd feloldani a tiltását, akkor el kell távolítanod a listáról."
 
 #: src/screens/Admin/Reports.tsx:295
-msgid "This account is hosted elsewhere (for example Bluesky), so Viskoé can’t close it. The reported Visk is hidden, and the account is put on Viskoé’s blocked list."
+msgid "This account is hosted elsewhere (for example Bluesky), so Viskoé can’t close it. All its Visks will be hidden in Viskoé."
 msgstr ""
 
 #: src/components/verification/VerificationCreatePrompt.tsx:56
@@ -16895,7 +16895,7 @@ msgstr ""
 msgid "Visk type"
 msgstr ""
 
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:182
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:183
 msgid "Visk unavailable"
 msgstr ""
 

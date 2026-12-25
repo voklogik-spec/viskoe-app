@@ -23,7 +23,7 @@ msgid "Your account may already be suspended or at risk of suspension. See your 
 msgstr "Votre compte est peut-être déjà suspendu ou risque de l’être. Consultez vos avis pour plus de détails."
 
 #. placeholder {0}: record.text
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:104
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:105
 msgid "“{0}”"
 msgstr "« {0} »"
 
@@ -2877,7 +2877,7 @@ msgstr "Bloquer ce compte ou supprimer cette conversation"
 msgid "Block user and/or leave this conversation"
 msgstr "Bloquer ce compte ou partir de cette conversation"
 
-#: src/components/Post/Embed/index.tsx:266
+#: src/components/Post/Embed/index.tsx:263
 msgid "Blocked"
 msgstr "Bloqué"
 
@@ -4593,7 +4593,7 @@ msgstr "Discussion actuelle"
 msgid "Current status:"
 msgstr "Statut actuel :"
 
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:152
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:153
 msgid "Current version of Visk"
 msgstr "Version actuelle du Visk"
 
@@ -4791,7 +4791,7 @@ msgstr "Supprimer le Visk"
 msgid "Delete Whisper"
 msgstr "Supprimer le Whisper"
 
-#: src/components/Post/Embed/index.tsx:259
+#: src/components/Post/Embed/index.tsx:256
 msgid "Deleted"
 msgstr "Supprimé"
 
@@ -7844,7 +7844,7 @@ msgstr "Inviter {name} à rejoindre Viskoé"
 msgid "Invite code"
 msgstr "Code d’invitation"
 
-#: src/screens/Signup/state.ts:366
+#: src/screens/Signup/state.ts:369
 msgid "Invite code not accepted. Check that you input it correctly and try again."
 msgstr "Code d’invitation refusé. Vérifiez que vous l’avez saisi correctement et réessayez."
 
@@ -9748,7 +9748,7 @@ msgstr "Aucun post ici pour l’instant. Tapez sur l’icône de {bell} cloche s
 msgid "No posts or replies found in recent activity. Older posts are unavailable at this time."
 msgstr "Aucun message ou réponse dans l’activité récente. Les messages plus anciens ne sont pas disponibles pour le moment."
 
-#: src/view/com/post-thread/PostQuotes.tsx:140
+#: src/view/com/post-thread/PostQuotes.tsx:141
 msgid "No quotes yet"
 msgstr "Pas encore de citations"
 
@@ -9891,7 +9891,7 @@ msgstr "Personne ne vous suit encore. Quand des personnes vous suivent, elles de
 msgid "Nobody has liked this yet. Maybe you should be the first!"
 msgstr "Personne n’a encore mis « j’aime ». Peut-être devriez-vous ouvrir la voie !"
 
-#: src/view/com/post-thread/PostQuotes.tsx:142
+#: src/view/com/post-thread/PostQuotes.tsx:143
 msgid "Nobody has quoted this yet. Maybe you should be the first!"
 msgstr "Personne n’a encore cité. Peut-être devriez-vous ouvrir la voie !"
 
@@ -10410,8 +10410,8 @@ msgstr "Ouvrir le journal du système"
 msgid "Open this group chat"
 msgstr "Ouvrir cette discussion de groupe"
 
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:169
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:173
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:170
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:174
 #: src/screens/ModerationInbox/components/SubjectPreview.tsx:51
 msgid "Open Visk"
 msgstr "Ouvrir le Visk"
@@ -11195,8 +11195,8 @@ msgstr "Post avec média"
 
 #. placeholder {0}: i18n.date(POSTED_AT, { month: 'short', day: 'numeric', year: 'numeric', })
 #. placeholder {0}: i18n.date(new Date(record.createdAt), {dateStyle: 'medium'})
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:156
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:186
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:157
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:187
 #: src/screens/ModerationInbox/components/SubjectPreview.tsx:35
 msgid "Posted {0}"
 msgstr "Posté le {0}"
@@ -11320,7 +11320,7 @@ msgstr "Traitement…"
 msgid "Production image adapter"
 msgstr "Adaptateur d'image de production"
 
-#: src/view/screens/DebugMod/index.tsx:873
+#: src/view/screens/DebugMod/index.tsx:865
 msgid "profile"
 msgstr "profil"
 
@@ -11848,11 +11848,11 @@ msgstr "Retirer la vérification"
 msgid "Remove your verification for this account?"
 msgstr "Retirer votre vérification de ce compte ?"
 
-#: src/components/Post/Embed/index.tsx:294
+#: src/components/Post/Embed/index.tsx:291
 msgid "Removed by author"
 msgstr "Supprimé par l’auteur·ice"
 
-#: src/components/Post/Embed/index.tsx:292
+#: src/components/Post/Embed/index.tsx:289
 msgid "Removed by you"
 msgstr "Supprimé par vous"
 
@@ -11991,7 +11991,7 @@ msgstr "Les réponses à ce Visk sont désactivées."
 
 #: src/components/dms/MessageContextMenu.tsx:181
 #: src/components/dms/MessageContextMenu.tsx:184
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:99
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:100
 #: src/screens/Whisper/Thread.tsx:239
 msgid "Reply"
 msgstr "Répondre"
@@ -12037,7 +12037,7 @@ msgstr "Ordre des réponses"
 msgid "Reply to {handle}"
 msgstr "Réponse à {handle}"
 
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:98
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:99
 msgid "Reply to {parentName}"
 msgstr "Réponse à {parentName}"
 
@@ -14613,7 +14613,7 @@ msgstr "Ce kit de démarrage n’a pas pu être trouvé."
 msgid "That username is already taken"
 msgstr "Ce pseudo est déjà utilisé"
 
-#: src/view/com/post-thread/PostQuotes.tsx:174
+#: src/view/com/post-thread/PostQuotes.tsx:175
 msgid "That's all, folks!"
 msgstr "Et voilà, c’est tout !"
 
@@ -15011,8 +15011,8 @@ msgid "This account is blocked by one or more of your moderation lists. To unblo
 msgstr "Ce compte est bloqué par un ou plusieurs de vos listes de modération. Pour le débloquer, visitez vos listes directement et retirez-en ce compte."
 
 #: src/screens/Admin/Reports.tsx:295
-msgid "This account is hosted elsewhere (for example Bluesky), so Viskoé can’t close it. The reported Visk is hidden, and the account is put on Viskoé’s blocked list."
-msgstr "Ce compte est hébergé ailleurs (par exemple sur Bluesky) : Viskoé ne peut pas le fermer. Le Visk signalé est masqué et le compte est ajouté à la liste de blocage de Viskoé."
+msgid "This account is hosted elsewhere (for example Bluesky), so Viskoé can’t close it. All its Visks will be hidden in Viskoé."
+msgstr "Ce compte est hébergé ailleurs (par exemple sur Bluesky) : Viskoé ne peut pas le fermer. Tous ses Visks seront masqués dans Viskoé."
 
 #: src/components/verification/VerificationCreatePrompt.tsx:56
 msgid "This action can be undone at any time."
@@ -16893,7 +16893,7 @@ msgstr "Publier sur Viskoé"
 msgid "Visk type"
 msgstr "Type de Visk"
 
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:182
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:183
 msgid "Visk unavailable"
 msgstr "Visk indisponible"
 

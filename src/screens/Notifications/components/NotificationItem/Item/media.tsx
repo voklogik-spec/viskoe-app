@@ -1,9 +1,9 @@
 import {type StyleProp, View, type ViewStyle} from 'react-native'
 import {Image} from 'expo-image'
-import {moderatePost} from '@bsky/sdk/moderation'
 import {Trans} from '@lingui/react/macro'
 
 import {parseAltFromGIFDescription} from '#/lib/gif-alt-text'
+import {moderatePost} from '#/lib/moderation/viskoe-hidden'
 import {parseEmbedPlayerFromUrl} from '#/lib/strings/embed-player'
 import {sanitizeHandle} from '#/lib/strings/handles'
 import {useModerationOpts} from '#/state/preferences/moderation-opts'

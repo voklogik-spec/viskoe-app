@@ -3,6 +3,7 @@ import {Client} from '@atproto/lex'
 import {type ModerationOpts} from '@bsky/sdk/moderation'
 import {useQuery} from '@tanstack/react-query'
 
+import {setViskoeHiddenDids} from '#/lib/moderation/viskoe-hidden'
 import {WHISPER_URL} from '#/lib/whisper/api'
 import {useHiddenPosts, useLabelDefinitions} from '#/state/preferences'
 import {DEFAULT_LOGGED_OUT_LABEL_PREFERENCES} from '#/state/queries/preferences/const'
@@ -58,6 +59,7 @@ export function Provider({children}: React.PropsWithChildren<{}>) {
     if (!moderationPrefs) {
       return undefined
     }
+    setViskoeHiddenDids(viskoeHidden?.dids || [])
     return {
       userDid,
       prefs: {

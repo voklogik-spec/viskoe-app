@@ -292,7 +292,7 @@ function ReportCard({
         description={
           r.subject.hostedHere
             ? l`They will no longer be able to sign in, and their Visks disappear from Viskoé.`
-            : l`This account is hosted elsewhere (for example Bluesky), so Viskoé can’t close it. The reported Visk is hidden, and the account is put on Viskoé’s blocked list.`
+            : l`This account is hosted elsewhere (for example Bluesky), so Viskoé can’t close it. All its Visks will be hidden in Viskoé.`
         }
         confirmButtonCta={l`Suspend`}
         confirmButtonColor="negative"

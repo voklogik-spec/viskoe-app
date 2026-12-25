@@ -1,11 +1,11 @@
 import {
   hasMutedWord,
-  moderatePost,
   moderateProfile,
   type ModerationOpts,
 } from '@bsky/sdk/moderation'
 
 import {labelIsHideableOffense} from '#/lib/moderation'
+import {moderatePost} from '#/lib/moderation/viskoe-hidden'
 import {
   isNonEmpty,
   type NotificationView,

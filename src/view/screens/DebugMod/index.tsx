@@ -5,7 +5,6 @@ import {
   interpretLabelValueDefinition,
   type LabelPreference,
   LABELS,
-  moderatePost,
   moderateProfile,
   type ModerationBehavior,
   type ModerationDecision,
@@ -16,6 +15,7 @@ import {msg} from '@lingui/core/macro'
 import {useLingui} from '@lingui/react'
 
 import {useGlobalLabelStrings} from '#/lib/moderation/useGlobalLabelStrings'
+import {moderatePost} from '#/lib/moderation/viskoe-hidden'
 import {
   type CommonNavigatorParams,
   type NativeStackScreenProps,

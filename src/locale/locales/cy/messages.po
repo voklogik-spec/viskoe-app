@@ -23,7 +23,7 @@ msgid "Your account may already be suspended or at risk of suspension. See your 
 msgstr ""
 
 #. placeholder {0}: record.text
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:104
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:105
 msgid "“{0}”"
 msgstr ""
 
@@ -2877,7 +2877,7 @@ msgstr "Rhwystro'r defnyddiwr a/neu ddileu'r sgwrs hon"
 msgid "Block user and/or leave this conversation"
 msgstr "Rhwystro defnyddiwr a/neu adael y sgwrs hon"
 
-#: src/components/Post/Embed/index.tsx:266
+#: src/components/Post/Embed/index.tsx:263
 msgid "Blocked"
 msgstr "Ddim ar gael"
 
@@ -4593,7 +4593,7 @@ msgstr "Y sgwrs gyfredol"
 msgid "Current status:"
 msgstr ""
 
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:152
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:153
 msgid "Current version of Visk"
 msgstr ""
 
@@ -4791,7 +4791,7 @@ msgstr ""
 msgid "Delete Whisper"
 msgstr ""
 
-#: src/components/Post/Embed/index.tsx:259
+#: src/components/Post/Embed/index.tsx:256
 msgid "Deleted"
 msgstr "Dilëwyd"
 
@@ -7844,7 +7844,7 @@ msgstr ""
 msgid "Invite code"
 msgstr "Cod gwahodd"
 
-#: src/screens/Signup/state.ts:366
+#: src/screens/Signup/state.ts:369
 msgid "Invite code not accepted. Check that you input it correctly and try again."
 msgstr "Heb dderbyn y cod gwahoddiad. Gwiriwch eich bod yn ei fewnbynnu'n gywir a cheisiwch eto."
 
@@ -9748,7 +9748,7 @@ msgstr ""
 msgid "No posts or replies found in recent activity. Older posts are unavailable at this time."
 msgstr ""
 
-#: src/view/com/post-thread/PostQuotes.tsx:140
+#: src/view/com/post-thread/PostQuotes.tsx:141
 msgid "No quotes yet"
 msgstr "Dim dyfyniadau eto"
 
@@ -9891,7 +9891,7 @@ msgstr ""
 msgid "Nobody has liked this yet. Maybe you should be the first!"
 msgstr "Does neb wedi hoffi hwn eto. Efallai y dylech chi fod y cyntaf!"
 
-#: src/view/com/post-thread/PostQuotes.tsx:142
+#: src/view/com/post-thread/PostQuotes.tsx:143
 msgid "Nobody has quoted this yet. Maybe you should be the first!"
 msgstr "Does neb wedi dyfynnu hwn eto. Efallai y dylech chi fod y cyntaf!"
 
@@ -10410,8 +10410,8 @@ msgstr "Agor cofnod system"
 msgid "Open this group chat"
 msgstr "Agor y grŵp sgwrsio hwn"
 
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:169
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:173
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:170
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:174
 #: src/screens/ModerationInbox/components/SubjectPreview.tsx:51
 msgid "Open Visk"
 msgstr ""
@@ -11195,8 +11195,8 @@ msgstr ""
 
 #. placeholder {0}: i18n.date(POSTED_AT, { month: 'short', day: 'numeric', year: 'numeric', })
 #. placeholder {0}: i18n.date(new Date(record.createdAt), {dateStyle: 'medium'})
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:156
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:186
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:157
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:187
 #: src/screens/ModerationInbox/components/SubjectPreview.tsx:35
 msgid "Posted {0}"
 msgstr "Postiwyd {0}"
@@ -11320,7 +11320,7 @@ msgstr "Wrthi’n prosesu..."
 msgid "Production image adapter"
 msgstr ""
 
-#: src/view/screens/DebugMod/index.tsx:873
+#: src/view/screens/DebugMod/index.tsx:865
 msgid "profile"
 msgstr "proffil"
 
@@ -11848,11 +11848,11 @@ msgstr "Dileu dilysu"
 msgid "Remove your verification for this account?"
 msgstr "Dileu eich dilysiad ar gyfer y cyfrif hwn?"
 
-#: src/components/Post/Embed/index.tsx:294
+#: src/components/Post/Embed/index.tsx:291
 msgid "Removed by author"
 msgstr "Wedi'i dynnu gan yr awdur"
 
-#: src/components/Post/Embed/index.tsx:292
+#: src/components/Post/Embed/index.tsx:289
 msgid "Removed by you"
 msgstr "Wedi'i ddileu gennych chi"
 
@@ -11991,7 +11991,7 @@ msgstr ""
 
 #: src/components/dms/MessageContextMenu.tsx:181
 #: src/components/dms/MessageContextMenu.tsx:184
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:99
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:100
 #: src/screens/Whisper/Thread.tsx:239
 msgid "Reply"
 msgstr "Ateb"
@@ -12037,7 +12037,7 @@ msgstr "Didoli atebion"
 msgid "Reply to {handle}"
 msgstr "Ateb {handle}"
 
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:98
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:99
 msgid "Reply to {parentName}"
 msgstr ""
 
@@ -14613,7 +14613,7 @@ msgstr "Doedd dim modd dod o hyd i'r Pecyn Cychwyn hwnnw."
 msgid "That username is already taken"
 msgstr "Mae'r enw defnyddiwr hwnnw eisoes wedi'i gymryd"
 
-#: src/view/com/post-thread/PostQuotes.tsx:174
+#: src/view/com/post-thread/PostQuotes.tsx:175
 msgid "That's all, folks!"
 msgstr "Dyna i gyd, bobl!"
 
@@ -15011,7 +15011,7 @@ msgid "This account is blocked by one or more of your moderation lists. To unblo
 msgstr "Mae'r cyfrif hwn wedi'i rwystro gan un neu fwy o'ch rhestrau safoni. I ddadrwystro, ewch i'r rhestrau yn uniongyrchol a dileu'r defnyddiwr hwn."
 
 #: src/screens/Admin/Reports.tsx:295
-msgid "This account is hosted elsewhere (for example Bluesky), so Viskoé can’t close it. The reported Visk is hidden, and the account is put on Viskoé’s blocked list."
+msgid "This account is hosted elsewhere (for example Bluesky), so Viskoé can’t close it. All its Visks will be hidden in Viskoé."
 msgstr ""
 
 #: src/components/verification/VerificationCreatePrompt.tsx:56
@@ -16893,7 +16893,7 @@ msgstr ""
 msgid "Visk type"
 msgstr ""
 
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:182
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:183
 msgid "Visk unavailable"
 msgstr ""
 

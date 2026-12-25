@@ -23,7 +23,7 @@ msgid "Your account may already be suspended or at risk of suspension. See your 
 msgstr ""
 
 #. placeholder {0}: record.text
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:104
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:105
 msgid "“{0}”"
 msgstr ""
 
@@ -2877,7 +2877,7 @@ msgstr "封鎖呢個用戶或刪除呢個對話（複選）"
 msgid "Block user and/or leave this conversation"
 msgstr "封鎖此用戶或離開對話（複選）"
 
-#: src/components/Post/Embed/index.tsx:266
+#: src/components/Post/Embed/index.tsx:263
 msgid "Blocked"
 msgstr "已被封鎖"
 
@@ -4593,7 +4593,7 @@ msgstr "目前嘅傾偈"
 msgid "Current status:"
 msgstr ""
 
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:152
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:153
 msgid "Current version of Visk"
 msgstr ""
 
@@ -4791,7 +4791,7 @@ msgstr ""
 msgid "Delete Whisper"
 msgstr ""
 
-#: src/components/Post/Embed/index.tsx:259
+#: src/components/Post/Embed/index.tsx:256
 msgid "Deleted"
 msgstr "已刪除"
 
@@ -7844,7 +7844,7 @@ msgstr ""
 msgid "Invite code"
 msgstr "邀請碼"
 
-#: src/screens/Signup/state.ts:366
+#: src/screens/Signup/state.ts:369
 msgid "Invite code not accepted. Check that you input it correctly and try again."
 msgstr "邀請碼無效。請檢查你輸入嘅驗證碼啱定唔啱，跟住試多次。"
 
@@ -9748,7 +9748,7 @@ msgstr ""
 msgid "No posts or replies found in recent activity. Older posts are unavailable at this time."
 msgstr ""
 
-#: src/view/com/post-thread/PostQuotes.tsx:140
+#: src/view/com/post-thread/PostQuotes.tsx:141
 msgid "No quotes yet"
 msgstr "而家仲未有人引用"
 
@@ -9891,7 +9891,7 @@ msgstr ""
 msgid "Nobody has liked this yet. Maybe you should be the first!"
 msgstr "而家仲未有人讚喎，一唔係你做第一個啦！"
 
-#: src/view/com/post-thread/PostQuotes.tsx:142
+#: src/view/com/post-thread/PostQuotes.tsx:143
 msgid "Nobody has quoted this yet. Maybe you should be the first!"
 msgstr "而家仲未有人引用喎，一唔係你做第一個啦！"
 
@@ -10410,8 +10410,8 @@ msgstr "打開系統日誌"
 msgid "Open this group chat"
 msgstr "開啓此羣組傾偈"
 
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:169
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:173
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:170
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:174
 #: src/screens/ModerationInbox/components/SubjectPreview.tsx:51
 msgid "Open Visk"
 msgstr ""
@@ -11195,8 +11195,8 @@ msgstr ""
 
 #. placeholder {0}: i18n.date(POSTED_AT, { month: 'short', day: 'numeric', year: 'numeric', })
 #. placeholder {0}: i18n.date(new Date(record.createdAt), {dateStyle: 'medium'})
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:156
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:186
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:157
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:187
 #: src/screens/ModerationInbox/components/SubjectPreview.tsx:35
 msgid "Posted {0}"
 msgstr ""
@@ -11320,7 +11320,7 @@ msgstr "幫緊你……"
 msgid "Production image adapter"
 msgstr ""
 
-#: src/view/screens/DebugMod/index.tsx:873
+#: src/view/screens/DebugMod/index.tsx:865
 msgid "profile"
 msgstr "個人檔案"
 
@@ -11848,11 +11848,11 @@ msgstr "撤回驗證"
 msgid "Remove your verification for this account?"
 msgstr "係咪要撤回你對呢個帳號嘅驗證？"
 
-#: src/components/Post/Embed/index.tsx:294
+#: src/components/Post/Embed/index.tsx:291
 msgid "Removed by author"
 msgstr "俾發布者刪咗"
 
-#: src/components/Post/Embed/index.tsx:292
+#: src/components/Post/Embed/index.tsx:289
 msgid "Removed by you"
 msgstr "俾你刪咗"
 
@@ -11991,7 +11991,7 @@ msgstr ""
 
 #: src/components/dms/MessageContextMenu.tsx:181
 #: src/components/dms/MessageContextMenu.tsx:184
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:99
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:100
 #: src/screens/Whisper/Thread.tsx:239
 msgid "Reply"
 msgstr "回覆"
@@ -12037,7 +12037,7 @@ msgstr "回覆排序"
 msgid "Reply to {handle}"
 msgstr ""
 
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:98
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:99
 msgid "Reply to {parentName}"
 msgstr ""
 
@@ -14613,7 +14613,7 @@ msgstr ""
 msgid "That username is already taken"
 msgstr "呢個用戶名稱俾人用咗"
 
-#: src/view/com/post-thread/PostQuotes.tsx:174
+#: src/view/com/post-thread/PostQuotes.tsx:175
 msgid "That's all, folks!"
 msgstr "就噉先，咁多位！"
 
@@ -15011,7 +15011,7 @@ msgid "This account is blocked by one or more of your moderation lists. To unblo
 msgstr "呢個帳號經已俾你一個或多個內容審覈清單封鎖。若要解除封鎖，請逐個檢查兼且從中刪除呢個用戶喺清單度。"
 
 #: src/screens/Admin/Reports.tsx:295
-msgid "This account is hosted elsewhere (for example Bluesky), so Viskoé can’t close it. The reported Visk is hidden, and the account is put on Viskoé’s blocked list."
+msgid "This account is hosted elsewhere (for example Bluesky), so Viskoé can’t close it. All its Visks will be hidden in Viskoé."
 msgstr ""
 
 #: src/components/verification/VerificationCreatePrompt.tsx:56
@@ -16893,7 +16893,7 @@ msgstr ""
 msgid "Visk type"
 msgstr ""
 
-#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:182
+#: src/screens/ModerationInbox/components/ReportSubjectPreview/PostSubjectPreview.tsx:183
 msgid "Visk unavailable"
 msgstr ""
 

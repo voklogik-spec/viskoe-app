@@ -3,7 +3,6 @@ import {AppState} from 'react-native'
 import {type Client} from '@atproto/lex'
 import {type AtIdentifierString, type AtUriString} from '@atproto/syntax'
 import {
-  moderatePost,
   type ModerationDecision,
   type ModerationOpts,
   type ModerationPrefs,
@@ -28,6 +27,7 @@ import {
 } from '#/lib/api/feed-manip'
 import {DISCOVER_FEED_URI} from '#/lib/constants'
 import {useNonReactiveCallback} from '#/lib/hooks/useNonReactiveCallback'
+import {moderatePost} from '#/lib/moderation/viskoe-hidden'
 import {isNetworkError} from '#/lib/strings/errors'
 import {logger} from '#/logger'
 import {useFeedTuners} from '#/state/preferences/feed-tuners'

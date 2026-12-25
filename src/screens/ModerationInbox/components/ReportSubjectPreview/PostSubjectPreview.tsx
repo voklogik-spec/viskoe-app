@@ -1,9 +1,10 @@
 import {View} from 'react-native'
 import {AtUri, isAtUriString} from '@atproto/syntax'
-import {moderatePost, moderateProfile} from '@bsky/sdk/moderation'
+import {moderateProfile} from '@bsky/sdk/moderation'
 import {Trans, useLingui} from '@lingui/react/macro'
 
 import {createSanitizedDisplayName} from '#/lib/moderation/create-sanitized-display-name'
+import {moderatePost} from '#/lib/moderation/viskoe-hidden'
 import {useModerationOpts} from '#/state/preferences/moderation-opts'
 import {usePostQuery} from '#/state/queries/post'
 import {useProfileQuery} from '#/state/queries/profile'

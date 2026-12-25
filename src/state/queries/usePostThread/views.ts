@@ -1,8 +1,9 @@
 import {type $Typed} from '@atproto/lex'
 import {AtUri} from '@atproto/syntax'
-import {moderatePost, type ModerationOpts} from '@bsky/sdk/moderation'
+import {type ModerationOpts} from '@bsky/sdk/moderation'
 
 import {type ValidFeedPostNumbering} from '#/lib/api/feed-manip'
+import {moderatePost} from '#/lib/moderation/viskoe-hidden'
 import {makeProfileLink} from '#/lib/routes/links'
 import {
   type ApiThreadItem,

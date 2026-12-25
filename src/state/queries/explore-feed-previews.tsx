@@ -1,6 +1,5 @@
 import {useMemo, useRef} from 'react'
 import {AtUri} from '@atproto/syntax'
-import {moderatePost} from '@bsky/sdk/moderation'
 import {msg} from '@lingui/core/macro'
 import {useLingui} from '@lingui/react'
 import {
@@ -17,6 +16,7 @@ import {
   FeedTuner,
   type ValidFeedPostNumbering,
 } from '#/lib/api/feed-manip'
+import {moderatePost} from '#/lib/moderation/viskoe-hidden'
 import {cleanError} from '#/lib/strings/errors'
 import {useModerationOpts} from '#/state/preferences/moderation-opts'
 import {STALE} from '#/state/queries'
