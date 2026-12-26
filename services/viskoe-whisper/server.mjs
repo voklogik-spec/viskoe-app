@@ -534,6 +534,52 @@ async function runWelcome() {
 }
 setInterval(runWelcome, Math.min(MEMBER_POLL_MS * 5, 5 * 60_000))
 
+// ---------- business plans ----------
+//
+// The Losange is free. Décagone and Triacontagone groups need a business plan
+// that the admin grants until an end date (paid by mobile money for now).
+// Groups made before a plan ends keep working.
+
+const PLAN_RANK = {decagon: 1, triacontagon: 2}
+const BUSINESS_GROUP_LIMIT = 5
+const PRICES = {
+  decagon: {monthly: 5, yearly: 50},
+  triacontagon: {monthly: 12, yearly: 120},
+}
+
+db.exec(`
+  CREATE TABLE IF NOT EXISTS business_access (
+    did TEXT PRIMARY KEY,
+    plan TEXT NOT NULL,
+    until TEXT NOT NULL,
+    note TEXT,
+    granted_at TEXT NOT NULL
+  );
+`)
+
+function planOf(did) {
+  const r = db.prepare('SELECT * FROM business_access WHERE did = ?').get(did)
+  if (!r || Date.parse(r.until) < Date.now()) return null
+  return {plan: r.plan, until: r.until}
+}
+
+function checkPlanAllows(did, shape) {
+  if (shape === 'losange' || adminDids.includes(did)) return
+  const p = planOf(did)
+  if (!p || PLAN_RANK[p.plan] < PLAN_RANK[shape]) {
+    throw httpError(403, 'PlanRequired', `A ${shape === 'decagon' ? 'Décagone' : 'Triacontagone'} needs a Viskoé Business plan`)
+  }
+  const used = db.prepare("SELECT COUNT(*) AS n FROM groups WHERE owner_did = ? AND shape != 'losange'").get(did).n
+  if (used >= BUSINESS_GROUP_LIMIT) {
+    throw httpError(403, 'GroupLimit', `Your plan includes up to ${BUSINESS_GROUP_LIMIT} business groups`)
+  }
+}
+
+function paymentInfo() {
+  const row = db.prepare("SELECT v FROM meta WHERE k = 'payment_info'").get()
+  return row ? JSON.parse(row.v) : null
+}
+
 // ---------- admin page: members and invite codes ----------
 
 function pdsAdminAuth() {
@@ -934,6 +980,7 @@ route('POST', '/groups', async (did, body) => {
   const shape = String(body.shape || '')
   if (!SHAPES[shape]) throw httpError(400, 'InvalidRequest', 'shape must be losange, decagon or triacontagon')
   const name = String(body.name || '').trim().slice(0, 64) || shape
+  checkPlanAllows(did, shape)
   const members = await checkMembers(did, shape, body.members || [])
   const id = newId()
   db.prepare('INSERT INTO groups (id, owner_did, shape, name_enc, created_at) VALUES (?, ?, ?, ?, ?)').run(
@@ -1166,6 +1213,74 @@ route('POST', '/admin/reports/:id/resolve', async (did, body, {id}) => {
     action, now(), id, r.subject_uri && action !== 'suspend' ? r.subject_uri : r.subject_did,
   )
   return {ok: true, action, onServer: local && action !== 'dismiss'}
+})
+
+// Prices, how to pay, and this member's plan.
+route('GET', '/business', async did => ({
+  prices: PRICES,
+  groupLimit: BUSINESS_GROUP_LIMIT,
+  payment: paymentInfo(),
+  plan: adminDids.includes(did) ? {plan: 'triacontagon', until: null, admin: true} : planOf(did),
+}))
+
+route('GET', '/admin/business', async did => {
+  if (!adminDids.includes(did)) throw httpError(404, 'NotFound', 'Not found')
+  const rows = db.prepare('SELECT * FROM business_access ORDER BY until DESC').all()
+  const grants = []
+  for (const r of rows) {
+    grants.push({
+      did: r.did,
+      handle: await handleOf(r.did),
+      plan: r.plan,
+      until: r.until,
+      note: r.note || '',
+      active: Date.parse(r.until) >= Date.now(),
+      groups: db.prepare("SELECT COUNT(*) AS n FROM groups WHERE owner_did = ? AND shape != 'losange'").get(r.did).n,
+    })
+  }
+  return {grants, payment: paymentInfo()}
+})
+
+// Give (or extend, or change) a member's plan until a date.
+route('POST', '/admin/business', async (did, body) => {
+  if (!adminDids.includes(did)) throw httpError(404, 'NotFound', 'Not found')
+  const plan = String(body.plan || '')
+  if (!PLAN_RANK[plan]) throw httpError(400, 'InvalidRequest', 'plan must be decagon or triacontagon')
+  const until = new Date(String(body.until || ''))
+  if (isNaN(until)) throw httpError(400, 'InvalidRequest', 'until must be a date')
+  let target = String(body.member || '').trim().replace(/^@/, '')
+  if (!target.startsWith('did:')) {
+    try {
+      target = (await xrpc('com.atproto.identity.resolveHandle', {handle: target})).did
+    } catch {
+      throw httpError(404, 'NotFound', `No Viskoé member @${body.member}`)
+    }
+  }
+  db.prepare(
+    `INSERT INTO business_access (did, plan, until, note, granted_at) VALUES (?, ?, ?, ?, ?)
+     ON CONFLICT(did) DO UPDATE SET plan = excluded.plan, until = excluded.until, note = excluded.note`,
+  ).run(target, plan, until.toISOString(), String(body.note || '').slice(0, 200), now())
+  return {ok: true, did: target, plan, until: until.toISOString()}
+})
+
+route('DELETE', '/admin/business/:member', async (did, _b, {member}) => {
+  if (!adminDids.includes(did)) throw httpError(404, 'NotFound', 'Not found')
+  db.prepare('DELETE FROM business_access WHERE did = ?').run(decodeURIComponent(member))
+  return {ok: true}
+})
+
+// How businesses pay: shown on the Business screen. Change it without an app update.
+route('POST', '/admin/payment-info', async (did, body) => {
+  if (!adminDids.includes(did)) throw httpError(404, 'NotFound', 'Not found')
+  const info = {
+    network: String(body.network || '').slice(0, 60),
+    number: String(body.number || '').slice(0, 40),
+    name: String(body.name || '').slice(0, 80),
+    fcPerDollar: Number(body.fcPerDollar) > 0 ? Number(body.fcPerDollar) : null,
+    note: String(body.note || '').slice(0, 300),
+  }
+  db.prepare("INSERT INTO meta (k, v) VALUES ('payment_info', ?) ON CONFLICT(k) DO UPDATE SET v = excluded.v").run(JSON.stringify(info))
+  return {ok: true, payment: info}
 })
 
 // A member opens the Whisper: their seat lights up.

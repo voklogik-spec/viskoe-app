@@ -56,6 +56,8 @@ export const router = new Router<AllNavigatableRoutes>({
   WhispersInbox: '/whispers',
   AdminStats: '/admin',
   AdminReports: '/admin/reports',
+  AdminBusiness: '/admin/business',
+  Business: '/business',
   WhisperCompose: '/whispers/new/:groupId',
   WhisperThread: '/whispers/:id',
   WhisperGroupEdit: '/groups/:id',

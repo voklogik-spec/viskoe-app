@@ -3,7 +3,8 @@ import {Trans, useLingui} from '@lingui/react/macro'
 import {useNavigation} from '@react-navigation/native'
 
 import {type NavigationProp} from '#/lib/routes/types'
-import {SHAPE_NAME, SHAPES} from '#/lib/whisper/api'
+import {planAllows, SHAPE_NAME, SHAPES} from '#/lib/whisper/api'
+import {useBusinessQuery} from '#/state/queries/business'
 import {useWhisperGroupsQuery} from '#/state/queries/whisper-groups'
 import {useUnreadWhispersQuery} from '#/state/queries/whispers'
 import {atoms as a, useTheme} from '#/alf'
@@ -22,6 +23,7 @@ export function WhisperBar() {
   const navigation = useNavigation<NavigationProp>()
   const {data: groups, error} = useWhisperGroupsQuery()
   const {data: unread = 0} = useUnreadWhispersQuery()
+  const {data: business} = useBusinessQuery()
   const [introSeen = false, setIntroSeen] = useStorage(device, [
     'whisperIntroSeen',
   ])
@@ -115,7 +117,9 @@ export function WhisperBar() {
             key={s}
             label={l`New ${SHAPE_NAME[s]}`}
             onPress={() =>
-              navigation.navigate('WhisperGroupEdit', {id: 'new', shape: s})
+              planAllows(business, s)
+                ? navigation.navigate('WhisperGroupEdit', {id: 'new', shape: s})
+                : navigation.navigate('Business')
             }>
             <View
               style={[

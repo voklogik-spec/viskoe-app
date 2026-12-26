@@ -124,6 +124,12 @@ export function WhisperGroupEditScreen({route}: Props) {
         setError(
           l`Only your Viskers can join your groups. Not your Viskers: ${who.join(', ')}`,
         )
+      } else if (e instanceof WhisperError && e.code === 'PlanRequired') {
+        navigation.navigate('Business')
+      } else if (e instanceof WhisperError && e.code === 'GroupLimit') {
+        setError(
+          l`You have reached the limit of business groups for your plan. Delete a group, or write to us to talk about more.`,
+        )
       } else {
         setError(e instanceof Error ? e.message : l`Something went wrong`)
       }

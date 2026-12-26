@@ -85,11 +85,13 @@ import {BottomBar} from '#/view/shell/bottom-bar/BottomBar'
 import {createNativeStackNavigatorWithAuth} from '#/view/shell/createNativeStackNavigatorWithAuth'
 import {DesktopLeftNav} from '#/view/shell/desktop/LeftNav'
 import {getNativeTabBarVisibility} from '#/view/shell/nativeTabBarVisibility'
+import {AdminBusinessScreen} from '#/screens/Admin/Business'
 import {AdminReportsScreen} from '#/screens/Admin/Reports'
 import {AdminStatsScreen} from '#/screens/Admin/Stats'
 import {AtmosphereScreen} from '#/screens/Atmosphere'
 import {AtmosphereActivityListScreen} from '#/screens/Atmosphere/ActivityList'
 import {BookmarksScreen} from '#/screens/Bookmarks'
+import {BusinessScreen} from '#/screens/Business'
 import {CustomFeedScreen} from '#/screens/CustomFeed'
 import {CustomFeedLikedByScreen} from '#/screens/CustomFeed/CustomFeedLikedBy'
 import {SharedPreferencesTesterScreen} from '#/screens/E2E/SharedPreferencesTesterScreen'
@@ -424,6 +426,16 @@ function commonScreens(Stack: typeof Flat, unreadCountLabel?: string) {
         name="WhisperGroupEdit"
         getComponent={() => WhisperGroupEditScreen}
         options={{title: title(msg`Whisper group`), requireAuth: true}}
+      />
+      <Stack.Screen
+        name="AdminBusiness"
+        getComponent={() => AdminBusinessScreen}
+        options={{title: title(msg`Business access`), requireAuth: true}}
+      />
+      <Stack.Screen
+        name="Business"
+        getComponent={() => BusinessScreen}
+        options={{title: title(msg`Viskoé Business`), requireAuth: true}}
       />
       <Stack.Screen
         name="AdminReports"

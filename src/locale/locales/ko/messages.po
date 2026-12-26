@@ -3852,7 +3852,7 @@ msgstr "알림 전송됨"
 msgid "Community Guidelines"
 msgstr "커뮤니티 가이드라인"
 
-#: src/screens/Onboarding/StepFinished/index.tsx:336
+#: src/screens/Onboarding/StepFinished/index.tsx:349
 msgid "Complete onboarding and start using your account"
 msgstr "온보딩 완료 후 계정 사용 시작"
 
@@ -6397,7 +6397,7 @@ msgctxt "search"
 msgid "Filters"
 msgstr "필터"
 
-#: src/screens/Onboarding/StepFinished/index.tsx:342
+#: src/screens/Onboarding/StepFinished/index.tsx:355
 msgid "Finalizing"
 msgstr "마무리 중"
 
@@ -8270,7 +8270,7 @@ msgstr "직접 선택하기"
 msgid "Let's get your password reset!"
 msgstr "비밀번호를 재설정해 봅시다!"
 
-#: src/screens/Onboarding/StepFinished/index.tsx:344
+#: src/screens/Onboarding/StepFinished/index.tsx:357
 msgid "Let's go!"
 msgstr "출발!"
 
@@ -9542,8 +9542,8 @@ msgstr "뉴스"
 #: src/screens/Login/ForgotPasswordForm.tsx:154
 #: src/screens/Login/SetNewPasswordForm.tsx:150
 #: src/screens/Login/SetNewPasswordForm.tsx:156
-#: src/screens/Onboarding/StepFinished/index.tsx:337
-#: src/screens/Onboarding/StepFinished/index.tsx:346
+#: src/screens/Onboarding/StepFinished/index.tsx:350
+#: src/screens/Onboarding/StepFinished/index.tsx:359
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:158
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:166
 #: src/screens/Signup/BackNextButtons.tsx:68
@@ -13796,8 +13796,8 @@ msgstr "크기: 100×80, 220×160, 140×240, 180×120, 그리고 갤러리 너�
 #: src/components/contacts/screens/VerifyNumber.tsx:208
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:86
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:90
-#: src/screens/Onboarding/StepFinished/index.tsx:302
-#: src/screens/Onboarding/StepFinished/index.tsx:324
+#: src/screens/Onboarding/StepFinished/index.tsx:315
+#: src/screens/Onboarding/StepFinished/index.tsx:337
 #: src/screens/Onboarding/StepSuggestedAccounts/index.tsx:285
 #: src/screens/Onboarding/StepSuggestedStarterpacks/index.tsx:111
 #: src/screens/StarterPack/Wizard/index.tsx:205
@@ -13813,8 +13813,8 @@ msgstr "연락처 공유를 건너뛰고 앱으로 바로 이동하기"
 msgid "Skip empty Visks?"
 msgstr ""
 
-#: src/screens/Onboarding/StepFinished/index.tsx:295
-#: src/screens/Onboarding/StepFinished/index.tsx:321
+#: src/screens/Onboarding/StepFinished/index.tsx:308
+#: src/screens/Onboarding/StepFinished/index.tsx:334
 msgid "Skip introduction and start using your account"
 msgstr "소개를 건너뛰고 계정 사용 시작하기"
 

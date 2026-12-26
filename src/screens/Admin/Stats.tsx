@@ -131,6 +131,15 @@ export function AdminStatsScreen(_props: Props) {
                 </View>
               )}
             </Button>
+            <Button
+              label={l`Business access`}
+              color="secondary"
+              size="large"
+              onPress={() => navigation.navigate('AdminBusiness')}>
+              <ButtonText>
+                <Trans>Business access ›</Trans>
+              </ButtonText>
+            </Button>
             <View style={[a.flex_row, a.gap_sm]}>
               <Stat n={data.total} label={l`members`} />
               <Stat n={data.day} label={l`last 24 hours`} />

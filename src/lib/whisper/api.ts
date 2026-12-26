@@ -127,3 +127,35 @@ export type AdminReport = {
   createdAt: string
   resolvedAt: string | null
 }
+
+export type BusinessPlan = 'decagon' | 'triacontagon'
+export type PaymentInfo = {
+  network: string
+  number: string
+  name: string
+  fcPerDollar: number | null
+  note: string
+}
+export type BusinessInfo = {
+  prices: Record<BusinessPlan, {monthly: number; yearly: number}>
+  groupLimit: number
+  payment: PaymentInfo | null
+  plan: {plan: BusinessPlan; until: string | null; admin?: boolean} | null
+}
+export type BusinessGrant = {
+  did: string
+  handle: string
+  plan: BusinessPlan
+  until: string
+  note: string
+  active: boolean
+  groups: number
+}
+
+/** Can this plan create groups of this shape? */
+export function planAllows(info: BusinessInfo | undefined, shape: Shape) {
+  if (shape === 'losange') return true
+  const p = info?.plan
+  if (!p) return false
+  return p.plan === 'triacontagon' || shape === 'decagon'
+}

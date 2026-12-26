@@ -1,0 +1,21 @@
+import {call, ok} from './client.mjs'
+const C='did:plc:carol'
+// bob is followed by carol? followsAlice only; use alice as admin, bob creating groups needs followers -> empty groups are fine
+let [s,r]=await call('bob','POST','/groups',{shape:'losange',name:'Amis',members:[]}); ok(s===200,'free member can make a Losange')
+;[s,r]=await call('bob','POST','/groups',{shape:'decagon',name:'Shop',members:[]}); ok(s===403&&r.error==='PlanRequired','Décagone needs a plan')
+;[s,r]=await call('bob','GET','/business'); ok(r.plan===null&&r.prices.decagon.monthly===5&&r.prices.triacontagon.monthly===12,'business info: prices, no plan')
+;[s,r]=await call('bob','POST','/admin/business',{member:'bob.viskoe.com',plan:'decagon',until:'2030-01-01'}); ok(s===404,'only the admin grants plans')
+;[s,r]=await call('alice','POST','/admin/business',{member:'@bob.viskoe.com',plan:'decagon',until:'2030-01-01',note:'6 months free'}); ok(s===200&&r.did==='did:plc:bob','admin grants a Décagone plan by handle')
+;[s,r]=await call('bob','POST','/groups',{shape:'decagon',name:'Shop',members:[]}); ok(s===200,'with the plan, a Décagone works')
+;[s,r]=await call('bob','POST','/groups',{shape:'triacontagon',name:'Big',members:[]}); ok(s===403&&r.error==='PlanRequired','a Décagone plan does not open the Triacontagone')
+;[s,r]=await call('alice','POST','/admin/business',{member:'did:plc:bob',plan:'triacontagon',until:'2030-01-01'})
+for(let i=0;i<4;i++) await call('bob','POST','/groups',{shape:'triacontagon',name:'T'+i,members:[]})
+;[s,r]=await call('bob','POST','/groups',{shape:'decagon',name:'Sixth',members:[]}); ok(s===403&&r.error==='GroupLimit','up to 5 business groups')
+;[s,r]=await call('alice','GET','/admin/business'); const g=r.grants.find(x=>x.did==='did:plc:bob'); ok(g&&g.plan==='triacontagon'&&g.active&&g.groups===5&&g.handle==='bob.viskoe.com','admin sees plans with group counts')
+;[s,r]=await call('alice','POST','/admin/business',{member:'did:plc:bob',plan:'triacontagon',until:'2020-01-01'})
+;[s,r]=await call('bob','GET','/business'); ok(r.plan===null,'an expired plan is no plan')
+;[s,r]=await call('bob','GET','/groups'); ok(r.groups.length>=6,'groups made before expiry keep working')
+;[s,r]=await call('alice','POST','/admin/payment-info',{network:'M-Pesa',number:'+243 81 000 0000',name:'Famille',fcPerDollar:2800}); ok(s===200,'admin sets how to pay')
+;[s,r]=await call('carol','GET','/business'); ok(r.payment.network==='M-Pesa'&&r.payment.fcPerDollar===2800,'members see how to pay')
+;[s,r]=await call('alice','DELETE','/admin/business/'+encodeURIComponent('did:plc:bob')); ;[s,r]=await call('alice','GET','/admin/business'); ok(!r.grants.some(x=>x.did==='did:plc:bob'),'admin removes a plan')
+;[s,r]=await call('alice','GET','/business'); ok(r.plan.admin===true,'admin has every shape')

@@ -200,6 +200,12 @@ export function SettingsScreen({}: Props) {
               <Trans>Whisper groups</Trans>
             </SettingsList.ItemText>
           </SettingsList.LinkItem>
+          <SettingsList.LinkItem to="/business" label={l`Viskoé Business`}>
+            <SettingsList.ItemIcon icon={GroupIcon} />
+            <SettingsList.ItemText>
+              <Trans>Viskoé Business</Trans>
+            </SettingsList.ItemText>
+          </SettingsList.LinkItem>
           <SettingsList.LinkItem to="/settings/account" label={l`Account`}>
             <SettingsList.ItemIcon icon={PersonIcon} />
             <SettingsList.ItemText>

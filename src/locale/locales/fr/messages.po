@@ -325,6 +325,11 @@ msgstr "{0} ajouté·e à la discussion"
 msgid "{0} and {1} added to chat"
 msgstr "{0} et {1} ajouté·e·s à la discussion"
 
+#. placeholder {0}: g.groups
+#: src/screens/Admin/Business.tsx:201
+msgid "{0} business groups"
+msgstr "{0} groupes business"
+
 #. placeholder {0}: app.title
 #: src/screens/Atmosphere/components/AppDialog.tsx:45
 msgid "{0} details"
@@ -797,6 +802,11 @@ msgstr "{likeCount, plural, one {{likes} j’aime} other {{likes} j’aime}}"
 msgid "{likeCount, plural, one {# like} other {# likes}}"
 msgstr "{likeCount, plural, one {# j’aime} other {# j’aime}}"
 
+#: src/screens/Admin/Business.tsx:136
+#: src/screens/Admin/Business.tsx:140
+msgid "{m} months"
+msgstr "{m} mois"
+
 #: src/view/com/composer/videos/SubtitleDialog.tsx:138
 msgid "{MAX_ALT_TEXT, plural, other {Alt text must be less than # characters.}}"
 msgstr "{MAX_ALT_TEXT, plural, other {Le texte alt ne peut contenir que # caractères maximum.}}"
@@ -1044,7 +1054,7 @@ msgstr "{timeElapsed} sur <0>{appName}</0>"
 msgid "{total, plural, one {# photo} other {# photos}}"
 msgstr "{total, plural, one {# photo} other {# photos}}"
 
-#: src/screens/Settings/Settings.tsx:222
+#: src/screens/Settings/Settings.tsx:228
 #: src/view/shell/Drawer.tsx:771
 msgid "{unreadCount, plural, one {# unread update} other {# unread updates}}"
 msgstr "{unreadCount, plural, one {# mise à jour non lue} other {# mises à jour non lues}}"
@@ -1084,6 +1094,10 @@ msgstr "+ {0}"
 #: src/screens/Search/components/StarterPackCard.tsx:260
 msgid "+{computedTotal}"
 msgstr "+ {computedTotal}"
+
+#: src/screens/Admin/Business.tsx:212
+msgid "+1 month"
+msgstr "+1 mois"
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:152
 msgid "<0/> and <1/> followed you"
@@ -1292,9 +1306,43 @@ msgstr "<0>Vous</0> et<1> </1><2>{0} </2>faites partie de votre kit de démarrag
 msgid "⚠Invalid Handle"
 msgstr "⚠Pseudo invalide"
 
+#. placeholder {0}: data.prices.decagon.monthly
+#. placeholder {0}: data.prices.triacontagon.monthly
+#: src/screens/Business/index.tsx:128
+#: src/screens/Business/index.tsx:137
+msgid "${0} / month"
+msgstr "{0} $ / mois"
+
+#. placeholder {0}: data.prices.decagon.yearly
+#. placeholder {0}: data.prices.triacontagon.yearly
+#: src/screens/Business/index.tsx:131
+#: src/screens/Business/index.tsx:140
+msgid "${0} / year (2 months free)"
+msgstr "{0} $ / an (2 mois offerts)"
+
+#: src/screens/Admin/Business.tsx:140
+msgid "1 month"
+msgstr "1 mois"
+
+#: src/screens/Admin/Business.tsx:140
+msgid "1 year"
+msgstr "1 an"
+
+#. placeholder {0}: data.payment.network
+#. placeholder {1}: data.payment.number
+#. placeholder {2}: data.payment.name ? ` (${data.payment.name})` : ''
+#: src/screens/Business/index.tsx:152
+msgid "1. Send the amount by mobile money ({0}) to {1}{2}."
+msgstr "1. Envoyez le montant par mobile money ({0}) au {1}{2}."
+
 #: src/components/WelcomeModal.tsx:150
 msgid "140 characters at a time."
 msgstr "140 caractères à la fois."
+
+#. placeholder {0}: currentAccount?.handle ?? ''
+#: src/screens/Business/index.tsx:159
+msgid "2. In the payment message, write your username: @{0}"
+msgstr "2. Dans le message du paiement, écrivez votre nom d'utilisateur : @{0}"
 
 #: src/components/dialogs/MutedWords.tsx:204
 #: src/components/dialogs/MutedWords.tsx:553
@@ -1305,6 +1353,10 @@ msgstr "24 heures"
 #: src/screens/Login/LoginForm.tsx:421
 msgid "2FA Confirmation"
 msgstr "Confirmation 2FA"
+
+#: src/screens/Business/index.tsx:164
+msgid "3. Your plan is switched on within 24 hours."
+msgstr "3. Votre forfait est activé dans les 24 heures."
 
 #: src/components/dialogs/MutedWords.tsx:243
 #: src/components/dialogs/MutedWords.tsx:567
@@ -1432,14 +1484,14 @@ msgstr "Un des comptes destinataires ne fait pas partie des abonnements du compt
 msgid "A small kawaii scene with no ratio on record"
 msgstr "Une petite scène kawaii sans ratio enregistré"
 
-#: src/components/whisper/WhisperBar.tsx:50
+#: src/components/whisper/WhisperBar.tsx:52
 msgid "A Visk above goes to everyone (Tutti). A Whisper goes only to a small group of your Viskers, the people who follow you. Tap a shape below to make a group: a Losange holds 4 and is free."
 msgstr "Un Visk ci-dessus va à tout le monde (Tutti). Un Whisper va seulement à un petit groupe de vos Viskers, les personnes qui vous suivent. Touchez une forme ci-dessous pour créer un groupe : un Losange accueille 4 personnes et il est gratuit."
 
-#: src/Navigation.tsx:576
+#: src/Navigation.tsx:588
 #: src/screens/Settings/AboutSettings.tsx:85
-#: src/screens/Settings/Settings.tsx:302
-#: src/screens/Settings/Settings.tsx:305
+#: src/screens/Settings/Settings.tsx:308
+#: src/screens/Settings/Settings.tsx:311
 msgid "About"
 msgstr "À propos"
 
@@ -1480,22 +1532,22 @@ msgid "Access requested! The group owner will review your request."
 msgstr "Accès demandé ! Le compte propriétaire du groupe examinera votre demande."
 
 #: src/screens/Settings/AccessibilitySettings.tsx:45
-#: src/screens/Settings/Settings.tsx:272
-#: src/screens/Settings/Settings.tsx:275
+#: src/screens/Settings/Settings.tsx:278
+#: src/screens/Settings/Settings.tsx:281
 msgid "Accessibility"
 msgstr "Accessibilité"
 
-#: src/Navigation.tsx:483
+#: src/Navigation.tsx:495
 msgid "Accessibility Settings"
 msgstr "Paramètres d’accessibilité"
 
-#: src/Navigation.tsx:499
+#: src/Navigation.tsx:511
 #: src/screens/ModerationInbox/components/hooks/useSubjectPreviewProfile.ts:22
 #: src/screens/ModerationInbox/components/hooks/useSubjectPreviewProfile.ts:23
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/AccountSubjectPreview.tsx:74
 #: src/screens/Settings/AccountSettings.tsx:54
-#: src/screens/Settings/Settings.tsx:203
-#: src/screens/Settings/Settings.tsx:206
+#: src/screens/Settings/Settings.tsx:209
+#: src/screens/Settings/Settings.tsx:212
 msgid "Account"
 msgstr "Compte"
 
@@ -1552,11 +1604,11 @@ msgstr "Compte masqué"
 msgid "Account Muted by List"
 msgstr "Compte masqué par liste"
 
-#: src/screens/Settings/Settings.tsx:686
+#: src/screens/Settings/Settings.tsx:692
 msgid "Account options"
 msgstr "Options de compte"
 
-#: src/screens/Settings/Settings.tsx:721
+#: src/screens/Settings/Settings.tsx:727
 msgid "Account removed from quick access"
 msgstr "Compte supprimé de l’accès rapide"
 
@@ -1633,7 +1685,7 @@ msgstr "Mesure prise"
 msgid "Active index {0} (from {1}), {2} user navigation events"
 msgstr "Index actif {0} (depuis {1}), {2} événements de navigation"
 
-#: src/Navigation.tsx:207
+#: src/Navigation.tsx:209
 #: src/screens/Atmosphere/ActivityList/index.tsx:55
 msgid "Activity"
 msgstr "Activité"
@@ -1644,7 +1696,7 @@ msgstr "Activité"
 msgid "Activity from others"
 msgstr "Activité des autres"
 
-#: src/Navigation.tsx:552
+#: src/Navigation.tsx:564
 msgid "Activity notifications"
 msgstr "Notifications d’activité"
 
@@ -1702,8 +1754,8 @@ msgstr "Ajouter un texte alt"
 msgid "Add alt text (optional)"
 msgstr "Ajouter un texte alt (facultatif)"
 
-#: src/screens/Settings/Settings.tsx:624
-#: src/screens/Settings/Settings.tsx:627
+#: src/screens/Settings/Settings.tsx:630
+#: src/screens/Settings/Settings.tsx:633
 #: src/view/shell/desktop/LeftNav.tsx:388
 #: src/view/shell/desktop/LeftNav.tsx:391
 msgid "Add another account"
@@ -1904,6 +1956,10 @@ msgstr "Détails supplémentaires (300 caractères maximum)"
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:155
 msgid "Admin"
 msgstr "Admin"
+
+#: src/screens/Business/index.tsx:106
+msgid "Admin: every shape is open to you."
+msgstr "Admin : toutes les formes vous sont ouvertes."
 
 #: src/view/com/composer/labels/LabelsBtn.tsx:150
 msgid "Adult"
@@ -2309,7 +2365,7 @@ msgstr "Quiconque me suit"
 msgid "Anyone who has it will no longer be able to join or request to join. You can always create a new one."
 msgstr "Quiconque l’avait ne pourra plus rejoindre la discussion ou demander à la rejoindre. Vous pourrez toujours en créer un nouveau."
 
-#: src/Navigation.tsx:584
+#: src/Navigation.tsx:596
 #: src/screens/Settings/AppIconSettings/index.tsx:65
 #: src/screens/Settings/AppIconSettings/SettingsListItem.tsx:19
 #: src/screens/Settings/AppIconSettings/SettingsListItem.tsx:24
@@ -2347,7 +2403,7 @@ msgstr "Les noms de mots de passe d’application doivent comporter au moins 4 c
 msgid "App passwords"
 msgstr "Mots de passe d’application"
 
-#: src/Navigation.tsx:416
+#: src/Navigation.tsx:418
 #: src/screens/Settings/AppPasswords.tsx:52
 msgid "App Passwords"
 msgstr "Mots de passe d’application"
@@ -2428,10 +2484,10 @@ msgstr "Faire appel de cette étiquette"
 msgid "Appeal under review"
 msgstr "Appel en cours d’examen"
 
-#: src/Navigation.tsx:491
+#: src/Navigation.tsx:503
 #: src/screens/Settings/AppearanceSettings.tsx:71
-#: src/screens/Settings/Settings.tsx:264
-#: src/screens/Settings/Settings.tsx:267
+#: src/screens/Settings/Settings.tsx:270
+#: src/screens/Settings/Settings.tsx:273
 msgid "Appearance"
 msgstr "Affichage"
 
@@ -2444,8 +2500,8 @@ msgstr "Appliquer"
 msgid "Apply default recommended feeds"
 msgstr "Utiliser les fils d’actu recommandés par défaut"
 
-#: src/screens/Settings/Settings.tsx:555
-#: src/screens/Settings/Settings.tsx:557
+#: src/screens/Settings/Settings.tsx:561
+#: src/screens/Settings/Settings.tsx:563
 msgid "Apply Pull Request"
 msgstr "Appliquer la pull request"
 
@@ -2588,7 +2644,7 @@ msgstr "Au moins 8 caractères"
 msgid "AT Protocol FAQ"
 msgstr "FÀQ sur l’AT Protocol (en anglais)"
 
-#: src/Navigation.tsx:202
+#: src/Navigation.tsx:204
 #: src/screens/Atmosphere/index.tsx:78
 #: src/view/shell/desktop/LeftNav.tsx:774
 #: src/view/shell/Drawer.tsx:649
@@ -2624,7 +2680,7 @@ msgstr "Automatique"
 msgid "Automation label"
 msgstr "Étiquette d’automatisation"
 
-#: src/Navigation.tsx:515
+#: src/Navigation.tsx:527
 #: src/screens/Settings/AutomationLabelSettings.tsx:104
 msgid "Automation Label"
 msgstr "Étiquette d’automatisation"
@@ -2765,10 +2821,10 @@ msgstr "Bêta"
 msgid "Beta Feature"
 msgstr "Fonction en bêta"
 
-#: src/Navigation.tsx:507
+#: src/Navigation.tsx:519
 #: src/screens/Settings/BetaFeaturesSettings.tsx:118
-#: src/screens/Settings/Settings.tsx:286
-#: src/screens/Settings/Settings.tsx:289
+#: src/screens/Settings/Settings.tsx:292
+#: src/screens/Settings/Settings.tsx:295
 msgid "Beta features"
 msgstr "Fonctionnalités bêta"
 
@@ -2885,7 +2941,7 @@ msgstr "Bloqué"
 msgid "Blocked accounts"
 msgstr "Comptes bloqués"
 
-#: src/Navigation.tsx:252
+#: src/Navigation.tsx:254
 #: src/view/screens/ModerationBlockedAccounts.tsx:94
 msgid "Blocked Accounts"
 msgstr "Comptes bloqués"
@@ -2980,6 +3036,10 @@ msgstr "Non-respect des règles du site"
 msgid "Bring up to 50 friends together in one chat."
 msgstr "Réunissez jusqu’à 50 amis au sein d’une seule discussion."
 
+#: src/screens/Business/index.tsx:95
+msgid "Bring your customers, team or community together in larger private groups, to share news, products and promotions with the people who follow you."
+msgstr "Réunissez vos clients, votre équipe ou votre communauté dans de plus grands groupes privés, pour partager nouvelles, produits et promotions avec les personnes qui vous suivent."
+
 #: src/view/com/feeds/ProfileFeedgens.tsx:167
 #: src/view/com/feeds/ProfileFeedgens.tsx:168
 msgid "Browse custom feeds"
@@ -3032,6 +3092,16 @@ msgstr "Parcourir les Visks avec le tag {displayName}"
 #: src/view/com/auth/SplashScreen.web.tsx:160
 msgid "Business"
 msgstr "Affaires"
+
+#: src/Navigation.tsx:433
+#: src/screens/Admin/Business.tsx:44
+#: src/screens/Admin/Stats.tsx:135
+msgid "Business access"
+msgstr "Accès business"
+
+#: src/screens/Admin/Stats.tsx:140
+msgid "Business access ›"
+msgstr "Accès business ›"
 
 #: src/screens/Bookmarks.tsx:297
 msgid "Button to go back to the home timeline"
@@ -3162,7 +3232,7 @@ msgstr "Accès à l’appareil photo nécessaire"
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:87
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:242
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:248
-#: src/screens/Settings/Settings.tsx:347
+#: src/screens/Settings/Settings.tsx:353
 #: src/screens/Takendown.tsx:102
 #: src/screens/Takendown.tsx:105
 #: src/view/com/composer/Composer.tsx:1897
@@ -3355,7 +3425,7 @@ msgid "Channel"
 msgstr "Canal"
 
 #: src/lib/hooks/useNotificationHandler.ts:134
-#: src/Navigation.tsx:602
+#: src/Navigation.tsx:614
 #: src/view/shell/bottom-bar/BottomBar.tsx:246
 #: src/view/shell/desktop/LeftNav.tsx:761
 #: src/view/shell/Drawer.tsx:593
@@ -3415,7 +3485,7 @@ msgstr "Les propriétaires d’une discussion ne peuvent pas en partir."
 msgid "Chat recipient is not followed by the sender."
 msgstr "Le compte destinataire de la discussion ne fait pas partie des abonnements du compte expéditeur."
 
-#: src/Navigation.tsx:622
+#: src/Navigation.tsx:634
 msgid "Chat request inbox"
 msgstr "Demandes de discussion en attente"
 
@@ -3425,7 +3495,7 @@ msgid "Chat requests"
 msgstr "Demandes de discussion"
 
 #: src/components/dms/ConvoMenu.tsx:88
-#: src/Navigation.tsx:617
+#: src/Navigation.tsx:629
 #: src/screens/Messages/ChatList.tsx:97
 #: src/screens/Messages/ChatList.tsx:101
 #: src/screens/Messages/ChatList.tsx:671
@@ -3522,7 +3592,7 @@ msgstr "Choisissez des fils d’actu"
 msgid "Choose for me"
 msgstr "Choisir pour moi"
 
-#: src/screens/Whisper/GroupEdit.tsx:227
+#: src/screens/Whisper/GroupEdit.tsx:233
 msgid "Choose from your Viskers"
 msgstr "Choisissez parmi vos Viskers"
 
@@ -3592,11 +3662,11 @@ msgstr "Effacer toutes les recherches récentes"
 msgid "Clear all recent searches?"
 msgstr "Effacer toutes les recherches récentes ?"
 
-#: src/screens/Settings/Settings.tsx:547
+#: src/screens/Settings/Settings.tsx:553
 msgid "Clear all storage data"
 msgstr "Effacer toutes les données de stockage"
 
-#: src/screens/Settings/Settings.tsx:549
+#: src/screens/Settings/Settings.tsx:555
 msgid "Clear all storage data (restart after this)"
 msgstr "Effacer toutes les données de stockage (redémarrer ensuite)"
 
@@ -3788,7 +3858,7 @@ msgstr "Fermer le scanner"
 msgid "Close the incoming requests banner"
 msgstr "Ferme la bannière des demandes entrantes"
 
-#: src/components/whisper/WhisperBar.tsx:63
+#: src/components/whisper/WhisperBar.tsx:65
 msgid "Close the Whisper introduction"
 msgstr "Fermer la présentation des Whispers"
 
@@ -3847,12 +3917,12 @@ msgid "Communication sent"
 msgstr "Communication envoyée"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:46
-#: src/Navigation.tsx:406
+#: src/Navigation.tsx:408
 #: src/view/screens/CommunityGuidelines.tsx:28
 msgid "Community Guidelines"
 msgstr "Règles de bonne conduite"
 
-#: src/screens/Onboarding/StepFinished/index.tsx:336
+#: src/screens/Onboarding/StepFinished/index.tsx:349
 msgid "Complete onboarding and start using your account"
 msgstr "Terminez le didacticiel et commencez à utiliser votre compte"
 
@@ -3904,6 +3974,10 @@ msgstr "Confirmer"
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:153
 msgid "Confirmation code"
 msgstr "Code de confirmation"
+
+#: src/screens/Admin/Business.tsx:279
+msgid "Congolese francs per dollar (optional)"
+msgstr "Francs congolais par dollar (facultatif)"
 
 #: src/screens/Login/ForgotPasswordForm.tsx:136
 msgid "Connecting to service..."
@@ -3969,12 +4043,12 @@ msgstr "Contenu"
 msgid "Content & Media"
 msgstr "Contenu et médias"
 
-#: src/screens/Settings/Settings.tsx:244
-#: src/screens/Settings/Settings.tsx:247
+#: src/screens/Settings/Settings.tsx:250
+#: src/screens/Settings/Settings.tsx:253
 msgid "Content and media"
 msgstr "Contenu et médias"
 
-#: src/Navigation.tsx:560
+#: src/Navigation.tsx:572
 msgid "Content and Media"
 msgstr "Contenu et médias"
 
@@ -4260,7 +4334,7 @@ msgstr "Copier le texte du Visk"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:41
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:108
-#: src/Navigation.tsx:411
+#: src/Navigation.tsx:413
 #: src/view/screens/CopyrightPolicy.tsx:25
 msgid "Copyright Policy"
 msgstr "Politique sur les droits d’auteur"
@@ -4453,7 +4527,7 @@ msgstr "Créer un code QR pour un kit de démarrage"
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:206
 #: src/components/StarterPack/ProfileStarterPacks.tsx:315
-#: src/Navigation.tsx:653
+#: src/Navigation.tsx:665
 #: src/view/screens/Profile.tsx:629
 #: src/view/screens/Profile.tsx:630
 msgid "Create a Starter Pack"
@@ -4652,7 +4726,7 @@ msgstr "Jour"
 msgid "Deactivate account"
 msgstr "Désactiver le compte"
 
-#: src/screens/Settings/Settings.tsx:512
+#: src/screens/Settings/Settings.tsx:518
 msgid "Debug Moderation"
 msgstr "Déboguer la modération"
 
@@ -4679,7 +4753,7 @@ msgstr "Icônes par défaut"
 #: src/screens/StarterPack/StarterPackScreen.tsx:632
 #: src/screens/StarterPack/StarterPackScreen.tsx:746
 #: src/screens/StarterPack/StarterPackScreen.tsx:877
-#: src/screens/Whisper/GroupEdit.tsx:356
+#: src/screens/Whisper/GroupEdit.tsx:362
 #: src/screens/Whisper/Thread.tsx:110
 #: src/screens/Whisper/Thread.tsx:211
 #: src/screens/Whisper/Thread.tsx:252
@@ -4709,8 +4783,8 @@ msgstr "Supprimer le mot de passe de l’appli ?"
 msgid "Delete chat"
 msgstr "Supprimer la conversation"
 
-#: src/screens/Settings/Settings.tsx:517
-#: src/screens/Settings/Settings.tsx:519
+#: src/screens/Settings/Settings.tsx:523
+#: src/screens/Settings/Settings.tsx:525
 msgid "Delete chat declaration record"
 msgstr "Supprimer la déclaration d’ouverture aux discussions"
 
@@ -4730,8 +4804,8 @@ msgstr "Supprimer la conversation"
 msgid "Delete for me"
 msgstr "Supprimer pour moi"
 
-#: src/screens/Whisper/GroupEdit.tsx:339
 #: src/screens/Whisper/GroupEdit.tsx:345
+#: src/screens/Whisper/GroupEdit.tsx:351
 msgid "Delete group"
 msgstr "Supprimer le groupe"
 
@@ -4765,7 +4839,7 @@ msgstr "Supprimer le kit de démarrage"
 msgid "Delete Starter Pack?"
 msgstr "Supprimer le kit de démarrage ?"
 
-#: src/screens/Whisper/GroupEdit.tsx:353
+#: src/screens/Whisper/GroupEdit.tsx:359
 msgid "Delete this group?"
 msgstr "Supprimer ce groupe ?"
 
@@ -4861,8 +4935,8 @@ msgctxt "toast"
 msgid "Developer mode enabled"
 msgstr "Mode développement activé"
 
-#: src/screens/Settings/Settings.tsx:329
-#: src/screens/Settings/Settings.tsx:332
+#: src/screens/Settings/Settings.tsx:335
+#: src/screens/Settings/Settings.tsx:338
 msgid "Developer options"
 msgstr "Options pour développeurs"
 
@@ -5248,7 +5322,7 @@ msgstr "ex. iel/ellui"
 msgid "e.g. Users that repeatedly reply with ads."
 msgstr "ex. Les comptes qui répondent toujours avec des pubs."
 
-#: src/components/whisper/WhisperBar.tsx:57
+#: src/components/whisper/WhisperBar.tsx:59
 msgid "Each person's seat lights up when they open your Whisper. When everyone has opened it, the shape unfolds."
 msgstr "La place de chaque personne s'allume quand elle ouvre votre Whisper. Quand tout le monde l'a ouvert, la forme se déplie."
 
@@ -5294,7 +5368,7 @@ msgid "Edit Feeds"
 msgstr "Modifier les fils d’actu"
 
 #: src/screens/Whisper/Compose.tsx:94
-#: src/screens/Whisper/GroupEdit.tsx:156
+#: src/screens/Whisper/GroupEdit.tsx:162
 msgid "Edit group"
 msgstr "Modifier le groupe"
 
@@ -5351,7 +5425,7 @@ msgstr "Modifier le statut « En direct »"
 msgid "Edit moderation list"
 msgstr "Modifier la liste de modération"
 
-#: src/Navigation.tsx:456
+#: src/Navigation.tsx:468
 #: src/view/screens/Feeds.tsx:512
 msgid "Edit My Feeds"
 msgstr "Modifier mes fils d’actu"
@@ -5412,7 +5486,7 @@ msgstr "Modifier les paramètres d’interaction du Visk"
 msgid "Edit who can reply"
 msgstr "Modifier qui peut répondre"
 
-#: src/Navigation.tsx:658
+#: src/Navigation.tsx:670
 msgid "Edit your Starter Pack"
 msgstr "Modifier votre kit de démarrage"
 
@@ -5576,6 +5650,10 @@ msgstr "Fin du fil d’actu"
 #: src/screens/Atmosphere/ActivityTab/components/LivestreamCard.tsx:168
 msgid "ENDED"
 msgstr "TERMINÉ"
+
+#: src/screens/Admin/Business.tsx:197
+msgid "ended {date}"
+msgstr "terminé le {date}"
 
 #: src/view/com/composer/videos/SubtitleDialog.tsx:182
 msgid "Ensure you have selected a language for each caption file."
@@ -5811,7 +5889,7 @@ msgstr "Médias explicites ou potentiellement dérangeants."
 msgid "Explicit sexual images."
 msgstr "Images sexuelles explicites."
 
-#: src/Navigation.tsx:976
+#: src/Navigation.tsx:988
 #: src/screens/Atmosphere/index.tsx:50
 #: src/screens/Search/Shell.tsx:573
 #: src/view/shell/desktop/LeftNav.tsx:741
@@ -5839,6 +5917,14 @@ msgstr "Exporter mes données"
 msgid "Export my profile data"
 msgstr "Exporter mes données de profil"
 
+#: src/screens/Admin/Business.tsx:206
+msgid "Extend by 1 month"
+msgstr "Prolonger d'un mois"
+
+#: src/screens/Admin/Business.tsx:184
+msgid "Extended by 1 month"
+msgstr "Prolongé d'un mois"
+
 #: src/screens/Settings/ContentAndMediaSettings.tsx:86
 #: src/screens/Settings/ContentAndMediaSettings.tsx:89
 msgid "External media"
@@ -5854,7 +5940,7 @@ msgstr "Média externe"
 msgid "External media may allow websites to collect information about you and your device. No information is sent or requested until you press the \"play\" button."
 msgstr "Les médias externes peuvent permettre à des sites web de collecter des informations sur vous et votre appareil. Aucune information n’est envoyée ou demandée tant que vous n’appuyez pas sur le bouton de lecture."
 
-#: src/Navigation.tsx:475
+#: src/Navigation.tsx:487
 #: src/screens/Settings/ExternalMediaPreferences.tsx:35
 msgid "External Media Preferences"
 msgstr "Préférences sur les médias externes"
@@ -6217,7 +6303,7 @@ msgstr "Faux compte ou bot"
 msgid "False information about elections"
 msgstr "Fausses infos concernant des élections"
 
-#: src/screens/Whisper/GroupEdit.tsx:208
+#: src/screens/Whisper/GroupEdit.tsx:214
 msgid "Family, Work, Best friends…"
 msgstr "Famille, Travail, Meilleurs amis…"
 
@@ -6244,7 +6330,7 @@ msgstr "Photos à la une"
 msgid "Featured publications"
 msgstr "Publications à la une"
 
-#: src/Navigation.tsx:351
+#: src/Navigation.tsx:353
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/FeedSubjectPreview.tsx:51
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/FeedSubjectPreview.tsx:86
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:52
@@ -6315,7 +6401,7 @@ msgctxt "toast"
 msgid "Feedback sent to feed operator"
 msgstr "Commentaires envoyés au fournisseur du fil d’actu"
 
-#: src/Navigation.tsx:638
+#: src/Navigation.tsx:650
 #: src/screens/Atmosphere/components/appCategories.ts:13
 #: src/screens/SavedFeeds.tsx:112
 #: src/screens/SavedFeeds.tsx:303
@@ -6397,7 +6483,7 @@ msgctxt "search"
 msgid "Filters"
 msgstr "Filtres"
 
-#: src/screens/Onboarding/StepFinished/index.tsx:342
+#: src/screens/Onboarding/StepFinished/index.tsx:355
 msgid "Finalizing"
 msgstr "Finalisation"
 
@@ -6424,13 +6510,13 @@ msgstr "Trouver des abonnements"
 
 #: src/features/inviteFriends/components/FollowersPromoBanner.tsx:52
 #: src/screens/Settings/FindContactsSettings.tsx:87
-#: src/screens/Settings/Settings.tsx:255
-#: src/screens/Settings/Settings.tsx:258
+#: src/screens/Settings/Settings.tsx:261
+#: src/screens/Settings/Settings.tsx:264
 msgid "Find and invite friends"
 msgstr "Trouver et inviter des amis"
 
-#: src/Navigation.tsx:539
-#: src/Navigation.tsx:680
+#: src/Navigation.tsx:551
+#: src/Navigation.tsx:692
 msgid "Find Contacts"
 msgstr "Rechercher des contacts"
 
@@ -6648,6 +6734,10 @@ msgstr "Taille de police"
 msgid "Food"
 msgstr "Nourriture"
 
+#: src/screens/Business/index.tsx:123
+msgid "For everyone, always."
+msgstr "Pour tout le monde, toujours."
+
 #: src/screens/ModerationInbox/Notice.tsx:294
 msgid "For more information about our appeals and redress process, please see our <0>Terms of Service</0>."
 msgstr "Pour plus d’informations sur notre processus d’appel et de recours, veuillez consulter nos <0>Conditions générales</0>."
@@ -6698,6 +6788,10 @@ msgstr "Mot de passe oublié ?"
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:147
 msgid "Four message bubbles representing a group chat. First message: \"Did you hear the news? Viskoé has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
 msgstr "Quatre bulles de discussion représentant une conversation de groupe. Premier message : « Tu as entendu la nouvelle ? Viskoé a maintenant des discussions de groupe ! » Deuxième message : « Non, sérieux ? » Troisième message : « Waouh, 50 personnes dans une seule discussion ! » Quatrième message : « Et on peut aussi envoyer des liens d’invitation ! »"
+
+#: src/screens/Business/index.tsx:122
+msgid "Free"
+msgstr "Gratuit"
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:22
 msgid "Free your feed"
@@ -6899,6 +6993,15 @@ msgstr "GIF"
 msgid "GIF uploaded"
 msgstr "GIF envoyé"
 
+#: src/screens/Admin/Business.tsx:108
+msgid "Give a plan"
+msgstr "Donner un forfait"
+
+#: src/screens/Admin/Business.tsx:158
+#: src/screens/Admin/Business.tsx:163
+msgid "Give the plan"
+msgstr "Donner le forfait"
+
 #: src/screens/Onboarding/StepProfile/index.tsx:257
 msgid "Give your profile a face"
 msgstr "Donner à votre profil un visage"
@@ -7028,7 +7131,7 @@ msgstr "Votre compte ne peut plus passer en direct actuellement"
 
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:115
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:120
-#: src/components/whisper/WhisperBar.tsx:69
+#: src/components/whisper/WhisperBar.tsx:71
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:67
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:73
 #: src/screens/Profile/components/GermButton.tsx:293
@@ -7081,7 +7184,7 @@ msgctxt "toast"
 msgid "Group chat name updated"
 msgstr "Nom de la discussion de groupe modifié"
 
-#: src/Navigation.tsx:607
+#: src/Navigation.tsx:619
 #: src/screens/Messages/ConversationSettings/index.tsx:111
 msgid "Group chat settings"
 msgstr "Paramètres de la discussion de groupe"
@@ -7110,7 +7213,7 @@ msgstr "Les discussions de groupe ne sont disponibles qu’aux personnes ayant 1
 msgid "Group chats can only have a maximum of {0, plural, other {# people}}."
 msgstr "Les discussions de groupe ne peuvent avoir qu’un maximum de {0, plural, other {# personnes}}."
 
-#: src/screens/Whisper/GroupEdit.tsx:136
+#: src/screens/Whisper/GroupEdit.tsx:142
 msgid "Group deleted"
 msgstr "Groupe supprimé"
 
@@ -7122,7 +7225,7 @@ msgstr "Le groupe est verrouillé"
 #: src/components/dms/InitiateChatFlow.tsx:292
 #: src/components/dms/InitiateChatFlow.tsx:705
 #: src/screens/Messages/ConversationSettings/prompts.tsx:42
-#: src/screens/Whisper/GroupEdit.tsx:207
+#: src/screens/Whisper/GroupEdit.tsx:213
 msgid "Group name"
 msgstr "Nom du groupe"
 
@@ -7135,7 +7238,21 @@ msgstr "Le nom du groupe est trop long. La taille maximum est de {MAX_GROUP_NAME
 msgid "Group saved"
 msgstr "Groupe enregistré"
 
-#: src/screens/Settings/Settings.tsx:497
+#. placeholder {0}: data.groupLimit
+#: src/screens/Business/index.tsx:130
+msgid "Groups of up to 10 Viskers, up to {0} groups."
+msgstr "Groupes jusqu'à 10 Viskers, jusqu'à {0} groupes."
+
+#. placeholder {0}: data.groupLimit
+#: src/screens/Business/index.tsx:139
+msgid "Groups of up to 30 Viskers, plus Décagones, up to {0} groups."
+msgstr "Groupes jusqu'à 30 Viskers, plus les Décagones, jusqu'à {0} groupes."
+
+#: src/screens/Business/index.tsx:123
+msgid "Groups of up to 4 Viskers."
+msgstr "Groupes jusqu'à 4 Viskers."
+
+#: src/screens/Settings/Settings.tsx:503
 msgid "GrowthBook"
 msgstr "GrowthBook"
 
@@ -7192,7 +7309,7 @@ msgstr "Activités néfastes ou à haut risque"
 msgid "Harming or endangering minors"
 msgstr "Contenu néfaste ou dangereux pour des mineurs"
 
-#: src/Navigation.tsx:591
+#: src/Navigation.tsx:603
 msgid "Hashtag"
 msgstr "Mot-clé"
 
@@ -7226,8 +7343,8 @@ msgstr "il/lui"
 msgid "Held by Viskoé for 7 days to prevent abuse, then deleted"
 msgstr "Conservé par Viskoé pendant 7 jours pour éviter les abus, puis supprimé"
 
-#: src/screens/Settings/Settings.tsx:294
-#: src/screens/Settings/Settings.tsx:298
+#: src/screens/Settings/Settings.tsx:300
+#: src/screens/Settings/Settings.tsx:304
 #: src/view/shell/desktop/RightNav.tsx:116
 #: src/view/shell/desktop/RightNav.tsx:119
 #: src/view/shell/Drawer.tsx:507
@@ -7421,8 +7538,8 @@ msgstr "Hmm, nous n’avons pas pu charger ce service de modération."
 msgid "Hold up! We’re gradually giving access to video, and you’re still waiting in line. Check back soon!"
 msgstr "Attendez ! Nous donnons progressivement accès à la vidéo et vous faites toujours la queue. Revenez bientôt !"
 
-#: src/Navigation.tsx:971
-#: src/Navigation.tsx:992
+#: src/Navigation.tsx:983
+#: src/Navigation.tsx:1004
 #: src/view/shell/bottom-bar/BottomBar.tsx:200
 #: src/view/shell/desktop/LeftNav.tsx:729
 #: src/view/shell/Drawer.tsx:567
@@ -7449,6 +7566,10 @@ msgstr "Hébergeur : {0}"
 msgid "Hosting provider: Viskoé"
 msgstr "Hébergeur : Viskoé"
 
+#: src/screens/Admin/Business.tsx:264
+msgid "How businesses pay"
+msgstr "Comment les entreprises paient"
+
 #: src/components/contacts/components/InviteInfo.tsx:54
 msgid "How it works:"
 msgstr "Comment ça marche :"
@@ -7457,6 +7578,10 @@ msgstr "Comment ça marche :"
 #: src/components/dialogs/InAppBrowserConsent.tsx:67
 msgid "How should we open this link?"
 msgstr "Comment ouvrir ce lien ?"
+
+#: src/screens/Business/index.tsx:147
+msgid "How to subscribe"
+msgstr "Comment s'abonner"
 
 #: src/components/contacts/screens/PhoneInput.tsx:279
 msgid "How we use your number:"
@@ -7848,7 +7973,7 @@ msgstr "Code d’invitation"
 msgid "Invite code not accepted. Check that you input it correctly and try again."
 msgstr "Code d’invitation refusé. Vérifiez que vous l’avez saisi correctement et réessayez."
 
-#: src/screens/Admin/Stats.tsx:142
+#: src/screens/Admin/Stats.tsx:151
 msgid "Invite codes"
 msgstr "Codes d’invitation"
 
@@ -8069,13 +8194,13 @@ msgstr "Cadre paysage"
 msgid "Language"
 msgstr "Langue"
 
-#: src/Navigation.tsx:278
+#: src/Navigation.tsx:280
 msgid "Language Settings"
 msgstr "Paramètres linguistiques"
 
 #: src/screens/Settings/LanguageSettings.tsx:98
-#: src/screens/Settings/Settings.tsx:278
-#: src/screens/Settings/Settings.tsx:281
+#: src/screens/Settings/Settings.tsx:284
+#: src/screens/Settings/Settings.tsx:287
 msgid "Languages"
 msgstr "Langues"
 
@@ -8083,11 +8208,11 @@ msgstr "Langues"
 msgid "Larger"
 msgstr "Plus grande"
 
-#: src/screens/Admin/Stats.tsx:136
+#: src/screens/Admin/Stats.tsx:145
 msgid "last 24 hours"
 msgstr "dernières 24 heures"
 
-#: src/screens/Admin/Stats.tsx:137
+#: src/screens/Admin/Stats.tsx:146
 msgid "last 7 days"
 msgstr "7 derniers jours"
 
@@ -8270,7 +8395,7 @@ msgstr "Laissez-moi choisir"
 msgid "Let's get your password reset!"
 msgstr "Réinitialisez votre mot de passe !"
 
-#: src/screens/Onboarding/StepFinished/index.tsx:344
+#: src/screens/Onboarding/StepFinished/index.tsx:357
 msgid "Let's go!"
 msgstr "Allons-y !"
 
@@ -8312,8 +8437,8 @@ msgstr "Aimer ce fil d’actu"
 msgid "Like this labeler"
 msgstr "Aimer cet étiqueteur"
 
-#: src/Navigation.tsx:356
-#: src/Navigation.tsx:361
+#: src/Navigation.tsx:358
+#: src/Navigation.tsx:363
 msgid "Liked by"
 msgstr "Aimé par"
 
@@ -8418,7 +8543,7 @@ msgstr "Les liens s’affichent comme des boutons sous votre bio. Les liens vers
 msgid "Links to these sites show as a green support button."
 msgstr "Les liens vers ces sites apparaissent sous la forme d’un bouton vert de soutien."
 
-#: src/Navigation.tsx:311
+#: src/Navigation.tsx:313
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/ListSubjectPreview.tsx:50
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/ListSubjectPreview.tsx:91
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:50
@@ -8522,7 +8647,7 @@ msgctxt "toast"
 msgid "List unmuted"
 msgstr "Liste réaffichée"
 
-#: src/Navigation.tsx:212
+#: src/Navigation.tsx:214
 #: src/view/screens/Lists.tsx:60
 #: src/view/screens/Profile.tsx:268
 #: src/view/screens/Profile.tsx:276
@@ -8699,7 +8824,7 @@ msgstr "Verrouiller cette discussion de groupe"
 msgid "Locked"
 msgstr "Verrouillée"
 
-#: src/Navigation.tsx:386
+#: src/Navigation.tsx:388
 msgid "Log"
 msgstr "Journaux"
 
@@ -8880,7 +9005,11 @@ msgstr "Carte moyenne"
 msgid "Member removed from group chat."
 msgstr "Membre retiré de la discussion de groupe."
 
-#: src/screens/Admin/Stats.tsx:135
+#: src/screens/Admin/Business.tsx:112
+msgid "Member's username"
+msgstr "Nom d'utilisateur du membre"
+
+#: src/screens/Admin/Stats.tsx:144
 msgid "members"
 msgstr "membres"
 
@@ -8900,6 +9029,10 @@ msgstr "Impossible d’ajouter les membres : l’un des comptes sélectionnés v
 #: src/components/dms/getAddGroupMembersErrorMessage.ts:10
 msgid "Members could not be added because you have blocked one of the selected accounts."
 msgstr "Impossible d’ajouter les membres : vous avez bloqué l’un des comptes sélectionnés."
+
+#: src/screens/Admin/Business.tsx:63
+msgid "Members with a plan"
+msgstr "Membres avec un forfait"
 
 #: src/components/WhoCanReply.tsx:342
 msgid "mentioned users"
@@ -8981,7 +9114,7 @@ msgstr "Options de message"
 
 #. Share target that opens the iPhone’s Messages app
 #: src/components/ShareDialog/SharePlatformIcon.tsx:173
-#: src/Navigation.tsx:986
+#: src/Navigation.tsx:998
 msgid "Messages"
 msgstr "Messages"
 
@@ -9014,11 +9147,19 @@ msgstr "Média manquant"
 msgid "Mixed content and sizes"
 msgstr "Contenu et tailles variés"
 
-#: src/Navigation.tsx:227
+#: src/screens/Admin/Business.tsx:273
+msgid "Mobile money number"
+msgstr "Numéro mobile money"
+
+#: src/screens/Business/index.tsx:174
+msgid "Mobile money payments are opening soon. Write to us and we will set up your plan."
+msgstr "Les paiements par mobile money ouvrent bientôt. Écrivez-nous et nous activerons votre forfait."
+
+#: src/Navigation.tsx:229
 msgid "Mod inbox settings"
 msgstr "Paramètres de la boîte de modération"
 
-#: src/Navigation.tsx:217
+#: src/Navigation.tsx:219
 #: src/screens/Moderation/index.tsx:102
 msgid "Moderation"
 msgstr "Modération"
@@ -9027,7 +9168,7 @@ msgstr "Modération"
 msgid "Moderation details"
 msgstr "Détails de la modération"
 
-#: src/Navigation.tsx:222
+#: src/Navigation.tsx:224
 #: src/screens/Moderation/index.tsx:291
 #: src/screens/ModerationInbox/index.tsx:98
 msgid "Moderation inbox"
@@ -9068,7 +9209,7 @@ msgstr "Liste de modération mise à jour"
 msgid "Moderation lists"
 msgstr "Listes de modération"
 
-#: src/Navigation.tsx:242
+#: src/Navigation.tsx:244
 #: src/view/screens/ModerationModlists.tsx:60
 msgid "Moderation Lists"
 msgstr "Listes de modération"
@@ -9082,13 +9223,13 @@ msgstr "Avis de modération"
 msgid "moderation settings"
 msgstr "paramètres de modération"
 
-#: src/Navigation.tsx:371
+#: src/Navigation.tsx:373
 msgid "Moderation states"
 msgstr "États de modération"
 
 #: src/screens/Moderation/index.tsx:308
-#: src/screens/Settings/Settings.tsx:219
-#: src/screens/Settings/Settings.tsx:230
+#: src/screens/Settings/Settings.tsx:225
+#: src/screens/Settings/Settings.tsx:236
 msgid "Moderation tools"
 msgstr "Outils de modération"
 
@@ -9242,7 +9383,7 @@ msgstr "En sourdine"
 msgid "Muted accounts"
 msgstr "Comptes masqués"
 
-#: src/Navigation.tsx:247
+#: src/Navigation.tsx:249
 #: src/view/screens/ModerationMutedAccounts.tsx:107
 msgid "Muted Accounts"
 msgstr "Comptes masqués"
@@ -9289,9 +9430,13 @@ msgstr "Mon kit de démarrage"
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:426
 #: src/screens/Profile/Header/EditProfileDialog.tsx:418
 #: src/screens/Profile/Header/EditProfileDialog.tsx:424
-#: src/screens/Whisper/GroupEdit.tsx:203
+#: src/screens/Whisper/GroupEdit.tsx:209
 msgid "Name"
 msgstr "Nom"
+
+#: src/screens/Admin/Business.tsx:276
+msgid "Name on the account"
+msgstr "Nom sur le compte"
 
 #: src/lib/interests.ts:66
 msgid "Nature"
@@ -9323,6 +9468,10 @@ msgstr "Navigue vers votre profil"
 msgid "Need to report a copyright violation, legal request, or regulatory compliance issue?"
 msgstr "Besoin de signaler une violation de droit d’auteur, un problème de conformité réglementaire, ou faire une requête légale ?"
 
+#: src/screens/Admin/Business.tsx:270
+msgid "Network (e.g. M-Pesa, Orange Money)"
+msgstr "Réseau (ex. M-Pesa, Orange Money)"
+
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:585
 msgid "Nevermind, create a handle for me"
 msgstr "Peu importe, créez un pseudo pour moi"
@@ -9345,7 +9494,7 @@ msgid "New"
 msgstr "Nouveau"
 
 #. placeholder {0}: SHAPE_NAME[s]
-#: src/components/whisper/WhisperBar.tsx:116
+#: src/components/whisper/WhisperBar.tsx:118
 msgid "New {0}"
 msgstr "Nouveau {0}"
 
@@ -9396,7 +9545,7 @@ msgstr "Nouvelle adresse e-mail"
 msgid "New Feature"
 msgstr "Nouvelle fonctionnalité"
 
-#: src/screens/Whisper/GroupEdit.tsx:156
+#: src/screens/Whisper/GroupEdit.tsx:162
 #: src/screens/Whisper/Groups.tsx:50
 #: src/screens/Whisper/Groups.tsx:58
 msgid "New group"
@@ -9518,7 +9667,7 @@ msgstr "Nouveaux Visks de {name} et {others, plural, one {# autre personne} othe
 msgid "New Visks from {name} and {secondName}"
 msgstr "Nouveaux Visks de {name} et {secondName}"
 
-#: src/screens/Admin/Stats.tsx:175
+#: src/screens/Admin/Stats.tsx:184
 msgid "Newest members"
 msgstr "Nouveaux membres"
 
@@ -9542,8 +9691,8 @@ msgstr "Actualités"
 #: src/screens/Login/ForgotPasswordForm.tsx:154
 #: src/screens/Login/SetNewPasswordForm.tsx:150
 #: src/screens/Login/SetNewPasswordForm.tsx:156
-#: src/screens/Onboarding/StepFinished/index.tsx:337
-#: src/screens/Onboarding/StepFinished/index.tsx:346
+#: src/screens/Onboarding/StepFinished/index.tsx:350
+#: src/screens/Onboarding/StepFinished/index.tsx:359
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:158
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:166
 #: src/screens/Signup/BackNextButtons.tsx:68
@@ -9600,6 +9749,10 @@ msgstr "Sans filtre d’auteur·rice"
 #: src/screens/Settings/BetaFeaturesSettings.tsx:187
 msgid "No beta features at the moment."
 msgstr "Pas de fonctionnalité bêta pour le moment."
+
+#: src/screens/Admin/Business.tsx:69
+msgid "No business plans yet."
+msgstr "Pas encore de forfaits business."
 
 #: src/components/ShareDialog/RecentChats.tsx:330
 msgid "No chats yet"
@@ -9882,7 +10035,7 @@ msgstr "Pas encore de Whispers. Quand quelqu'un vous ajoute à son Losange, Déc
 msgid "Nobody"
 msgstr "Personne"
 
-#: src/screens/Whisper/GroupEdit.tsx:240
+#: src/screens/Whisper/GroupEdit.tsx:246
 msgid "Nobody follows you yet. When people follow you, they become your Viskers and you can add them here."
 msgstr "Personne ne vous suit encore. Quand des personnes vous suivent, elles deviennent vos Viskers et vous pouvez les ajouter ici."
 
@@ -9941,7 +10094,7 @@ msgstr "Indisponible sur cette plateforme."
 msgid "Not followed by anyone you’re Visking"
 msgstr "Suivi par personne de votre Visking"
 
-#: src/Navigation.tsx:197
+#: src/Navigation.tsx:199
 #: src/view/screens/Profile.tsx:154
 msgid "Not Found"
 msgstr "Introuvable"
@@ -9950,9 +10103,17 @@ msgstr "Introuvable"
 msgid "Not ready to hit Visk? Keep your best ideas in Drafts until the timing is just right."
 msgstr "Pas encore prêt à publier ? Gardez vos meilleures idées dans les brouillons jusqu’au bon moment."
 
+#: src/screens/Admin/Business.tsx:146
+msgid "Note (optional)"
+msgstr "Note (facultatif)"
+
 #: src/view/com/profile/ProfileMenu.tsx:630
 msgid "Note about sharing"
 msgstr "Note sur le partage"
+
+#: src/screens/Admin/Business.tsx:282
+msgid "Note for businesses (optional)"
+msgstr "Note pour les entreprises (facultatif)"
 
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:196
 msgid "Note: This Visk is only visible to logged-in users."
@@ -9966,14 +10127,14 @@ msgstr "Remarque : Viskoé fait partie de l’Atmosphère, un réseau public ouv
 msgid "Nothing saved yet"
 msgstr "Rien n’a encore été conservé"
 
-#: src/Navigation.tsx:237
+#: src/Navigation.tsx:239
 #: src/screens/ModerationInbox/Notice.tsx:130
 msgid "Notice"
 msgstr "Information"
 
 #: src/components/dialogs/NotificationSettingsDialog.tsx:72
-#: src/Navigation.tsx:546
-#: src/Navigation.tsx:633
+#: src/Navigation.tsx:558
+#: src/Navigation.tsx:645
 #: src/screens/Notifications/index.tsx:662
 msgid "Notification settings"
 msgstr "Paramètres de notification"
@@ -9987,14 +10148,14 @@ msgstr "Paramètres de notification"
 msgid "Notification sounds"
 msgstr "Sons de notification"
 
-#: src/Navigation.tsx:628
-#: src/Navigation.tsx:981
+#: src/Navigation.tsx:640
+#: src/Navigation.tsx:993
 #: src/screens/Messages/Settings.tsx:255
 #: src/screens/Notifications/ActivityList.tsx:29
 #: src/screens/Notifications/index.tsx:656
 #: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:93
-#: src/screens/Settings/Settings.tsx:236
-#: src/screens/Settings/Settings.tsx:239
+#: src/screens/Settings/Settings.tsx:242
+#: src/screens/Settings/Settings.tsx:245
 #: src/view/shell/bottom-bar/BottomBar.tsx:283
 #: src/view/shell/desktop/LeftNav.tsx:752
 #: src/view/shell/Drawer.tsx:620
@@ -10076,7 +10237,7 @@ msgstr "Sur Viskoé, cela signifie que vos Visks n’apparaîtront dans le fil D
 msgid "on<0><1/><2><3/></2></0>"
 msgstr "sur<0><1/><2><3/></2></0>"
 
-#: src/screens/Settings/Settings.tsx:437
+#: src/screens/Settings/Settings.tsx:443
 msgid "Onboarding reset"
 msgstr "Réinitialiser le didacticiel"
 
@@ -10208,7 +10369,7 @@ msgstr "Seuls les fichiers WebVTT (.vtt) sont pris en charge"
 #. placeholder {0}: who.join(', ')
 #: src/screens/Whisper/GroupEdit.tsx:125
 msgid "Only your Viskers can join your groups. Not your Viskers: {0}"
-msgstr ""
+msgstr "Seuls vos Viskers peuvent rejoindre vos groupes. Pas vos Viskers : {0}"
 
 #: src/components/Lists.tsx:99
 msgid "Oops, something went wrong!"
@@ -10350,7 +10511,7 @@ msgstr "Ouvrir le direct : {title}, en direct"
 msgid "Open message options"
 msgstr "Ouvrir les options de message"
 
-#: src/screens/Settings/Settings.tsx:510
+#: src/screens/Settings/Settings.tsx:516
 msgid "Open moderation debug page"
 msgstr "Ouvrir la page de débogage de modération"
 
@@ -10368,7 +10529,7 @@ msgid "Open profile"
 msgstr "Ouvrir le profil"
 
 #. placeholder {0}: m.handle
-#: src/screens/Admin/Stats.tsx:180
+#: src/screens/Admin/Stats.tsx:189
 msgid "Open profile of {0}"
 msgstr "Ouvrir le profil de {0}"
 
@@ -10398,11 +10559,11 @@ msgstr "Ouvrir le kit de démarrage"
 msgid "Open Starter Pack menu"
 msgstr "Ouvrir le menu du kit de démarrage"
 
-#: src/screens/Settings/Settings.tsx:503
+#: src/screens/Settings/Settings.tsx:509
 msgid "Open storybook page"
 msgstr "Ouvrir la page Storybook"
 
-#: src/screens/Settings/Settings.tsx:488
+#: src/screens/Settings/Settings.tsx:494
 msgid "Open system log"
 msgstr "Ouvrir le journal du système"
 
@@ -10428,7 +10589,7 @@ msgstr "Ouvrir ce qui a été signalé"
 msgid "Open Whisper"
 msgstr "Ouvrir le Whisper"
 
-#: src/components/whisper/WhisperBar.tsx:80
+#: src/components/whisper/WhisperBar.tsx:82
 msgid "Open your Whispers"
 msgstr "Ouvrir vos Whispers"
 
@@ -10516,7 +10677,7 @@ msgstr "Ouvre la connexion à votre compte Viskoé existant"
 msgid "Opens full image"
 msgstr "Ouvre l’image complète"
 
-#: src/screens/Settings/Settings.tsx:295
+#: src/screens/Settings/Settings.tsx:301
 msgid "Opens helpdesk in browser"
 msgstr "Ouvre le site d’aide dans un navigateur"
 
@@ -10712,6 +10873,10 @@ msgstr "Conteneur avec marge intérieure"
 msgid "Page not found"
 msgstr "Page introuvable"
 
+#: src/screens/Admin/Business.tsx:147
+msgid "Paid by M-Pesa, or: founding partner"
+msgstr "Payé par M-Pesa, ou : partenaire fondateur"
+
 #. Accessibility label for the icon-only pill that filters the GIF picker to celebration/party GIFs.
 #: src/features/gifPicker/components/GifCategoryPills.tsx:85
 msgid "Party GIFs"
@@ -10770,7 +10935,7 @@ msgid "People {ownerName} follows can request to join"
 msgstr "Les personnes à qui {ownerName} est abonné·e peuvent demander à rejoindre"
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:298
+#: src/Navigation.tsx:300
 msgid "People followed by @{0}"
 msgstr "Abonnements de @{0}"
 
@@ -10915,6 +11080,11 @@ msgstr "Fils épinglés"
 #: src/screens/ProfileList/components/Header.tsx:72
 msgid "Pinned to your feeds"
 msgstr "Épinglé à vos fils d’actu"
+
+#. placeholder {0}: member.trim().replace(/^@/, '')
+#: src/screens/Admin/Business.tsx:96
+msgid "Plan given to @{0}"
+msgstr "Forfait donné à @{0}"
 
 #: src/components/Post/Embed/VideoEmbed/VideoEmbedInner/VideoEmbedInnerNative.tsx:200
 #: src/components/Post/Embed/VideoEmbed/VideoEmbedInner/web-controls/VideoControls.tsx:385
@@ -11276,13 +11446,13 @@ msgstr "Image précédente"
 msgid "Primary language"
 msgstr "Langue principale"
 
-#: src/screens/Settings/Settings.tsx:211
-#: src/screens/Settings/Settings.tsx:214
+#: src/screens/Settings/Settings.tsx:217
+#: src/screens/Settings/Settings.tsx:220
 msgid "Privacy and security"
 msgstr "Confidentialité et sécurité"
 
-#: src/Navigation.tsx:523
-#: src/Navigation.tsx:531
+#: src/Navigation.tsx:535
+#: src/Navigation.tsx:543
 #: src/screens/Settings/ActivityPrivacySettings.tsx:41
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:47
 msgid "Privacy and Security"
@@ -11295,7 +11465,7 @@ msgstr "Paramètres de confidentialité et sécurité"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:36
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:103
-#: src/Navigation.tsx:396
+#: src/Navigation.tsx:398
 #: src/view/screens/PrivacyPolicy.tsx:25
 msgid "Privacy Policy"
 msgstr "Politique de confidentialité"
@@ -11428,6 +11598,10 @@ msgstr "Code QR a été téléchargé !"
 #: src/features/inviteFriends/InviteFriendsDialogInner.tsx:99
 msgid "QR code saved to your camera roll!"
 msgstr "Code QR enregistré dans votre photothèque !"
+
+#: src/screens/Business/index.tsx:186
+msgid "Questions? Write to us"
+msgstr "Des questions ? Écrivez-nous"
 
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:158
 #: src/components/PostControls/RepostButton.tsx:177
@@ -11652,11 +11826,13 @@ msgstr "Recharger l’avis"
 #: src/components/StarterPack/Main/ProfilesList.tsx:207
 #: src/components/StarterPack/Wizard/WizardListCard.tsx:110
 #: src/components/StarterPack/Wizard/WizardListCard.tsx:117
+#: src/screens/Admin/Business.tsx:222
+#: src/screens/Admin/Business.tsx:230
 #: src/screens/Bookmarks.tsx:260
 #: src/screens/Messages/ConversationSettings/Member.tsx:162
 #: src/screens/Messages/ConversationSettings/prompts.tsx:170
 #: src/screens/Moderation/index.tsx:528
-#: src/screens/Settings/Settings.tsx:723
+#: src/screens/Settings/Settings.tsx:729
 #: src/view/com/posts/PostFeedErrorMessage.tsx:219
 msgid "Remove"
 msgstr "Supprimer"
@@ -11682,8 +11858,13 @@ msgstr "Retirer {displayName} ?"
 msgid "Remove {q}"
 msgstr "Supprimer {q}"
 
-#: src/screens/Settings/Settings.tsx:704
-#: src/screens/Settings/Settings.tsx:707
+#. placeholder {0}: g.handle
+#: src/screens/Admin/Business.tsx:228
+msgid "Remove @{0}'s plan?"
+msgstr "Retirer le forfait de @{0} ?"
+
+#: src/screens/Settings/Settings.tsx:710
+#: src/screens/Settings/Settings.tsx:713
 msgid "Remove account"
 msgstr "Supprimer compte"
 
@@ -11751,7 +11932,7 @@ msgstr "Supprimer de la discussion"
 msgid "Remove from my feeds"
 msgstr "Supprimer de mes fils d’actu"
 
-#: src/screens/Settings/Settings.tsx:717
+#: src/screens/Settings/Settings.tsx:723
 msgid "Remove from quick access?"
 msgstr "Supprimer de l’accès rapide ?"
 
@@ -11820,6 +12001,10 @@ msgstr "Supprimer le repost"
 #: src/screens/Settings/FindContactsSettings.tsx:357
 msgid "Remove suggestion"
 msgstr "Supprimer la suggestion"
+
+#: src/screens/Admin/Business.tsx:216
+msgid "Remove the plan"
+msgstr "Retirer le forfait"
 
 #: src/view/com/posts/PostFeedErrorMessage.tsx:217
 msgid "Remove this feed from your saved feeds"
@@ -12219,7 +12404,7 @@ msgstr "Signalé par @{0}"
 msgid "Reporting restricted"
 msgstr "Signalement restreint"
 
-#: src/Navigation.tsx:431
+#: src/Navigation.tsx:443
 #: src/screens/Admin/Reports.tsx:73
 #: src/screens/Admin/Stats.tsx:113
 msgid "Reports"
@@ -12332,7 +12517,7 @@ msgstr "Demandée"
 msgid "Requests"
 msgstr "Demandes"
 
-#: src/Navigation.tsx:612
+#: src/Navigation.tsx:624
 #: src/screens/Messages/JoinRequests.tsx:57
 #: src/screens/Messages/JoinRequests.tsx:429
 msgid "Requests to join"
@@ -12392,8 +12577,8 @@ msgstr "Renvoyer l’e-mail"
 msgid "Resend Verification Email"
 msgstr "Renvoyer l’e-mail de vérification"
 
-#: src/screens/Settings/Settings.tsx:539
-#: src/screens/Settings/Settings.tsx:541
+#: src/screens/Settings/Settings.tsx:545
+#: src/screens/Settings/Settings.tsx:547
 msgid "Reset activity subscription nudge"
 msgstr "Réinitialiser la présentation des suivis d’activité"
 
@@ -12401,8 +12586,8 @@ msgstr "Réinitialiser la présentation des suivis d’activité"
 msgid "Reset code"
 msgstr "Réinitialiser le code"
 
-#: src/screens/Settings/Settings.tsx:524
-#: src/screens/Settings/Settings.tsx:526
+#: src/screens/Settings/Settings.tsx:530
+#: src/screens/Settings/Settings.tsx:532
 msgid "Reset onboarding state"
 msgstr "Réinitialisation du didacticiel"
 
@@ -12557,6 +12742,7 @@ msgstr "GIFs tristes"
 #: src/components/StarterPack/QrCodeDialog.tsx:204
 #: src/features/liveNow/components/EditLiveDialog.tsx:199
 #: src/features/liveNow/components/EditLiveDialog.tsx:206
+#: src/screens/Admin/Business.tsx:298
 #: src/screens/Messages/ConversationSettings/prompts.tsx:74
 #: src/screens/Profile/Header/EditProfileDialog.tsx:343
 #: src/screens/Profile/Header/EditProfileDialog.tsx:354
@@ -12609,10 +12795,14 @@ msgstr "Enregistrer le brouillon"
 msgid "Save draft?"
 msgstr "Enregistrer le brouillon ?"
 
-#: src/screens/Whisper/GroupEdit.tsx:323
-#: src/screens/Whisper/GroupEdit.tsx:332
+#: src/screens/Whisper/GroupEdit.tsx:329
+#: src/screens/Whisper/GroupEdit.tsx:338
 msgid "Save group"
 msgstr "Enregistrer le groupe"
+
+#: src/screens/Admin/Business.tsx:285
+msgid "Save how businesses pay"
+msgstr "Enregistrer le mode de paiement"
 
 #: src/components/Lightbox/chrome/ImageMenu.tsx:142
 #: src/components/MediaPreview.tsx:237
@@ -12647,6 +12837,7 @@ msgstr "Garde votre position dans le fil Visking d’une session à l’autre. L
 
 #. Share menu toggle label once the post is in saved posts; tapping again removes it
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:78
+#: src/screens/Admin/Business.tsx:292
 msgid "Saved"
 msgstr "Enregistrés"
 
@@ -12667,7 +12858,7 @@ msgid "Saved to your feeds"
 msgstr "Enregistré à mes fils d’actu"
 
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:145
-#: src/Navigation.tsx:672
+#: src/Navigation.tsx:684
 #: src/screens/Bookmarks.tsx:61
 msgid "Saved Visks"
 msgstr "Visks enregistrés"
@@ -12682,7 +12873,7 @@ msgstr "Enregistré. Aussi dans un autre de vos groupes : {0}"
 msgid "Saving draft…"
 msgstr "Enregistrement du brouillon…"
 
-#: src/screens/Whisper/GroupEdit.tsx:330
+#: src/screens/Whisper/GroupEdit.tsx:336
 msgid "Saving…"
 msgstr "Enregistrement…"
 
@@ -12710,7 +12901,7 @@ msgstr "Scanner"
 
 #: src/features/inviteFriends/InviteScannerScreen.tsx:86
 #: src/features/inviteFriends/InviteScannerScreen.web.tsx:23
-#: src/Navigation.tsx:376
+#: src/Navigation.tsx:378
 msgid "Scan QR code"
 msgstr "Scanner un QR code"
 
@@ -12756,7 +12947,7 @@ msgstr "Recherche"
 
 #. placeholder {0}: profile.handle
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:317
+#: src/Navigation.tsx:319
 #: src/screens/Profile/ProfileSearch.tsx:37
 msgid "Search @{0}'s Visks"
 msgstr "Rechercher dans les Visks de @{0}"
@@ -12862,11 +13053,11 @@ msgstr "Rechercher…"
 msgid "Searches for profiles"
 msgstr "Recherche parmi les profils"
 
-#: src/screens/Whisper/GroupEdit.tsx:233
+#: src/screens/Whisper/GroupEdit.tsx:239
 msgid "Seats fill clockwise from the top."
 msgstr "Les places se remplissent dans le sens des aiguilles d'une montre, en partant du haut."
 
-#: src/screens/Whisper/GroupEdit.tsx:231
+#: src/screens/Whisper/GroupEdit.tsx:237
 msgid "Seats fill top, right, left, then bottom."
 msgstr "Les places se remplissent en haut, à droite, à gauche, puis en bas."
 
@@ -13273,7 +13464,7 @@ msgstr "Sélectionner votre hébergeur manuellement"
 msgid "Sets email for password reset"
 msgstr "Définit l’e-mail pour la réinitialisation du mot de passe"
 
-#: src/Navigation.tsx:273
+#: src/Navigation.tsx:275
 #: src/screens/Settings/Settings.tsx:114
 #: src/view/shell/desktop/LeftNav.tsx:820
 #: src/view/shell/Drawer.tsx:767
@@ -13347,7 +13538,7 @@ msgstr "Activité sexuelle ou nudité érotique."
 msgid "Sexually Suggestive"
 msgstr "Sexuellement suggestif"
 
-#: src/screens/Whisper/GroupEdit.tsx:166
+#: src/screens/Whisper/GroupEdit.tsx:172
 msgid "Shape"
 msgstr "Forme"
 
@@ -13476,7 +13667,7 @@ msgstr "Partager vos contacts pour retrouver des amis"
 msgid "Share your thoughts…"
 msgstr "Partagez-nous ce que vous avez sur le cœur…"
 
-#: src/Navigation.tsx:381
+#: src/Navigation.tsx:383
 msgid "Shared Preferences Tester"
 msgstr "Testeur de préférences partagées"
 
@@ -13588,8 +13779,8 @@ msgstr "En montrer plus comme ça"
 msgid "Show more replies"
 msgstr "Afficher plus de réponses"
 
-#: src/screens/Whisper/GroupEdit.tsx:309
-#: src/screens/Whisper/GroupEdit.tsx:314
+#: src/screens/Whisper/GroupEdit.tsx:315
+#: src/screens/Whisper/GroupEdit.tsx:320
 msgid "Show more Viskers"
 msgstr "Afficher plus de Viskers"
 
@@ -13652,6 +13843,10 @@ msgstr "Afficher l’avertissement et filtrer des fils d’actu"
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:171
 msgid "Show when you’re live"
 msgstr "Rendez visibles vos streams"
+
+#: src/screens/Admin/Business.tsx:267
+msgid "Shown to everyone on the Viskoé Business screen. Leave the number empty until it is ready."
+msgstr "Visible par tous sur l'écran Viskoé Business. Laissez le numéro vide tant qu'il n'est pas prêt."
 
 #. placeholder {0}: tab.label
 #: src/screens/Atmosphere/AppsTab.tsx:145
@@ -13747,9 +13942,9 @@ msgid "Sign in to Viskoé or create a new account"
 msgstr "Connectez-vous à Viskoé ou créez un compte"
 
 #: src/ageAssurance/components/DataUnavailableScreen.tsx:22
-#: src/screens/Settings/Settings.tsx:312
-#: src/screens/Settings/Settings.tsx:314
-#: src/screens/Settings/Settings.tsx:346
+#: src/screens/Settings/Settings.tsx:318
+#: src/screens/Settings/Settings.tsx:320
+#: src/screens/Settings/Settings.tsx:352
 #: src/screens/SignupQueued.tsx:99
 #: src/screens/SignupQueued.tsx:102
 #: src/screens/Takendown.tsx:88
@@ -13763,7 +13958,7 @@ msgstr "Déconnexion"
 msgid "Sign Out"
 msgstr "Se déconnecter"
 
-#: src/screens/Settings/Settings.tsx:343
+#: src/screens/Settings/Settings.tsx:349
 #: src/view/shell/desktop/LeftNav.tsx:263
 msgid "Sign out?"
 msgstr "Se déconnecter ?"
@@ -13796,8 +13991,8 @@ msgstr "Tailles : 100×80, 220×160, 140×240, 180×120, et une carte large de {
 #: src/components/contacts/screens/VerifyNumber.tsx:208
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:86
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:90
-#: src/screens/Onboarding/StepFinished/index.tsx:302
-#: src/screens/Onboarding/StepFinished/index.tsx:324
+#: src/screens/Onboarding/StepFinished/index.tsx:315
+#: src/screens/Onboarding/StepFinished/index.tsx:337
 #: src/screens/Onboarding/StepSuggestedAccounts/index.tsx:285
 #: src/screens/Onboarding/StepSuggestedStarterpacks/index.tsx:111
 #: src/screens/StarterPack/Wizard/index.tsx:205
@@ -13813,8 +14008,8 @@ msgstr "Sauter le partage de contacts et continuer vers l’app"
 msgid "Skip empty Visks?"
 msgstr "Ignorer les Visks vides ?"
 
-#: src/screens/Onboarding/StepFinished/index.tsx:295
-#: src/screens/Onboarding/StepFinished/index.tsx:321
+#: src/screens/Onboarding/StepFinished/index.tsx:308
+#: src/screens/Onboarding/StepFinished/index.tsx:334
 msgid "Skip introduction and start using your account"
 msgstr "Passer l’introduction et commencer à utiliser votre compte"
 
@@ -13943,11 +14138,13 @@ msgstr "Quelqu’un a été retiré du groupe"
 msgid "Something wasn't quite right with the data you're trying to report. Please contact support."
 msgstr "Il y a un souci avec les données que vous essayez de signaler. Veuillez contacter le support."
 
+#: src/screens/Admin/Business.tsx:56
+#: src/screens/Business/index.tsx:90
 #: src/screens/Messages/Conversation.tsx:136
 #: src/screens/Messages/ConversationSettings/index.tsx:135
 #: src/screens/Messages/JoinRequests.tsx:86
 #: src/screens/Whisper/Compose.tsx:52
-#: src/screens/Whisper/GroupEdit.tsx:128
+#: src/screens/Whisper/GroupEdit.tsx:134
 msgid "Something went wrong"
 msgstr "Quelque chose n’a pas marché"
 
@@ -14062,8 +14259,8 @@ msgstr "Démarrer la discussion"
 msgid "Start chat with {displayName}"
 msgstr "Démarrer une discussion avec {displayName}"
 
-#: src/Navigation.tsx:643
-#: src/Navigation.tsx:648
+#: src/Navigation.tsx:655
+#: src/Navigation.tsx:660
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StarterPackSubjectPreview.tsx:64
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StarterPackSubjectPreview.tsx:122
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:56
@@ -14152,7 +14349,7 @@ msgstr "Statut indisponible"
 msgid "Step {0} of {1}"
 msgstr "Étape {0} sur {1}"
 
-#: src/screens/Settings/Settings.tsx:442
+#: src/screens/Settings/Settings.tsx:448
 msgid "Storage cleared, you need to restart the app now."
 msgstr "Stockage effacé, vous devez redémarrer l’application maintenant."
 
@@ -14160,8 +14357,8 @@ msgstr "Stockage effacé, vous devez redémarrer l’application maintenant."
 msgid "Stored as part of a secure code for matching with others"
 msgstr "Stocké sous forme de code sécurisé (hashé) pour retrouver d’autres comptes"
 
-#: src/Navigation.tsx:366
-#: src/screens/Settings/Settings.tsx:505
+#: src/Navigation.tsx:368
+#: src/screens/Settings/Settings.tsx:511
 msgid "Storybook"
 msgstr "Historique"
 
@@ -14300,7 +14497,7 @@ msgctxt "Name of app icon variant"
 msgid "Sunset"
 msgstr "Coucher du soleil"
 
-#: src/Navigation.tsx:391
+#: src/Navigation.tsx:393
 #: src/view/screens/Support.tsx:25
 #: src/view/screens/Support.tsx:28
 msgid "Support"
@@ -14357,7 +14554,7 @@ msgstr "Les comptes suspendus ne peuvent pas participer à une discussion."
 #: src/components/dialogs/SwitchAccount.tsx:50
 #: src/screens/Settings/Settings.tsx:138
 #: src/screens/Settings/Settings.tsx:150
-#: src/screens/Settings/Settings.tsx:664
+#: src/screens/Settings/Settings.tsx:670
 #: src/view/shell/desktop/LeftNav.tsx:351
 msgid "Switch account"
 msgstr "Changer de compte"
@@ -14391,7 +14588,7 @@ msgstr "Système"
 #: src/screens/Log.tsx:49
 #: src/screens/Settings/AboutSettings.tsx:101
 #: src/screens/Settings/AboutSettings.tsx:104
-#: src/screens/Settings/Settings.tsx:490
+#: src/screens/Settings/Settings.tsx:496
 msgid "System log"
 msgstr "Journal système"
 
@@ -14540,7 +14737,7 @@ msgstr "Désactiver temporairement votre compte"
 #: src/components/dialogs/BirthDateSettings.tsx:181
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:31
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:98
-#: src/Navigation.tsx:401
+#: src/Navigation.tsx:403
 #: src/view/screens/TermsOfService.tsx:25
 msgid "Terms of Service"
 msgstr "Conditions générales"
@@ -14810,6 +15007,10 @@ msgstr "L’application web Viskoé"
 #: src/screens/Admin/Reports.tsx:223
 msgid "The whole account was reported."
 msgstr "C’est le compte entier qui a été signalé."
+
+#: src/screens/Admin/Business.tsx:229
+msgid "Their business groups keep working, but they can't create new ones."
+msgstr "Ses groupes business continuent de fonctionner, mais il ne peut plus en créer."
 
 #: src/screens/Settings/AppearanceSettings.tsx:137
 msgid "Theme"
@@ -15418,7 +15619,7 @@ msgid "This will irreversibly delete your Viskoé account <0>{currentHandle}</0>
 msgstr "Cela supprimera définitivement votre compte Viskoé <0>{currentHandle}</0> et toutes les données associées. Cela affectera aussi les autres services <1>AT Protocol</1> que vous utilisez avec ce compte."
 
 #. placeholder {0}: account.handle
-#: src/screens/Settings/Settings.tsx:718
+#: src/screens/Settings/Settings.tsx:724
 msgid "This will remove @{0} from the quick access list."
 msgstr "Cela supprimera @{0} de la liste d’accès rapide."
 
@@ -15445,7 +15646,7 @@ msgstr "Préférences des fils de discussion"
 msgid "Threaded"
 msgstr "Sous forme de fils"
 
-#: src/Navigation.tsx:469
+#: src/Navigation.tsx:481
 msgid "Threads Preferences"
 msgstr "Préférences des fils de discussion"
 
@@ -15554,7 +15755,7 @@ msgstr "Meilleur"
 msgid "Top replies first"
 msgstr "Meilleures réponses en premier"
 
-#: src/Navigation.tsx:596
+#: src/Navigation.tsx:608
 msgid "Topic"
 msgstr "Sujet"
 
@@ -15681,7 +15882,7 @@ msgstr "Tutti"
 msgid "Tutti (anyone)"
 msgstr "Tutti (tout le monde)"
 
-#: src/components/whisper/WhisperBar.tsx:47
+#: src/components/whisper/WhisperBar.tsx:49
 msgid "Tutti or Whisper: you choose who hears you"
 msgstr "Tutti ou Whisper : vous choisissez qui vous entend"
 
@@ -15765,11 +15966,11 @@ msgstr "Impossible de charger votre compte"
 msgid "Unable to resolve handle"
 msgstr "Impossible de retrouver le pseudo"
 
-#: src/screens/Settings/Settings.tsx:564
+#: src/screens/Settings/Settings.tsx:570
 msgid "Unapply Pull Request"
 msgstr "Désappliquer la Pull Request"
 
-#: src/screens/Settings/Settings.tsx:566
+#: src/screens/Settings/Settings.tsx:572
 msgid "Unapply Pull Request {currentChannel}"
 msgstr "Désappliquer la Pull Request {currentChannel}"
 
@@ -16026,8 +16227,8 @@ msgctxt "moderation-report-filter"
 msgid "Unread"
 msgstr "Non lus"
 
-#: src/screens/Settings/Settings.tsx:531
-#: src/screens/Settings/Settings.tsx:533
+#: src/screens/Settings/Settings.tsx:537
+#: src/screens/Settings/Settings.tsx:539
 msgid "Unsnooze email reminder"
 msgstr "Dérepousse le rappel d’e-mail"
 
@@ -16060,6 +16261,15 @@ msgstr "Type de vidéo non pris en charge : {mimeType}"
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:326
 msgid "Until"
 msgstr "Jusqu’au"
+
+#. placeholder {0}: until.toLocaleDateString(i18n.locale, {day: 'numeric', month: 'long', year: 'numeric'})
+#: src/screens/Admin/Business.tsx:153
+msgid "Until {0}"
+msgstr "Jusqu'au {0}"
+
+#: src/screens/Admin/Business.tsx:197
+msgid "until {date}"
+msgstr "jusqu'au {date}"
 
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:192
 msgid "Up to 50 people"
@@ -16307,7 +16517,7 @@ msgstr "La vérification a échoué, veuillez réessayer."
 msgid "Verification settings"
 msgstr "Paramètres de vérification"
 
-#: src/Navigation.tsx:266
+#: src/Navigation.tsx:268
 #: src/screens/Moderation/VerificationSettings.tsx:34
 msgid "Verification Settings"
 msgstr "Paramètres de vérification"
@@ -16421,7 +16631,7 @@ msgstr "Vidéo"
 msgid "Video failed to process"
 msgstr "Le traitement de la vidéo a échoué"
 
-#: src/Navigation.tsx:664
+#: src/Navigation.tsx:676
 msgid "Video Feed"
 msgstr "Fil de vidéos"
 
@@ -16597,7 +16807,7 @@ msgstr "Voir les détails de {0}"
 msgid "View full thread"
 msgstr "Voir le fil de discussion entier"
 
-#: src/screens/Settings/Settings.tsx:495
+#: src/screens/Settings/Settings.tsx:501
 msgid "View GrowthBook information"
 msgstr "Afficher les informations GrowthBook"
 
@@ -16832,10 +17042,10 @@ msgstr "Visk de {authorName}"
 #. placeholder {0}: author.handle
 #. placeholder {0}: route.params.name
 #: src/lib/hooks/useSetPostTitle.ts:15
-#: src/Navigation.tsx:324
-#: src/Navigation.tsx:331
-#: src/Navigation.tsx:338
-#: src/Navigation.tsx:345
+#: src/Navigation.tsx:326
+#: src/Navigation.tsx:333
+#: src/Navigation.tsx:340
+#: src/Navigation.tsx:347
 msgid "Visk by @{0}"
 msgstr "Visk de @{0}"
 
@@ -16865,7 +17075,7 @@ msgstr "Visk masqué par vous"
 msgid "Visk interaction settings"
 msgstr "Paramètres d’interaction du Visk"
 
-#: src/Navigation.tsx:258
+#: src/Navigation.tsx:260
 #: src/screens/ModerationInteractionSettings/index.tsx:36
 msgid "Visk Interaction Settings"
 msgstr "Paramètres d’interaction du Visk"
@@ -16902,12 +17112,12 @@ msgid "Viskers can join"
 msgstr "Les Viskers peuvent rejoindre"
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:291
+#: src/Navigation.tsx:293
 msgid "Viskers of @{0}"
 msgstr "Viskers de @{0}"
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:305
+#: src/Navigation.tsx:307
 msgid "Viskers of @{0} that you know"
 msgstr "Viskers de @{0} que vous connaissez"
 
@@ -16965,17 +17175,24 @@ msgstr "Visking {name}"
 msgid "Visking feed preferences"
 msgstr "Préférences du fil Visking"
 
-#: src/Navigation.tsx:462
+#: src/Navigation.tsx:474
 #: src/screens/Settings/FollowingFeedPreferences.tsx:57
 msgid "Visking Feed Preferences"
 msgstr "Préférences du fil Visking"
 
-#: src/Navigation.tsx:436
+#: src/Navigation.tsx:448
 #: src/screens/Admin/Stats.tsx:63
 #: src/screens/Settings/Settings.tsx:190
 #: src/screens/Settings/Settings.tsx:193
 msgid "Viskoé admin"
 msgstr "Admin Viskoé"
+
+#: src/Navigation.tsx:438
+#: src/screens/Business/index.tsx:78
+#: src/screens/Settings/Settings.tsx:203
+#: src/screens/Settings/Settings.tsx:206
+msgid "Viskoé Business"
+msgstr "Viskoé Business"
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:680
 msgid "Viskoé cannot confirm the authenticity of the claimed date."
@@ -17391,19 +17608,19 @@ msgstr "Quand vous tapez sur une coche, vous verrez quelles organisations ont ac
 msgid "Which link do you want to report?"
 msgstr "Quel lien voulez-vous signaler ?"
 
-#: src/components/whisper/WhisperBar.tsx:76
-#: src/Navigation.tsx:446
-#: src/Navigation.tsx:451
+#: src/components/whisper/WhisperBar.tsx:78
+#: src/Navigation.tsx:458
+#: src/Navigation.tsx:463
 #: src/screens/Whisper/Compose.tsx:62
 #: src/screens/Whisper/Thread.tsx:98
 msgid "Whisper"
 msgstr "Whisper"
 
-#: src/Navigation.tsx:426
+#: src/Navigation.tsx:428
 msgid "Whisper group"
 msgstr "Groupe Whisper"
 
-#: src/Navigation.tsx:421
+#: src/Navigation.tsx:423
 #: src/screens/Settings/Settings.tsx:197
 #: src/screens/Settings/Settings.tsx:200
 #: src/screens/Whisper/Groups.tsx:35
@@ -17419,7 +17636,7 @@ msgid "Whisper something…"
 msgstr "Chuchotez quelque chose…"
 
 #. placeholder {0}: g.name
-#: src/components/whisper/WhisperBar.tsx:101
+#: src/components/whisper/WhisperBar.tsx:103
 msgid "Whisper to {0}"
 msgstr "Whisper à {0}"
 
@@ -17427,17 +17644,17 @@ msgstr "Whisper à {0}"
 msgid "Whisper to a group instead of everyone. A Losange holds 4 of your Viskers, a Decagon 10 and a Triacontagon 30."
 msgstr "Envoyez un Whisper à un groupe plutôt qu'à tout le monde. Un Losange accueille 4 de vos Viskers, un Décagone 10 et un Triacontagone 30."
 
-#: src/components/whisper/WhisperBar.tsx:89
-#: src/Navigation.tsx:441
+#: src/components/whisper/WhisperBar.tsx:91
+#: src/Navigation.tsx:453
 #: src/screens/Whisper/Inbox.tsx:50
 msgid "Whispers"
 msgstr "Whispers"
 
-#: src/components/whisper/WhisperBar.tsx:87
+#: src/components/whisper/WhisperBar.tsx:89
 msgid "Whispers · {unread} new"
 msgstr "Whispers · {unread} nouveaux"
 
-#: src/screens/Whisper/GroupEdit.tsx:354
+#: src/screens/Whisper/GroupEdit.tsx:360
 msgid "Whispers sent to this group will be deleted too. This can't be undone."
 msgstr "Les Whispers envoyés à ce groupe seront aussi supprimés. Cette action est irréversible."
 
@@ -17562,6 +17779,10 @@ msgstr "Voulez-vous enregistrer ça comme brouillon à modifier plus tard ?"
 #: src/view/screens/Profile.tsx:501
 msgid "Write a Visk"
 msgstr "Écrire un Visk"
+
+#: src/screens/Business/index.tsx:181
+msgid "Write to Viskoé about a business plan"
+msgstr "Écrire à Viskoé au sujet d'un forfait business"
 
 #: src/view/com/composer/Composer.tsx:1780
 msgid "Write Visk"
@@ -17908,6 +18129,10 @@ msgstr "Vous n’avez encore masqué aucun compte. Pour masquer un compte, allez
 msgid "You have reached the end"
 msgstr "Vous avez atteint la fin"
 
+#: src/screens/Whisper/GroupEdit.tsx:131
+msgid "You have reached the limit of business groups for your plan. Delete a group, or write to us to talk about more."
+msgstr "Vous avez atteint la limite de groupes business de votre forfait. Supprimez un groupe, ou écrivez-nous pour en parler."
+
 #: src/components/dialogs/EmailDialog/screens/Verify.tsx:188
 msgid "You have successfully verified your email address. You can close this dialog."
 msgstr "Vous avez vérifié votre adresse e-mail avec succès. Vous pouvez fermer cette fenêtre."
@@ -18023,7 +18248,7 @@ msgstr "Vous êtes propriétaire de cette discussion"
 msgid "You previously deactivated @{0}."
 msgstr "Vous avez précédemment désactivé @{0}."
 
-#: src/screens/Settings/Settings.tsx:453
+#: src/screens/Settings/Settings.tsx:459
 msgid "You probably want to restart the app now."
 msgstr "Vous voulez sans doute redémarrer l’appli. maintenant."
 
@@ -18064,7 +18289,7 @@ msgstr "Vous avez demandé à rejoindre"
 msgid "You will be eligible to appear in this Starter Pack again."
 msgstr "Vous pourrez à nouveau apparaître dans ce kit de démarrage."
 
-#: src/screens/Settings/Settings.tsx:344
+#: src/screens/Settings/Settings.tsx:350
 #: src/view/shell/desktop/LeftNav.tsx:264
 msgid "You will be signed out of all your accounts."
 msgstr "Vous serez déconnecté·e de tous vos comptes."
@@ -18401,7 +18626,7 @@ msgstr "Votre hébergeur ne prend pas en charge des vidéos aussi lourdes. Veuil
 msgid "Your hosting provider is detected automatically from the username you enter."
 msgstr "Votre hébergeur est détecté automatiquement à partir du pseudo que vous saisissez."
 
-#: src/Navigation.tsx:568
+#: src/Navigation.tsx:580
 #: src/screens/Search/modules/ExploreInterestsCard.tsx:62
 #: src/screens/Settings/ContentAndMediaSettings.tsx:94
 #: src/screens/Settings/ContentAndMediaSettings.tsx:97
@@ -18438,6 +18663,17 @@ msgstr "Votre note :"
 msgid "Your password must be at least 8 characters long."
 msgstr "Votre mot de passe doit comporter au moins 8 caractères."
 
+#. placeholder {0}: planName(data.plan.plan)
+#: src/screens/Business/index.tsx:112
+msgid "Your plan: {0}"
+msgstr "Votre forfait : {0}"
+
+#. placeholder {0}: planName(data.plan.plan)
+#. placeholder {1}: date(data.plan.until)
+#: src/screens/Business/index.tsx:108
+msgid "Your plan: {0}, until {1}"
+msgstr "Votre forfait : {0}, jusqu'au {1}"
+
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:298
 msgid "Your preferred language"
 msgstr "Votre langue préférée"
@@ -18463,7 +18699,7 @@ msgstr "Vos pronoms s’affichent à côté de votre identifiant sur votre profi
 msgid "Your reply was sent"
 msgstr "Votre réponse a été envoyée"
 
-#: src/Navigation.tsx:232
+#: src/Navigation.tsx:234
 #: src/screens/ModerationInbox/Report.tsx:113
 msgid "Your report"
 msgstr "Votre signalement"

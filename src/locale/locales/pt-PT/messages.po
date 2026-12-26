@@ -3852,7 +3852,7 @@ msgstr "Comunicação enviada"
 msgid "Community Guidelines"
 msgstr "Diretrizes da Comunidade"
 
-#: src/screens/Onboarding/StepFinished/index.tsx:336
+#: src/screens/Onboarding/StepFinished/index.tsx:349
 msgid "Complete onboarding and start using your account"
 msgstr "Complete e comece a utilizar a sua conta"
 
@@ -6397,7 +6397,7 @@ msgctxt "search"
 msgid "Filters"
 msgstr "Filtros"
 
-#: src/screens/Onboarding/StepFinished/index.tsx:342
+#: src/screens/Onboarding/StepFinished/index.tsx:355
 msgid "Finalizing"
 msgstr "A finalizar"
 
@@ -8270,7 +8270,7 @@ msgstr "Deixe-me escolher"
 msgid "Let's get your password reset!"
 msgstr "Vamos redefinir a sua palavra-passe!"
 
-#: src/screens/Onboarding/StepFinished/index.tsx:344
+#: src/screens/Onboarding/StepFinished/index.tsx:357
 msgid "Let's go!"
 msgstr "Vamos lá!"
 
@@ -9542,8 +9542,8 @@ msgstr "Notícias"
 #: src/screens/Login/ForgotPasswordForm.tsx:154
 #: src/screens/Login/SetNewPasswordForm.tsx:150
 #: src/screens/Login/SetNewPasswordForm.tsx:156
-#: src/screens/Onboarding/StepFinished/index.tsx:337
-#: src/screens/Onboarding/StepFinished/index.tsx:346
+#: src/screens/Onboarding/StepFinished/index.tsx:350
+#: src/screens/Onboarding/StepFinished/index.tsx:359
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:158
 #: src/screens/Settings/components/AddAppPasswordDialog.tsx:166
 #: src/screens/Signup/BackNextButtons.tsx:68
@@ -13796,8 +13796,8 @@ msgstr "Tamanhos: 100×80, 220×160, 140×240, 180×120, e um cartão largo de {
 #: src/components/contacts/screens/VerifyNumber.tsx:208
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:86
 #: src/screens/Onboarding/StepFindContactsIntro/index.tsx:90
-#: src/screens/Onboarding/StepFinished/index.tsx:302
-#: src/screens/Onboarding/StepFinished/index.tsx:324
+#: src/screens/Onboarding/StepFinished/index.tsx:315
+#: src/screens/Onboarding/StepFinished/index.tsx:337
 #: src/screens/Onboarding/StepSuggestedAccounts/index.tsx:285
 #: src/screens/Onboarding/StepSuggestedStarterpacks/index.tsx:111
 #: src/screens/StarterPack/Wizard/index.tsx:205
@@ -13813,8 +13813,8 @@ msgstr "Ignorar partilha de contactos e continuar para a aplicação"
 msgid "Skip empty Visks?"
 msgstr ""
 
-#: src/screens/Onboarding/StepFinished/index.tsx:295
-#: src/screens/Onboarding/StepFinished/index.tsx:321
+#: src/screens/Onboarding/StepFinished/index.tsx:308
+#: src/screens/Onboarding/StepFinished/index.tsx:334
 msgid "Skip introduction and start using your account"
 msgstr "Saltar introdução e começar a usar a sua conta"
 
