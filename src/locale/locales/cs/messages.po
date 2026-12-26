@@ -325,6 +325,11 @@ msgstr "{0} přidán do konverzace"
 msgid "{0} and {1} added to chat"
 msgstr "Přidáno do konverzace: {0} a {1}"
 
+#. placeholder {0}: g.groups
+#: src/screens/Admin/Business.tsx:237
+msgid "{0} business groups"
+msgstr ""
+
 #. placeholder {0}: app.title
 #: src/screens/Atmosphere/components/AppDialog.tsx:45
 msgid "{0} details"
@@ -797,6 +802,11 @@ msgstr ""
 msgid "{likeCount, plural, one {# like} other {# likes}}"
 msgstr ""
 
+#: src/screens/Admin/Business.tsx:156
+#: src/screens/Admin/Business.tsx:161
+msgid "{m} months"
+msgstr ""
+
 #: src/view/com/composer/videos/SubtitleDialog.tsx:138
 msgid "{MAX_ALT_TEXT, plural, other {Alt text must be less than # characters.}}"
 msgstr "{MAX_ALT_TEXT, plural, one {Alternativní text musí být kratší než # znak.} few {Alternativní text musí být kratší než # znaky.} many {Alternativní text musí být kratší než # znaku.} other {Alternativní text musí být kratší než # znaků.}}"
@@ -1044,7 +1054,7 @@ msgstr ""
 msgid "{total, plural, one {# photo} other {# photos}}"
 msgstr ""
 
-#: src/screens/Settings/Settings.tsx:222
+#: src/screens/Settings/Settings.tsx:228
 #: src/view/shell/Drawer.tsx:771
 msgid "{unreadCount, plural, one {# unread update} other {# unread updates}}"
 msgstr "{unreadCount, plural, one {# nepřečtená aktualizace} few {# nepřečtené aktualizace} many {# nepřečtených aktualizací} other {# nepřečtených aktualizací}}"
@@ -1084,6 +1094,10 @@ msgstr "+{0}"
 #: src/screens/Search/components/StarterPackCard.tsx:260
 msgid "+{computedTotal}"
 msgstr "+{computedTotal}"
+
+#: src/screens/Admin/Business.tsx:248
+msgid "+1 month"
+msgstr ""
 
 #: src/screens/Notifications/components/NotificationItem/kinds/profile.tsx:152
 msgid "<0/> and <1/> followed you"
@@ -1292,8 +1306,42 @@ msgstr "<0>Vy</0> a<1> </1><2>{0} </2>jsou zahrnuti ve vašem Startovacím balí
 msgid "⚠Invalid Handle"
 msgstr "⚠Neplatné uživatelské jméno"
 
+#. placeholder {0}: data.prices.decagon.monthly
+#. placeholder {0}: data.prices.triacontagon.monthly
+#: src/screens/Business/index.tsx:160
+#: src/screens/Business/index.tsx:170
+msgid "${0} / month"
+msgstr ""
+
+#. placeholder {0}: data.prices.decagon.yearly
+#. placeholder {0}: data.prices.triacontagon.yearly
+#: src/screens/Business/index.tsx:163
+#: src/screens/Business/index.tsx:173
+msgid "${0} / year (2 months free)"
+msgstr ""
+
+#: src/screens/Admin/Business.tsx:161
+msgid "1 month"
+msgstr ""
+
+#: src/screens/Admin/Business.tsx:161
+msgid "1 year"
+msgstr ""
+
+#. placeholder {0}: data.payment.network
+#. placeholder {1}: data.payment.number
+#. placeholder {2}: data.payment.name ? ` (${data.payment.name})` : ''
+#: src/screens/Business/index.tsx:186
+msgid "1. Send the amount by mobile money ({0}) to {1}{2}."
+msgstr ""
+
 #: src/components/WelcomeModal.tsx:150
 msgid "140 characters at a time."
+msgstr ""
+
+#. placeholder {0}: currentAccount?.handle ?? ''
+#: src/screens/Business/index.tsx:193
+msgid "2. In the payment message, write your username: @{0}"
 msgstr ""
 
 #: src/components/dialogs/MutedWords.tsx:204
@@ -1305,6 +1353,10 @@ msgstr "24 hodin"
 #: src/screens/Login/LoginForm.tsx:421
 msgid "2FA Confirmation"
 msgstr "2FA potvrzení"
+
+#: src/screens/Business/index.tsx:199
+msgid "3. Your plan is switched on within 24 hours."
+msgstr ""
 
 #: src/components/dialogs/MutedWords.tsx:243
 #: src/components/dialogs/MutedWords.tsx:567
@@ -1432,14 +1484,14 @@ msgstr "Vybraný příjemce není sledován odesílatelem."
 msgid "A small kawaii scene with no ratio on record"
 msgstr "Malá kawaii scéna bez zaznamenaného poměru stran"
 
-#: src/components/whisper/WhisperBar.tsx:50
+#: src/components/whisper/WhisperBar.tsx:52
 msgid "A Visk above goes to everyone (Tutti). A Whisper goes only to a small group of your Viskers, the people who follow you. Tap a shape below to make a group: a Losange holds 4 and is free."
 msgstr ""
 
-#: src/Navigation.tsx:576
+#: src/Navigation.tsx:588
 #: src/screens/Settings/AboutSettings.tsx:85
-#: src/screens/Settings/Settings.tsx:302
-#: src/screens/Settings/Settings.tsx:305
+#: src/screens/Settings/Settings.tsx:308
+#: src/screens/Settings/Settings.tsx:311
 msgid "About"
 msgstr "Informace"
 
@@ -1480,22 +1532,22 @@ msgid "Access requested! The group owner will review your request."
 msgstr "Žádost o přístup odeslána! Vlastník skupiny posoudí vaši žádost."
 
 #: src/screens/Settings/AccessibilitySettings.tsx:45
-#: src/screens/Settings/Settings.tsx:272
-#: src/screens/Settings/Settings.tsx:275
+#: src/screens/Settings/Settings.tsx:278
+#: src/screens/Settings/Settings.tsx:281
 msgid "Accessibility"
 msgstr "Přístupnost"
 
-#: src/Navigation.tsx:483
+#: src/Navigation.tsx:495
 msgid "Accessibility Settings"
 msgstr "Nastavení přístupnosti"
 
-#: src/Navigation.tsx:499
+#: src/Navigation.tsx:511
 #: src/screens/ModerationInbox/components/hooks/useSubjectPreviewProfile.ts:22
 #: src/screens/ModerationInbox/components/hooks/useSubjectPreviewProfile.ts:23
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/AccountSubjectPreview.tsx:74
 #: src/screens/Settings/AccountSettings.tsx:54
-#: src/screens/Settings/Settings.tsx:203
-#: src/screens/Settings/Settings.tsx:206
+#: src/screens/Settings/Settings.tsx:209
+#: src/screens/Settings/Settings.tsx:212
 msgid "Account"
 msgstr "Účet"
 
@@ -1552,11 +1604,11 @@ msgstr "Účet byl ztlumen"
 msgid "Account Muted by List"
 msgstr "Účet byl ztlumen ze seznamu"
 
-#: src/screens/Settings/Settings.tsx:686
+#: src/screens/Settings/Settings.tsx:692
 msgid "Account options"
 msgstr "Možnosti účtu"
 
-#: src/screens/Settings/Settings.tsx:721
+#: src/screens/Settings/Settings.tsx:727
 msgid "Account removed from quick access"
 msgstr "Účet byl odebrán z rychlého přístupu"
 
@@ -1633,7 +1685,7 @@ msgstr "Přijatá opatření"
 msgid "Active index {0} (from {1}), {2} user navigation events"
 msgstr "Aktivní index {0} (z {1}), {2} uživatelské navigační události"
 
-#: src/Navigation.tsx:207
+#: src/Navigation.tsx:209
 #: src/screens/Atmosphere/ActivityList/index.tsx:55
 msgid "Activity"
 msgstr "Aktivita"
@@ -1644,7 +1696,7 @@ msgstr "Aktivita"
 msgid "Activity from others"
 msgstr "Aktivita od ostatních"
 
-#: src/Navigation.tsx:552
+#: src/Navigation.tsx:564
 msgid "Activity notifications"
 msgstr "Oznámení o aktivitě"
 
@@ -1702,8 +1754,8 @@ msgstr "Přidat alternativní text"
 msgid "Add alt text (optional)"
 msgstr "Přidat alternativní text (volitelně)"
 
-#: src/screens/Settings/Settings.tsx:624
-#: src/screens/Settings/Settings.tsx:627
+#: src/screens/Settings/Settings.tsx:630
+#: src/screens/Settings/Settings.tsx:633
 #: src/view/shell/desktop/LeftNav.tsx:388
 #: src/view/shell/desktop/LeftNav.tsx:391
 msgid "Add another account"
@@ -1904,6 +1956,10 @@ msgstr "Další podrobnosti (limit 300 znaků)"
 #: src/screens/Messages/ConversationSettings/MemberMenu.tsx:155
 msgid "Admin"
 msgstr "Správce"
+
+#: src/screens/Business/index.tsx:134
+msgid "Admin: every shape is open to you."
+msgstr ""
 
 #: src/view/com/composer/labels/LabelsBtn.tsx:150
 msgid "Adult"
@@ -2309,7 +2365,7 @@ msgstr "Kdokoli, kdo mě sleduje"
 msgid "Anyone who has it will no longer be able to join or request to join. You can always create a new one."
 msgstr "Nikdo, kdo jej má, se již nebude moci připojit ani požádat o připojení. Vždy můžete vytvořit nový."
 
-#: src/Navigation.tsx:584
+#: src/Navigation.tsx:596
 #: src/screens/Settings/AppIconSettings/index.tsx:65
 #: src/screens/Settings/AppIconSettings/SettingsListItem.tsx:19
 #: src/screens/Settings/AppIconSettings/SettingsListItem.tsx:24
@@ -2347,7 +2403,7 @@ msgstr "Názvy hesel aplikace musí mít nejméně 4 znaky"
 msgid "App passwords"
 msgstr "Hesla aplikace"
 
-#: src/Navigation.tsx:416
+#: src/Navigation.tsx:418
 #: src/screens/Settings/AppPasswords.tsx:52
 msgid "App Passwords"
 msgstr "Hesla aplikace"
@@ -2428,10 +2484,10 @@ msgstr "Odvolat se proti tomuto štítku"
 msgid "Appeal under review"
 msgstr "Odvolání se posuzuje"
 
-#: src/Navigation.tsx:491
+#: src/Navigation.tsx:503
 #: src/screens/Settings/AppearanceSettings.tsx:71
-#: src/screens/Settings/Settings.tsx:264
-#: src/screens/Settings/Settings.tsx:267
+#: src/screens/Settings/Settings.tsx:270
+#: src/screens/Settings/Settings.tsx:273
 msgid "Appearance"
 msgstr "Vzhled"
 
@@ -2444,8 +2500,8 @@ msgstr "Použít"
 msgid "Apply default recommended feeds"
 msgstr "Použít výchozí doporučené kanály"
 
-#: src/screens/Settings/Settings.tsx:555
-#: src/screens/Settings/Settings.tsx:557
+#: src/screens/Settings/Settings.tsx:561
+#: src/screens/Settings/Settings.tsx:563
 msgid "Apply Pull Request"
 msgstr "Použít žádost o přijetí změn"
 
@@ -2588,7 +2644,7 @@ msgstr "Nejméně 8 znaků"
 msgid "AT Protocol FAQ"
 msgstr "Často kladené otázky k protokolu AT"
 
-#: src/Navigation.tsx:202
+#: src/Navigation.tsx:204
 #: src/screens/Atmosphere/index.tsx:78
 #: src/view/shell/desktop/LeftNav.tsx:774
 #: src/view/shell/Drawer.tsx:649
@@ -2624,7 +2680,7 @@ msgstr "Automaticky"
 msgid "Automation label"
 msgstr "Automatický popisek"
 
-#: src/Navigation.tsx:515
+#: src/Navigation.tsx:527
 #: src/screens/Settings/AutomationLabelSettings.tsx:104
 msgid "Automation Label"
 msgstr "Automatický popisek"
@@ -2765,10 +2821,10 @@ msgstr "Beta"
 msgid "Beta Feature"
 msgstr "Funkce beta verze"
 
-#: src/Navigation.tsx:507
+#: src/Navigation.tsx:519
 #: src/screens/Settings/BetaFeaturesSettings.tsx:118
-#: src/screens/Settings/Settings.tsx:286
-#: src/screens/Settings/Settings.tsx:289
+#: src/screens/Settings/Settings.tsx:292
+#: src/screens/Settings/Settings.tsx:295
 msgid "Beta features"
 msgstr "Funkce beta verze"
 
@@ -2885,7 +2941,7 @@ msgstr "Zablokováno"
 msgid "Blocked accounts"
 msgstr "Blokované účty"
 
-#: src/Navigation.tsx:252
+#: src/Navigation.tsx:254
 #: src/view/screens/ModerationBlockedAccounts.tsx:94
 msgid "Blocked Accounts"
 msgstr "Blokované účty"
@@ -2980,6 +3036,10 @@ msgstr "Porušení pravidel webu"
 msgid "Bring up to 50 friends together in one chat."
 msgstr "Spojte až 50 přátel v jednom chatu."
 
+#: src/screens/Business/index.tsx:114
+msgid "Bring your customers, team or community together in larger private groups, to share news, products and promotions with the people who follow you."
+msgstr ""
+
 #: src/view/com/feeds/ProfileFeedgens.tsx:167
 #: src/view/com/feeds/ProfileFeedgens.tsx:168
 msgid "Browse custom feeds"
@@ -3032,6 +3092,16 @@ msgstr ""
 #: src/view/com/auth/SplashScreen.web.tsx:160
 msgid "Business"
 msgstr "Byznys"
+
+#: src/Navigation.tsx:433
+#: src/screens/Admin/Business.tsx:48
+#: src/screens/Admin/Stats.tsx:135
+msgid "Business access"
+msgstr ""
+
+#: src/screens/Admin/Stats.tsx:140
+msgid "Business access ›"
+msgstr ""
 
 #: src/screens/Bookmarks.tsx:297
 msgid "Button to go back to the home timeline"
@@ -3162,7 +3232,7 @@ msgstr "Je vyžadován přístup ke kameře"
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:87
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:242
 #: src/screens/Settings/components/ChangePasswordDialog.tsx:248
-#: src/screens/Settings/Settings.tsx:347
+#: src/screens/Settings/Settings.tsx:353
 #: src/screens/Takendown.tsx:102
 #: src/screens/Takendown.tsx:105
 #: src/view/com/composer/Composer.tsx:1897
@@ -3355,7 +3425,7 @@ msgid "Channel"
 msgstr "Kanál"
 
 #: src/lib/hooks/useNotificationHandler.ts:134
-#: src/Navigation.tsx:602
+#: src/Navigation.tsx:614
 #: src/view/shell/bottom-bar/BottomBar.tsx:246
 #: src/view/shell/desktop/LeftNav.tsx:761
 #: src/view/shell/Drawer.tsx:593
@@ -3415,7 +3485,7 @@ msgstr "Vlastníci konverzace nemohou opustit skupinovou konverzaci."
 msgid "Chat recipient is not followed by the sender."
 msgstr "Příjemce konverzace není sledován odesílatelem."
 
-#: src/Navigation.tsx:622
+#: src/Navigation.tsx:634
 msgid "Chat request inbox"
 msgstr "Schránka žádostí o konverzaci"
 
@@ -3425,7 +3495,7 @@ msgid "Chat requests"
 msgstr "Žádosti o konverzaci"
 
 #: src/components/dms/ConvoMenu.tsx:88
-#: src/Navigation.tsx:617
+#: src/Navigation.tsx:629
 #: src/screens/Messages/ChatList.tsx:97
 #: src/screens/Messages/ChatList.tsx:101
 #: src/screens/Messages/ChatList.tsx:671
@@ -3522,7 +3592,7 @@ msgstr "Vybrat kanály"
 msgid "Choose for me"
 msgstr "Vybrat za mě"
 
-#: src/screens/Whisper/GroupEdit.tsx:227
+#: src/screens/Whisper/GroupEdit.tsx:233
 msgid "Choose from your Viskers"
 msgstr ""
 
@@ -3592,11 +3662,11 @@ msgstr ""
 msgid "Clear all recent searches?"
 msgstr ""
 
-#: src/screens/Settings/Settings.tsx:547
+#: src/screens/Settings/Settings.tsx:553
 msgid "Clear all storage data"
 msgstr "Vymazat všechna data úložiště"
 
-#: src/screens/Settings/Settings.tsx:549
+#: src/screens/Settings/Settings.tsx:555
 msgid "Clear all storage data (restart after this)"
 msgstr "Vymazat všechna data úložiště (poté restartujte)"
 
@@ -3788,7 +3858,7 @@ msgstr "Zavřít skener"
 msgid "Close the incoming requests banner"
 msgstr "Zavřít banner příchozích žádostí"
 
-#: src/components/whisper/WhisperBar.tsx:63
+#: src/components/whisper/WhisperBar.tsx:65
 msgid "Close the Whisper introduction"
 msgstr ""
 
@@ -3847,7 +3917,7 @@ msgid "Communication sent"
 msgstr "Sdělení odesláno"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:46
-#: src/Navigation.tsx:406
+#: src/Navigation.tsx:408
 #: src/view/screens/CommunityGuidelines.tsx:28
 msgid "Community Guidelines"
 msgstr "Obecné zásady komunity"
@@ -3904,6 +3974,10 @@ msgstr "Potvrdit"
 #: src/screens/Settings/components/DisableEmail2FADialog.tsx:153
 msgid "Confirmation code"
 msgstr "Potvrzovací kód"
+
+#: src/screens/Admin/Business.tsx:347
+msgid "Congolese francs per dollar (optional)"
+msgstr ""
 
 #: src/screens/Login/ForgotPasswordForm.tsx:136
 msgid "Connecting to service..."
@@ -3969,12 +4043,12 @@ msgstr "Obsah"
 msgid "Content & Media"
 msgstr "Obsah & Média"
 
-#: src/screens/Settings/Settings.tsx:244
-#: src/screens/Settings/Settings.tsx:247
+#: src/screens/Settings/Settings.tsx:250
+#: src/screens/Settings/Settings.tsx:253
 msgid "Content and media"
 msgstr "Obsah a média"
 
-#: src/Navigation.tsx:560
+#: src/Navigation.tsx:572
 msgid "Content and Media"
 msgstr "Obsah a média"
 
@@ -4260,7 +4334,7 @@ msgstr ""
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:41
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:108
-#: src/Navigation.tsx:411
+#: src/Navigation.tsx:413
 #: src/view/screens/CopyrightPolicy.tsx:25
 msgid "Copyright Policy"
 msgstr "Pravidla autorských práv"
@@ -4453,7 +4527,7 @@ msgstr "Vytvořit QR kód pro Startovací balíček"
 
 #: src/components/StarterPack/ProfileStarterPacks.tsx:206
 #: src/components/StarterPack/ProfileStarterPacks.tsx:315
-#: src/Navigation.tsx:653
+#: src/Navigation.tsx:665
 #: src/view/screens/Profile.tsx:629
 #: src/view/screens/Profile.tsx:630
 msgid "Create a Starter Pack"
@@ -4652,7 +4726,7 @@ msgstr "Den"
 msgid "Deactivate account"
 msgstr "Deaktivovat účet"
 
-#: src/screens/Settings/Settings.tsx:512
+#: src/screens/Settings/Settings.tsx:518
 msgid "Debug Moderation"
 msgstr "Ladít Moderaci"
 
@@ -4679,7 +4753,7 @@ msgstr "Výchozí ikony"
 #: src/screens/StarterPack/StarterPackScreen.tsx:632
 #: src/screens/StarterPack/StarterPackScreen.tsx:746
 #: src/screens/StarterPack/StarterPackScreen.tsx:877
-#: src/screens/Whisper/GroupEdit.tsx:356
+#: src/screens/Whisper/GroupEdit.tsx:362
 #: src/screens/Whisper/Thread.tsx:110
 #: src/screens/Whisper/Thread.tsx:211
 #: src/screens/Whisper/Thread.tsx:252
@@ -4709,8 +4783,8 @@ msgstr "Smazat heslo aplikace?"
 msgid "Delete chat"
 msgstr "Odstranit konverzaci"
 
-#: src/screens/Settings/Settings.tsx:517
-#: src/screens/Settings/Settings.tsx:519
+#: src/screens/Settings/Settings.tsx:523
+#: src/screens/Settings/Settings.tsx:525
 msgid "Delete chat declaration record"
 msgstr "Odstranit deklaraci konverzace"
 
@@ -4730,8 +4804,8 @@ msgstr "Smazat konverzaci"
 msgid "Delete for me"
 msgstr "Smazat pro mě"
 
-#: src/screens/Whisper/GroupEdit.tsx:339
 #: src/screens/Whisper/GroupEdit.tsx:345
+#: src/screens/Whisper/GroupEdit.tsx:351
 msgid "Delete group"
 msgstr ""
 
@@ -4765,7 +4839,7 @@ msgstr "Smazat Startovací balíček"
 msgid "Delete Starter Pack?"
 msgstr "Smazat Startovací balíček?"
 
-#: src/screens/Whisper/GroupEdit.tsx:353
+#: src/screens/Whisper/GroupEdit.tsx:359
 msgid "Delete this group?"
 msgstr ""
 
@@ -4861,8 +4935,8 @@ msgctxt "toast"
 msgid "Developer mode enabled"
 msgstr "Vývojářský režim povolen"
 
-#: src/screens/Settings/Settings.tsx:329
-#: src/screens/Settings/Settings.tsx:332
+#: src/screens/Settings/Settings.tsx:335
+#: src/screens/Settings/Settings.tsx:338
 msgid "Developer options"
 msgstr "Možnosti pro vývojáře"
 
@@ -5248,7 +5322,7 @@ msgstr ""
 msgid "e.g. Users that repeatedly reply with ads."
 msgstr "např. Uživatelé, kteří opakovaně odpovídají reklamami."
 
-#: src/components/whisper/WhisperBar.tsx:57
+#: src/components/whisper/WhisperBar.tsx:59
 msgid "Each person's seat lights up when they open your Whisper. When everyone has opened it, the shape unfolds."
 msgstr ""
 
@@ -5294,7 +5368,7 @@ msgid "Edit Feeds"
 msgstr "Upravit kanály"
 
 #: src/screens/Whisper/Compose.tsx:94
-#: src/screens/Whisper/GroupEdit.tsx:156
+#: src/screens/Whisper/GroupEdit.tsx:162
 msgid "Edit group"
 msgstr ""
 
@@ -5351,7 +5425,7 @@ msgstr "Upravit stav živého vysílání"
 msgid "Edit moderation list"
 msgstr "Upravit seznam moderování"
 
-#: src/Navigation.tsx:456
+#: src/Navigation.tsx:468
 #: src/view/screens/Feeds.tsx:512
 msgid "Edit My Feeds"
 msgstr "Upravit moje kanály"
@@ -5412,7 +5486,7 @@ msgstr ""
 msgid "Edit who can reply"
 msgstr "Upravit, kdo může odpovídat"
 
-#: src/Navigation.tsx:658
+#: src/Navigation.tsx:670
 msgid "Edit your Starter Pack"
 msgstr "Upravit svůj Startovací balíček"
 
@@ -5575,6 +5649,10 @@ msgstr "Konec kanálu"
 #. Badge on a livestream thumbnail after the stream has ended. Keep it very short.
 #: src/screens/Atmosphere/ActivityTab/components/LivestreamCard.tsx:168
 msgid "ENDED"
+msgstr ""
+
+#: src/screens/Admin/Business.tsx:233
+msgid "ended {date}"
 msgstr ""
 
 #: src/view/com/composer/videos/SubtitleDialog.tsx:182
@@ -5811,7 +5889,7 @@ msgstr "Explicitní nebo potenciálně znepokojivý obsah."
 msgid "Explicit sexual images."
 msgstr "Explicitní sexuální obrázky."
 
-#: src/Navigation.tsx:976
+#: src/Navigation.tsx:988
 #: src/screens/Atmosphere/index.tsx:50
 #: src/screens/Search/Shell.tsx:573
 #: src/view/shell/desktop/LeftNav.tsx:741
@@ -5839,6 +5917,14 @@ msgstr "Exportovat moje data"
 msgid "Export my profile data"
 msgstr "Exportovat data mého profilu"
 
+#: src/screens/Admin/Business.tsx:242
+msgid "Extend by 1 month"
+msgstr ""
+
+#: src/screens/Admin/Business.tsx:220
+msgid "Extended by 1 month"
+msgstr ""
+
 #: src/screens/Settings/ContentAndMediaSettings.tsx:86
 #: src/screens/Settings/ContentAndMediaSettings.tsx:89
 msgid "External media"
@@ -5854,7 +5940,7 @@ msgstr "Externí média"
 msgid "External media may allow websites to collect information about you and your device. No information is sent or requested until you press the \"play\" button."
 msgstr "Externí média mohou webům umožnit shromažďovat informace o vás a vašem zařízení. Žádné informace se neodesílají ani nevyžadují, dokud nestisknete tlačítko „přehrát“."
 
-#: src/Navigation.tsx:475
+#: src/Navigation.tsx:487
 #: src/screens/Settings/ExternalMediaPreferences.tsx:35
 msgid "External Media Preferences"
 msgstr "Předvolby externích médií"
@@ -6217,7 +6303,7 @@ msgstr "Falešný účet nebo bot"
 msgid "False information about elections"
 msgstr "Nepravdivé informace o volbách"
 
-#: src/screens/Whisper/GroupEdit.tsx:208
+#: src/screens/Whisper/GroupEdit.tsx:214
 msgid "Family, Work, Best friends…"
 msgstr ""
 
@@ -6244,7 +6330,7 @@ msgstr ""
 msgid "Featured publications"
 msgstr ""
 
-#: src/Navigation.tsx:351
+#: src/Navigation.tsx:353
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/FeedSubjectPreview.tsx:51
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/FeedSubjectPreview.tsx:86
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:52
@@ -6315,7 +6401,7 @@ msgctxt "toast"
 msgid "Feedback sent to feed operator"
 msgstr "Zpětná vazba byla odeslána provozovateli kanálu"
 
-#: src/Navigation.tsx:638
+#: src/Navigation.tsx:650
 #: src/screens/Atmosphere/components/appCategories.ts:13
 #: src/screens/SavedFeeds.tsx:112
 #: src/screens/SavedFeeds.tsx:303
@@ -6424,13 +6510,13 @@ msgstr "Najít účty ke sledování"
 
 #: src/features/inviteFriends/components/FollowersPromoBanner.tsx:52
 #: src/screens/Settings/FindContactsSettings.tsx:87
-#: src/screens/Settings/Settings.tsx:255
-#: src/screens/Settings/Settings.tsx:258
+#: src/screens/Settings/Settings.tsx:261
+#: src/screens/Settings/Settings.tsx:264
 msgid "Find and invite friends"
 msgstr "Najít a pozvat přátele"
 
-#: src/Navigation.tsx:539
-#: src/Navigation.tsx:680
+#: src/Navigation.tsx:551
+#: src/Navigation.tsx:692
 msgid "Find Contacts"
 msgstr "Najít kontakty"
 
@@ -6648,6 +6734,10 @@ msgstr "Velikost písma"
 msgid "Food"
 msgstr "Jídlo"
 
+#: src/screens/Business/index.tsx:154
+msgid "For everyone, always."
+msgstr ""
+
 #: src/screens/ModerationInbox/Notice.tsx:294
 msgid "For more information about our appeals and redress process, please see our <0>Terms of Service</0>."
 msgstr "Další informace o našem procesu odvolání a nápravy najdete v našich <0>Podmínkách služby</0>."
@@ -6697,6 +6787,10 @@ msgstr "Zapomněli jste heslo?"
 #. This is alt text for a marketing image which transcribes English text that appears in the image
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:147
 msgid "Four message bubbles representing a group chat. First message: \"Did you hear the news? Viskoé has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
+msgstr ""
+
+#: src/screens/Business/index.tsx:151
+msgid "Free"
 msgstr ""
 
 #: src/screens/Onboarding/StepFinished/ValuePropositionPager.shared.tsx:22
@@ -6899,6 +6993,15 @@ msgstr "GIF"
 msgid "GIF uploaded"
 msgstr "GIF nahrán"
 
+#: src/screens/Admin/Business.tsx:128
+msgid "Give a plan"
+msgstr ""
+
+#: src/screens/Admin/Business.tsx:185
+#: src/screens/Admin/Business.tsx:190
+msgid "Give the plan"
+msgstr ""
+
 #: src/screens/Onboarding/StepProfile/index.tsx:257
 msgid "Give your profile a face"
 msgstr "Dejte svému profilu tvář"
@@ -7028,7 +7131,7 @@ msgstr "Živé vysílání je pro váš účet aktuálně zakázáno"
 
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:115
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:120
-#: src/components/whisper/WhisperBar.tsx:69
+#: src/components/whisper/WhisperBar.tsx:71
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:67
 #: src/screens/Atmosphere/components/AboutAtmosphereDialog.tsx:73
 #: src/screens/Profile/components/GermButton.tsx:293
@@ -7081,7 +7184,7 @@ msgctxt "toast"
 msgid "Group chat name updated"
 msgstr "Název skupinové konverzace byl aktualizován"
 
-#: src/Navigation.tsx:607
+#: src/Navigation.tsx:619
 #: src/screens/Messages/ConversationSettings/index.tsx:111
 msgid "Group chat settings"
 msgstr "Nastavení skupinové konverzace"
@@ -7110,7 +7213,7 @@ msgstr "Skupinové konverzace jsou dostupné pouze uživatelům starším 18 let
 msgid "Group chats can only have a maximum of {0, plural, other {# people}}."
 msgstr "Skupinové konverzace mohou mít maximálně {0, plural, one {# osobu} few {# osoby} many {# osob} other {# osob}}."
 
-#: src/screens/Whisper/GroupEdit.tsx:136
+#: src/screens/Whisper/GroupEdit.tsx:142
 msgid "Group deleted"
 msgstr ""
 
@@ -7122,7 +7225,7 @@ msgstr "Skupina je uzamčena"
 #: src/components/dms/InitiateChatFlow.tsx:292
 #: src/components/dms/InitiateChatFlow.tsx:705
 #: src/screens/Messages/ConversationSettings/prompts.tsx:42
-#: src/screens/Whisper/GroupEdit.tsx:207
+#: src/screens/Whisper/GroupEdit.tsx:213
 msgid "Group name"
 msgstr "Název skupiny"
 
@@ -7135,7 +7238,21 @@ msgstr "Název skupiny je příliš dlouhý. {MAX_GROUP_NAME_GRAPHEME_LENGTH, pl
 msgid "Group saved"
 msgstr ""
 
-#: src/screens/Settings/Settings.tsx:497
+#. placeholder {0}: data.groupLimit
+#: src/screens/Business/index.tsx:162
+msgid "Groups of up to 10 Viskers, up to {0} groups."
+msgstr ""
+
+#. placeholder {0}: data.groupLimit
+#: src/screens/Business/index.tsx:172
+msgid "Groups of up to 30 Viskers, plus Décagones, up to {0} groups."
+msgstr ""
+
+#: src/screens/Business/index.tsx:153
+msgid "Groups of up to 4 Viskers."
+msgstr ""
+
+#: src/screens/Settings/Settings.tsx:503
 msgid "GrowthBook"
 msgstr "GrowthBook"
 
@@ -7192,7 +7309,7 @@ msgstr "Škodlivé nebo vysoce rizikové aktivity"
 msgid "Harming or endangering minors"
 msgstr "Poškozování nebo ohrožování nezletilých"
 
-#: src/Navigation.tsx:591
+#: src/Navigation.tsx:603
 msgid "Hashtag"
 msgstr "Hashtag"
 
@@ -7226,8 +7343,8 @@ msgstr ""
 msgid "Held by Viskoé for 7 days to prevent abuse, then deleted"
 msgstr ""
 
-#: src/screens/Settings/Settings.tsx:294
-#: src/screens/Settings/Settings.tsx:298
+#: src/screens/Settings/Settings.tsx:300
+#: src/screens/Settings/Settings.tsx:304
 #: src/view/shell/desktop/RightNav.tsx:116
 #: src/view/shell/desktop/RightNav.tsx:119
 #: src/view/shell/Drawer.tsx:507
@@ -7421,8 +7538,8 @@ msgstr "Hmm, nepodařilo se nám načíst tuto moderační službu."
 msgid "Hold up! We’re gradually giving access to video, and you’re still waiting in line. Check back soon!"
 msgstr "Vydržte! Přístup k videu zpřístupňujeme postupně a vy stále čekáte ve frontě. Zkuste to brzy znovu!"
 
-#: src/Navigation.tsx:971
-#: src/Navigation.tsx:992
+#: src/Navigation.tsx:983
+#: src/Navigation.tsx:1004
 #: src/view/shell/bottom-bar/BottomBar.tsx:200
 #: src/view/shell/desktop/LeftNav.tsx:729
 #: src/view/shell/Drawer.tsx:567
@@ -7449,6 +7566,10 @@ msgstr "Poskytovatel hostingu: {0}"
 msgid "Hosting provider: Viskoé"
 msgstr ""
 
+#: src/screens/Admin/Business.tsx:315
+msgid "How businesses pay"
+msgstr ""
+
 #: src/components/contacts/components/InviteInfo.tsx:54
 msgid "How it works:"
 msgstr "Jak to funguje:"
@@ -7457,6 +7578,10 @@ msgstr "Jak to funguje:"
 #: src/components/dialogs/InAppBrowserConsent.tsx:67
 msgid "How should we open this link?"
 msgstr "Jak chcete otevřít tento odkaz?"
+
+#: src/screens/Business/index.tsx:181
+msgid "How to subscribe"
+msgstr ""
 
 #: src/components/contacts/screens/PhoneInput.tsx:279
 msgid "How we use your number:"
@@ -7848,7 +7973,7 @@ msgstr "Zvací kód"
 msgid "Invite code not accepted. Check that you input it correctly and try again."
 msgstr "Zvací kód nebyl přijat. Zkontrolujte, zda jste ho zadali správně, a zkuste to znovu."
 
-#: src/screens/Admin/Stats.tsx:142
+#: src/screens/Admin/Stats.tsx:151
 msgid "Invite codes"
 msgstr ""
 
@@ -8069,13 +8194,13 @@ msgstr "Rámeček na šířku"
 msgid "Language"
 msgstr "Jazyk"
 
-#: src/Navigation.tsx:278
+#: src/Navigation.tsx:280
 msgid "Language Settings"
 msgstr "Nastavení jazyka"
 
 #: src/screens/Settings/LanguageSettings.tsx:98
-#: src/screens/Settings/Settings.tsx:278
-#: src/screens/Settings/Settings.tsx:281
+#: src/screens/Settings/Settings.tsx:284
+#: src/screens/Settings/Settings.tsx:287
 msgid "Languages"
 msgstr "Jazyky"
 
@@ -8083,11 +8208,11 @@ msgstr "Jazyky"
 msgid "Larger"
 msgstr "Větší"
 
-#: src/screens/Admin/Stats.tsx:136
+#: src/screens/Admin/Stats.tsx:145
 msgid "last 24 hours"
 msgstr ""
 
-#: src/screens/Admin/Stats.tsx:137
+#: src/screens/Admin/Stats.tsx:146
 msgid "last 7 days"
 msgstr ""
 
@@ -8312,8 +8437,8 @@ msgstr "Lajkněte tento kanál"
 msgid "Like this labeler"
 msgstr "Lajknout tohoto labelera"
 
-#: src/Navigation.tsx:356
-#: src/Navigation.tsx:361
+#: src/Navigation.tsx:358
+#: src/Navigation.tsx:363
 msgid "Liked by"
 msgstr "Líbí se uživatelům"
 
@@ -8418,7 +8543,7 @@ msgstr "Odkazy se zobrazují jako tlačítka pod vaším bio. Odkazy na stránky
 msgid "Links to these sites show as a green support button."
 msgstr "Odkazy na tyto weby se zobrazují jako zelené tlačítko Podpořit."
 
-#: src/Navigation.tsx:311
+#: src/Navigation.tsx:313
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/ListSubjectPreview.tsx:50
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/ListSubjectPreview.tsx:91
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:50
@@ -8522,7 +8647,7 @@ msgctxt "toast"
 msgid "List unmuted"
 msgstr "Seznam již není ztlumen"
 
-#: src/Navigation.tsx:212
+#: src/Navigation.tsx:214
 #: src/view/screens/Lists.tsx:60
 #: src/view/screens/Profile.tsx:268
 #: src/view/screens/Profile.tsx:276
@@ -8699,7 +8824,7 @@ msgstr "Uzamknout tuto skupinovou konverzaci"
 msgid "Locked"
 msgstr "Uzamčeno"
 
-#: src/Navigation.tsx:386
+#: src/Navigation.tsx:388
 msgid "Log"
 msgstr "Protokol"
 
@@ -8880,7 +9005,11 @@ msgstr "Střední karta"
 msgid "Member removed from group chat."
 msgstr "Člen byl odebrán ze skupinového chatu."
 
-#: src/screens/Admin/Stats.tsx:135
+#: src/screens/Admin/Business.tsx:132
+msgid "Member's username"
+msgstr ""
+
+#: src/screens/Admin/Stats.tsx:144
 msgid "members"
 msgstr ""
 
@@ -8899,6 +9028,10 @@ msgstr ""
 
 #: src/components/dms/getAddGroupMembersErrorMessage.ts:10
 msgid "Members could not be added because you have blocked one of the selected accounts."
+msgstr ""
+
+#: src/screens/Admin/Business.tsx:69
+msgid "Members with a plan"
 msgstr ""
 
 #: src/components/WhoCanReply.tsx:342
@@ -8981,7 +9114,7 @@ msgstr "Možnosti zprávy"
 
 #. Share target that opens the iPhone’s Messages app
 #: src/components/ShareDialog/SharePlatformIcon.tsx:173
-#: src/Navigation.tsx:986
+#: src/Navigation.tsx:998
 msgid "Messages"
 msgstr "Zprávy"
 
@@ -9014,11 +9147,19 @@ msgstr "Chybějící média"
 msgid "Mixed content and sizes"
 msgstr "Smíšený obsah a velikosti"
 
-#: src/Navigation.tsx:227
+#: src/screens/Admin/Business.tsx:332
+msgid "Mobile money number"
+msgstr ""
+
+#: src/screens/Business/index.tsx:219
+msgid "Mobile money payments are opening soon. Write to us and we will set up your plan."
+msgstr ""
+
+#: src/Navigation.tsx:229
 msgid "Mod inbox settings"
 msgstr "Nastavení moderované schránky"
 
-#: src/Navigation.tsx:217
+#: src/Navigation.tsx:219
 #: src/screens/Moderation/index.tsx:102
 msgid "Moderation"
 msgstr "Moderace"
@@ -9027,7 +9168,7 @@ msgstr "Moderace"
 msgid "Moderation details"
 msgstr "Podrobnosti moderování"
 
-#: src/Navigation.tsx:222
+#: src/Navigation.tsx:224
 #: src/screens/Moderation/index.tsx:291
 #: src/screens/ModerationInbox/index.tsx:98
 msgid "Moderation inbox"
@@ -9068,7 +9209,7 @@ msgstr "Moderační seznam aktualizován"
 msgid "Moderation lists"
 msgstr "Seznamy moderování"
 
-#: src/Navigation.tsx:242
+#: src/Navigation.tsx:244
 #: src/view/screens/ModerationModlists.tsx:60
 msgid "Moderation Lists"
 msgstr "Seznamy moderování"
@@ -9082,13 +9223,13 @@ msgstr "Oznámení o moderování"
 msgid "moderation settings"
 msgstr "nastavení moderování"
 
-#: src/Navigation.tsx:371
+#: src/Navigation.tsx:373
 msgid "Moderation states"
 msgstr "Stavy moderování"
 
 #: src/screens/Moderation/index.tsx:308
-#: src/screens/Settings/Settings.tsx:219
-#: src/screens/Settings/Settings.tsx:230
+#: src/screens/Settings/Settings.tsx:225
+#: src/screens/Settings/Settings.tsx:236
 msgid "Moderation tools"
 msgstr "Moderační nástroje"
 
@@ -9242,7 +9383,7 @@ msgstr "Ztlumeno"
 msgid "Muted accounts"
 msgstr "Ztlumené účty"
 
-#: src/Navigation.tsx:247
+#: src/Navigation.tsx:249
 #: src/view/screens/ModerationMutedAccounts.tsx:107
 msgid "Muted Accounts"
 msgstr "Ztlumené účty"
@@ -9289,9 +9430,13 @@ msgstr "Můj Startovací balíček"
 #: src/components/dialogs/lists/CreateOrEditListDialog.tsx:426
 #: src/screens/Profile/Header/EditProfileDialog.tsx:418
 #: src/screens/Profile/Header/EditProfileDialog.tsx:424
-#: src/screens/Whisper/GroupEdit.tsx:203
+#: src/screens/Whisper/GroupEdit.tsx:209
 msgid "Name"
 msgstr "Název"
+
+#: src/screens/Admin/Business.tsx:340
+msgid "Name on the account"
+msgstr ""
 
 #: src/lib/interests.ts:66
 msgid "Nature"
@@ -9323,6 +9468,10 @@ msgstr "Přejde na váš profil"
 msgid "Need to report a copyright violation, legal request, or regulatory compliance issue?"
 msgstr "Potřebujete nahlásit porušení autorských práv, právní žádost nebo problém s dodržováním předpisů?"
 
+#: src/screens/Admin/Business.tsx:325
+msgid "Network (e.g. M-Pesa, Orange Money)"
+msgstr ""
+
 #: src/screens/Settings/components/ChangeHandleDialog.tsx:585
 msgid "Nevermind, create a handle for me"
 msgstr "To nevadí, vytvořte mi uživatelské jméno"
@@ -9345,7 +9494,7 @@ msgid "New"
 msgstr "Nový"
 
 #. placeholder {0}: SHAPE_NAME[s]
-#: src/components/whisper/WhisperBar.tsx:116
+#: src/components/whisper/WhisperBar.tsx:118
 msgid "New {0}"
 msgstr ""
 
@@ -9396,7 +9545,7 @@ msgstr "Nová e-mailová adresa"
 msgid "New Feature"
 msgstr "Nová funkce"
 
-#: src/screens/Whisper/GroupEdit.tsx:156
+#: src/screens/Whisper/GroupEdit.tsx:162
 #: src/screens/Whisper/Groups.tsx:50
 #: src/screens/Whisper/Groups.tsx:58
 msgid "New group"
@@ -9518,7 +9667,7 @@ msgstr ""
 msgid "New Visks from {name} and {secondName}"
 msgstr ""
 
-#: src/screens/Admin/Stats.tsx:175
+#: src/screens/Admin/Stats.tsx:184
 msgid "Newest members"
 msgstr ""
 
@@ -9600,6 +9749,10 @@ msgstr "Bez filtru autora"
 #: src/screens/Settings/BetaFeaturesSettings.tsx:187
 msgid "No beta features at the moment."
 msgstr "V tuto chvíli nejsou žádné funkce beta verze."
+
+#: src/screens/Admin/Business.tsx:75
+msgid "No business plans yet."
+msgstr ""
 
 #: src/components/ShareDialog/RecentChats.tsx:330
 msgid "No chats yet"
@@ -9882,7 +10035,7 @@ msgstr ""
 msgid "Nobody"
 msgstr "Nikdo"
 
-#: src/screens/Whisper/GroupEdit.tsx:240
+#: src/screens/Whisper/GroupEdit.tsx:246
 msgid "Nobody follows you yet. When people follow you, they become your Viskers and you can add them here."
 msgstr ""
 
@@ -9941,7 +10094,7 @@ msgstr "Není k dispozici na této platformě."
 msgid "Not followed by anyone you’re Visking"
 msgstr ""
 
-#: src/Navigation.tsx:197
+#: src/Navigation.tsx:199
 #: src/view/screens/Profile.tsx:154
 msgid "Not Found"
 msgstr "Nenalezeno"
@@ -9950,9 +10103,17 @@ msgstr "Nenalezeno"
 msgid "Not ready to hit Visk? Keep your best ideas in Drafts until the timing is just right."
 msgstr ""
 
+#: src/screens/Admin/Business.tsx:168
+msgid "Note (optional)"
+msgstr ""
+
 #: src/view/com/profile/ProfileMenu.tsx:630
 msgid "Note about sharing"
 msgstr "Poznámka o sdílení"
+
+#: src/screens/Admin/Business.tsx:355
+msgid "Note for businesses (optional)"
+msgstr ""
 
 #: src/components/PostControls/ShareMenu/ShareMenuItems.web.tsx:196
 msgid "Note: This Visk is only visible to logged-in users."
@@ -9966,14 +10127,14 @@ msgstr ""
 msgid "Nothing saved yet"
 msgstr "Zatím nic uloženo"
 
-#: src/Navigation.tsx:237
+#: src/Navigation.tsx:239
 #: src/screens/ModerationInbox/Notice.tsx:130
 msgid "Notice"
 msgstr "Oznámení"
 
 #: src/components/dialogs/NotificationSettingsDialog.tsx:72
-#: src/Navigation.tsx:546
-#: src/Navigation.tsx:633
+#: src/Navigation.tsx:558
+#: src/Navigation.tsx:645
 #: src/screens/Notifications/index.tsx:662
 msgid "Notification settings"
 msgstr "Nastavení oznámení"
@@ -9987,14 +10148,14 @@ msgstr ""
 msgid "Notification sounds"
 msgstr "Zvuky oznámení"
 
-#: src/Navigation.tsx:628
-#: src/Navigation.tsx:981
+#: src/Navigation.tsx:640
+#: src/Navigation.tsx:993
 #: src/screens/Messages/Settings.tsx:255
 #: src/screens/Notifications/ActivityList.tsx:29
 #: src/screens/Notifications/index.tsx:656
 #: src/screens/Settings/NotificationSettings/ActivityNotificationSettings.tsx:93
-#: src/screens/Settings/Settings.tsx:236
-#: src/screens/Settings/Settings.tsx:239
+#: src/screens/Settings/Settings.tsx:242
+#: src/screens/Settings/Settings.tsx:245
 #: src/view/shell/bottom-bar/BottomBar.tsx:283
 #: src/view/shell/desktop/LeftNav.tsx:752
 #: src/view/shell/Drawer.tsx:620
@@ -10076,7 +10237,7 @@ msgstr ""
 msgid "on<0><1/><2><3/></2></0>"
 msgstr "na<0><1/><2><3/></2></0>"
 
-#: src/screens/Settings/Settings.tsx:437
+#: src/screens/Settings/Settings.tsx:443
 msgid "Onboarding reset"
 msgstr "Resetovat onboarding"
 
@@ -10350,7 +10511,7 @@ msgstr ""
 msgid "Open message options"
 msgstr "Otevřít možnosti zprávy"
 
-#: src/screens/Settings/Settings.tsx:510
+#: src/screens/Settings/Settings.tsx:516
 msgid "Open moderation debug page"
 msgstr "Otevřít stránku pro ladění moderace"
 
@@ -10368,7 +10529,7 @@ msgid "Open profile"
 msgstr "Otevřít profil"
 
 #. placeholder {0}: m.handle
-#: src/screens/Admin/Stats.tsx:180
+#: src/screens/Admin/Stats.tsx:189
 msgid "Open profile of {0}"
 msgstr ""
 
@@ -10398,11 +10559,11 @@ msgstr "Otevřít startovací balíček"
 msgid "Open Starter Pack menu"
 msgstr "Otevřít nabídku Startovacího balíčku"
 
-#: src/screens/Settings/Settings.tsx:503
+#: src/screens/Settings/Settings.tsx:509
 msgid "Open storybook page"
 msgstr "Otevřít stránku storybook"
 
-#: src/screens/Settings/Settings.tsx:488
+#: src/screens/Settings/Settings.tsx:494
 msgid "Open system log"
 msgstr "Otevřít systémový protokol"
 
@@ -10428,7 +10589,7 @@ msgstr ""
 msgid "Open Whisper"
 msgstr ""
 
-#: src/components/whisper/WhisperBar.tsx:80
+#: src/components/whisper/WhisperBar.tsx:82
 msgid "Open your Whispers"
 msgstr ""
 
@@ -10516,7 +10677,7 @@ msgstr ""
 msgid "Opens full image"
 msgstr "Otevře obrázek v plné velikosti"
 
-#: src/screens/Settings/Settings.tsx:295
+#: src/screens/Settings/Settings.tsx:301
 msgid "Opens helpdesk in browser"
 msgstr "Otevře centrum nápovědy v prohlížeči"
 
@@ -10712,6 +10873,10 @@ msgstr "Kontejner s odsazením"
 msgid "Page not found"
 msgstr "Stránka nenalezena"
 
+#: src/screens/Admin/Business.tsx:169
+msgid "Paid by M-Pesa, or: founding partner"
+msgstr ""
+
 #. Accessibility label for the icon-only pill that filters the GIF picker to celebration/party GIFs.
 #: src/features/gifPicker/components/GifCategoryPills.tsx:85
 msgid "Party GIFs"
@@ -10770,7 +10935,7 @@ msgid "People {ownerName} follows can request to join"
 msgstr "Lidé, které {ownerName} sleduje, mohou požádat o připojení"
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:298
+#: src/Navigation.tsx:300
 msgid "People followed by @{0}"
 msgstr "Lidé sledovaní uživatelem @{0}"
 
@@ -10915,6 +11080,11 @@ msgstr "Připnuté kanály"
 #: src/screens/ProfileList/components/Header.tsx:72
 msgid "Pinned to your feeds"
 msgstr "Připnuto k vašim kanálům"
+
+#. placeholder {0}: member.trim().replace(/^@/, '')
+#: src/screens/Admin/Business.tsx:107
+msgid "Plan given to @{0}"
+msgstr ""
 
 #: src/components/Post/Embed/VideoEmbed/VideoEmbedInner/VideoEmbedInnerNative.tsx:200
 #: src/components/Post/Embed/VideoEmbed/VideoEmbedInner/web-controls/VideoControls.tsx:385
@@ -11276,13 +11446,13 @@ msgstr "Předchozí obrázek"
 msgid "Primary language"
 msgstr "Primární jazyk"
 
-#: src/screens/Settings/Settings.tsx:211
-#: src/screens/Settings/Settings.tsx:214
+#: src/screens/Settings/Settings.tsx:217
+#: src/screens/Settings/Settings.tsx:220
 msgid "Privacy and security"
 msgstr "Soukromí a zabezpečení"
 
-#: src/Navigation.tsx:523
-#: src/Navigation.tsx:531
+#: src/Navigation.tsx:535
+#: src/Navigation.tsx:543
 #: src/screens/Settings/ActivityPrivacySettings.tsx:41
 #: src/screens/Settings/PrivacyAndSecuritySettings.tsx:47
 msgid "Privacy and Security"
@@ -11295,7 +11465,7 @@ msgstr "Nastavení soukromí a zabezpečení"
 
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:36
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:103
-#: src/Navigation.tsx:396
+#: src/Navigation.tsx:398
 #: src/view/screens/PrivacyPolicy.tsx:25
 msgid "Privacy Policy"
 msgstr "Zásady ochrany osobních údajů"
@@ -11428,6 +11598,10 @@ msgstr "QR kód byl stažen!"
 #: src/features/inviteFriends/InviteFriendsDialogInner.tsx:99
 msgid "QR code saved to your camera roll!"
 msgstr "QR kód byl uložen do vašeho fotoalba!"
+
+#: src/screens/Business/index.tsx:231
+msgid "Questions? Write to us"
+msgstr ""
 
 #: src/components/PostControls/PostMenu/PostMenuControlItems.tsx:158
 #: src/components/PostControls/RepostButton.tsx:177
@@ -11652,11 +11826,13 @@ msgstr "Znovu načíst oznámení"
 #: src/components/StarterPack/Main/ProfilesList.tsx:207
 #: src/components/StarterPack/Wizard/WizardListCard.tsx:110
 #: src/components/StarterPack/Wizard/WizardListCard.tsx:117
+#: src/screens/Admin/Business.tsx:258
+#: src/screens/Admin/Business.tsx:266
 #: src/screens/Bookmarks.tsx:260
 #: src/screens/Messages/ConversationSettings/Member.tsx:162
 #: src/screens/Messages/ConversationSettings/prompts.tsx:170
 #: src/screens/Moderation/index.tsx:528
-#: src/screens/Settings/Settings.tsx:723
+#: src/screens/Settings/Settings.tsx:729
 #: src/view/com/posts/PostFeedErrorMessage.tsx:219
 msgid "Remove"
 msgstr "Odebrat"
@@ -11682,8 +11858,13 @@ msgstr "Odebrat uživatele {displayName}?"
 msgid "Remove {q}"
 msgstr "Odebrat {q}"
 
-#: src/screens/Settings/Settings.tsx:704
-#: src/screens/Settings/Settings.tsx:707
+#. placeholder {0}: g.handle
+#: src/screens/Admin/Business.tsx:264
+msgid "Remove @{0}'s plan?"
+msgstr ""
+
+#: src/screens/Settings/Settings.tsx:710
+#: src/screens/Settings/Settings.tsx:713
 msgid "Remove account"
 msgstr "Odebrat účet"
 
@@ -11751,7 +11932,7 @@ msgstr "Odebrat z konverzace"
 msgid "Remove from my feeds"
 msgstr "Odebrat z mých kanálů"
 
-#: src/screens/Settings/Settings.tsx:717
+#: src/screens/Settings/Settings.tsx:723
 msgid "Remove from quick access?"
 msgstr "Odebrat z rychlého přístupu?"
 
@@ -11820,6 +12001,10 @@ msgstr "Odstranit repost"
 #: src/screens/Settings/FindContactsSettings.tsx:357
 msgid "Remove suggestion"
 msgstr "Odstranit návrh"
+
+#: src/screens/Admin/Business.tsx:252
+msgid "Remove the plan"
+msgstr ""
 
 #: src/view/com/posts/PostFeedErrorMessage.tsx:217
 msgid "Remove this feed from your saved feeds"
@@ -12219,7 +12404,7 @@ msgstr ""
 msgid "Reporting restricted"
 msgstr "Nahlašování omezeno"
 
-#: src/Navigation.tsx:431
+#: src/Navigation.tsx:443
 #: src/screens/Admin/Reports.tsx:73
 #: src/screens/Admin/Stats.tsx:113
 msgid "Reports"
@@ -12332,7 +12517,7 @@ msgstr "Požádáno"
 msgid "Requests"
 msgstr "Žádosti"
 
-#: src/Navigation.tsx:612
+#: src/Navigation.tsx:624
 #: src/screens/Messages/JoinRequests.tsx:57
 #: src/screens/Messages/JoinRequests.tsx:429
 msgid "Requests to join"
@@ -12392,8 +12577,8 @@ msgstr "Odeslat e-mail znovu"
 msgid "Resend Verification Email"
 msgstr "Znovu odeslat ověřovací e-mail"
 
-#: src/screens/Settings/Settings.tsx:539
-#: src/screens/Settings/Settings.tsx:541
+#: src/screens/Settings/Settings.tsx:545
+#: src/screens/Settings/Settings.tsx:547
 msgid "Reset activity subscription nudge"
 msgstr "Resetovat upozornění na odběr aktivity"
 
@@ -12401,8 +12586,8 @@ msgstr "Resetovat upozornění na odběr aktivity"
 msgid "Reset code"
 msgstr "Resetovací kód"
 
-#: src/screens/Settings/Settings.tsx:524
-#: src/screens/Settings/Settings.tsx:526
+#: src/screens/Settings/Settings.tsx:530
+#: src/screens/Settings/Settings.tsx:532
 msgid "Reset onboarding state"
 msgstr "Resetovat stav onboardingu"
 
@@ -12557,6 +12742,7 @@ msgstr "Smutné GIFy"
 #: src/components/StarterPack/QrCodeDialog.tsx:204
 #: src/features/liveNow/components/EditLiveDialog.tsx:199
 #: src/features/liveNow/components/EditLiveDialog.tsx:206
+#: src/screens/Admin/Business.tsx:380
 #: src/screens/Messages/ConversationSettings/prompts.tsx:74
 #: src/screens/Profile/Header/EditProfileDialog.tsx:343
 #: src/screens/Profile/Header/EditProfileDialog.tsx:354
@@ -12609,9 +12795,13 @@ msgstr "Uložit koncept"
 msgid "Save draft?"
 msgstr "Uložit koncept?"
 
-#: src/screens/Whisper/GroupEdit.tsx:323
-#: src/screens/Whisper/GroupEdit.tsx:332
+#: src/screens/Whisper/GroupEdit.tsx:329
+#: src/screens/Whisper/GroupEdit.tsx:338
 msgid "Save group"
+msgstr ""
+
+#: src/screens/Admin/Business.tsx:361
+msgid "Save how businesses pay"
 msgstr ""
 
 #: src/components/Lightbox/chrome/ImageMenu.tsx:142
@@ -12647,6 +12837,7 @@ msgstr ""
 
 #. Share menu toggle label once the post is in saved posts; tapping again removes it
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:78
+#: src/screens/Admin/Business.tsx:374
 msgid "Saved"
 msgstr ""
 
@@ -12667,7 +12858,7 @@ msgid "Saved to your feeds"
 msgstr "Uloženo do vašich kanálů"
 
 #: src/components/dialogs/nuxs/BookmarksAnnouncement.tsx:145
-#: src/Navigation.tsx:672
+#: src/Navigation.tsx:684
 #: src/screens/Bookmarks.tsx:61
 msgid "Saved Visks"
 msgstr ""
@@ -12682,7 +12873,7 @@ msgstr ""
 msgid "Saving draft…"
 msgstr ""
 
-#: src/screens/Whisper/GroupEdit.tsx:330
+#: src/screens/Whisper/GroupEdit.tsx:336
 msgid "Saving…"
 msgstr ""
 
@@ -12710,7 +12901,7 @@ msgstr "Skenovat"
 
 #: src/features/inviteFriends/InviteScannerScreen.tsx:86
 #: src/features/inviteFriends/InviteScannerScreen.web.tsx:23
-#: src/Navigation.tsx:376
+#: src/Navigation.tsx:378
 msgid "Scan QR code"
 msgstr "Naskenovat QR kód"
 
@@ -12756,7 +12947,7 @@ msgstr "Hledat"
 
 #. placeholder {0}: profile.handle
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:317
+#: src/Navigation.tsx:319
 #: src/screens/Profile/ProfileSearch.tsx:37
 msgid "Search @{0}'s Visks"
 msgstr ""
@@ -12862,11 +13053,11 @@ msgstr "Hledat..."
 msgid "Searches for profiles"
 msgstr "Hledá profily"
 
-#: src/screens/Whisper/GroupEdit.tsx:233
+#: src/screens/Whisper/GroupEdit.tsx:239
 msgid "Seats fill clockwise from the top."
 msgstr ""
 
-#: src/screens/Whisper/GroupEdit.tsx:231
+#: src/screens/Whisper/GroupEdit.tsx:237
 msgid "Seats fill top, right, left, then bottom."
 msgstr ""
 
@@ -13273,7 +13464,7 @@ msgstr "Nastavit poskytovatele hostingu ručně"
 msgid "Sets email for password reset"
 msgstr "Nastaví e-mail pro obnovení hesla"
 
-#: src/Navigation.tsx:273
+#: src/Navigation.tsx:275
 #: src/screens/Settings/Settings.tsx:114
 #: src/view/shell/desktop/LeftNav.tsx:820
 #: src/view/shell/Drawer.tsx:767
@@ -13347,7 +13538,7 @@ msgstr "Sexuální aktivita nebo erotická nahota."
 msgid "Sexually Suggestive"
 msgstr "Sexuálně sugestivní"
 
-#: src/screens/Whisper/GroupEdit.tsx:166
+#: src/screens/Whisper/GroupEdit.tsx:172
 msgid "Shape"
 msgstr ""
 
@@ -13476,7 +13667,7 @@ msgstr "Sdílejte své kontakty a najděte přátele"
 msgid "Share your thoughts…"
 msgstr "Sdílejte své myšlenky…"
 
-#: src/Navigation.tsx:381
+#: src/Navigation.tsx:383
 msgid "Shared Preferences Tester"
 msgstr "Tester sdílených předvoleb"
 
@@ -13588,8 +13779,8 @@ msgstr "Zobrazovat více podobného obsahu"
 msgid "Show more replies"
 msgstr "Zobrazit další odpovědi"
 
-#: src/screens/Whisper/GroupEdit.tsx:309
-#: src/screens/Whisper/GroupEdit.tsx:314
+#: src/screens/Whisper/GroupEdit.tsx:315
+#: src/screens/Whisper/GroupEdit.tsx:320
 msgid "Show more Viskers"
 msgstr ""
 
@@ -13652,6 +13843,10 @@ msgstr "Zobrazit varování a odfiltrovat z kanálů"
 #: src/components/dialogs/nuxs/LiveNowBetaDialog.tsx:171
 msgid "Show when you’re live"
 msgstr "Zobrazit, když právě vysíláte živě"
+
+#: src/screens/Admin/Business.tsx:318
+msgid "Shown to everyone on the Viskoé Business screen. Leave the number empty until it is ready."
+msgstr ""
 
 #. placeholder {0}: tab.label
 #: src/screens/Atmosphere/AppsTab.tsx:145
@@ -13747,9 +13942,9 @@ msgid "Sign in to Viskoé or create a new account"
 msgstr ""
 
 #: src/ageAssurance/components/DataUnavailableScreen.tsx:22
-#: src/screens/Settings/Settings.tsx:312
-#: src/screens/Settings/Settings.tsx:314
-#: src/screens/Settings/Settings.tsx:346
+#: src/screens/Settings/Settings.tsx:318
+#: src/screens/Settings/Settings.tsx:320
+#: src/screens/Settings/Settings.tsx:352
 #: src/screens/SignupQueued.tsx:99
 #: src/screens/SignupQueued.tsx:102
 #: src/screens/Takendown.tsx:88
@@ -13763,7 +13958,7 @@ msgstr "Odhlásit se"
 msgid "Sign Out"
 msgstr "Odhlásit se"
 
-#: src/screens/Settings/Settings.tsx:343
+#: src/screens/Settings/Settings.tsx:349
 #: src/view/shell/desktop/LeftNav.tsx:263
 msgid "Sign out?"
 msgstr "Odhlásit se?"
@@ -13943,11 +14138,13 @@ msgstr "Někdo byl odstraněn ze skupiny"
 msgid "Something wasn't quite right with the data you're trying to report. Please contact support."
 msgstr "S daty, která se snažíte nahlásit, něco nebylo v pořádku. Kontaktujte prosím podporu."
 
+#: src/screens/Admin/Business.tsx:61
+#: src/screens/Business/index.tsx:107
 #: src/screens/Messages/Conversation.tsx:136
 #: src/screens/Messages/ConversationSettings/index.tsx:135
 #: src/screens/Messages/JoinRequests.tsx:86
 #: src/screens/Whisper/Compose.tsx:52
-#: src/screens/Whisper/GroupEdit.tsx:128
+#: src/screens/Whisper/GroupEdit.tsx:134
 msgid "Something went wrong"
 msgstr "Něco se pokazilo"
 
@@ -14062,8 +14259,8 @@ msgstr "Zahájit konverzaci"
 msgid "Start chat with {displayName}"
 msgstr "Zahájit konverzaci s uživatelem {displayName}"
 
-#: src/Navigation.tsx:643
-#: src/Navigation.tsx:648
+#: src/Navigation.tsx:655
+#: src/Navigation.tsx:660
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StarterPackSubjectPreview.tsx:64
 #: src/screens/ModerationInbox/components/ReportSubjectPreview/StarterPackSubjectPreview.tsx:122
 #: src/screens/ModerationInbox/components/util/reportSubjectLabel.ts:56
@@ -14152,7 +14349,7 @@ msgstr "Stav není k dispozici"
 msgid "Step {0} of {1}"
 msgstr "Krok {0} z {1}"
 
-#: src/screens/Settings/Settings.tsx:442
+#: src/screens/Settings/Settings.tsx:448
 msgid "Storage cleared, you need to restart the app now."
 msgstr "Úložiště bylo vymazáno, nyní je nutné aplikaci restartovat."
 
@@ -14160,8 +14357,8 @@ msgstr "Úložiště bylo vymazáno, nyní je nutné aplikaci restartovat."
 msgid "Stored as part of a secure code for matching with others"
 msgstr "Uloženo jako součást zabezpečeného kódu pro porovnání s ostatními"
 
-#: src/Navigation.tsx:366
-#: src/screens/Settings/Settings.tsx:505
+#: src/Navigation.tsx:368
+#: src/screens/Settings/Settings.tsx:511
 msgid "Storybook"
 msgstr "Storybook"
 
@@ -14300,7 +14497,7 @@ msgctxt "Name of app icon variant"
 msgid "Sunset"
 msgstr "Západ slunce"
 
-#: src/Navigation.tsx:391
+#: src/Navigation.tsx:393
 #: src/view/screens/Support.tsx:25
 #: src/view/screens/Support.tsx:28
 msgid "Support"
@@ -14357,7 +14554,7 @@ msgstr "Pozastavené účty se nemohou účastnit konverzace."
 #: src/components/dialogs/SwitchAccount.tsx:50
 #: src/screens/Settings/Settings.tsx:138
 #: src/screens/Settings/Settings.tsx:150
-#: src/screens/Settings/Settings.tsx:664
+#: src/screens/Settings/Settings.tsx:670
 #: src/view/shell/desktop/LeftNav.tsx:351
 msgid "Switch account"
 msgstr "Přepnout účet"
@@ -14391,7 +14588,7 @@ msgstr "Systémové"
 #: src/screens/Log.tsx:49
 #: src/screens/Settings/AboutSettings.tsx:101
 #: src/screens/Settings/AboutSettings.tsx:104
-#: src/screens/Settings/Settings.tsx:490
+#: src/screens/Settings/Settings.tsx:496
 msgid "System log"
 msgstr "Systémový protokol"
 
@@ -14540,7 +14737,7 @@ msgstr "Dočasně deaktivovat váš účet"
 #: src/components/dialogs/BirthDateSettings.tsx:181
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:31
 #: src/components/PolicyUpdateOverlay/updates/202508/index.tsx:98
-#: src/Navigation.tsx:401
+#: src/Navigation.tsx:403
 #: src/view/screens/TermsOfService.tsx:25
 msgid "Terms of Service"
 msgstr "Podmínky služby"
@@ -14809,6 +15006,10 @@ msgstr ""
 
 #: src/screens/Admin/Reports.tsx:223
 msgid "The whole account was reported."
+msgstr ""
+
+#: src/screens/Admin/Business.tsx:265
+msgid "Their business groups keep working, but they can't create new ones."
 msgstr ""
 
 #: src/screens/Settings/AppearanceSettings.tsx:137
@@ -15418,7 +15619,7 @@ msgid "This will irreversibly delete your Viskoé account <0>{currentHandle}</0>
 msgstr ""
 
 #. placeholder {0}: account.handle
-#: src/screens/Settings/Settings.tsx:718
+#: src/screens/Settings/Settings.tsx:724
 msgid "This will remove @{0} from the quick access list."
 msgstr "Tímto odeberete @{0} ze seznamu rychlého přístupu."
 
@@ -15445,7 +15646,7 @@ msgstr "Předvolby vláken"
 msgid "Threaded"
 msgstr "Vláknové"
 
-#: src/Navigation.tsx:469
+#: src/Navigation.tsx:481
 msgid "Threads Preferences"
 msgstr "Předvolby vláken"
 
@@ -15554,7 +15755,7 @@ msgstr "Nejlepší"
 msgid "Top replies first"
 msgstr "Nejlepší odpovědi jako první"
 
-#: src/Navigation.tsx:596
+#: src/Navigation.tsx:608
 msgid "Topic"
 msgstr "Téma"
 
@@ -15681,7 +15882,7 @@ msgstr ""
 msgid "Tutti (anyone)"
 msgstr ""
 
-#: src/components/whisper/WhisperBar.tsx:47
+#: src/components/whisper/WhisperBar.tsx:49
 msgid "Tutti or Whisper: you choose who hears you"
 msgstr ""
 
@@ -15765,11 +15966,11 @@ msgstr "Nelze načíst váš účet"
 msgid "Unable to resolve handle"
 msgstr "Nepodařilo se rozpoznat uživatelské jméno"
 
-#: src/screens/Settings/Settings.tsx:564
+#: src/screens/Settings/Settings.tsx:570
 msgid "Unapply Pull Request"
 msgstr "Zrušit použití pull requestu"
 
-#: src/screens/Settings/Settings.tsx:566
+#: src/screens/Settings/Settings.tsx:572
 msgid "Unapply Pull Request {currentChannel}"
 msgstr "Zrušit použití Pull Requestu {currentChannel}"
 
@@ -16026,8 +16227,8 @@ msgctxt "moderation-report-filter"
 msgid "Unread"
 msgstr "Nepřečtené"
 
-#: src/screens/Settings/Settings.tsx:531
-#: src/screens/Settings/Settings.tsx:533
+#: src/screens/Settings/Settings.tsx:537
+#: src/screens/Settings/Settings.tsx:539
 msgid "Unsnooze email reminder"
 msgstr "Zrušit odložení e-mailové připomínky"
 
@@ -16060,6 +16261,15 @@ msgstr "Nepodporovaný typ videa: {mimeType}"
 #: src/screens/Search/components/AdvancedSearchDialog/index.tsx:326
 msgid "Until"
 msgstr "Do"
+
+#. placeholder {0}: until.toLocaleDateString(i18n.locale, { day: 'numeric', month: 'long', year: 'numeric', })
+#: src/screens/Admin/Business.tsx:175
+msgid "Until {0}"
+msgstr ""
+
+#: src/screens/Admin/Business.tsx:233
+msgid "until {date}"
+msgstr ""
 
 #: src/components/dialogs/nuxs/GroupChatsAnnouncement.tsx:192
 msgid "Up to 50 people"
@@ -16307,7 +16517,7 @@ msgstr "Ověření se nezdařilo, zkuste to prosím znovu."
 msgid "Verification settings"
 msgstr "Nastavení ověření"
 
-#: src/Navigation.tsx:266
+#: src/Navigation.tsx:268
 #: src/screens/Moderation/VerificationSettings.tsx:34
 msgid "Verification Settings"
 msgstr "Nastavení ověření"
@@ -16421,7 +16631,7 @@ msgstr "Video"
 msgid "Video failed to process"
 msgstr "Zpracování videa se nezdařilo"
 
-#: src/Navigation.tsx:664
+#: src/Navigation.tsx:676
 msgid "Video Feed"
 msgstr "Video kanál"
 
@@ -16597,7 +16807,7 @@ msgstr ""
 msgid "View full thread"
 msgstr "Zobrazit celé vlákno"
 
-#: src/screens/Settings/Settings.tsx:495
+#: src/screens/Settings/Settings.tsx:501
 msgid "View GrowthBook information"
 msgstr "Zobrazit informace o GrowthBook"
 
@@ -16832,10 +17042,10 @@ msgstr ""
 #. placeholder {0}: author.handle
 #. placeholder {0}: route.params.name
 #: src/lib/hooks/useSetPostTitle.ts:15
-#: src/Navigation.tsx:324
-#: src/Navigation.tsx:331
-#: src/Navigation.tsx:338
-#: src/Navigation.tsx:345
+#: src/Navigation.tsx:326
+#: src/Navigation.tsx:333
+#: src/Navigation.tsx:340
+#: src/Navigation.tsx:347
 msgid "Visk by @{0}"
 msgstr ""
 
@@ -16865,7 +17075,7 @@ msgstr ""
 msgid "Visk interaction settings"
 msgstr ""
 
-#: src/Navigation.tsx:258
+#: src/Navigation.tsx:260
 #: src/screens/ModerationInteractionSettings/index.tsx:36
 msgid "Visk Interaction Settings"
 msgstr ""
@@ -16902,12 +17112,12 @@ msgid "Viskers can join"
 msgstr ""
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:291
+#: src/Navigation.tsx:293
 msgid "Viskers of @{0}"
 msgstr ""
 
 #. placeholder {0}: route.params.name
-#: src/Navigation.tsx:305
+#: src/Navigation.tsx:307
 msgid "Viskers of @{0} that you know"
 msgstr ""
 
@@ -16965,16 +17175,23 @@ msgstr ""
 msgid "Visking feed preferences"
 msgstr ""
 
-#: src/Navigation.tsx:462
+#: src/Navigation.tsx:474
 #: src/screens/Settings/FollowingFeedPreferences.tsx:57
 msgid "Visking Feed Preferences"
 msgstr ""
 
-#: src/Navigation.tsx:436
+#: src/Navigation.tsx:448
 #: src/screens/Admin/Stats.tsx:63
 #: src/screens/Settings/Settings.tsx:190
 #: src/screens/Settings/Settings.tsx:193
 msgid "Viskoé admin"
+msgstr ""
+
+#: src/Navigation.tsx:438
+#: src/screens/Business/index.tsx:94
+#: src/screens/Settings/Settings.tsx:203
+#: src/screens/Settings/Settings.tsx:206
+msgid "Viskoé Business"
 msgstr ""
 
 #: src/screens/PostThread/components/ThreadItemAnchor.tsx:680
@@ -17391,19 +17608,19 @@ msgstr "Po klepnutí na fajfku uvidíte, které organizace ověření udělily."
 msgid "Which link do you want to report?"
 msgstr "Který odkaz chcete nahlásit?"
 
-#: src/components/whisper/WhisperBar.tsx:76
-#: src/Navigation.tsx:446
-#: src/Navigation.tsx:451
+#: src/components/whisper/WhisperBar.tsx:78
+#: src/Navigation.tsx:458
+#: src/Navigation.tsx:463
 #: src/screens/Whisper/Compose.tsx:62
 #: src/screens/Whisper/Thread.tsx:98
 msgid "Whisper"
 msgstr ""
 
-#: src/Navigation.tsx:426
+#: src/Navigation.tsx:428
 msgid "Whisper group"
 msgstr ""
 
-#: src/Navigation.tsx:421
+#: src/Navigation.tsx:423
 #: src/screens/Settings/Settings.tsx:197
 #: src/screens/Settings/Settings.tsx:200
 #: src/screens/Whisper/Groups.tsx:35
@@ -17419,7 +17636,7 @@ msgid "Whisper something…"
 msgstr ""
 
 #. placeholder {0}: g.name
-#: src/components/whisper/WhisperBar.tsx:101
+#: src/components/whisper/WhisperBar.tsx:103
 msgid "Whisper to {0}"
 msgstr ""
 
@@ -17427,17 +17644,17 @@ msgstr ""
 msgid "Whisper to a group instead of everyone. A Losange holds 4 of your Viskers, a Decagon 10 and a Triacontagon 30."
 msgstr ""
 
-#: src/components/whisper/WhisperBar.tsx:89
-#: src/Navigation.tsx:441
+#: src/components/whisper/WhisperBar.tsx:91
+#: src/Navigation.tsx:453
 #: src/screens/Whisper/Inbox.tsx:50
 msgid "Whispers"
 msgstr ""
 
-#: src/components/whisper/WhisperBar.tsx:87
+#: src/components/whisper/WhisperBar.tsx:89
 msgid "Whispers · {unread} new"
 msgstr ""
 
-#: src/screens/Whisper/GroupEdit.tsx:354
+#: src/screens/Whisper/GroupEdit.tsx:360
 msgid "Whispers sent to this group will be deleted too. This can't be undone."
 msgstr ""
 
@@ -17561,6 +17778,10 @@ msgstr "Chcete tento příspěvek uložit jako koncept a upravit ho později?"
 #: src/view/screens/Profile.tsx:500
 #: src/view/screens/Profile.tsx:501
 msgid "Write a Visk"
+msgstr ""
+
+#: src/screens/Business/index.tsx:226
+msgid "Write to Viskoé about a business plan"
 msgstr ""
 
 #: src/view/com/composer/Composer.tsx:1780
@@ -17908,6 +18129,10 @@ msgstr "Zatím jste neztlumili žádné účty. Chcete-li účet ztlumit, přejd
 msgid "You have reached the end"
 msgstr "Dosáhli jste konce"
 
+#: src/screens/Whisper/GroupEdit.tsx:131
+msgid "You have reached the limit of business groups for your plan. Delete a group, or write to us to talk about more."
+msgstr ""
+
 #: src/components/dialogs/EmailDialog/screens/Verify.tsx:188
 msgid "You have successfully verified your email address. You can close this dialog."
 msgstr "Vaše e-mailová adresa byla úspěšně ověřena. Toto dialogové okno můžete zavřít."
@@ -18023,7 +18248,7 @@ msgstr "Tuto konverzaci vlastníte vy"
 msgid "You previously deactivated @{0}."
 msgstr "Účet @{0} jste dříve deaktivovali."
 
-#: src/screens/Settings/Settings.tsx:453
+#: src/screens/Settings/Settings.tsx:459
 msgid "You probably want to restart the app now."
 msgstr "Pravděpodobně budete chtít aplikaci nyní restartovat."
 
@@ -18064,7 +18289,7 @@ msgstr "Požádali jste o připojení"
 msgid "You will be eligible to appear in this Starter Pack again."
 msgstr "Budete moci být znovu zahrnuti do tohoto Startovacího balíčku."
 
-#: src/screens/Settings/Settings.tsx:344
+#: src/screens/Settings/Settings.tsx:350
 #: src/view/shell/desktop/LeftNav.tsx:264
 msgid "You will be signed out of all your accounts."
 msgstr "Budete odhlášeni ze všech svých účtů."
@@ -18401,7 +18626,7 @@ msgstr "Váš poskytovatel hostingu nepodporuje takto velká videa. Zkuste to pr
 msgid "Your hosting provider is detected automatically from the username you enter."
 msgstr "Poskytovatel hostingu je automaticky rozpoznán z uživatelského jména, které zadáte."
 
-#: src/Navigation.tsx:568
+#: src/Navigation.tsx:580
 #: src/screens/Search/modules/ExploreInterestsCard.tsx:62
 #: src/screens/Settings/ContentAndMediaSettings.tsx:94
 #: src/screens/Settings/ContentAndMediaSettings.tsx:97
@@ -18438,6 +18663,17 @@ msgstr "Vaše poznámka:"
 msgid "Your password must be at least 8 characters long."
 msgstr "Vaše heslo musí mít alespoň 8 znaků."
 
+#. placeholder {0}: planName(data.plan.plan)
+#: src/screens/Business/index.tsx:141
+msgid "Your plan: {0}"
+msgstr ""
+
+#. placeholder {0}: planName(data.plan.plan)
+#. placeholder {1}: date(data.plan.until)
+#: src/screens/Business/index.tsx:136
+msgid "Your plan: {0}, until {1}"
+msgstr ""
+
 #: src/components/ageAssurance/AgeAssuranceInitDialog.tsx:298
 msgid "Your preferred language"
 msgstr "Váš preferovaný jazyk"
@@ -18463,7 +18699,7 @@ msgstr ""
 msgid "Your reply was sent"
 msgstr "Vaše odpověď byla odeslána"
 
-#: src/Navigation.tsx:232
+#: src/Navigation.tsx:234
 #: src/screens/ModerationInbox/Report.tsx:113
 msgid "Your report"
 msgstr "Vaše nahlášení"

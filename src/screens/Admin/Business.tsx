@@ -184,6 +184,7 @@ function GrantForm() {
       <Button
         label={l`Give the plan`}
         color="primary"
+        size="large"
         disabled={grant.isPending || !member.trim()}
         onPress={onGrant}>
         <ButtonText>
@@ -360,6 +361,7 @@ function PaymentForm({
       <Button
         label={l`Save how businesses pay`}
         color="secondary"
+        size="large"
         disabled={save.isPending}
         onPress={() =>
           save.mutate(

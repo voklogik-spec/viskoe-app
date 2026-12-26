@@ -326,7 +326,7 @@ msgid "{0} and {1} added to chat"
 msgstr "{0} et {1} ajouté·e·s à la discussion"
 
 #. placeholder {0}: g.groups
-#: src/screens/Admin/Business.tsx:201
+#: src/screens/Admin/Business.tsx:237
 msgid "{0} business groups"
 msgstr "{0} groupes business"
 
@@ -802,8 +802,8 @@ msgstr "{likeCount, plural, one {{likes} j’aime} other {{likes} j’aime}}"
 msgid "{likeCount, plural, one {# like} other {# likes}}"
 msgstr "{likeCount, plural, one {# j’aime} other {# j’aime}}"
 
-#: src/screens/Admin/Business.tsx:136
-#: src/screens/Admin/Business.tsx:140
+#: src/screens/Admin/Business.tsx:156
+#: src/screens/Admin/Business.tsx:161
 msgid "{m} months"
 msgstr "{m} mois"
 
@@ -1095,7 +1095,7 @@ msgstr "+ {0}"
 msgid "+{computedTotal}"
 msgstr "+ {computedTotal}"
 
-#: src/screens/Admin/Business.tsx:212
+#: src/screens/Admin/Business.tsx:248
 msgid "+1 month"
 msgstr "+1 mois"
 
@@ -1308,30 +1308,30 @@ msgstr "⚠Pseudo invalide"
 
 #. placeholder {0}: data.prices.decagon.monthly
 #. placeholder {0}: data.prices.triacontagon.monthly
-#: src/screens/Business/index.tsx:128
-#: src/screens/Business/index.tsx:137
+#: src/screens/Business/index.tsx:160
+#: src/screens/Business/index.tsx:170
 msgid "${0} / month"
 msgstr "{0} $ / mois"
 
 #. placeholder {0}: data.prices.decagon.yearly
 #. placeholder {0}: data.prices.triacontagon.yearly
-#: src/screens/Business/index.tsx:131
-#: src/screens/Business/index.tsx:140
+#: src/screens/Business/index.tsx:163
+#: src/screens/Business/index.tsx:173
 msgid "${0} / year (2 months free)"
 msgstr "{0} $ / an (2 mois offerts)"
 
-#: src/screens/Admin/Business.tsx:140
+#: src/screens/Admin/Business.tsx:161
 msgid "1 month"
 msgstr "1 mois"
 
-#: src/screens/Admin/Business.tsx:140
+#: src/screens/Admin/Business.tsx:161
 msgid "1 year"
 msgstr "1 an"
 
 #. placeholder {0}: data.payment.network
 #. placeholder {1}: data.payment.number
 #. placeholder {2}: data.payment.name ? ` (${data.payment.name})` : ''
-#: src/screens/Business/index.tsx:152
+#: src/screens/Business/index.tsx:186
 msgid "1. Send the amount by mobile money ({0}) to {1}{2}."
 msgstr "1. Envoyez le montant par mobile money ({0}) au {1}{2}."
 
@@ -1340,7 +1340,7 @@ msgid "140 characters at a time."
 msgstr "140 caractères à la fois."
 
 #. placeholder {0}: currentAccount?.handle ?? ''
-#: src/screens/Business/index.tsx:159
+#: src/screens/Business/index.tsx:193
 msgid "2. In the payment message, write your username: @{0}"
 msgstr "2. Dans le message du paiement, écrivez votre nom d'utilisateur : @{0}"
 
@@ -1354,7 +1354,7 @@ msgstr "24 heures"
 msgid "2FA Confirmation"
 msgstr "Confirmation 2FA"
 
-#: src/screens/Business/index.tsx:164
+#: src/screens/Business/index.tsx:199
 msgid "3. Your plan is switched on within 24 hours."
 msgstr "3. Votre forfait est activé dans les 24 heures."
 
@@ -1957,7 +1957,7 @@ msgstr "Détails supplémentaires (300 caractères maximum)"
 msgid "Admin"
 msgstr "Admin"
 
-#: src/screens/Business/index.tsx:106
+#: src/screens/Business/index.tsx:134
 msgid "Admin: every shape is open to you."
 msgstr "Admin : toutes les formes vous sont ouvertes."
 
@@ -3036,7 +3036,7 @@ msgstr "Non-respect des règles du site"
 msgid "Bring up to 50 friends together in one chat."
 msgstr "Réunissez jusqu’à 50 amis au sein d’une seule discussion."
 
-#: src/screens/Business/index.tsx:95
+#: src/screens/Business/index.tsx:114
 msgid "Bring your customers, team or community together in larger private groups, to share news, products and promotions with the people who follow you."
 msgstr "Réunissez vos clients, votre équipe ou votre communauté dans de plus grands groupes privés, pour partager nouvelles, produits et promotions avec les personnes qui vous suivent."
 
@@ -3094,7 +3094,7 @@ msgid "Business"
 msgstr "Affaires"
 
 #: src/Navigation.tsx:433
-#: src/screens/Admin/Business.tsx:44
+#: src/screens/Admin/Business.tsx:48
 #: src/screens/Admin/Stats.tsx:135
 msgid "Business access"
 msgstr "Accès business"
@@ -3975,7 +3975,7 @@ msgstr "Confirmer"
 msgid "Confirmation code"
 msgstr "Code de confirmation"
 
-#: src/screens/Admin/Business.tsx:279
+#: src/screens/Admin/Business.tsx:347
 msgid "Congolese francs per dollar (optional)"
 msgstr "Francs congolais par dollar (facultatif)"
 
@@ -5651,7 +5651,7 @@ msgstr "Fin du fil d’actu"
 msgid "ENDED"
 msgstr "TERMINÉ"
 
-#: src/screens/Admin/Business.tsx:197
+#: src/screens/Admin/Business.tsx:233
 msgid "ended {date}"
 msgstr "terminé le {date}"
 
@@ -5917,11 +5917,11 @@ msgstr "Exporter mes données"
 msgid "Export my profile data"
 msgstr "Exporter mes données de profil"
 
-#: src/screens/Admin/Business.tsx:206
+#: src/screens/Admin/Business.tsx:242
 msgid "Extend by 1 month"
 msgstr "Prolonger d'un mois"
 
-#: src/screens/Admin/Business.tsx:184
+#: src/screens/Admin/Business.tsx:220
 msgid "Extended by 1 month"
 msgstr "Prolongé d'un mois"
 
@@ -6734,7 +6734,7 @@ msgstr "Taille de police"
 msgid "Food"
 msgstr "Nourriture"
 
-#: src/screens/Business/index.tsx:123
+#: src/screens/Business/index.tsx:154
 msgid "For everyone, always."
 msgstr "Pour tout le monde, toujours."
 
@@ -6789,7 +6789,7 @@ msgstr "Mot de passe oublié ?"
 msgid "Four message bubbles representing a group chat. First message: \"Did you hear the news? Viskoé has group chats now!\" Second message: \"omg, no way\" Third message: \"Wow, 50 people in one chat!\" Fourth message: \"You can send invite links too!\""
 msgstr "Quatre bulles de discussion représentant une conversation de groupe. Premier message : « Tu as entendu la nouvelle ? Viskoé a maintenant des discussions de groupe ! » Deuxième message : « Non, sérieux ? » Troisième message : « Waouh, 50 personnes dans une seule discussion ! » Quatrième message : « Et on peut aussi envoyer des liens d’invitation ! »"
 
-#: src/screens/Business/index.tsx:122
+#: src/screens/Business/index.tsx:151
 msgid "Free"
 msgstr "Gratuit"
 
@@ -6993,12 +6993,12 @@ msgstr "GIF"
 msgid "GIF uploaded"
 msgstr "GIF envoyé"
 
-#: src/screens/Admin/Business.tsx:108
+#: src/screens/Admin/Business.tsx:128
 msgid "Give a plan"
 msgstr "Donner un forfait"
 
-#: src/screens/Admin/Business.tsx:158
-#: src/screens/Admin/Business.tsx:163
+#: src/screens/Admin/Business.tsx:185
+#: src/screens/Admin/Business.tsx:190
 msgid "Give the plan"
 msgstr "Donner le forfait"
 
@@ -7239,16 +7239,16 @@ msgid "Group saved"
 msgstr "Groupe enregistré"
 
 #. placeholder {0}: data.groupLimit
-#: src/screens/Business/index.tsx:130
+#: src/screens/Business/index.tsx:162
 msgid "Groups of up to 10 Viskers, up to {0} groups."
 msgstr "Groupes jusqu'à 10 Viskers, jusqu'à {0} groupes."
 
 #. placeholder {0}: data.groupLimit
-#: src/screens/Business/index.tsx:139
+#: src/screens/Business/index.tsx:172
 msgid "Groups of up to 30 Viskers, plus Décagones, up to {0} groups."
 msgstr "Groupes jusqu'à 30 Viskers, plus les Décagones, jusqu'à {0} groupes."
 
-#: src/screens/Business/index.tsx:123
+#: src/screens/Business/index.tsx:153
 msgid "Groups of up to 4 Viskers."
 msgstr "Groupes jusqu'à 4 Viskers."
 
@@ -7566,7 +7566,7 @@ msgstr "Hébergeur : {0}"
 msgid "Hosting provider: Viskoé"
 msgstr "Hébergeur : Viskoé"
 
-#: src/screens/Admin/Business.tsx:264
+#: src/screens/Admin/Business.tsx:315
 msgid "How businesses pay"
 msgstr "Comment les entreprises paient"
 
@@ -7579,7 +7579,7 @@ msgstr "Comment ça marche :"
 msgid "How should we open this link?"
 msgstr "Comment ouvrir ce lien ?"
 
-#: src/screens/Business/index.tsx:147
+#: src/screens/Business/index.tsx:181
 msgid "How to subscribe"
 msgstr "Comment s'abonner"
 
@@ -9005,7 +9005,7 @@ msgstr "Carte moyenne"
 msgid "Member removed from group chat."
 msgstr "Membre retiré de la discussion de groupe."
 
-#: src/screens/Admin/Business.tsx:112
+#: src/screens/Admin/Business.tsx:132
 msgid "Member's username"
 msgstr "Nom d'utilisateur du membre"
 
@@ -9030,7 +9030,7 @@ msgstr "Impossible d’ajouter les membres : l’un des comptes sélectionnés v
 msgid "Members could not be added because you have blocked one of the selected accounts."
 msgstr "Impossible d’ajouter les membres : vous avez bloqué l’un des comptes sélectionnés."
 
-#: src/screens/Admin/Business.tsx:63
+#: src/screens/Admin/Business.tsx:69
 msgid "Members with a plan"
 msgstr "Membres avec un forfait"
 
@@ -9147,11 +9147,11 @@ msgstr "Média manquant"
 msgid "Mixed content and sizes"
 msgstr "Contenu et tailles variés"
 
-#: src/screens/Admin/Business.tsx:273
+#: src/screens/Admin/Business.tsx:332
 msgid "Mobile money number"
 msgstr "Numéro mobile money"
 
-#: src/screens/Business/index.tsx:174
+#: src/screens/Business/index.tsx:219
 msgid "Mobile money payments are opening soon. Write to us and we will set up your plan."
 msgstr "Les paiements par mobile money ouvrent bientôt. Écrivez-nous et nous activerons votre forfait."
 
@@ -9434,7 +9434,7 @@ msgstr "Mon kit de démarrage"
 msgid "Name"
 msgstr "Nom"
 
-#: src/screens/Admin/Business.tsx:276
+#: src/screens/Admin/Business.tsx:340
 msgid "Name on the account"
 msgstr "Nom sur le compte"
 
@@ -9468,7 +9468,7 @@ msgstr "Navigue vers votre profil"
 msgid "Need to report a copyright violation, legal request, or regulatory compliance issue?"
 msgstr "Besoin de signaler une violation de droit d’auteur, un problème de conformité réglementaire, ou faire une requête légale ?"
 
-#: src/screens/Admin/Business.tsx:270
+#: src/screens/Admin/Business.tsx:325
 msgid "Network (e.g. M-Pesa, Orange Money)"
 msgstr "Réseau (ex. M-Pesa, Orange Money)"
 
@@ -9750,7 +9750,7 @@ msgstr "Sans filtre d’auteur·rice"
 msgid "No beta features at the moment."
 msgstr "Pas de fonctionnalité bêta pour le moment."
 
-#: src/screens/Admin/Business.tsx:69
+#: src/screens/Admin/Business.tsx:75
 msgid "No business plans yet."
 msgstr "Pas encore de forfaits business."
 
@@ -10103,7 +10103,7 @@ msgstr "Introuvable"
 msgid "Not ready to hit Visk? Keep your best ideas in Drafts until the timing is just right."
 msgstr "Pas encore prêt à publier ? Gardez vos meilleures idées dans les brouillons jusqu’au bon moment."
 
-#: src/screens/Admin/Business.tsx:146
+#: src/screens/Admin/Business.tsx:168
 msgid "Note (optional)"
 msgstr "Note (facultatif)"
 
@@ -10111,7 +10111,7 @@ msgstr "Note (facultatif)"
 msgid "Note about sharing"
 msgstr "Note sur le partage"
 
-#: src/screens/Admin/Business.tsx:282
+#: src/screens/Admin/Business.tsx:355
 msgid "Note for businesses (optional)"
 msgstr "Note pour les entreprises (facultatif)"
 
@@ -10873,7 +10873,7 @@ msgstr "Conteneur avec marge intérieure"
 msgid "Page not found"
 msgstr "Page introuvable"
 
-#: src/screens/Admin/Business.tsx:147
+#: src/screens/Admin/Business.tsx:169
 msgid "Paid by M-Pesa, or: founding partner"
 msgstr "Payé par M-Pesa, ou : partenaire fondateur"
 
@@ -11082,7 +11082,7 @@ msgid "Pinned to your feeds"
 msgstr "Épinglé à vos fils d’actu"
 
 #. placeholder {0}: member.trim().replace(/^@/, '')
-#: src/screens/Admin/Business.tsx:96
+#: src/screens/Admin/Business.tsx:107
 msgid "Plan given to @{0}"
 msgstr "Forfait donné à @{0}"
 
@@ -11599,7 +11599,7 @@ msgstr "Code QR a été téléchargé !"
 msgid "QR code saved to your camera roll!"
 msgstr "Code QR enregistré dans votre photothèque !"
 
-#: src/screens/Business/index.tsx:186
+#: src/screens/Business/index.tsx:231
 msgid "Questions? Write to us"
 msgstr "Des questions ? Écrivez-nous"
 
@@ -11826,8 +11826,8 @@ msgstr "Recharger l’avis"
 #: src/components/StarterPack/Main/ProfilesList.tsx:207
 #: src/components/StarterPack/Wizard/WizardListCard.tsx:110
 #: src/components/StarterPack/Wizard/WizardListCard.tsx:117
-#: src/screens/Admin/Business.tsx:222
-#: src/screens/Admin/Business.tsx:230
+#: src/screens/Admin/Business.tsx:258
+#: src/screens/Admin/Business.tsx:266
 #: src/screens/Bookmarks.tsx:260
 #: src/screens/Messages/ConversationSettings/Member.tsx:162
 #: src/screens/Messages/ConversationSettings/prompts.tsx:170
@@ -11859,7 +11859,7 @@ msgid "Remove {q}"
 msgstr "Supprimer {q}"
 
 #. placeholder {0}: g.handle
-#: src/screens/Admin/Business.tsx:228
+#: src/screens/Admin/Business.tsx:264
 msgid "Remove @{0}'s plan?"
 msgstr "Retirer le forfait de @{0} ?"
 
@@ -12002,7 +12002,7 @@ msgstr "Supprimer le repost"
 msgid "Remove suggestion"
 msgstr "Supprimer la suggestion"
 
-#: src/screens/Admin/Business.tsx:216
+#: src/screens/Admin/Business.tsx:252
 msgid "Remove the plan"
 msgstr "Retirer le forfait"
 
@@ -12742,7 +12742,7 @@ msgstr "GIFs tristes"
 #: src/components/StarterPack/QrCodeDialog.tsx:204
 #: src/features/liveNow/components/EditLiveDialog.tsx:199
 #: src/features/liveNow/components/EditLiveDialog.tsx:206
-#: src/screens/Admin/Business.tsx:298
+#: src/screens/Admin/Business.tsx:380
 #: src/screens/Messages/ConversationSettings/prompts.tsx:74
 #: src/screens/Profile/Header/EditProfileDialog.tsx:343
 #: src/screens/Profile/Header/EditProfileDialog.tsx:354
@@ -12800,7 +12800,7 @@ msgstr "Enregistrer le brouillon ?"
 msgid "Save group"
 msgstr "Enregistrer le groupe"
 
-#: src/screens/Admin/Business.tsx:285
+#: src/screens/Admin/Business.tsx:361
 msgid "Save how businesses pay"
 msgstr "Enregistrer le mode de paiement"
 
@@ -12837,7 +12837,7 @@ msgstr "Garde votre position dans le fil Visking d’une session à l’autre. L
 
 #. Share menu toggle label once the post is in saved posts; tapping again removes it
 #: src/components/PostControls/ShareMenu/ShareSheetItems.tsx:78
-#: src/screens/Admin/Business.tsx:292
+#: src/screens/Admin/Business.tsx:374
 msgid "Saved"
 msgstr "Enregistrés"
 
@@ -13844,7 +13844,7 @@ msgstr "Afficher l’avertissement et filtrer des fils d’actu"
 msgid "Show when you’re live"
 msgstr "Rendez visibles vos streams"
 
-#: src/screens/Admin/Business.tsx:267
+#: src/screens/Admin/Business.tsx:318
 msgid "Shown to everyone on the Viskoé Business screen. Leave the number empty until it is ready."
 msgstr "Visible par tous sur l'écran Viskoé Business. Laissez le numéro vide tant qu'il n'est pas prêt."
 
@@ -14138,8 +14138,8 @@ msgstr "Quelqu’un a été retiré du groupe"
 msgid "Something wasn't quite right with the data you're trying to report. Please contact support."
 msgstr "Il y a un souci avec les données que vous essayez de signaler. Veuillez contacter le support."
 
-#: src/screens/Admin/Business.tsx:56
-#: src/screens/Business/index.tsx:90
+#: src/screens/Admin/Business.tsx:61
+#: src/screens/Business/index.tsx:107
 #: src/screens/Messages/Conversation.tsx:136
 #: src/screens/Messages/ConversationSettings/index.tsx:135
 #: src/screens/Messages/JoinRequests.tsx:86
@@ -15008,7 +15008,7 @@ msgstr "L’application web Viskoé"
 msgid "The whole account was reported."
 msgstr "C’est le compte entier qui a été signalé."
 
-#: src/screens/Admin/Business.tsx:229
+#: src/screens/Admin/Business.tsx:265
 msgid "Their business groups keep working, but they can't create new ones."
 msgstr "Ses groupes business continuent de fonctionner, mais il ne peut plus en créer."
 
@@ -16262,12 +16262,12 @@ msgstr "Type de vidéo non pris en charge : {mimeType}"
 msgid "Until"
 msgstr "Jusqu’au"
 
-#. placeholder {0}: until.toLocaleDateString(i18n.locale, {day: 'numeric', month: 'long', year: 'numeric'})
-#: src/screens/Admin/Business.tsx:153
+#. placeholder {0}: until.toLocaleDateString(i18n.locale, { day: 'numeric', month: 'long', year: 'numeric', })
+#: src/screens/Admin/Business.tsx:175
 msgid "Until {0}"
 msgstr "Jusqu'au {0}"
 
-#: src/screens/Admin/Business.tsx:197
+#: src/screens/Admin/Business.tsx:233
 msgid "until {date}"
 msgstr "jusqu'au {date}"
 
@@ -17188,7 +17188,7 @@ msgid "Viskoé admin"
 msgstr "Admin Viskoé"
 
 #: src/Navigation.tsx:438
-#: src/screens/Business/index.tsx:78
+#: src/screens/Business/index.tsx:94
 #: src/screens/Settings/Settings.tsx:203
 #: src/screens/Settings/Settings.tsx:206
 msgid "Viskoé Business"
@@ -17780,7 +17780,7 @@ msgstr "Voulez-vous enregistrer ça comme brouillon à modifier plus tard ?"
 msgid "Write a Visk"
 msgstr "Écrire un Visk"
 
-#: src/screens/Business/index.tsx:181
+#: src/screens/Business/index.tsx:226
 msgid "Write to Viskoé about a business plan"
 msgstr "Écrire à Viskoé au sujet d'un forfait business"
 
@@ -18664,13 +18664,13 @@ msgid "Your password must be at least 8 characters long."
 msgstr "Votre mot de passe doit comporter au moins 8 caractères."
 
 #. placeholder {0}: planName(data.plan.plan)
-#: src/screens/Business/index.tsx:112
+#: src/screens/Business/index.tsx:141
 msgid "Your plan: {0}"
 msgstr "Votre forfait : {0}"
 
 #. placeholder {0}: planName(data.plan.plan)
 #. placeholder {1}: date(data.plan.until)
-#: src/screens/Business/index.tsx:108
+#: src/screens/Business/index.tsx:136
 msgid "Your plan: {0}, until {1}"
 msgstr "Votre forfait : {0}, jusqu'au {1}"
 
